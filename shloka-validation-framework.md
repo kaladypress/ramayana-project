@@ -1,137 +1,164 @@
 # Śloka Validation & Quality Assurance Framework
 **Kalady Press — High-End Publication Standard**
 
-This document establishes the four-layer verification protocol for guaranteeing textual integrity, metrical correctness, and transliteration fidelity for the Valmiki Rāmāyaṇa KDP edition in the absence of an in-house Sanskrit scholar.
+This document defines the **5-Step Verification Protocol** executed by `src/validate-shlokas.js` to guarantee textual integrity, metrical accuracy, ISO-15919 transliteration fidelity, and KDP print readiness for the Valmiki Rāmāyaṇa.
 
 ---
 
 ## Governing Principle
 
-> **Authority resides in the Gorakhpur (Gita Press) Telugu physical edition; accuracy is enforced through multi-source collation, algorithmic metrical validation, and targeted human verification.**
+> **Authority resides in the Gorakhpur (Gita Press) Telugu physical edition and the curated `qa-review/<kanda>/sarga-NNN.txt` working files (including orally dictated verses, `Patha-N` variant readings, and Vulgate restorations). All 5 validation steps run through a single command (`node src/validate-shlokas.js <kanda>`) directly against `qa-review/`.**
 
 ---
 
-## The 4 Layers of Textual Validation
+## Architecture of the 5-Step Single-Script Validator
 
 ```
-┌────────────────────────────────────────────────────────┐
-│  Raw Digital Source (IIT Kanpur / Valmikiramayan.net)   │
-└──────────────────────────┬─────────────────────────────┘
-                           │
-                           ▼
-┌────────────────────────────────────────────────────────┐
-│  Layer 1: Multi-Source Digital Collation               │
-│  - Automated diff against independent digital edition  │
-│  - Identifies typos, dropouts, and pāṭha-bhedas        │
-└──────────────────────────┬─────────────────────────────┘
-                           │
-                           ▼
-┌────────────────────────────────────────────────────────┐
-│  Layer 2: Structural & Metrical (Chandas) Engine       │
-│  - Akṣara count check (32 syllables per Anuṣṭubh)     │
-│  - Laghu/Guru cadence check (Pathyā / Vipulā)          │
-│  - ISO-15919 character-set & parasavarṇa audit        │
-└──────────────────────────┬─────────────────────────────┘
-                           │
-                           ▼
-┌────────────────────────────────────────────────────────┐
-│  Layer 3: Deterministic Round-Trip Transliteration     │
-│  - ISO-15919 ➔ Devanagari/Telugu ➔ Character Diff     │
-│  - Detects converter mapping bugs & vowel truncation   │
-└──────────────────────────┬─────────────────────────────┘
-                           │
-                           ▼
-┌────────────────────────────────────────────────────────┐
-│  Layer 4: Targeted Verification with Physical Book     │
-│  - 100% of verses flagged by Layers 1–3 inspected     │
-│  - 5–10% random baseline spot-check per sarga          │
-│  - Definitive tie-breaker: Gorakhpur Telugu Edition    │
-└────────────────────────────────────────────────────────┘
+┌──────────────────────────────────────────────────────────────┐
+│  Working Manuscript: qa-review/<kanda>/sarga-NNN.txt         │
+│  (Gorakhpur-aligned shlokas, dictated Pathas, & Meanings)    │
+└──────────────────────────────┬───────────────────────────────┘
+                               │
+                               ▼
+┌──────────────────────────────────────────────────────────────┐
+│  Step 1: Structural, ISO-15919 & Parasavarṇa Audit           │
+│  - Strict ISO-15919 character whitelist (ē, ō, r̥, r̥̄, l̥)     │
+│  - Parasavarṇa nasal rules (homorganic inside, ṁ at bounds)  │
+│  - Verse numbering sequence (1..N, Patha-N) & danda check    │
+└──────────────────────────────┬───────────────────────────────┘
+                               │
+                               ▼
+┌──────────────────────────────────────────────────────────────┐
+│  Step 2: Mathematical Chandas (Syllable & Metre) Engine      │
+│  - Akṣara count check (16 per Anuṣṭubh half-line / 32 total) │
+│  - Laghu/Guru cadence check (Pathyā ~ - ~ in even pādas)     │
+│  - Sarga-final classical metres (11/12/variable akṣaras)     │
+└──────────────────────────────┬───────────────────────────────┘
+                               │
+                               ▼
+┌──────────────────────────────────────────────────────────────┐
+│  Step 3: Vulgate Cross-Collation (valmikiramayan.net)        │
+│  - Compares qa-review shlokas against cached/fetched Vulgate │
+│  - Distinguishes intentional Gorakhpur pāṭhas from typos     │
+└──────────────────────────────┬───────────────────────────────┘
+                               │
+                               ▼
+┌──────────────────────────────────────────────────────────────┐
+│  Step 4: Round-Trip Script Check & Physical Book Shortlist   │
+│  - ISO-15919 ➔ Devanagari ➔ ISO-15919 deterministic check    │
+│  - Detects orphaned virāmas, vowel loss, or conjunct errors  │
+│  - Generates targeted shortlist for Gorakhpur physical check │
+└──────────────────────────────┬───────────────────────────────┘
+                               │
+                               ▼
+┌──────────────────────────────────────────────────────────────┐
+│  Step 5: Pre-KDP Print, Unicode & Meaning Rules Audit        │
+│  - Font glyph & Unicode normalization check (zero tofu □)    │
+│  - Banned terms, archaisms, em-dash (—), and line-wrap audit │
+└──────────────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### Layer 1: Recension-Aware Multi-Source Digital Collation
-**Objective:** Eliminate transcription glitches, OCR anomalies, and dropped words by comparing the working text (Gorakhpur tradition) against secondary digital archives (e.g., Baroda Critical Edition from IIT Bombay / GRETIL / Muktabodha).
+### Step 1: Structural, ISO-15919 & Parasavarṇa Audit
+**Objective:** Guarantee that every shloka (whether sourced from digital text or orally dictated) strictly obeys Kalady Press ISO-15919 and structural formatting rules.
 
-1. **Handling Recension Differences (Gorakhpur vs. Baroda):**
-   - The Gorakhpur (Gita Press) tradition represents the widely revered Vulgate recension (e.g., Sundara Kāṇḍa has 68 sargas), whereas academic critical editions (Baroda) represent a pruned manuscript consensus (66 sargas). Sarga boundaries and verse numbers often shift or diverge.
-   - The collation engine operates on a **content-alignment algorithm** (normalizing sandhi variations, punctuation, and whitespace) rather than assuming a rigid 1:1 verse index.
-
-2. **Automated Alignment with Manual Sarga Overrides:**
-   - **Auto-Alignment:** Verses are matched dynamically using fuzzy string similarity across surrounding verse windows.
-   - **Manual Sarga/Verse Parameter Overrides:** For sargas where boundaries diverge significantly, the validation script accepts explicit configuration mappings (e.g., `Gorakhpur Sarga 5 verses 1–60 ➔ Baroda Sarga 3`).
-
-3. **Four Classification Outcomes per Verse:**
-   - **Exact Match:** The verse text matches the secondary digital text cleanly (ignoring superficial sandhi/spacing differences). Passed with high confidence.
-   - **Near Match (Divergence / Typo):** Pādas match closely but exhibit character/word discrepancies. Flagged with a character-level diff to distinguish genuine *pāṭha-bhedas* from transcription typos.
-   - **Gorakhpur-Only (Interpolation / Additional Verse):** The verse exists in the Gorakhpur tradition but was excluded from the critical edition. Automatically bypassed by Layer 1 and routed directly to **Layer 2 (Chandas Engine)** and **Layer 4 (Physical Book Inspection)**.
-   - **Baroda-Only:** Verses present in Baroda but absent in Gorakhpur. Recorded as informational only.
-
-4. **Audit Log:**
-   - All near matches, discrepancies, and Gorakhpur-only verses are logged per sarga in `qa-review/<kanda>/collation-discrepancies.log`.
-
----
-
-### Layer 2: Structural & Metrical (Chandas) Engine
-**Objective:** Catch missing or extra characters, broken sandhi, and corrupted lines using the mathematical rules of Sanskrit metre.
-
-1. **Anuṣṭubh (Śloka) Syllable Validation:**
-   - Standard anuṣṭubh consists of 4 pādas of 8 syllables (akṣaras) each (total 32 syllables per verse).
-   - The script scans every pāda:
-     - If syllable count $\neq 8$, the pāda is flagged (unless marked as an irregular epic arsha meter or variant).
-2. **Metrical Cadence (Laghu/Guru) Verification:**
-   - For regular Anuṣṭubh verses, inspect key positions:
-     - Pādas 2 & 4 (even pādas): 5th–7th syllables must adhere to the *Pathyā* cadence: `~ - ~` (Laghu, Guru, Laghu).
-     - Pādas 1 & 3 (odd pādas): must not use prohibited cadences (e.g., avoid `~ - ~` in odd pādas).
-3. **Sarga-Ending Metres:**
-   - Sarga-final verses in classical metres (Upajāti, Indravajrā, Vaṁśastha, Puṣpitāgrā, etc.) are validated against their dedicated chandas schemes (11, 12, or variable syllables per pāda).
-4. **ISO-15919 & Typographical Integrity:**
-   - Validate character whitelist: only authorized ISO-15919 Latin characters with diacritics are permitted (`ā, ī, ū, ṛ, ṝ, ḷ, ḹ, ē, ō, ṁ, ḥ, ṅ, ñ, ṭ, ḍ, ṇ, ś, ṣ`).
-   - Parasavarṇa / Anusvāra rule audit: Ensure anusvāra before stops follows the Kalady Press standard (`ṁ`).
-   - Punctuation check: Verify correct placement of single danda `|` and double danda `||`.
+1. **Strict ISO-15919 Character Whitelist:**
+   - Only authorized ISO-15919 Latin characters, diacritics, and punctuation are permitted in shloka lines:
+     - Vowels: `a, ā, i, ī, u, ū, r̥, r̥̄, l̥, l̥̄, ē, ai, ō, au`
+     - Consonants & Modifiers: `k, kh, g, gh, ṅ, c, ch, j, jh, ñ, ṭ, ṭh, ḍ, ḍh, ṇ, t, th, d, dh, n, p, ph, b, bh, m, y, r, l, v, ś, ṣ, s, h, ṁ, ḥ, '` (avagraha)
+   - Flags any legacy IAST characters (`e` or `o` outside `ai`/`au`, underdot `ṛ`, `ṝ`, `ḷ`, `ṃ`), stray Devanagari characters, digits, or invalid punctuation.
+2. **Parasavarṇa (Homorganic Nasal) & Authentic *Saṁhitā-Pāṭha* Sandhi Enforcement:**
+   - **Strict *Saṁhitā-Pāṭha* (No *Pada-Pāṭha* or Breath-Pause Splitting):** Shlokas must preserve authentic printed manuscript *saṁhitā-pāṭha* (continuous joined sandhi as in the Devanagari/Gorakhpur print tradition). Words fused by vowel sandhi (e.g., `caiva`, never split to `ca ēva`) or consonant/visarga sandhi (e.g., `vālmīkirmunipuṅgavam`, never split with spaces or hyphens for oral chanting breath pauses) must remain joined so the 16-syllable metrical structure and Devanagari ligature equivalence stay intact. Spaces are permitted only where a word terminates cleanly (in a vowel, `ṁ`, or assimilated `ḥ`).
+   - **Within a Word / Fused Sandhi Unit:** Anusvāra (`ṁ`) immediately preceding a stop consonant (`k–m`) is flagged as an error; it must use the homorganic class nasal (`ṅ` for *ka*-varga, `ñ` for *ca*-varga, `ṇ` for *ṭa*-varga, `n` for *ta*-varga, `m` for *pa*-varga).
+   - **At Word Boundaries:** Anusvāra at the end of a standalone word before a space stays `ṁ` (or before semivowels/sibilants `y, r, l, v, ś, ṣ, s, h`).
+   - **At Half-Verse / Full-Verse Endings:** A line ending before `|` or `||` must not terminate with a dangling `ṁ` where `m` is grammatically required.
+3. **Verse Numbering, Dandas & Meaning Alignment:**
+   - Standard verses (`1.`, `2.`, ...) must be strictly sequential with no gaps or duplicates.
+   - Variant/extra verses (`Patha-1.`, `Patha-2.`, ...) are validated alongside their matching `Patha-N` meaning headers.
+   - Every intermediate line of a verse must end with a single danda (`|`), and the final line must end with a double danda (`||`).
+   - Every verse block must be paired with a corresponding `> **Meaning ...:**` blockquote covering those exact verse numbers.
 
 ---
 
-### Layer 3: Deterministic Round-Trip Transliteration Test
-**Objective:** Ensure transliteration scripts did not drop vowels, misplace virāmas, or garble conjunct consonants.
+### Step 2: Mathematical Chandas (Syllable & Metre) Engine
+**Objective:** Use the mathematical rules of Sanskrit prosody (*chandas*) to catch dropped vowels, extra syllables, missing conjuncts, or short/long vowel errors—especially in orally dictated or manually edited verses.
 
-1. **Round-Trip Conversion:**
-   - Convert the generated ISO-15919 text back into Devanagari / Telugu using an independent deterministic transliteration engine (e.g., Sanscript / Aksharamukha core tables).
-2. **Character-Level Diff:**
-   - Compare the round-tripped script against the raw input source.
-   - Any divergence flags an encoding or script conversion flaw, ensuring zero algorithmic distortion.
+1. **Syllable (*Akṣara*) Decomposition & Counting:**
+   - Every Sanskrit syllable contains exactly one vowel nucleus (`a, ā, i, ī, u, ū, r̥, r̥̄, l̥, l̥̄, ē, ō, ai, au`).
+   - **Standard Anuṣṭubh:** Each half-verse (*ardha-śloka*) consists of 2 *pādas* of 8 syllables = **16 syllables per line** (32 syllables for a 2-line verse; 48 syllables for a 3-line *mahā-anuṣṭubh*).
+   - **Sarga-Final & Classical Metres:** Automatically recognizes 11-syllable *pādas* (*Triṣṭubh / Indravajrā / Upēndravajrā / Upajāti* = 22 syllables per half-line or 11 per 4-line *pāda*), 12-syllable *pādas* (*Jagatī / Vaṁśastha* = 24 per half-line), and *Puṣpitāgrā* (12 + 13 = 25 per half-line).
+   - Any line that deviates from a valid metrical syllable count is flagged for inspection.
+2. **Laghu / Guru Weighting & Cadence Check:**
+   - A syllable is **Guru (`-`)** if it contains a long vowel (`ā, ī, ū, r̥̄, ē, ō, ai, au`), ends in `ṁ` or `ḥ`, or is followed by a consonant cluster (2+ consonants, ignoring spaces). Otherwise it is **Laghu (`~`)**.
+   - In standard 16-syllable Anuṣṭubh half-lines, syllables 13–15 (positions 5–7 of the even *pāda*) are checked against the classical *Pathyā* cadence (`~ - ~`). Deviations are logged as cadence warnings to help spot subtle macron typos (`a` vs. `ā`, `i` vs. `ī`).
 
 ---
 
-### Layer 4: Targeted Verification Against Physical Telugu Edition
-**Objective:** Provide absolute ground-truth verification using human inspection of the primary print edition.
+### Step 3: Vulgate Cross-Collation — Mechanism A (`valmikiramayan.net` Letter & Word Diff)
+**Objective:** Catch same-metre letter or word substitutions (e.g., `vanaṁ` vs. `dhanaṁ`, where syllable count and Laghu/Guru cadence are identical) by cross-checking `qa-review/` against `valmikiramayan.net` (Southern/Gorakhpur Vulgate).
 
-1. **Targeted Review (100% of Flagged Verses):**
-   - Any verse flagged by Layer 1 (source conflict), Layer 2 (metre/syllable anomaly), or Layer 3 (round-trip error) is manually checked in the Gorakhpur (Gita Press) Telugu physical book.
-2. **Random Systematic Spot-Checks:**
-   - A random sample of 5% to 10% of unflagged verses in each sarga is verified against the physical print copy as a baseline control.
-3. **Pāṭhāntara (Variant Readings & Extra Verses):**
-   - Extra verses present in Gorakhpur but absent in online digital sources are inserted and numbered as `Patha-1`, `Patha-2`, etc.
-   - Text follows the Gorakhpur Telugu edition wherever it differs from digital repositories.
-4. **Resolution Documentation:**
-   - Corrections are recorded in `qa-review/<kanda>/editorial-resolutions.md`.
+1. **On-Demand Caching (`--fetch-vulgate`) & Fuzzy Window Alignment:**
+   - Uses cached HTML in `scratch/valmiki-cache/<kanda>-NNN.htm` (or downloads and caches it automatically when `--fetch-vulgate` is passed).
+   - Aligns verses dynamically across a $\pm 5$ verse window using Levenshtein phonetic similarity so shifted verse numbers never cause false mismatches.
+2. **Word-by-Word & Letter-by-Letter Diff Reporting:**
+   - **Exact Phonetic Match:** Confirms zero transcription or dictation typos.
+   - **Near Match ($\ge 70\%$ similarity):** Prints the exact differing words side-by-side (`"wordA" vs vulgate "wordB"`) so the editor can immediately tell whether a letter/word in `qa-review/` is a typo or an intentional Gorakhpur *pāṭha-bheda*.
+   - **Gorakhpur-Unique Verse (`Patha-N` or $< 70\%$ match):** Flags the verse for Step 4 semantic & physical book verification.
+
+---
+
+### Step 4: Deterministic Round-Trip, Semantic Anchor Check (Mechanism B) & Physical Book Shortlist
+**Objective:** Ensure zero transliteration ambiguity, verify that the Sanskrit words in the shloka match the names/terms in the Gorakhpur Telugu meaning block below it, and compile a focused human review list.
+
+1. **ISO-15919 ➔ Devanagari ➔ ISO-15919 Round-Trip:**
+   - Converts every shloka line from ISO-15919 into Devanagari and back into ISO-15919 via `@indic-transliteration/sanscript`.
+   - Any difference between the original ISO line and the round-tripped ISO line flags malformed vowel sequences, illegal consonant clusters, or encoding anomalies.
+2. **Mechanism B — Semantic Shloka-to-Meaning Anchor Cross-Check:**
+   - Extracts distinctive Sanskrit proper nouns, epithets, and technical terms from each `> **Meaning X:**` block and verifies that their Sanskrit stems actually appear in the paired shloka lines above it (catching cases where a meaning translates a word or epithet that was accidentally omitted or mistyped in the Sanskrit shloka).
+   - Paired with the `scripture.proofread` skill for full semantic verification of Gorakhpur-only (`Patha-N`) verses.
+3. **Targeted Physical Book Shortlist:**
+   - Consolidates all verses flagged by Steps 1–4 into `qa-review/<kanda>/validation-report.md` so the editor only needs to check flagged verses (plus a 5% random baseline sample) against the physical Gorakhpur Telugu book.
+
+---
+
+### Step 5: Pre-KDP Print, Unicode & Meaning Rules Audit
+**Objective:** Ensure both the Sanskrit shlokas and the English meaning blocks meet Kalady Press typographical and editorial standards before PDF compilation.
+
+1. **Unicode & KDP Font Safety:**
+   - Verifies that `r̥` (`r` + `\u0325`), `r̥̄` (`r` + `\u0325\u0304`), `l̥` (`l` + `\u0325`), and precomposed NFC vowels (`ā, ī, ū, ē, ō`) use consistent canonical sequences supported by the embedded KDP font (`Noto Sans`).
+   - Checks for zero invisible control characters, zero-width joiners, or non-breaking spaces that could corrupt PDF justification.
+2. **Translation Guidelines & Formatting Lint:**
+   - Scans every `> **Meaning ...:**` block for:
+     - **Forbidden terms:** `monkey`, `monkeys`, `lord`, `lords`, `sacrifice`, `tiger among men`, `limb`/`limbs` in beauty contexts.
+     - **Banned archaisms:** `shall`, `shalt`, `thou`, `thee`, `thy`, `thine`, `ye`, `behold`, `lo`, `dwell`, `abide`, `hither`, `thither`, `ere`, `wherefore`, `whereupon`, `thereupon`.
+     - **Punctuation & Layout:** Absolute ban on em-dashes (`—`), line-length wrapping validation (`> ` prefix, target ~80 chars), and balanced quotation marks.
+
+---
+
+## Single-Command Usage
+
+Run all 5 steps across an entire Kāṇḍa or a single sarga:
+
+```bash
+# Validate all completed sargas in Bāla Kāṇḍa and write qa-review/bala-kanda/validation-report.md
+node src/validate-shlokas.js bala-kanda
+
+# Validate a single sarga with detailed per-verse diagnostics
+node src/validate-shlokas.js bala-kanda 18
+
+# Include live fetch of valmikiramayan.net HTML for Step 3 collation if not cached
+node src/validate-shlokas.js bala-kanda --fetch-vulgate
+```
 
 ---
 
 ## Verification Matrix Summary
 
-| Layer | Validation Type | What It Catches | Inspection Level |
+| Step | Validation Layer | What It Catches | Execution |
 |---|---|---|---|
-| **Layer 1** | Multi-Source Collation | Typographical errors, skipped words/lines, digital text anomalies | Automated (100%) |
-| **Layer 2** | Chandas & Syntax Audit | Dropped/added letters, broken metre, invalid ISO characters | Automated (100%) |
-| **Layer 3** | Round-Trip Test | Transliteration engine glitches, lost diacritics, ligature errors | Automated (100%) |
-| **Layer 4** | Physical Source Check | Source conflicts, metrical irregularities, variant readings (pāṭha-bhedas) | Human (Flagged + 10% sample) |
-
----
-
-## Front Matter Statement (For Publication)
-
-To maintain absolute transparency and scholarly dignity in the published book, the Preface / Editorial Note will include the following attribution:
-
-> *"The Sanskrit text presented in this volume has been prepared in accordance with the venerable Gorakhpur (Gita Press) tradition, collated across multiple authoritative critical recensions, and algorithmically verified for metrical and phonetic accuracy under strict ISO-15919 transliteration standards."*
+| **Step 1** | Structural, ISO-15919 & Parasavarṇa | Invalid diacritics (`e/o/ṛ/ṃ`), nasal rule violations, missing dandas, numbering gaps | Automated (`validate-shlokas.js`) |
+| **Step 2** | Chandas (Syllable & Metre) Engine | Dropped/added vowels, broken 16-syllable half-lines, macron errors via Laghu/Guru cadence | Automated (`validate-shlokas.js`) |
+| **Step 3** | Vulgate Cross-Collation | Dictation/copy typos vs. `valmikiramayan.net`, verse count differences | Automated (`validate-shlokas.js`) |
+| **Step 4** | Round-Trip & Physical Shortlist | Malformed consonant/vowel clusters + generates exact checklist for Gorakhpur Telugu book | Automated + Human Spot-Check |
+| **Step 5** | Pre-KDP Print & Meaning Lint | Font/Unicode normalization issues, banned words, em-dashes (`—`), line-wrap errors | Automated (`validate-shlokas.js`) |

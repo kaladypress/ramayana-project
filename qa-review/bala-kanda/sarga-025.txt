@@ -7,7 +7,7 @@ atha tasyāpramēyasya munērvacanamuttamam |
 śrutvā puruṣaśārdūlaḥ pratyuvāca śubhāṁ giram ||
 
 > **Meaning 1:** Then, hearing the noble words of that immeasurable sage,
-> Rāma, foremost of men, spoke these gracious words in reply:
+> Rāma, foremost of men, gave this gracious reply:
 
 ---
 2.
@@ -19,11 +19,11 @@ kathaṁ nāgasahasrasya dhārayatyabalā balam ||
 
 ---
 3.
-ityuktaṃ vacanaṃ śrutvā rāghavasyāmitojasā |
+ityuktaṁ vacanaṁ śrutvā rāghavasyāmitaujasaḥ |
 harṣayan ślakṣṇayā vācā salakṣmaṇamarindamam ||
 
 > **Meaning 3:** Hearing those words spoken by Rāghava, the sage of boundless
-> energy cheered the subduer of enemies and Lakṣmaṇa with gentle speech.
+> energy cheered that subduer of enemies and Lakṣmaṇa with gentle speech.
 
 ---
 4.
@@ -38,8 +38,8 @@ varadānakr̥taṁ vīryaṁ dhārayatyabalā balam ||
 pūrvamāsīnmahāyakṣaḥ sukēturnāma vīryavān |
 anapatyaḥ śubhācāraḥ sa ca tēpē mahattapaḥ ||
 
-> **Meaning 5:** "Long ago there was a mighty, noble-natured great yakṣa named
-> Suketu. Being childless, he performed severe austerities.
+> **Meaning 5:** "Long ago there was a great yakṣa named Suketu, mighty and
+> virtuous. Being childless, he performed severe austerities.
 
 ---
 6.
@@ -63,11 +63,11 @@ tāṁ tu jātāṁ vivardhantīṁ rūpayauvanaśālinīm |
 jambhaputrāya sundāya dadau bhāryāṁ yaśasvinīm ||
 
 > **Meaning 8:** "When she was born and grew up, endowed with beauty and youth,
-> he gave that renowned daughter in marriage to Sunda, the son of Jambha.
+> Suketu gave that renowned daughter in marriage to Sunda, the son of Jambha.
 
 ---
 9.
-kasyacittvatha kālalsya yakṣī putraṁ vyajāyata |
+kasyacittvatha kālasya yakṣī putraṁ vyajāyata |
 mārīcaṁ nāma durdharṣaṁ yaḥ śāpādrākṣasō'bhavat ||
 
 > **Meaning 9:** "After some time, the yakṣī gave birth to a fierce, invincible
@@ -78,13 +78,13 @@ mārīcaṁ nāma durdharṣaṁ yaḥ śāpādrākṣasō'bhavat ||
 sundē tu nihatē rāma agastyamr̥ṣisattamam |
 tāṭakā saha putrēṇa pradharṣayitumicchati ||
 
-> **Meaning 10:** "Rāma, when Sunda was slain by Agastya's curse, Tāṭakā along
-> with her son sought to attack that supreme sage.
+> **Meaning 10:** "Rāma, when Sunda was slain, Tāṭakā along with her son sought
+> to attack the supreme sage Agastya.
 
 ---
 11.
-bhakṣārthaṃ jātasaṃrambhā garjantī sābhyadhāvata |
-āpatantīṃ tu tāṃ dṛṣṭvā agastyo bhagavānṛṣiḥ ||
+bhakṣārthaṁ jātasaṁrambhā garjantī sābhyadhāvata |
+āpatantīṁ tu tāṁ dr̥ṣṭvā agastyō bhagavānr̥ṣiḥ ||
 
 > **Meaning 11:** "Enraged and eager to devour him, she rushed at him roaring.
 > Seeing her charging forward, the venerable sage Agastya
@@ -102,8 +102,8 @@ agastyaḥ paramakruddhastāṭakāmapi śaptavān ||
 puruṣādī mahāyakṣī virūpā vikr̥tānanā |
 idaṁ rūpamapahāya dāruṇaṁ rūpamastu tē ||
 
-> **Meaning 13:** "'You will become a man-eating giant yakṣī, ugly and deformed
-> of face. Losing this form, may you take on a dreadful appearance!'
+> **Meaning 13:** "'You will become a man-eating giant yakṣī, ugly and with a
+> deformed face. Losing this form, may you take on a dreadful appearance!'
 
 ---
 14.
@@ -111,7 +111,7 @@ saiṣā śāpakr̥tāmarṣā tāṭakā krōdhamūrchitā |
 dēśamutsādayatyēnamagastyacaritaṁ śubham ||
 
 > **Meaning 14:** "Driven mad with fury and resentment over that curse, this
-> Tāṭakā has been laying waste this fair land where Agastya once lived.
+> Tāṭakā has been laying waste to this fair land where Agastya once lived.
 
 ---
 15.
@@ -126,8 +126,8 @@ gōbrāhmaṇahitārthāya jahi duṣṭaparākramām ||
 na hyēnāṁ śāpasaṁsr̥ṣṭāṁ kaścidutsahatē pumān |
 nihantuṁ triṣu lōkēṣu tvāmr̥tē raghunandana ||
 
-> **Meaning 16:** "Raghunandana, no man in all the three worlds dares to kill
-> her, touched as she is by that curse, except you.
+> **Meaning 16:** "Raghunandana, no man in all the three worlds except you dares
+> to kill this cursed creature.
 
 ---
 17.
@@ -139,11 +139,12 @@ cāturvarṇyahitārthāya kartavyaṁ rājasūnunā ||
 
 ---
 18.
-nṛśaṃsamanṛśaṃsaṃ vā prajārakṣaṇakāraṇāt |
-pātakaṃ vā sadoṣaṃ vā kartavyaṃ rakṣatā sadā ||
+nr̥śaṁsamanr̥śaṁsaṁ vā prajārakṣaṇakāraṇāt |
+pātakaṁ vā sadōṣaṁ vā kartavyaṁ rakṣatā sadā ||
 
-> **Meaning 18:** "Whether harsh or gentle, blameless or seeming-wrong, a
-> protector must always do whatever is needed to safeguard the people.
+> **Meaning 18:** "Whether harsh or gentle, even if it appears sinful or
+> blameworthy, a protector must always do whatever is needed to safeguard the
+> people.
 
 ---
 19.
@@ -159,8 +160,8 @@ adharmyāṁ jahi kākutstha dharmō hyasyā na vidyatē ||
 śrūyatē hi purā śakrō virōcanasutāṁ nr̥pa |
 pr̥thivīṁ hantumicchantīṁ mantharāmabhyasūdayat ||
 
-> **Meaning 20:** "It is heard that long ago, prince, Śakra (Indra) slew
-> Mantharā, the daughter of Virocana, when she sought to destroy the earth.
+> **Meaning 20:** "Prince, it is told that long ago Śakra (Indra) slew Mantharā,
+> the daughter of Virocana, when she sought to destroy the earth.
 
 ---
 21.
@@ -173,9 +174,9 @@ anindraṁ lōkamicchantī kāvyamātā niṣūditā ||
 
 ---
 22.
-ētaiścānyaiśca bahubhī rājaputramahātmabhiḥ |
+ētaiścānyaiśca bahubhī rājaputra mahātmabhiḥ |
 adharmaniratā nāryō hatāḥ puruṣasattamaiḥ |
-tasmādenāṃ ghṛṇāṃ tyaktvā jahi macchāsanānnṛpa ||
+tasmādēnāṁ ghr̥ṇāṁ tyaktvā jahi macchāsanānnr̥pa ||
 
 > **Meaning 22:** "Prince, these and many other great-souled, noble beings have
 > slain women devoted to adharma. Therefore, cast aside your hesitation and

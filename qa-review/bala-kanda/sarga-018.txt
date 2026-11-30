@@ -6,7 +6,7 @@ Birth of Rāma and His Brothers; Arrival of Viśvāmitra
 nirvr̥ttē tu kratau tasmin hayamēdhē mahātmanaḥ |
 pratigr̥hya surā bhāgān pratijagmuryathāgatam ||
 
-> **Meaning 1:** When the great-souled King Daśaratha's Aśvamedha yagna was
+> **Meaning 1:** When the great-souled King Daśaratha's Aśvamedha yajña was
 > complete, the devatās accepted their shares of the offering and returned to
 > their respective abodes.
 
@@ -65,7 +65,7 @@ uvāsa sukhitastatra putrōtpattiṁ vicintayan ||
 tatō yajñē samāptē tu r̥tūnāṁ ṣaṭ samatyayuḥ |
 tataśca dvādaśē māsē caitrē nāvamikē tithau ||
 
-> **Meaning 8:** After the yagna ended, all six seasons of the year went by.
+> **Meaning 8:** After the yajña ended, all six seasons of the year went by.
 > Then, in the twelfth month, in Caitra, on the ninth tithi,
 
 ---
@@ -81,9 +81,9 @@ grahēṣu karkaṭē lagnē vākpatāvindunā saha ||
 prōdyamānē jagannāthaṁ sarvalōkanamaskr̥tam |
 kausalyājanayadrāmaṁ sarvalakṣaṇasaṁyutam ||
 
-> **Meaning 10:** while that auspicious ascendant was rising, Kausalyā gave birth
-> to Rāma, protector of the world, honored by all the worlds, and marked with
-> every auspicious sign.
+> **Meaning 10:** while that ascendant was rising, Kausalyā gave birth to Rāma,
+> protector of the world, honored by all the worlds, and marked with every
+> auspicious sign.
 
 ---
 11.
@@ -227,17 +227,16 @@ dhanurvēdē ca nirataḥ pitr̥śuśrūṣaṇē rataḥ |
 bālyāt prabhr̥ti susnigdhō lakṣmaṇō lakṣmivardhanaḥ ||
 rāmasya lōkarāmasya bhrāturjyēṣṭhasya nityaśaḥ |
 
-> **Meaning 27:** From childhood, the ever-auspicious Lakṣmaṇa was always
-> deeply devoted to his eldest brother Rāma, the delight of the world.
+> **Meaning 27:** From childhood, the auspicious Lakṣmaṇa was always deeply
+> devoted to his eldest brother Rāma, who delighted the whole world.
 
 ---
 28.
 sarvapriyakarastasya rāmasyāpi śarīrataḥ |
 lakṣmaṇō lakṣmisampannō bahiḥprāṇa ivāparaḥ ||
 
-> **Meaning 28:** Lakṣmaṇa did everything that pleased Rāma, and to Rāma too,
-> the graceful Lakṣmaṇa was like a second life-breath moving outside his own
-> body.
+> **Meaning 28:** He did everything to please his brother, and to Rāma, the
+> blessed Lakṣmaṇa was like another life-breath outside his own body.
 
 ---
 29.
@@ -309,7 +308,7 @@ tasya cintayamānasya mantri madhyē mahātmanaḥ |
 abhyāgacchanmahātējā viśvāmitrō mahāmuniḥ ||
 
 > **Meaning 37:** As the great-souled king thought this over among his
-> ministers, the greatly radiant, great sage Viśvāmitra arrived.
+> ministers, the brilliantly radiant great sage Viśvāmitra arrived.
 
 ---
 38.
@@ -368,14 +367,14 @@ kuśalaṁ kauśikō rājñaḥ paryapr̥cchat sudhārmikaḥ ||
 
 > **Meaning 44:** The deeply righteous Viśvāmitra asked the king, "Is all
 > well with your city, your treasury, and your realm? Are your relatives and
-> friends faring well?"
+> friends faring well?
 
 ---
 45.
 api tē sannatāḥ sarvē sāmantā ripavō jitāḥ |
 daivaṁ ca mānuṣaṁ caiva karma tē sādhvanuṣṭhitam ||
 
-> **Meaning 45:** "Have all your neighboring rulers bowed to you, and have your
+> **Meaning 45:** Have all your neighboring rulers bowed to you, and have your
 > enemies been defeated? Are your rites, both divine and human, carried out
 > well?"
 
@@ -401,8 +400,8 @@ viviśuḥ pūjitāstēna niṣēduśca yathārhataḥ ||
 atha hr̥ṣṭamanā rājā viśvāmitraṁ mahāmunim |
 uvāca paramōdārō hr̥ṣṭastamabhipūjayan ||
 
-> **Meaning 48:** Then the king, glad and most generous of heart, honored the
-> great sage Viśvāmitra and spoke to him with joy.
+> **Meaning 48:** Then the king, delighted and most generous of heart, honored
+> the great sage Viśvāmitra and spoke to him:
 
 ---
 49.
@@ -410,8 +409,7 @@ yathāmr̥tasya samprāptiryathā varṣamanūdakē |
 yathā sadr̥śadārēṣu putrajanmāprajasya vai ||
 
 > **Meaning 49:** "Your coming is like receiving nectar, like rain in a parched
-> land, like the birth of a son to a childless man from his worthy
-> wife.
+> land, like the birth of a son to a childless man from his worthy wife.
 
 ---
 50.
@@ -426,9 +424,9 @@ tathaivāgamanaṁ manyē svāgataṁ tē mahāmunē ||
 kaṁ ca tē paramaṁ kāmaṁ karōmi kimu harṣitaḥ |
 pātrabhūtō'si mē brahman diṣṭyā prāptō'si mānada ||
 
-> **Meaning 51:** Overjoyed as I am, what dearest wish of yours can I fulfill?
-> There is no one worthier of my service than you; it is my great good fortune
-> that you have come, gracious sage.
+> **Meaning 51:** Gracious sage, overjoyed as I am, what dearest wish of yours
+> can I fulfill? There is no one worthier of my service than you, and it is my
+> great good fortune that you have come.
 
 ---
 52.
@@ -453,9 +451,8 @@ brahmarṣitvamanuprāptaḥ pūjyō'si bahudhā mayā ||
 tadadbhutamabhūt vipra pavitraṁ paramaṁ mama |
 śubhakṣētragataścāhaṁ tava sandarśanāt prabhō ||
 
-> **Meaning 54:** Your coming is a wonder to me, great sage, and supremely
-> purifying. Just by seeing you, venerable one, I have become completely
-> blessed and fulfilled.
+> **Meaning 54:** Great sage, your coming is a wonder to me and supremely
+> sacred. Just by seeing you, I have become completely blessed and fulfilled.
 
 ---
 55.
@@ -470,15 +467,15 @@ icchāmyanugr̥hītō'haṁ tvadarthaṁ parivr̥ddhayē ||
 kāryasya na vimarśaṁ ca gantumarhasi suvrata |
 kartā cāhamaśēṣēṇa daivataṁ hi bhavān mama ||
 
-> **Meaning 56:** Do not hesitate over whether the task can be done, sage of
-> noble vows. I will carry it out completely, for you are like a devatā to me.
+> **Meaning 56:** Sage of noble vows, do not hesitate over whether the task can
+> be done. I will carry it out completely, for you are like a devatā to me.
 
 ---
 57.
 mama cāyamanuprāptō mahānabhyudayō dvija |
 tavāgamanajaḥ kr̥tsnō dharmaścānuttamō dvija ||
 
-> **Meaning 57:** Through your coming, great sage, this great good fortune has
+> **Meaning 57:** Revered sage, through your coming, this great good fortune has
 > reached me, bringing with it the full measure of the highest dharma."
 
 ---

@@ -6,9 +6,9 @@ Crossing the Gaṅgā; The Forest of Tāṭakā and the Story of Malada and Kar�
 tataḥ prabhātē vimalē kr̥tāhnikamarindamau |
 viśvāmitraṁ puraskr̥tya nadyāstīramupāgatau ||
 
-> **Meaning 1:** Then, at the break of a clear dawn, the two subduers of enemies
-> (Rāma and Lakṣmaṇa) completed their morning rites and, placing Viśvāmitra
-> ahead of them, came to the bank of the Gaṅgā.
+> **Meaning 1:** Then, at the break of a clear dawn, Rāma and Lakṣmaṇa,
+> subduers of enemies, placed Viśvāmitra, who had completed his morning rites,
+> ahead of them and came to the bank of the Gaṅgā.
 
 ---
 2.
@@ -29,15 +29,15 @@ ariṣṭaṁ gaccha panthānaṁ mā bhūtkālasya paryayaḥ ||
 ---
 4.
 viśvāmitrastathētyuktvā tānr̥ṣīnabhipūjya ca |
-tatāra sahitastābhyāṁ saritaṁ sāgaraṁ gamām ||
+tatāra sahitastābhyāṁ saritaṁ sāgaraṅgamām  ||
 
 > **Meaning 4:** Saying "So be it" and honoring those sages, Viśvāmitra crossed
 > the ocean-bound river together with the two princes.
 
 ---
 5.
-tatra śuśrāva vai śabdaṃ toyasaṃrambhavardhitam |
-madhyamāgamya toyasya tasya śabdasya niścayam ||
+tatra śuśrāva vai śabdam tōyasaṁrambhavardhitam |
+madhyamāgamya tōyasya tasya śabdasya niścayam ||
 
 > **Meaning 5:** Reaching the middle of the river, Rāma heard a loud roar
 > swelled by the rushing waters, and sought to know what caused that sound.
@@ -73,7 +73,7 @@ tasmātsusrāva sarasaḥ sāyōdhyāmupagūhatē |
 saraḥpravr̥ttā sarayūḥ puṇyā brahmasaraścyutā ||
 
 > **Meaning 9:** "From that lake (saras) flows the river that embraces Ayodhyā;
-> it is called Sarayū because it issues from that lake, and is sacred because it
+> it is called Sarayū because it rises from that lake, and is sacred because it
 > sprang from Brahmā's lake.
 
 ---
@@ -115,8 +115,8 @@ bhairavaiḥ śvāpadaiḥ kīrṇaṁ śakuntairdāruṇārutaiḥ ||
 nānāprakāraiḥ śakunairvāśyadbhirbhairavasvanaiḥ |
 siṁhavyāghravarāhaiśca vāraṇaiścāpi śōbhitam ||
 
-> **Meaning 14:** "It is filled with all kinds of birds screeching with dreadful
-> sounds, and marked by lions, tigers, wild boars, and elephants.
+> **Meaning 14:** "It is filled with all kinds of birds screeching with
+> terrifying sounds, and marked by lions, tigers, wild boars, and elephants.
 
 ---
 15.
@@ -131,8 +131,8 @@ saṅkīrṇaṁ badarībhiśca kiṁ nvidaṁ dāruṇaṁ vanam ||
 tamuvāca mahātējā viśvāmitrō mahāmuniḥ |
 śrūyatāṁ vatsa kākutstha yasyaitaddāruṇaṁ vanam ||
 
-> **Meaning 16:** The radiant great sage Viśvāmitra replied to him, "Listen,
-> dear Kākutstha, to whom this dreadful forest belongs.
+> **Meaning 16:** The radiant great sage Viśvāmitra replied to him, "Dear
+> Kākutstha, listen to whose dreadful forest this is.
 
 ---
 17.
@@ -157,8 +157,7 @@ tamindraṁ snāpayandēvā r̥ṣayaśca tapōdhanāḥ |
 kalaśaiḥ snāpayāmāsurmalaṁ cāsya pramōcayan ||
 
 > **Meaning 19:** "Then the devatās and the sages rich in austerity bathed Indra
-> with pitchers of Gaṅgā water consecrated with mantras, and washed away his
-> impurity.
+> with pitchers of water and washed away his impurity.
 
 ---
 20.
@@ -179,7 +178,7 @@ dadau dēśasya suprītō varaṁ prabhuranuttamam ||
 
 ---
 22.
-imau janapadau sthītau khyātiṁ lōkē gamiṣyataḥ |
+imau janapadau sphītau khyātiṁ lōkē gamiṣyataḥ |
 maladāśca karūṣāśca mamāṅgamaladhāriṇau ||
 
 > **Meaning 22:** "'These two prosperous lands, having borne the impurity of my
@@ -195,7 +194,7 @@ dēśasya pūjāṁ tāṁ dr̥ṣṭvā kr̥tāṁ śakrēṇa dhīmatā ||
 
 ---
 24.
-ētau janapadau sthītau dīrghakālamarindama |
+ētau janapadau sphītau dīrghakālamarindama |
 maladāśca karūṣāśca muditau dhanadhānyataḥ ||
 
 > **Meaning 24:** "Rāma, subduer of enemies, for a long time these two
@@ -221,11 +220,11 @@ mārīcō rākṣasaḥ putrō yasyāḥ śakraparākramaḥ ||
 
 ---
 27.
-vṛttabāhurmahāśīrṣo vipulāsyatanurmahān |
-rākṣaso bhairavākāro nityaṃ trāsayate prajāḥ ||
+vr̥ttabāhurmahāśīrṣō vipulāsyatanurmahān |
+rākṣasō bhairavākārō nityaṁ trāsayatē prajāḥ ||
 
-> **Meaning 27:** "With round, massive arms, a huge head, a vast mouth and body,
-> that giant rākṣasa of terrifying form constantly terrorizes the people.
+> **Meaning 27:** "With round, massive arms, a huge head, and a vast mouth and
+> body, that giant rākṣasa of fearsome form constantly terrorizes the people.
 
 ---
 28.
@@ -249,23 +248,23 @@ svabāhubalamāśritya jahīmāṁ duṣṭacāriṇīm |
 manniyōgādimaṁ dēśaṁ kuru niṣkaṇṭakaṁ punaḥ ||
 
 > **Meaning 30:** "Relying on the strength of your arms, slay this wicked
-> creature; at my command, rid this land of its thorn once more.
+> creature; at my command, free this land of this menace once more.
 
 ---
 31.
-na hi kaścidimaṁ dēśaṁ śakrōtyāgantumīdr̥śam |
+na hi kaścidimaṁ dēśaṁ śaknōtyāgantumīdr̥śam |
 yakṣiṇyā ghōrayā rāma utsāditamasahyayā ||
 
 > **Meaning 31:** "Rāma, no one dares to enter this region as it is now,
-> devastated by that dreadful, unbearable yakṣiṇī.
+> devastated by that dreadful, unstoppable yakṣiṇī.
 
 ---
 32.
-ētattē sarvamākhyātaṁ yathaitaddaruṇaṁ vanam |
+ētattē sarvamākhyātaṁ yathaitaddāruṇaṁ vanam |
 yakṣyā cōtsāditaṁ sarvamadyāpi na nivartatē ||
 
 > **Meaning 32:** "I have told you everything about how this dreadful forest was
-> completely laid waste by the yakṣī, and her destruction still continues even
-> today."
+> completely laid waste by the yakṣī, and even today her devastation does not
+> stop."
 
 ---

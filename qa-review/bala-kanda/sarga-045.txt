@@ -7,16 +7,16 @@ viśvāmitravacaḥ śrutvā rāghavaḥ sahalakṣmaṇaḥ |
 vismayaṁ paramaṁ gatvā viśvāmitramathābravīt ||
 
 > **Meaning 1:** Having heard Viśvāmitra's words, Rāghava, along with Lakṣmaṇa,
-> was filled with supreme wonder and then spoke to Viśvāmitra:
+> was filled with supreme wonder and then spoke to him:
 
 ---
 2.
 atyadbhutamidaṁ brahman kathitaṁ paramaṁ tvayā |
 gaṅgāvataraṇaṁ puṇyaṁ sāgarasyāpi pūraṇam ||
 
-> **Meaning 2:** "Most wondrous is this supreme account you have narrated,
-> revered sage, telling of the sacred descent of Gaṅgā and the filling of the
-> ocean.
+> **Meaning 2:** "Revered sage, this supreme account you have narrated, telling
+> of the sacred descent of Gaṅgā and the filling of the ocean, is truly
+> wondrous.
 
 ---
 3.
@@ -47,7 +47,7 @@ imāṁ cintayatōḥ sarvāṁ nikhilēna kathāṁ tava ||
 
 ---
 6.
-tarāma saritaṁ śrēṣṭhaṁ puṇyāṁ tripathagāṁ nadīm ||
+tarāma saritāṁ śrēṣṭhāṁ puṇyāṁ tripathagāṁ nadīm ||
 
 > **Meaning 6:** "Let us now cross this foremost of rivers, the sacred
 > Tripathagā.
@@ -71,7 +71,7 @@ santāraṁ kārayāmāsa sarṣisaṅghasya kauśikaḥ ||
 ---
 9.
 uttaraṁ tīramāsādya sampūjyarṣigaṇaṁ tataḥ |
-gaṅgākūlē niviṣṭāstē viśālāṁ dadr̥śuḥ purim ||
+gaṅgākūlē niviṣṭāstē viśālāṁ dadr̥śuḥ purīm ||
 
 > **Meaning 9:** Reaching the northern shore and honoring the gathered r̥ṣis,
 > they paused on the bank of Gaṅgā and saw the city of Viśālā.
@@ -97,7 +97,7 @@ papraccha prāñjalirbhūtvā viśālāmuttamāṁ purīm ||
 katamō rājavaṁśō'yaṁ viśālāyāṁ mahāmunē |
 śrōtumicchāmi bhadraṁ tē paraṁ kautūhalaṁ hi mē ||
 
-> **Meaning 12:** "Which royal dynasty rules here in Viśālā, great muni? May all
+> **Meaning 12:** "Great muni, which royal dynasty rules here in Viśālā? May all
 > be well with you; I am truly eager to hear about it."
 
 ---
@@ -113,7 +113,7 @@ tasya tadvacanaṁ śrutvā rāmasya munipuṅgavaḥ |
 śrūyatāṁ rāma śakrasya kathāṁ kathayataḥ śrutām |
 asmin dēśē hi yadvr̥ttaṁ śr̥ṇu tattvēna rāghava ||
 
-> **Meaning 14:** "Listen, Rāma, to the story I heard as Śakra himself told it,
+> **Meaning 14:** "Rāma, listen to the story I heard as Śakra himself told it,
 > and hear the true account of what took place in this very region.
 
 ---
@@ -179,7 +179,7 @@ jagmuḥ paśupatiṁ rudraṁ trāhi trāhīti tuṣṭuvuḥ ||
 ēvamuktastatō dēvairdēvadēvēśvaraḥ prabhuḥ |
 prādurāsīt tatō'traiva śaṅkhacakradharō hariḥ ||
 
-> **Meaning 22:** "When the devatās spoke thus, the supreme ruler of the
+> **Meaning 22:** "When the devatās made this plea, the supreme ruler of the
 > devatās, the mighty Hari, bearing the conch and discus, also appeared right
 > there.
 
@@ -198,15 +198,15 @@ tattvadīyaṁ suraśrēṣṭha surāṇāmagratō hi yat |
 agrapūjāmiha sthitvā gr̥hāṇēdaṁ viṣaṁ prabhō ||
 
 > **Meaning 24:** "'Foremost of the devatās, since you stand first among them
-> all, what has emerged first rightfully belongs to you. Remain here, mighty
-> one, and accept this poison as your agrapūjā, the first offering of honor.'
+> all, what has emerged first rightfully belongs to you. Mighty one, remain here
+> and accept this poison as your agrapūjā, the first offering of honor.'
 
 ---
 25.
 ityuktvā ca suraśrēṣṭhastatraivāntaradhīyata |
 dēvatānāṁ bhayaṁ dr̥ṣṭvā śrutvā vākyaṁ tu śārṅgiṇaḥ ||
 
-> **Meaning 25:** "Having spoken thus, that supreme devatā vanished right there.
+> **Meaning 25:** "With these words, that supreme devatā vanished right there.
 > Seeing the fear of the devatās and hearing the words of Śārṅgī,
 
 ---
@@ -241,7 +241,7 @@ tvaṁ gatiḥ sarvabhūtānāṁ viśēṣēṇa divaukasām ||
 pālayāsmān mahābāhō girimuddhartumarhasi |
 iti śrutvā hr̥ṣīkēśaḥ kāmaṭhaṁ rūpamāsthitaḥ ||
 
-> **Meaning 29:** "'Protect us, mighty-armed one, and please lift up the
+> **Meaning 29:** "'Mighty-armed one, protect us and please lift up the
 > mountain!' Hearing this, Viṣṇu assumed the form of a great tortoise.
 
 ---
@@ -277,7 +277,7 @@ utpēturmanujaśrēṣṭha tasmādapsarasō'bhavan ||
 ---
 33.
 ṣaṣṭiḥ kōṭyō'bhavaṁstāsāmapsarāṇāṁ suvarcasām |
-asankhyēyāstu kākutstha yāstāsāṁ paricārikāḥ ||
+asaṅkhyēyāstu kākutstha yāstāsāṁ paricārikāḥ ||
 
 > **Meaning 33:** "Kākutstha, sixty crore of those resplendent Apsarās came
 > forth, while their attendants were beyond counting.
@@ -361,7 +361,7 @@ sampiṣṭāstē tadā yuddhē viṣṇunā prabhaviṣṇunā ||
 
 ---
 43.
-aditērātmajā vīrā ditēḥ putrānnijagh‌nirē |
+aditērātmajā vīrā ditēḥ putrānnijaghnirē |
 asmin ghōrē mahāyuddhē daitēyādityayōrbhr̥śam ||
 
 > **Meaning 43:** "In that fierce, great war between the Daityas and the
@@ -370,7 +370,7 @@ asmin ghōrē mahāyuddhē daitēyādityayōrbhr̥śam ||
 ---
 44.
 nihatya ditiputrāṁśca rājyaṁ prāpya purandaraḥ |
-śaśāsa muditō lōkān sarṣisanghān sacāraṇān ||
+śaśāsa muditō lōkān sarṣisaṅghān sacāraṇān ||
 
 > **Meaning 44:** "Having slain Diti's sons and regained sovereignty, Purandara
 > ruled joyfully over all the worlds, together with the assemblies of r̥ṣis and

@@ -7,14 +7,14 @@ tacchrutvā rājaśārdūla viśvāmitrasya bhāṣitam |
 muhūrtamiva niḥsañjñaḥ sañjñāvānidamabravīt ||
 
 > **Meaning 1:** Hearing Viśvāmitra's words, the great king lost consciousness
-> for a moment; when he recovered, he spoke these words.
+> for a moment; when he recovered, he spoke these words:
 
 ---
 2.
 ūnaṣōḍaśavarṣō mē rāmō rājīvalōcanaḥ |
 na yuddhayōgyatāmasya paśyāmi saha rākṣasaiḥ ||
 
-> **Meaning 2:** My lotus-eyed Rāma is not yet sixteen years old. I do not see
+> **Meaning 2:** "My lotus-eyed Rāma is not yet sixteen years old. I do not see
 > him as fit to fight against the Rākṣasas.
 
 ---
@@ -67,22 +67,22 @@ jīvituṁ muniśārdūla na rāmaṁ nētumarhasi ||
 
 > **Meaning 8:** He is no match for the Rākṣasas, for they always fight with
 > deceit. Separated from Rāma, I wouldn't have the will to live even for a
-> moment, great sage. Please do not take Rāma.
+> moment. Great sage, please do not take Rāma.
 
 ---
 9.
 yadi vā rāghavaṁ brahmannētumicchasi suvrata |
 caturaṅgasamāyuktaṁ mayā saha ca taṁ naya ||
 
-> **Meaning 9:** Or, if you are set on taking Rāghava, sage of strict vows, then
-> take me along with him, accompanied by my fourfold army.
+> **Meaning 9:** Sage of strict vows, if you are still set on taking Rāghava,
+> then take me along with him, accompanied by my fourfold army.
 
 ---
 10.
 ṣaṣṭirvarṣasahasrāṇi jātasya mama kauśika |
 duḥkhēnōtpāditaścāyaṁ na rāmaṁ nētumarhasi ||
 
-> **Meaning 10:** Sixty thousand years have passed since I was born, Kauśika,
+> **Meaning 10:** Kauśika, sixty thousand years have passed since I was born,
 > and I had this son only after great hardship. Please do not take Rāma.
 
 ---
@@ -98,38 +98,38 @@ jyēṣṭhaṁ dharmapradhānaṁ ca na rāmaṁ nētumarhasi ||
 kiṁ vīryā rākṣasāstē ca kasya putrāśca kē ca tē |
 kathaṁ pramāṇāḥ kē caitānrakṣanti munipuṅgava ||
 
-> **Meaning 12:** How strong are these Rākṣasas? Whose sons are they, and who
-> are they? How huge are they, great sage, and who stands behind them?
+> **Meaning 12:** Great sage, how strong are these Rākṣasas? Whose sons are
+> they, and who are they? How huge are they, and who stands behind them?
 
 ---
 13.
 kathaṁ ca pratikartavyaṁ tēṣāṁ rāmēṇa rakṣasām |
 māmakairvā balairbrahmanmayā vā kūṭayōdhinām ||
 
-> **Meaning 13:** And how can Rāma, or my forces, or I myself counter these
-> Rākṣasas who fight by trickery, wise sage?
+> **Meaning 13:** Wise sage, how can Rāma, or my forces, or I myself counter
+> these Rākṣasas who fight by trickery?
 
 ---
 14.
 sarvaṁ mē śaṁsa bhagavankathaṁ tēṣāṁ mayā raṇē |
 sthātavyaṁ duṣṭabhāvānāṁ vīryōtsiktā hi rākṣasāḥ ||
 
-> **Meaning 14:** Tell me everything, revered sage. How am I to stand against
+> **Meaning 14:** Revered sage, tell me everything. How am I to stand against
 > them in battle? These Rākṣasas are wicked and swollen with pride in their
-> strength.
+> strength."
 
 ---
 15.
 tasya tadvacanaṁ śrutvā viśvāmitrō'bhyabhāṣata |
 
-> **Meaning 15:** Hearing his words, Viśvāmitra replied.
+> **Meaning 15:** Hearing his words, Viśvāmitra replied:
 
 ---
 16.
 paulastyavaṁśaprabhavō rāvaṇō nāma rākṣasaḥ |
 sa brahmaṇā dattavarastrailōkyaṁ bādhatē bhr̥śam ||
 
-> **Meaning 16:** There is a Rākṣasa named Rāvaṇa, born in the line of Pulastya.
+> **Meaning 16:** "There is a Rākṣasa named Rāvaṇa, born in the line of Pulastya.
 > He received a boon from Brahmā and now torments the three worlds terribly.
 
 ---
@@ -145,7 +145,7 @@ mahābalō mahāvīryō rākṣasairbahubhirvr̥taḥ |
 sākṣādvaiśravaṇabhrātā putrō viśravasō munēḥ |
 yadā svayaṁ na yajñasya vighnakartā mahābalaḥ ||
 
-> **Meaning 18:** He is none other than the brother of Vaiśravaṇa (Kubera) and
+> **Meaning 18:** He is none other than the brother of Vaiśravaṇa, Kubera, and
 > the son of the sage Viśravas. Even though that mighty Rākṣasa does not
 > personally come to obstruct my yajña,
 
@@ -155,14 +155,14 @@ tēna sañcōditau tau tu rākṣasau sumahābalau |
 mārīcaśca subāhuśca yajñavighnaṁ kariṣyataḥ ||
 
 > **Meaning 19:** instigated by him, those two very powerful Rākṣasas, Mārīca
-> and Subāhu, will disrupt the yajña.
+> and Subāhu, will disrupt the yajña."
 
 ---
 20.
 ityuktō muninā tēna rājōvāca muniṁ tadā |
 na hi śaktō'smi saṅgrāmē sthātuṁ tasya durātmanaḥ ||
 
-> **Meaning 20:** Hearing this from the sage, the king replied: I cannot stand
+> **Meaning 20:** Hearing this from the sage, the king replied: "I cannot stand
 > against that wicked one in battle.
 
 ---
@@ -189,8 +189,8 @@ tēna cāhaṁ na śaktō'smi saṁyōddhuṁ tasya vā balaiḥ |
 sabalō vā muniśrēṣṭha sahitō vā mamātmajaiḥ ||
 
 > **Meaning 23:** In battle, that Rākṣasa drains the strength of even the
-> mighty. So I cannot fight him or his forces, best of sages, whether with my
-> army or with my sons beside me.
+> mighty. Best of sages, I cannot fight him or his forces, whether with my army
+> or with my sons beside me.
 
 ---
 24.
@@ -214,8 +214,8 @@ yajñavighnakarau tau tē naiva dāsyāmi putrakam ||
 mārīcaśca subāhuśca vīryavantau suśikṣitau |
 tayōranyatarēṇāhaṁ yōddhā syāṁ sasuhr̥dgaṇaḥ ||
 
-> **Meaning 26:** Mārīca and Subāhu are mighty and well trained. Even with all
-> my friends and allies, I cannot fight even one of them.
+> **Meaning 26:** Mārīca and Subāhu are mighty and well trained. With all my
+> friends and allies, I could not fight even one of them."
 
 ---
 27.
@@ -226,6 +226,6 @@ samabhavadujjvalitō maharṣivahniḥ ||
 
 > **Meaning 27:** At this anxious pleading of the king, a fierce anger seized
 > Viśvāmitra, the son of Kuśika and foremost of sages. The great sage blazed up
-> like a sacrificial fire when ghee is poured into it.
+> like a yajña fire when ghee is poured into it.
 
 ---

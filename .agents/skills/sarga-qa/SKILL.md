@@ -1,11 +1,17 @@
 ---
 name: sarga-qa
-description: Interactive QA and reader-clarity review for translated Rāmāyaṇa sargas. Use when the user is reviewing, editing, grouping, or refining meanings in qa-review/<kanda>/sarga-NNN.txt.
+description: Interactive QA and reader-clarity review for translated Rāmāyaṇa sargas, covering both Sanskrit śloka verification and English meaning refinement in qa-review/<kanda>/sarga-NNN.txt.
 ---
 
 # Sarga QA Review Skill
 
 Use this skill during interactive sarga-by-sarga QA review. It complements `translation-guidelines.md` without bloating always-on context.
+
+## Review Lens: Sophisticated Reader (Not Heavy Publisher)
+
+- Review as a **sophisticated, attentive reader**, not a heavy-handed literary publisher.
+- Preserve core content, exact Sanskrit verse sequence, and the user's deliberate nuances rather than paraphrasing or rewriting for Western editorial polish.
+- Flag and fix only genuine reader friction: ambiguous pronouns/subjects, misleading implications, awkward phrasing, unintended tone slips, or extra glosses not present in the śloka.
 
 ## Core Principles
 
@@ -24,10 +30,17 @@ Use this skill during interactive sarga-by-sarga QA review. It complements `tran
      - **Zero em-dashes (`—`):** Never use em-dashes in meaning blocks. Replace paired appositive dashes with commas or relative clauses, list dashes with colons or direct objects, clause-joining dashes with periods/semicolons/conjunctions, and left-dislocated `"X, Y, Z — he did it all"` sentences with natural Subject–Verb–Object order.
 
 3. **Grouping & List Cleanup**
-   - Group verses that share one grammatical sentence, a single continuous speech, or a tightly linked list (e.g., accusative names governed by one verb).
-   - **Never just stitch** existing per-verse meanings when combining—do a fresh pass for flow.
+   - **Do NOT suggest grouping verses** during QA reviews (keep per-verse meanings separate unless the user explicitly asks to combine specific verses).
+   - If the user explicitly asks to combine verses, **never just stitch** existing per-verse meanings—do a fresh pass for flow.
    - In long enumerations, drop literal dual/filler words (`"these two—"`, `"both"`) and move mid-list vocatives (`", Rāghava;"`) so they don't look like list items.
 
 4. **Repetition & Formatting**
    - Check the edited verse and its neighbors for repeated words (`"illustrious"` in consecutive verses, `"mighty-armed ... mighty"`, `"the sage ... the sage"`).
    - Keep every blockquote line prefixed with `> ` and wrapped to ~80 characters.
+
+5. **Sanskrit Śloka Audit (Always Run Alongside Meaning QA)**
+   - Audit every Sanskrit śloka in the sarga for:
+     - **Typos & corruptions:** Missing/extra letters, wrong vowel length, broken case agreement, or OCR-corrupted words.
+     - **Meter & sandhi:** Verify syllable count (e.g., 8 syllables per pāda in Anuṣṭubh) and valid sandhi across junctions. Respect authentic epic usage (*ārṣa prayoga*)—do not flag valid ancient forms.
+     - **ISO-15919 consistency & punctuation:** Ensure consistent ISO-15919 diacritics (`r̥`, `ṁ`, `ē`, `ō` rather than IAST `ṛ`, `ṃ`, `e`, `o`) and proper daṇḍas (`|` / `||`, never `.`).
+   - **Auto-fix vs. flag:** Automatically apply unambiguous ISO-15919 diacritic and daṇḍa fixes, and **flag** suspected textual typos, meter anomalies, or possible variant readings (*pāṭha-bhedas*) in the final summary for the user to verify against the Gita Press Telugu edition rather than silently rewriting Sanskrit wording.

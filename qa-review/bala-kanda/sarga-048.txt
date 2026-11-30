@@ -105,8 +105,8 @@ purāṇaṁ nirjanaṁ ramyaṁ papraccha munipuṅgavam ||
 
 ---
 13.
-tacchrutā rāghavēṇōktaṁ vākyaṁ vākyaviśāradaḥ |
-pratyuvāca mahātējā viśvamitrō mahāmuniḥ ||
+tacchrutvā rāghavēṇōktaṁ vākyaṁ vākyaviśāradaḥ |
+pratyuvāca mahātējā viśvāmitrō mahāmuniḥ ||
 
 > **Meaning 13:** Hearing the words spoken by Rāghava, the deeply radiant great
 > muni Viśvāmitra, eloquent in speech, replied:
@@ -132,8 +132,8 @@ gautamasya naraśrēṣṭha pūrvamāsīnmahātmanaḥ |
 sa cēha tapa ātiṣṭhadahalyāsahitaḥ purā |
 varṣapūgānyanēkāni rājaputra mahāyaśaḥ ||
 
-> **Meaning 16:** "Illustrious prince, here in days of old he practiced tapas
-> together with his wife Ahalyā for many thousands of years.
+> **Meaning 16:** "Illustrious prince, here he practiced tapas together with his
+> wife Ahalyā for many thousands of years.
 
 ---
 17.
@@ -164,10 +164,10 @@ matiṁ cakāra durmēdhā dēvarājakutūhalāt ||
 ---
 20.
 athābravīt suraśrēṣṭhaṁ kr̥tārthēnāntarātmanā |
-kr̥tārthō'si suraśrēṣṭha gaccha śīghra mitaḥ prabhō ||
+kr̥tārthō'si suraśrēṣṭha gaccha śīghram itaḥ prabhō ||
 
 21.
-ātmānaṁ māṁ ca dēvēśa sarvadā rakṣa mānadaḥ ||
+ātmānaṁ māṁ ca dēvēśa sarvadā rakṣa mānada ||
 
 > **Meaning 20-21:** "Then, feeling satisfied at heart, she said to Indra:
 > 'Foremost of the suras, your purpose is accomplished, so leave this place
@@ -201,7 +201,7 @@ dēvadānavadurdharṣaṁ tapōbalasamanvitam ||
 ---
 25.
 tīrthōdakapariklinnaṁ dīpyamānamivānalam |
-gr̥hītasamidhaṁ tatra sakuśaṁ munipuṅgavam ||
+gr̥hītasamidhaṁ tatra sakuśaṁ munipuṅgavam |
 dr̥ṣṭvā surapatistrastō viṣaṇṇavadanō'bhavat ||
 
 > **Meaning 25:** "Soaked with water from the sacred bathing place and blazing
@@ -219,7 +219,7 @@ durvr̥ttaṁ vr̥ttasampannō rōṣādvacanamabravīt ||
 ---
 27.
 mama rūpaṁ samāsthāya kr̥tavānasi durmatē |
-akartavyamidaṁ yasmādviphalastvaṁ bhaviṣyati ||
+akartavyamidaṁ yasmādt viphalastvaṁ bhaviṣyasi ||
 
 > **Meaning 27:** "'Fool! Because you took on my form and committed this act
 > that should never be done, you will become emasculated!'
@@ -229,8 +229,8 @@ akartavyamidaṁ yasmādviphalastvaṁ bhaviṣyati ||
 gautamēnaivamuktasya sarōṣēṇa mahātmanā |
 pētaturvr̥ṣaṇau bhūmau sahasrākṣasya tatkṣaṇāt ||
 
-> **Meaning 28:** "The moment the great-souled Gautama spoke thus in fury, the
-> testicles of the thousand-eyed Indra fell to the ground.
+> **Meaning 28:** "The moment the great-souled Gautama spoke these words in
+> fury, the testicles of the thousand-eyed Indra fell to the ground.
 
 ---
 29.
@@ -271,7 +271,7 @@ matsakāśē mudā yuktā svaṁ vapurdhārayiṣyasi ||
 imamāśramamutsr̥jya siddhacāraṇasēvitē |
 himavacchikharē ramyē tapastēpē mahātapāḥ ||
 
-> **Meaning 33:** "Having spoken thus to his erring wife, the deeply radiant,
+> **Meaning 33:** "Having said this to his erring wife, the deeply radiant,
 > great ascetic Gautama abandoned this āśrama and practiced tapas on a beautiful
 > peak of Himavān frequented by Siddhas and Cāraṇas."
 

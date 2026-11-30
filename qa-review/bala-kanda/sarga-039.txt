@@ -3,7 +3,7 @@ Sagara's Yajña; His Sons Dig Up the Earth
 
 ---
 1.
-viśvāmitravacaḥ śrutvā kathāntē raghunandana |
+viśvāmitravacaḥ śrutvā kathāntē raghunandanaḥ |
 uvāca paramaprītō muniṁ dīptamivānalam ||
 
 > **Meaning 1:** Having heard Viśvāmitra's words at the end of the story,
@@ -12,7 +12,7 @@ uvāca paramaprītō muniṁ dīptamivānalam ||
 
 ---
 2.
-śrōtumichāmi bhadraṁ tē vistarēṇa kathāmimām |
+śrōtumicchāmi bhadraṁ tē vistarēṇa kathāmimām |
 pūrvakō mē kathaṁ brahmanyajñaṁ vai samupāharat ||
 
 > **Meaning 2:** "Blessings upon you, revered sage; I want to hear this story in
@@ -23,7 +23,7 @@ pūrvakō mē kathaṁ brahmanyajñaṁ vai samupāharat ||
 viśvāmitrastu kākutsthamuvāca prahasanniva |
 śrūyatāṁ vistarō rāma sagarasya mahātmanaḥ ||
 
-> **Meaning 3:** With a gentle smile, Viśvāmitra replied to him, "Listen, Rāma,
+> **Meaning 3:** With a gentle smile, Viśvāmitra replied to him, "Rāma, listen
 > to the full story of the noble-souled Sagara.
 
 ---
@@ -48,8 +48,8 @@ sa hi dēśō naravyāghra praśastō yajñakarmaṇi ||
 tasyāśvacaryāṁ kākutstha dr̥ḍhadhanvā mahārathaḥ |
 aṁśumānakarōttāta sagarasya matē sthitaḥ ||
 
-> **Meaning 6:** "Aṁśumān, a steadfast bowman and mighty mahāratha, guarded the
-> wandering yajña horse, my dear Rāma, following Sagara's wishes.
+> **Meaning 6:** "My dear Rāma, Aṁśumān, a steadfast bowman and mighty
+> mahāratha, guarded the wandering yajña horse, following Sagara's wishes.
 
 ---
 7.
@@ -65,7 +65,7 @@ hriyamāṇē tu kākutstha tasminnaśvē mahātmanaḥ |
 upādhyāya gaṇāḥ sarvē yajamānamathābruvan ||
 
 > **Meaning 8:** "Rāma, as the great king's horse was being carried off, all
-> the officiating priests spoke to the king:
+> the officiating priests spoke to him:
 
 ---
 9.
@@ -73,7 +73,7 @@ ayaṁ parvaṇi vēgēna yajñiyāśvō'panīyatē |
 hartāraṁ jahi kākutstha hayaścaivōpanīyatām ||
 
 > **Meaning 9:** "'Right on this sacred parvan day, the yajña horse is being
-> swiftly carried away! Slay the thief, Sagara, and bring the horse back at
+> swiftly carried away! Sagara, slay the thief and bring the horse back at
 > once.
 
 ---
@@ -106,20 +106,20 @@ mantrapūtairmahābhāgairāsthitō hi mahākratuḥ ||
 tadgacchata vicinvadhvaṁ putrakā bhadramastu vaḥ |
 samudramālinīṁ sarvāṁ pr̥thivīmanugacchata ||
 
-> **Meaning 13:** "'Blessings upon you, my sons, go then and search! Traverse
-> the entire earth, garlanded by the oceans.
+> **Meaning 13:** "'My sons, blessings upon you; go and search! Traverse the
+> entire earth, garlanded by the oceans.
 
 ---
 14.
 ēkaikaṁ yōjanaṁ putrā vistāramabhigacchata |
 yāvatturagasandarśastāvatkhanata mēdinīm ||
 
-> **Meaning 14:** "'Spread out so that each of you covers a full yojana in
-> width, my sons, and dig down into the earth until you find the horse!
+> **Meaning 14:** "'My sons, spread out so that each of you covers a full yojana
+> in width, and dig down into the earth until you find the horse!
 
 ---
 15.
-tamcaiva hayahartāraṁ mārgamāṇā mamājñayā |
+taṁcaiva hayahartāraṁ mārgamāṇā mamājñayā |
 dīkṣitaḥ pautrasahitaḥ sōpādhyāyagaṇō hyaham |
 iha sthāsyāmi bhadraṁ vō yāvatturagadarśanam ||
 
@@ -130,7 +130,7 @@ iha sthāsyāmi bhadraṁ vō yāvatturagadarśanam ||
 
 ---
 16.
-ityuktvā hr̥ṣṭamanasō rājaputrā mahābalāḥ |
+ityuktā hr̥ṣṭamanasō rājaputrā mahābalāḥ |
 jagmurmahītalaṁ rāma piturvacanayantritāḥ ||
 
 > **Meaning 16:** "Rāma, at these words the immensely powerful princes, glad at

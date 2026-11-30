@@ -9,9 +9,7 @@ Om
 tapaḥsvādhyāyanirataṁ tapasvī vāgvidāṁ varam |
 nāradaṁ paripapraccha vālmīkirmunipuṅgavam ||
 
-> **Meaning 1:** Vālmīki, the ascetic, questioned Nārada, the foremost of sages,
-> who was devoted to tapas and the study of the Vedas, and the finest of those
-> skilled in speech.
+> **Meaning 1:** Vālmīki, the tapasvī, questioned Nārada, the foremost of sages, devoted to tapas and Vedic study, and the finest of those skilled in speech.
 
 ---
 2.
@@ -44,7 +42,7 @@ kasya bibhyati dēvāśca jātarōṣasya saṁyugē ||
 ētadicchāmyahaṁ śrōtuṁ paraṁ kautūhalaṁ hi mē |
 maharṣē tvaṁ samarthō'si jñātumēvaṁvidhaṁ naram ||
 
-> **Meaning 5:** I desire to hear this, for my eagerness is immense. Great sage, you are capable of knowing such a man."
+> **Meaning 5:** I desire to hear this, for my eagerness is immense. Maharṣi, if there is such a man, you are the one who would know him."
 
 ---
 6.
@@ -68,8 +66,8 @@ ikṣvākuvaṁśaprabhavō rāmō nāma janaiḥ śrutaḥ |
 niyatātmā mahāvīryō dyutimāndhr̥timānvaśī ||
 
 > **Meaning 8:** There is one born in the dynasty of Ikṣvāku, known to the people
-> as Rāma. He is self-disciplined, of great valor, radiant, steadfast, and master
-> of his senses.
+> as Rāma. He is self-disciplined, of great valor, radiant, steadfast, and
+> self-controlled.
 
 ---
 9.
@@ -94,9 +92,7 @@ mahōraskō mahēṣvāsō gūḍhajatrurarindamaḥ |
 samaḥ samavibhaktāṅgaḥ snigdhavarṇaḥ pratāpavān |
 pīnavakṣā viśālākṣō lakṣmīvāñśubhalakṣaṇaḥ ||
 
-> **Meaning 11:** He is perfectly balanced and exquisitely formed, with a
-> glowing complexion and great majesty. His chest is full, his eyes are wide, he
-> is graced with fortune, and he bears every auspicious mark.
+> **Meaning 11:** He is well-proportioned in stature and symmetrical in build, he has a lustrous complexion and great majesty. He has a broad, muscular chest and wide eyes; he shines with radiance and bears every auspicious mark.
 
 ---
 12.
@@ -139,7 +135,7 @@ sarvalōkapriyaḥ sādhuradīnātmā vicakṣaṇaḥ ||
 sarvadābhigataḥ sadbhiḥ samudra iva sindhubhiḥ |
 āryaḥ sarvasamaścaiva sadaikapriyadarśanaḥ ||
 
-> **Meaning 16:** Good people always seek him out, just as rivers flow to the
+> **Meaning 16:** The virtuous people always seek him out, just as rivers flow to the
 > ocean. He is noble, treats everyone equally, and is always a delight to see.
 
 ---
@@ -147,7 +143,7 @@ sarvadābhigataḥ sadbhiḥ samudra iva sindhubhiḥ |
 sa ca sarvaguṇōpētaḥ kausalyānandavardhanaḥ |
 samudra iva gāmbhīryē dhairyēṇa himavāniva ||
 
-> **Meaning 16:** Endowed with every virtue, he is the joy of Kausalyā. In profound depth he is like Samudra, and in steadiness like the Himavān.
+> **Meaning 17:** Endowed with every virtue, he is the joy of Kausalyā. In profound depth he is like Samudra, and in steadiness like the Himavān.
 
 ---
 18.
@@ -157,7 +153,7 @@ dhanadēna samastyāgē satyē dharma ivāparaḥ ||
 
 > **Meaning 18:** In valor he is equal to Viṣṇu, and he is as lovely to see as
 > the moon. In anger he is like the fire that ends the world, and in patience he
-> is like the earth.In generosity he equals Kubera, the giver of wealth, and in
+> is like the earth. In generosity he equals Kubera, the giver of wealth, and in
 > truthfulness he is like a second Dharma himself.
 
 ---
@@ -174,7 +170,9 @@ jyēṣṭhaṁ śrēṣṭhaguṇairyuktaṁ priyaṁ daśarathaḥ sutam ||
 prakr̥tīnāṁ hitairyuktaṁ prakr̥tipriyakāmyayā |
 yauvarājyēna saṁyōktumaicchatprītyā mahīpatiḥ ||
 
-> **Meaning 19:**   Rāma was devoted to the welfare of the people; and wishing to please his subjects, King Daśaratha, out of deep affection, desired to install him as crown prince (yuvarāja).
+> **Meaning 20:** Rāma was devoted to the welfare of the people, and wishing to
+> please his subjects, King Daśaratha, out of deep affection, desired to
+> consecrate him as crown prince (yuvarāja).
 
 ---
 21.
@@ -204,7 +202,7 @@ vivāsayāmāsa sutaṁ rāmaṁ daśarathaḥ priyam ||
 sa jagāma vanaṁ vīraḥ pratijñāmanupālayan |
 piturvacananirdēśātkaikēyyāḥ priyakāraṇāt ||
 
-> **Meaning 24:** The hero went to the forest, keeping the promise, obeying his
+> **Meaning 24:** That valiant prince went to the forest, keeping the promise, obeying his
 > father's command, and to please Kaikeyī.
 
 ---
@@ -212,7 +210,7 @@ piturvacananirdēśātkaikēyyāḥ priyakāraṇāt ||
 taṁ vrajantaṁ priyō bhrātā lakṣmaṇō'nujagāma ha |
 snēhādvinayasampannaḥ sumitrānandavardhanaḥ ||
 
-> **Meaning 25:** As he left, his beloved brother Lakṣmaṇa, humble and the joy
+> **Meaning 25:** As he left, his dear brother Lakṣmaṇa, humble and the joy
 > of Sumitrā, followed him out of love.
 
 ---
@@ -235,13 +233,13 @@ sītāpyanugatā rāmaṁ śaśinaṁ rōhiṇī yathā ||
 paurairanugatō dūraṁ pitrā daśarathēna ca ||
 
 > **Meaning 28:** The citizens of Ayodhyā and his father Daśaratha followed him a long distance as he departed.
---
+---
 29.
 śr̥ṅgavērapurē sūtaṁ gaṅgākūlē vyasarjayat |
 guhamāsādya dharmātmā niṣādādhipatiṁ priyam ||
 
 > **Meaning 29:** At Śr̥ṅgavērapura, on the bank of the Gaṅgā, he sent his
-> charioteer back; and there the righteous Rāma met his dear friend Guha, the
+> charioteer back, and there the righteous Rāma met his dear friend Guha, the
 > king of the Niṣādas.
 ---
 30.
@@ -280,7 +278,7 @@ niyujyamānō rājyāya naicchadrājyaṁ mahābalaḥ ||
 sa jagāma vanaṁ vīrō rāmapādaprasādakaḥ ||
 
 > **Meaning 34:** Instead, that heroic prince went to the forest to propitiate
-> Rāma and win his favor at his feet.
+> at Rāma's feet and win his grace.
 ---
 35.
 gatvā tu sa mahātmānaṁ rāmaṁ satyaparākramam |
@@ -305,9 +303,9 @@ na caicchatpiturādēśādrājyaṁ rāmō mahābalaḥ ||
 pādukē cāsya rājyāya nyāsaṁ dattvā punaḥ punaḥ |
 nivartayāmāsa tatō bharataṁ bharatāgrajaḥ ||
 
-> **Meaning 37:** Rāma, Bharata's elder brother, gave him his sandals (pādukās)
-> as a sacred trust for the kingdom, and gently persuading and consoling him
-> again and again, sent Bharata back.
+> **Meaning 37:** Rāma, Bharata's elder brother, gave his sandals (pādukās)
+> to Bharata as a sacred trust for the kingdom, and urging him again and again,
+> sent him back.
 
 ---
 38.
@@ -320,15 +318,13 @@ nandigrāmē'karōdrājyaṁ rāmāgamanakāṅkṣayā ||
 39.
 gatē tu bharatē śrīmān satyasandhō jitēndriyaḥ ||
 
-> **Meaning 39:** When Bharata had departed, the glorious Rāma remained there,
-> steadfast in his vow and master of his senses.
----
-
 40.
 rāmastu punarālakṣya nāgarasya janasya ca |
 tatrāgamanamēkāgrē daṇḍakānpravivēśa ha ||
 
-> **Meaning 40:** Realizing that the citizens and townspeople would come there again, Rāma entered the Daṇḍaka forest with single-minded resolve.
+> **Meaning 39-40:** After Bharata departed, glorious, true to his vow, and
+> self-controlled, Rāma saw that people from the city and countryside would come
+> to Citrakūṭa again, and with single-minded resolve entered the Daṇḍaka forest.
 
 ---
 41.
@@ -353,14 +349,14 @@ khaḍgaṁ ca paramaprītastūṇī cākṣayasāyakau ||
 vasatastasya rāmasya vanē vanacaraiḥ saha |
 r̥ṣayō'bhyāgamansarvē vadhāyāsurarakṣasām ||
 
-> **Meaning 43:** While Rāma was living in the forest among the forest dwellers,
-> all the r̥ṣis came to him, pleading with him to destroy the Asuras and
-> Rākṣasas who were tormenting them.
+> **Meaning 43:** While Rāma was living in the forest along with the forest
+> dwellers, the r̥ṣis all came together to him, asking him to destroy the Asuras
+> and Rākṣasas.
 ---
 44.
 sa tēṣāṁ pratiśuśrāva rākṣasānāṁ tathā vanē ||
 
-> **Meaning 44:** He gave his solemn promise to the sages that he would destroy
+> **Meaning 44:** Rāma gave his solemn promise to the sages that he would destroy
 > the Rākṣasas in that forest.
 
 ---
@@ -375,8 +371,8 @@ r̥ṣīṇāmagnikalpānāṁ daṇḍakāraṇyavāsinām ||
 tēna tatraiva vasatā janasthānanivāsinī |
 virūpitā śūrpaṇakhā rākṣasī kāmarūpiṇī ||
 
-> **Meaning 46:** While he lived there, Śūrpaṇakhā, a Rākṣasī of Janasthāna who
-> could take any form she wished, was disfigured.
+> **Meaning 46:** While living right there, Rāma caused the disfigurement of
+> Śūrpaṇakhā, a Rākṣasī of Janasthāna who could take any form at will.
 
 ---
 47.
@@ -385,7 +381,7 @@ kharaṁ triśirasaṁ caiva dūṣaṇaṁ caiva rākṣasam |
 nijaghāna raṇē rāmastēṣāṁ caiva padānugān ||
 
 > **Meaning 47:** Then, incited by Śūrpaṇakhā's words, all the Rākṣasas marched
-> out against him; and in battle Rāma killed them all: Khara, Triśiras, the
+> out against Rāma, and in battle he killed them all: Khara, Triśiras, the
 > Rākṣasa Dūṣaṇa, and their followers.
 
 ---
@@ -450,17 +446,16 @@ kabandhaṁ nāma rūpēṇa vikr̥taṁ ghōradarśanam |
 taṁ nihatya mahābāhurdadāha svargataśca saḥ ||
 
 > **Meaning 55:** As he searched the forest for Sītā, he came upon a Rākṣasa
-> named Kabandha, misshapen in form and terrible to behold. The mighty-armed
-> Rāma killed and cremated him, whereupon Kabandha ascended to heaven.
+> named Kabandha, misshapen in form and terrifying to see. The mighty-armed
+> Rāma killed and cremated him, and Kabandha ascended to heaven.
 
 ---
 56.
 sa cāsya kathayāmāsa śabarīṁ dharmacāriṇīm |
 śramaṇīṁ dharmanipuṇāmabhigacchēti rāghava ||
 
-> **Meaning 56:** Kabandha told him, "Rāghava, go to Śabarī, the ascetic woman
-> who lives by dharma and knows it deeply." So the radiant destroyer of enemies
-> went to Śabarī.
+> **Meaning 56:** Kabandha told him, "Rāghava, go to Śabarī, a righteous ascetic
+> woman well-versed in dharma."
 
 ---
 57.
@@ -474,8 +469,8 @@ sō'bhyagacchanmahātējāḥ śabarīṁ śatrusūdanaḥ |
 pampātīrē hanumatā saṅgatō vānarēṇa ha |
 hanumadvacanāccaiva sugrīvēṇa samāgataḥ ||
 
-> **Meaning 58:** On the bank of the Pampā, he met the Vānara Hanumān; and on
-> Hanumān's advice, he came together with Sugrīva.
+> **Meaning 58:** On the bank of the Pampā, he met the Vānara Hanumān, and on
+> Hanumān's advice, he united with Sugrīva.
 
 ---
 59.
@@ -505,8 +500,8 @@ rāmāyāvēditaṁ sarvaṁ praṇayādduḥkhitēna ca ||
 vālinaśca balaṁ tatra kathayāmāsa vānaraḥ |
 pratijñātaṁ ca rāmēṇa tadā vālivadhaṁ prati ||
 
-> **Meaning 62:** There the Vānara described Vāli's formidable strength; and
-> Rāma then pledged to slay Vāli.
+> **Meaning 62:** There the Vānara described Vāli's formidable strength, and
+> Rāma then pledged to kill Vāli.
 
 ---
 63.
@@ -548,7 +543,7 @@ tataḥ prītamanāstēna viśvastaḥ sa mahākapiḥ |
 kiṣkindhāṁ rāmasahitō jagāma ca guhāṁ tadā ||
 
 > **Meaning 67:** His mind at ease and his trust won, the great Kapi, Sugrīva,
-> went with Rāma to Kiṣkindhā, the cave city.
+> went with Rāma to the cavern of Kiṣkindhā.
 
 ---
 
@@ -566,7 +561,7 @@ nijaghāna ca tatrainaṁ śarēṇaikēna rāghavaḥ ||
 
 
 > **Meaning 69:** Then, reassuring Tārā, Vāli went out and clashed with
-> Sugrīva; and there, Rāghava struck Vāli down with a single arrow.
+> Sugrīva, and there, Rāghava struck Vāli down with a single arrow.
 
 ---
 
@@ -575,7 +570,7 @@ tataḥ sugrīvavacanāddhatvā vālinamāhavē |
 sugrīvamēva tadrājyē rāghavaḥ pratyapādayat ||
 
 > **Meaning 70:** Then, at Sugrīva's request, Rāghava killed Vāli in combat and
-> installed Sugrīva as king of that realm.
+> consecrated Sugrīva as king of that realm.
 
 ---
 
@@ -583,7 +578,7 @@ sugrīvamēva tadrājyē rāghavaḥ pratyapādayat ||
 sa ca sarvānsamānīya vānarānvānararṣabhaḥ |
 diśaḥ prasthāpayāmāsa didr̥kṣurjanakātmajām ||
 
-> **Meaning 71:** Sugrīva, the bull among Vānaras, gathered all the Vānaras and
+> **Meaning 71:** Sugrīva, the foremost of Vānaras, gathered all the Vānaras and
 > sent them out in every direction, eager to find Janaka's daughter.
 
 ---
@@ -629,8 +624,8 @@ marṣayanrākṣasānvīrō yantriṇastānyadr̥cchayā ||
 tatō dagdhvā purīṁ laṅkāmr̥tē sītāṁ ca maithilīm |
 rāmāya priyamākhyātuṁ punarāyānmahākapiḥ ||
 
-> **Meaning 77:** Then the great Kapi, Hanumān, burned the entire city of Laṅkā
-> except for Sītā, Maithilī, and came back to give Rāma the good news.
+> **Meaning 77:** Then the great Kapi, Hanumān, burned the entire city of Laṅkā,
+> sparing only Maithilī, Sītā, and came back to give Rāma the good news.
 
 ---
 78.
@@ -654,7 +649,7 @@ samudraṁ kṣōbhayāmāsa śarairādityasannibhaiḥ ||
 darśayāmāsa cātmānaṁ samudraḥ saritāṁ patiḥ |
 samudravacanāccaiva nalaṁ sētumakārayat ||
 
-> **Meaning 80:** Samudra, the lord of rivers, appeared before him. Following his
+> **Meaning 80:** Samudra, the king of rivers, appeared before him. Following his
 > advice, Rāma had Nala build a bridge across the waters.
 
 ---
@@ -662,8 +657,8 @@ samudravacanāccaiva nalaṁ sētumakārayat ||
 tēna gatvā purīṁ laṅkāṁ hatvā rāvaṇamāhavē |
 rāmaḥ sītāmanuprāpya parāṁ vrīḍāmupāgamat ||
 
-> **Meaning 81:** Crossing by that bridge to the city of Laṅkā and slaying Rāvaṇa
-> in battle, Rāma regained Sītā, but felt deep reserve before the gathering.
+> **Meaning 81:** Crossing by that bridge to the city of Laṅkā and killing Rāvaṇa
+> in battle, Rāma regained Sītā, yet felt deep reserve.
 
 ---
 82.
@@ -678,16 +673,15 @@ amr̥ṣyamāṇā sā sītā vivēśa jvalanaṁ satī ||
 tatō'gnivacanātsītāṁ jñātvā vigatakalmaṣām |
 babhūva rāmaḥ saṁprahr̥ṣṭaḥ pūjitaḥ sarvadaivataiḥ ||
 
-> **Meaning 83:** Then, knowing from Agni's testimony that Sītā was completely
-> free from blemish, Rāma was overjoyed and was honored by all the devatās.
+> **Meaning 83:** Then, with Agni's words affirming that Sītā was completely
+> pure, Rāma was overjoyed and was honored by all the devatās.
 ---
 84.
 karmaṇā tēna mahatā trailōkyaṁ sacarācaram |
 sadēvarṣigaṇaṁ tuṣṭaṁ rāghavasya mahātmanaḥ ||
 
-> **Meaning 84:** That great deed of the great-souled Rāghava, of killing Rāvaṇa
-> and restoring Sītā, delighted the three worlds and all creation, moving and
-> still, along with the devas and r̥ṣis.
+> **Meaning 84:** That great deed of the noble Rāghava delighted the three
+> worlds, every living and nonliving thing, and the hosts of devatās and r̥ṣis.
 
 ---
 85.
@@ -725,8 +719,8 @@ puṣpakaṁ tatsamāruhya nandigrāmaṁ yayau tadā ||
 nandigrāmē jaṭāṁ hitvā bhrātr̥bhiḥ sahitō'naghaḥ |
 rāmaḥ sītāmanuprāpya rājyaṁ punaravāptavān ||
 
-> **Meaning 89:** At Nandigrāma the sinless Rāma, together with his brothers,
-> cut off his matted hair. Having won back Sītā, he regained his kingdom.
+> **Meaning 89:** At Nandigrāma, the blameless Rāma, together with his brothers,
+> cut off his matted hair. Reunited with Sītā, he regained his kingdom.
 
 ---
 90.
@@ -783,23 +777,25 @@ asaṅkhyēyaṁ dhanaṁ dattvā brāhmaṇēbhyō mahāyaśāḥ ||
 rājavaṁśāñśataguṇānsthāpayiṣyati rāghavaḥ |
 cāturvarṇyaṁ ca lōkē'sminsvē svē dharmē niyōkṣyati ||
 
-> **Meaning 96:** Rāghava will establish royal dynasties a hundredfold, and he
-> will set the four varṇas in this world each in its own dharma.
+> **Meaning 96:** Rāghava will firmly establish royal lineages, increasing them a
+> hundredfold, and he will guide the four varṇas in this world, each in its own
+> dharma.
 
 ---
 97.
 daśavarṣasahasrāṇi daśavarṣaśatāni ca |
 rāmō rājyamupāsitvā brahmalōkaṁ gamiṣyati ||
 
-> **Meaning 97:** After ruling the kingdom for ten thousand years and ten
-> hundred years more, Rāma will go to Brahmalōka.
+> **Meaning 97:** After ruling the kingdom for ten thousand years and a thousand
+> more, Rāma will go to Brahmalōka.
 
 ---
 98.
 idaṁ pavitraṁ pāpaghnaṁ puṇyaṁ vēdaiśca sammitam |
 yaḥ paṭhēdrāmacaritaṁ sarvapāpaiḥ pramucyatē ||
 
-> **Meaning 98:** This narrative of Rāma is purifying, auspicious, and equal to the Vedas. Whoever reads it is liberated from all sins.
+> **Meaning 98:** This story of Rāma is sacred, destroys sin, brings merit, and
+> equals the Vedas. Whoever reads it is freed from all sins.
 
 ---
 99.

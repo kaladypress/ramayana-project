@@ -25,7 +25,7 @@ These rules apply whenever generating, editing, or reviewing English meanings/tr
 
 - Always prefer using the **Sanskrit name or epithet** found in the śloka when referring to characters.
 - For Hanumān specifically, use the epithet present in the verse (e.g., Kapikuñjara, Mārutātmaja, Vāyunandana, Anilaātmaja, Pavanaputra, etc.) or simply "Hanumān."
-- When a new epithet or name appears for Hanumān or any other character, **add it to the glossary** (`qa-review/glossary-terms`) with its meaning and context.
+- When a new epithet or name appears for Hanumān or any other character, **add it to the glossary** (`qa-review/<kanda>/glossary-terms`) with its meaning and context.
 
 ### General Style
 
@@ -155,26 +155,26 @@ The Sanskrit word *aṅga* does NOT map to English "limb." It encompasses form, 
 
 ## Glossary & Foot-Notes Maintenance
 
-- The glossary lives at `qa-review/glossary-terms`.
+- The glossary lives at `qa-review/<kanda>/glossary-terms`.
 - When encountering terms for celestial beings (Yakṣas, Kinnaras, Gandharvas, Nāgas, Vidyādharas, Cāraṇas, Siddhas, etc.), add them to the glossary on first occurrence.
 
-### Foot-Notes Rules (`qa-review/Foot-Notes`)
+### Foot-Notes Rules (`qa-review/<kanda>/Foot-Notes`)
 
-- **Location:** Foot-notes and commentary references go in `qa-review/Foot-Notes`.
+- **Location:** Foot-notes and commentary references go in `qa-review/<kanda>/Foot-Notes`.
 - **ABSOLUTE BAN ON PUBLISHER NAMES:** Foot-notes must **NEVER** mention "Gorakhpur", "Gita Press", or any specific modern publisher, edition, or press.
 - **Attribution Style:** Always refer to commentary explanations, contextual expansions, and traditional insights neutrally as coming from **"classical commentators"**, **"traditional commentaries"**, or **"the commentators"** (e.g., *"Classical commentators explain that..."*, *"Traditional commentaries clarify that..."*).
 - **Purpose & Scope:** Use footnotes to capture rich contextual expansions, traditional narrative backgrounds, allegorical or philosophical significance, and customary cultural enumerations (e.g., lists of customary gifts, background stories of boons and curses, ritual nuances) that explain the verse without cluttering or burdening the śloka's translation itself.
 
 ## Data Tracking (Flora, Fauna, Geography, Architecture, Weapons, Instruments, Adornments, Colors & Food)
 
-- **Flora & Fauna:** Any plants, trees, flowers, birds, or animals mentioned must be logged in `qa-review/Flora-Fauna`.
-- **Geography:** Any mountains, rivers, cities, or specific regions mentioned must be logged in `qa-review/Geography`.
-- **Architecture & Artifacts:** Any specific buildings, fortifications, materials, or structural elements (e.g., moats, gateways, crystal floors) must be logged in `qa-review/Architecture-Artifacts`.
-- **Weapons (Astras & Śastras):** Any specific divine or martial weapons mentioned must be logged in `qa-review/Weapons`.
-- **Musical Instruments:** Any specific musical instruments (e.g., Vīṇā, Mr̥daṅga) mentioned must be logged in `qa-review/Musical-Instruments`.
-- **Jewelry, Clothing, Gems & Metals:** Any specific types of ornaments, garments, gems, precious stones, or metals (e.g., Vaidūrya/cat's-eye, Muktā/pearl, Kāñcana/gold, Keyūra, Kuṇḍala) must be logged in `qa-review/Jewelry-Clothing`.
-- **Colors & Shades:** Any specific references to hues, pigments, or shades (e.g., Pāṇḍura, Nīla) used to describe objects or beings must be logged in `qa-review/Colors-Shades`.
-- **Food & Ingredients:** Any references to food, spices, ingredients, incense, or aromatics (e.g., Agaru, Candana) must be logged in `qa-review/Food-Ingredients`.
+- **Flora & Fauna:** Any plants, trees, flowers, birds, or animals mentioned must be logged in `qa-review/<kanda>/Flora-Fauna`.
+- **Geography:** Any mountains, rivers, cities, or specific regions mentioned must be logged in `qa-review/<kanda>/Geography`.
+- **Architecture & Artifacts:** Any specific buildings, fortifications, materials, or structural elements (e.g., moats, gateways, crystal floors) must be logged in `qa-review/<kanda>/Architecture-Artifacts`.
+- **Weapons (Astras & Śastras):** Any specific divine or martial weapons mentioned must be logged in `qa-review/<kanda>/Weapons`.
+- **Musical Instruments:** Any specific musical instruments (e.g., Vīṇā, Mr̥daṅga) mentioned must be logged in `qa-review/<kanda>/Musical-Instruments`.
+- **Jewelry, Clothing, Gems & Metals:** Any specific types of ornaments, garments, gems, precious stones, or metals (e.g., Vaidūrya/cat's-eye, Muktā/pearl, Kāñcana/gold, Keyūra, Kuṇḍala) must be logged in `qa-review/<kanda>/Jewelry-Clothing`.
+- **Colors & Shades:** Any specific references to hues, pigments, or shades (e.g., Pāṇḍura, Nīla) used to describe objects or beings must be logged in `qa-review/<kanda>/Colors-Shades`.
+- **Food & Ingredients:** Any references to food, spices, ingredients, incense, or aromatics (e.g., Agaru, Candana) must be logged in `qa-review/<kanda>/Food-Ingredients`.
 - **Metadata Requirement:** All entries in these tracking lists MUST be maintained as a clean list and include detailed metadata in the format: `Item (Description) - [Kanda, Sarga, Śloka, Location/Context]`. 
   *Example:* `Karnikara (Tree) - [Sundara Kanda, Sarga 2, Verse 9, Lanka]`
 
@@ -193,7 +193,7 @@ Use this workflow for every new sarga. It changes **how** meanings are written i
    @Jewelry-Clothing | ...
    ```
    - One entry per `=== meaning ===` placeholder. A block's key is its first and last verse number.
-   - `@<LogFile> | <entry>` lines append to `qa-review/<LogFile>` (must already exist).
+   - `@<LogFile> | <entry>` lines append to `qa-review/<kanda>/<LogFile>` (created automatically if it is a standard log and does not yet exist).
 6. **If the report shows missing/unused entries**, fix only those lines in the scratch file and re-run. Do not re-read the whole sarga.
 7. **Never** use `multi_replace_file_content` for bulk meaning insertion, and never rebuild the sarga from `source/`.
 8. **Final reply:** a short list of items needing user review (doubtful readings, glossary additions) — no recap of the meanings.

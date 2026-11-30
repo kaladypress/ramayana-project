@@ -10,7 +10,7 @@
  *         or scratch/in-NNN.txt when --scratch is passed
  *         scratch/meanings-NNN.txt
  * Writes: qa-review/<kanda>/sarga-NNN.txt      (refuses to overwrite unless --force)
- *         qa-review/<LogFile>                  (trackers, deduped, only on clean run)
+ *         qa-review/<kanda>/<LogFile>         (trackers, deduped, only on clean run)
  *
  * Meanings file (one entry per line, no "> " prefix, no manual wrapping):
  *   1: Meaning for verse 1.
@@ -159,9 +159,26 @@ for (const e of entries) {
 }
 
 // ---------- tracking ----------
+const KNOWN_LOGS = new Set([
+    'Architecture-Artifacts',
+    'Colors-Shades',
+    'Deities-Spirits-Mythology',
+    'Flora-Fauna',
+    'Food-Ingredients',
+    'Foot-Notes',
+    'Geography',
+    'glossary-terms',
+    'Jewelry-Clothing',
+    'Musical-Instruments',
+    'Weapons',
+    'doubts',
+]);
+const kandaDir = path.join(root, 'qa-review', kanda);
 const trackGroups = {};
 for (const { file, entry } of tracking) (trackGroups[file] ??= []).push(entry);
-const trackErrors = Object.keys(trackGroups).filter(f => !fs.existsSync(path.join(root, 'qa-review', f)));
+const trackErrors = Object.keys(trackGroups).filter(f =>
+    !KNOWN_LOGS.has(f) && !fs.existsSync(path.join(kandaDir, f))
+);
 
 const clean = !missing.length && !problems.length && !trackErrors.length;
 const added = {};
@@ -169,8 +186,8 @@ if (!DRY && clean) {
     fs.mkdirSync(path.dirname(targetFile), { recursive: true });
     fs.writeFileSync(targetFile, out.join('\n'), 'utf8');
     for (const [file, list] of Object.entries(trackGroups)) {
-        const p = path.join(root, 'qa-review', file);
-        const cur = fs.readFileSync(p, 'utf8');
+        const p = path.join(kandaDir, file);
+        const cur = fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : '';
         const eol = cur.includes('\r\n') ? '\r\n' : '\n';
         const existing = new Set(cur.split(/\r?\n/).map(s => s.trim()));
         const fresh = list.filter(e => !existing.has(e));

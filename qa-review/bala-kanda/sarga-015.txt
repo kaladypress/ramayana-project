@@ -24,9 +24,9 @@ atharvaśirasi prōktairmantraiḥ siddhāṁ vidhānataḥ ||
 tataḥ prākramadiṣṭiṁ tāṁ putrīyāṁ putra kāraṇāt |
 juhāva cāgnau tējasvī mantradr̥ṣṭēna karmaṇā ||
 
-> **Meaning 3:** Then the radiant sage began that Putrakāmeṣṭi rite for the sake
-> of sons. He offered oblations into the sacred fire, following the rites
-> revealed in the mantras.
+> **Meaning 3:** Then the radiant sage began that Putrakāmeṣṭi rite to obtain
+> sons for the king. He offered oblations into the sacred fire, following the
+> rites revealed in the mantras.
 
 ---
 4.
@@ -42,7 +42,7 @@ bhāgapratigrahārthaṁ vai samavētā yathāvidhi ||
 tāḥ samētya yathānyāyaṁ tasminsadasi dēvatāḥ |
 abruvam̐llōkakartāraṁ brahmāṇaṁ vacanaṁ mahat ||
 
-> **Meaning 5:** Taking their assigned places in that sacrificial assembly, the
+> **Meaning 5:** Taking their assigned places in that yajña assembly, the
 > devatās addressed these momentous words to Brahmā, the creator of the worlds:
 
 ---
@@ -59,7 +59,7 @@ sarvānnō bādhatē vīryācchāsituṁ taṁ na śaknumaḥ ||
 tvayā tasmai varō dattaḥ prītēna bhagavanpurā |
 mānayantaśca taṁ nityaṁ sarvaṁ tasya kṣamāmahē ||
 
-> **Meaning 7:** Long ago, Bhagavān, you were pleased with him and gave him a
+> **Meaning 7:** Bhagavān, long ago you were pleased with him and gave him a
 > boon. Out of respect for that boon, we always put up with everything he does.
 
 ---
@@ -171,8 +171,8 @@ tatra tvaṁ mānuṣō bhūtvā pravr̥ddhaṁ lōkakaṇṭakam |
 avadhyaṁ daivatairviṣṇō samarē jahi rāvaṇam ||
 
 > **Meaning 20:** Viṣṇu, manifest yourself in four forms and be born as his
-> sons! Taking human form there, destroy in battle Rāvaṇa, that overgrown thorn
-> to the worlds, whom the devatās cannot kill."
+> sons! Taking human form there, destroy Rāvaṇa in battle, that overgrown thorn
+> to the worlds, whom the devatās cannot kill.
 
 ---
 21.
@@ -203,13 +203,13 @@ siddhagandharvayakṣāśca tatastvāṁ śaraṇaṁ gatāḥ ||
 tvaṁ gatiḥ paramā dēva sarvēṣāṁ naḥ parantapa |
 vadhāya dēvaśatrūṇāṁ nr̥ṇāṁ lōkē manaḥ kuru ||
 
-> **Meaning 24:** Deva, scorcher of enemies, you are the supreme refuge for all
-> of us. Set your mind on being born in the world of humans to destroy the
-> enemies of the devatās."
+> **Meaning 24:** O Deva, you are the supreme refuge for all of us. Set your
+> mind on being born in the world of humans to destroy the enemies of the
+> devatās."
 
 ---
 25.
-ēvaṁ muktastu dēvēśō viṣṇustridaśapuṅgavaḥ ||
+ēva muktastu dēvēśō viṣṇustridaśapuṅgavaḥ ||
 
 > **Meaning 25:** When they had spoken to him like this, Viṣṇu, the ruler of all
 > devatās and foremost among the thirty-three crore devatās,
@@ -262,8 +262,8 @@ pitaraṁ rōcayāmāsa tadā daśarathaṁ nr̥pam ||
 tadā dēvarṣigandharvāḥ sarudrāḥ sāpsarōgaṇāḥ |
 stutibhirdivyarūpābhistuṣṭuvurmadhusūdanam ||
 
-> **Meaning 31:** Then the devarṣis, the Gandharvas, the Rudras, and the hosts
-> of Apsarases praised Madhusūdana with divine hymns:
+> **Meaning 31:** Then the devarṣis, the Gandharvas, the Rudras, and the
+> throngs of Apsarases praised Madhusūdana with divine hymns:
 
 ---
 32.
@@ -284,9 +284,9 @@ virāvaṇaṁ rāvaṇamugrapauruṣam |
 svarlōkamāgaccha gatajvaraściram
 surēndraguptaṁ gatadōṣakalmaṣam ||
 
-> **Meaning 33:** "Destroy that Rāvaṇa of cruel might, who makes the worlds
-> wail in agony, along with his army and his kin. Then, free of all anguish,
-> return to your heavenly realm, guarded by Indra, where passion and hatred
-> have no place."
+> **Meaning 33:** Destroy that Rāvaṇa of cruel might, who makes the worlds wail
+> in agony, along with his army and his kin. Then, free of all anguish, return
+> to your heavenly realm, guarded by Indra, where passion and hatred have no
+> place."
 
 ---

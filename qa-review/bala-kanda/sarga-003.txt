@@ -6,10 +6,9 @@ Synopsis of the Rāmāyaṇa Epic
 śrutvā vastu samagraṁ taddharmātmā dharmasaṁhitam |
 vyaktamanvēṣatē bhūyō yadvr̥ttaṁ tasya dhīmataḥ ||
 
-> **Meaning 1:** Having heard the whole story, rooted in dharma and full of
-> dharma, from Nārada, the sage whose soul was devoted to dharma set out to
-> search more clearly for everything that had happened in the life of the wise
-> Rāma.
+> **Meaning 1:** Having heard the whole story, grounded in dharma, from Nārada,
+> the righteous sage set out to search more clearly for everything that had
+> happened in the life of the wise Rāma.
 
 ---
 2.
@@ -68,9 +67,9 @@ abhirāmasya rāmasya caritaṁ kartumudyataḥ ||
 kāmārthaguṇasaṁyuktaṁ dharmārthaguṇavistaram |
 samudramiva ratnāḍhyaṁ sarvaśrutimanōharam ||
 
-> **Meaning 8:** Rich in the virtues of kāma and artha, expansive with dharma
-> and noble ideals, deep like an ocean filled with gems, and enchanting to the
-> ears of all who hear it.
+> **Meaning 8:** That story is rich in the virtues of kāma and artha, expansive
+> with dharma and noble ideals, deep like an ocean filled with gems, and
+> enchanting to the ears of all who hear it.
 
 ---
 9.
@@ -144,11 +143,11 @@ pādukāgryābhiṣēkaṁ ca nandigrāma nivāsanam ||
 
 ---
 17.
-daṇḍakāraṇyagamanaṁ sutīkṣṇēna samāgamam |
+daṇḍakāraṇyagamanaṁ virādhasya vadhaṁ tathā |
 darśanaṁ śarabhaṅgasya sutīkṣṇēna samāgamam ||
 
-> **Meaning 17:** He saw Rāma's journey into the Daṇḍaka forest, the meeting
-> with Śarabhaṅga, and his encounter with the sage Sutīkṣṇa.
+> **Meaning 17:** He saw Rāma's journey into the Daṇḍaka forest, the killing of
+> Virādha, the meeting with Śarabhaṅga, and his encounter with the sage Sutīkṣṇa.
 
 ---
 18.
@@ -166,7 +165,7 @@ pañcavaṭyāśca gamanaṁ śūrpaṇakhyāśca darśanam ||
 vadhaṁ kharatriśirasōrutthānaṁ rāvaṇasya ca ||
 
 > **Meaning 19:** He saw the conversation with Śūrpaṇakhā, her disfigurement,
-> the slaying of Khara and Triśiras, and Rāvaṇa rising into action.
+> the killing of Khara and Triśiras, and Rāvaṇa rising into action.
 
 ---
 20.
@@ -230,7 +229,7 @@ parvatārōhaṇaṁ caiva sāgarasya ca laṅghanam |
 samudravacanāccaiva mainākasya ca darśanam ||
 
 > **Meaning 27:** He saw the climbing of Mount Mahendra, the leap across the
-> ocean, the counsel of the Ocean, and the encounter with Mount Maināka.
+> ocean, and, at the Ocean's bidding, the encounter with Mount Maināka.
 
 ---
 28.
@@ -249,7 +248,7 @@ rātrau laṅkāpravēśaṁ ca ēkasyāpi vicintanam ||
 darśanaṁ rāvaṇasyāpi puṣpakasya ca darśanam ||
 
 > **Meaning 29:** He saw Hanumān go into the banquet halls, inspect the inner
-> quarters, behold Rāvaṇa asleep, and gaze upon the aerial chariot Puṣpaka.
+> quarters, see Rāvaṇa, and gaze upon the aerial chariot Puṣpaka.
 
 ---
 30.
@@ -273,16 +272,16 @@ rākṣasīvidravaṁ caiva kiṅkarāṇāṁ nibarhaṇam |
 grahaṇaṁ vāyusūnōśca laṅkādāhābhigarjanam ||
 
 > **Meaning 32:** He saw the Rākṣasīs fleeing in terror, the slaughter of the
-> Kiṅkaras, the capture of Vāyusūnu (Hanumān), and his mighty roar as he set
+> Kiṅkaras, the capture of Hanumān, and his mighty roar as he set
 > Laṅkā ablaze.
 
 ---
 33.
-saṅgamaṁ ca samudrasya nalasētōśca bandhanam |
+pratiplavanamēvātha madhūnāṁ haraṇaṁ tathā |
 rāghavāśvāsanaṁ caiva maṇiniryātanaṁ tathā ||
 
-> **Meaning 33:** He saw Hanumān comforting Rāghava, handing over Sītā's jewel,
-> the army reaching the ocean shore, and the construction of Nala's bridge.
+> **Meaning 33:** He saw Hanumān's return leap, the plundering of the honey in
+> Madhuvana, the comforting of Rāghava, and the handing over of Sītā's jewel.
 
 ---
 34.
@@ -298,7 +297,7 @@ vibhīṣaṇēna saṁsargaṁ vadhōpāyanivēdanam |
 kumbhakarṇasya nidhanaṁ mēghanādanibarhaṇam ||
 
 > **Meaning 35:** He saw the alliance with Vibhīṣaṇa, his disclosure of the way
-> to slay Rāvaṇa, the fall of Kumbhakarṇa, and the death of Meghanāda.
+> to kill Rāvaṇa, the fall of Kumbhakarṇa, and the death of Meghanāda.
 
 ---
 36.
@@ -326,4 +325,4 @@ taccakārōttarē kāvyē vālmīkirbhagavānr̥ṣiḥ ||
 
 > **Meaning 38:** He saw Rāma ruling to the delight of his kingdom. And the
 > renunciation of Vaidehī, along with all future events of Rāma's life on earth,
-> the revered sage Vālmīki composed in the final book, the Uttara Kāṇḍa
+> the revered sage Vālmīki composed in the final book, the Uttara Kāṇḍa.

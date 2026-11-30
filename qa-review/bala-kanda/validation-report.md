@@ -1,0 +1,222 @@
+# 5-Step Validation Report — bala-kanda
+* **Sargas Scanned:** 52
+* **Total Shlokas:** 1574
+* **Total Meaning Blocks:** 1545
+* **Summary:** 123 Errors | 34 Warnings | 51 Notes
+
+## ❌ Errors (Must Fix Before KDP Compilation)
+
+- **Sarga 1, Verse 83 (line 679) [Step 1]:** Parasavarṇa violation: word-internal "ṁp" must convert to class nasal (ṅ/ñ/ṇ/n/m)
+- **Sarga 1, Verse 95 (line 774) [Step 1]:** Non-final line 1 of verse 95 must end with single "|"
+- **Sarga 1, Verse 100 (line 813) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 1, Verse 100 (line 814) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 1, Verse 16 (line 150) [Step 1]:** Verse 16 is covered by multiple Meaning blocks
+- **Sarga 1, Verse 19 (line 177) [Step 1]:** Verse 19 is covered by multiple Meaning blocks
+- **Sarga 1, Verse 17 (line 146) [Step 1]:** Verse 17 is missing a Meaning block
+- **Sarga 1, Verse 20 (line 173) [Step 1]:** Verse 20 is missing a Meaning block
+- **Sarga 1, Verse 14 (line 126) [Step 5]:** Banned word(s) in Meaning 14: [abide]
+- **Sarga 1, Verse 55 (line 452) [Step 5]:** Banned word(s) in Meaning 55: [behold, whereupon]
+- **Sarga 1, Verse 80 (line 657) [Step 5]:** Banned word(s) in Meaning 80: [lord]
+- **Sarga 1, Verse 94 (line 770) [Step 5]:** Banned word(s) in Meaning 94: [sacrifices]
+- **Sarga 2, Verse 43 (line 348) [Step 1]:** Non-final line 1 of verse 43 must end with single "|"
+- **Sarga 2, Verse 43 (line 350) [Step 1]:** Non-final line 3 of verse 43 must end with single "|"
+- **Sarga 2, Verse 23 (line 191) [Step 5]:** Banned word(s) in Meaning 23: [lord]
+- **Sarga 3, Verse 29 (line 251) [Step 5]:** Banned word(s) in Meaning 29: [behold]
+- **Sarga 4, Verse 35 (line 301) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 4, Verse 35 (line 302) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 4, Verse 36 (line 310) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 4, Verse 36 (line 311) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 5, Verse 23 (line 191) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 5, Verse 23 (line 192) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 6, Verse 17 (line 148) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D)
+- **Sarga 6, Verse 18 (line 157) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D)
+- **Sarga 6, Verse 25 (line 217) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D), "-" (U+002D)
+- **Sarga 6, Verse 25 (line 218) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D), "-" (U+002D), "-" (U+002D)
+- **Sarga 6, Verse 27 (line 238) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D)
+- **Sarga 6, Verse 28 (line 246) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 6, Verse 28 (line 247) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 8, Verse 2 (line 18) [Step 5]:** Banned word(s) in Meaning 2: [sacrifice]
+- **Sarga 8, Verse 3 (line 26) [Step 5]:** Banned word(s) in Meaning 3: [sacrifice]
+- **Sarga 8, Verse 8 (line 67) [Step 5]:** Banned word(s) in Meaning 8: [sacrifice]
+- **Sarga 8, Verse 16 (line 132) [Step 5]:** Banned word(s) in Meaning 16: [sacrifice]
+- **Sarga 8, Verse 17 (line 140) [Step 5]:** Banned word(s) in Meaning 17: [sacrifice]
+- **Sarga 8, Verse 21 (line 172) [Step 5]:** Banned word(s) in Meaning 21: [sacrifice]
+- **Sarga 8, Verse 23 (line 188) [Step 5]:** Banned word(s) in Meaning 23: [sacrifice]
+- **Sarga 9, Verse 4 (line 34) [Step 5]:** Banned word(s) in Meaning 4: [dwell]
+- **Sarga 13, Verse 17 (line 143) [Step 1]:** Non-ISO-15919 character(s) [o, e] (use ē, ō, r̥, ṁ)
+- **Sarga 14, Verse 58 (line 493) [Step 1]:** Non-final line 1 of verse 58 must end with single "|"
+- **Sarga 14, Verse 58 (line 495) [Step 1]:** Non-final line 3 of verse 58 must end with single "|"
+- **Sarga 14, Verse 43 (line 367) [Step 5]:** Banned word(s) in Meaning 43: [sacrifice]
+- **Sarga 15, Verse 5 (line 43) [Step 1]:** Unauthorized character(s) in shloka line: "̐" (U+0310)
+- **Sarga 15, Verse 32 (line 270) [Step 1]:** Non-final line 1 of verse 32 must end with single "|"
+- **Sarga 15, Verse 32 (line 272) [Step 1]:** Non-final line 3 of verse 32 must end with single "|"
+- **Sarga 15, Verse 33 (line 282) [Step 1]:** Non-final line 1 of verse 33 must end with single "|"
+- **Sarga 15, Verse 33 (line 284) [Step 1]:** Non-final line 3 of verse 33 must end with single "|"
+- **Sarga 16, Verse 31 (line 253) [Step 1]:** Non-final line 1 of verse 31 must end with single "|"
+- **Sarga 16, Verse 31 (line 255) [Step 1]:** Non-final line 3 of verse 31 must end with single "|"
+- **Sarga 16, Verse 31 (line 255) [Step 1]:** Unauthorized character(s) in shloka line: "-" (U+002D)
+- **Sarga 16, Verse 32 (line 264) [Step 1]:** Non-final line 1 of verse 32 must end with single "|"
+- **Sarga 16, Verse 32 (line 266) [Step 1]:** Non-final line 3 of verse 32 must end with single "|"
+- **Sarga 17, Verse 15 (line 125) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 17, Verse 20 (line 168) [Step 1]:** Non-final line 1 of verse 20 must end with single "|"
+- **Sarga 17, Verse 20 (line 169) [Step 1]:** Final line of verse 20 must end with "||"
+- **Sarga 17, Verse 33 (line 276) [Step 1]:** Non-ISO-15919 character(s) [ṃ] (use ē, ō, r̥, ṁ)
+- **Sarga 18, Verse 15 (line 125) [Step 1]:** Non-ISO-15919 character(s) [ḷ] (use ē, ō, r̥, ṁ)
+- **Sarga 18, Verse 24 (line 202) [Step 1]:** Final line of verse 24 must end with "||"
+- **Sarga 18, Verse 25 (line 210) [Step 1]:** Non-final line 1 of verse 25 must end with single "|"
+- **Sarga 18, Verse 25 (line 211) [Step 1]:** Final line of verse 25 must end with "||"
+- **Sarga 18, Verse 26 (line 218) [Step 1]:** Non-final line 1 of verse 26 must end with single "|"
+- **Sarga 18, Verse 26 (line 219) [Step 1]:** Final line of verse 26 must end with "||"
+- **Sarga 18, Verse 27 (line 227) [Step 1]:** Non-final line 1 of verse 27 must end with single "|"
+- **Sarga 18, Verse 27 (line 228) [Step 1]:** Final line of verse 27 must end with "||"
+- **Sarga 19, Verse 20 (line 167) [Step 1]:** Final line of verse 20 must end with "||"
+- **Sarga 19, Verse 21 (line 174) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 19, Verse 21 (line 175) [Step 1]:** Unauthorized character(s) in shloka line: ";" (U+003B)
+- **Sarga 20, Verse 7 (line 56) [Step 1]:** Final line of verse 7 must end with "||"
+- **Sarga 20, Verse 15 (line 123) [Step 1]:** Final line of verse 15 must end with "||"
+- **Sarga 20, Verse 23 (line 187) [Step 1]:** Non-final line 1 of verse 23 must end with single "|"
+- **Sarga 20, Verse 27 (line 222) [Step 1]:** Non-final line 1 of verse 27 must end with single "|"
+- **Sarga 20, Verse 27 (line 223) [Step 1]:** Non-ISO-15919 character(s) [e] (use ē, ō, r̥, ṁ)
+- **Sarga 20, Verse 27 (line 224) [Step 1]:** Non-final line 3 of verse 27 must end with single "|"
+- **Sarga 21, Verse 16 (line 132) [Step 1]:** Unauthorized character(s) in shloka line: "̐" (U+0310)
+- **Sarga 21, Verse 21 (line 173) [Step 1]:** Non-final line 1 of verse 21 must end with single "|"
+- **Sarga 21, Verse 21 (line 175) [Step 1]:** Non-final line 3 of verse 21 must end with single "|"
+- **Sarga 22, Verse 8 (line 68) [Step 1]:** Parasavarṇa violation: word-internal "ṁk" must convert to class nasal (ṅ/ñ/ṇ/n/m)
+- **Sarga 22, Verse 23 (line 200) [Step 1]:** Non-final line 1 of verse 23 must end with single "|"
+- **Sarga 23, Verse 17 (line 139) [Step 1]:** Non-ISO-15919 character(s) [e] (use ē, ō, r̥, ṁ)
+- **Sarga 23, Verse 21 (line 173) [Step 1]:** Non-ISO-15919 character(s) [ṃ, e] (use ē, ō, r̥, ṁ)
+- **Sarga 23, Verse 22 (line 181) [Step 1]:** Non-ISO-15919 character(s) [ṛ] (use ē, ō, r̥, ṁ)
+- **Sarga 23, Verse 22 (line 182) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 24, Verse 5 (line 39) [Step 1]:** Non-ISO-15919 character(s) [ṃ, o] (use ē, ō, r̥, ṁ)
+- **Sarga 24, Verse 5 (line 40) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 24, Verse 27 (line 224) [Step 1]:** Non-ISO-15919 character(s) [ṛ, o] (use ē, ō, r̥, ṁ)
+- **Sarga 24, Verse 27 (line 225) [Step 1]:** Non-ISO-15919 character(s) [o, ṃ, e] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 3 (line 22) [Step 1]:** Non-ISO-15919 character(s) [ṃ, o] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 11 (line 86) [Step 1]:** Non-ISO-15919 character(s) [ṃ] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 11 (line 87) [Step 1]:** Non-ISO-15919 character(s) [ṃ, ṛ, o] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 18 (line 142) [Step 1]:** Non-ISO-15919 character(s) [ṛ, ṃ] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 18 (line 143) [Step 1]:** Non-ISO-15919 character(s) [ṃ, o] (use ē, ō, r̥, ṁ)
+- **Sarga 25, Verse 22 (line 178) [Step 1]:** Non-ISO-15919 character(s) [e, ṃ, ṛ] (use ē, ō, r̥, ṁ)
+- **Sarga 26, Verse 28 (line 228) [Step 1]:** Final line of verse 28 must end with "||"
+- **Sarga 28, Verse 11 (line 73) [Step 1]:** Non-ISO-15919 character(s) [ṃ, e] (use ē, ō, r̥, ṁ)
+- **Sarga 28, Verse 16 (line 114) [Step 1]:** Non-final line 1 of verse 16 must end with single "|"
+- **Sarga 28, Verse 16 (line 114) [Step 1]:** Unauthorized character(s) in shloka line: "." (U+002E)
+- **Sarga 28, Verse 16 (line 115) [Step 1]:** Non-final line 2 of verse 16 must end with single "|"
+- **Sarga 28, Verse 16 (line 115) [Step 1]:** Unauthorized character(s) in shloka line: "." (U+002E)
+- **Sarga 28, Verse 16 (line 116) [Step 1]:** Final line of verse 16 must end with "||"
+- **Sarga 28, Verse 16 (line 116) [Step 1]:** Non-ISO-15919 character(s) [ṃ, ṛ, e] (use ē, ō, r̥, ṁ)
+- **Sarga 28, Verse 16 (line 116) [Step 1]:** Unauthorized character(s) in shloka line: "." (U+002E)
+- **Sarga 28, Verse 12 (line 84) [Step 5]:** Banned word(s) in Meaning 12: [behold]
+- **Sarga 29, Verse 31 (line 246) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 32, Verse 24 (line 196) [Step 1]:** Parasavarṇa violation: word-internal "ṁb" must convert to class nasal (ṅ/ñ/ṇ/n/m)
+- **Sarga 32, Verse 26 (line 213) [Step 1]:** Non-final line 2 of verse 26 must end with single "|"
+- **Sarga 32, Verse 21 (line 174) [Step 5]:** Banned word(s) in Meaning 21: [abide]
+- **Sarga 34, Verse 20 (line 166) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 34, Verse 20 (line 167) [Step 1]:** Non-ISO-15919 character(s) [o] (use ē, ō, r̥, ṁ)
+- **Sarga 34, Verse 21 (line 174) [Step 1]:** Non-ISO-15919 character(s) [e, o] (use ē, ō, r̥, ṁ)
+- **Sarga 34, Verse 21 (line 175) [Step 1]:** Non-ISO-15919 character(s) [e, o] (use ē, ō, r̥, ṁ)
+- **Sarga 35, Verse 6 (line 47) [Step 1]:** Non-ISO-15919 character(s) [e, o] (use ē, ō, r̥, ṁ)
+- **Sarga 35, Verse 6 (line 48) [Step 1]:** Non-ISO-15919 character(s) [e] (use ē, ō, r̥, ṁ)
+- **Sarga 35, Verse 8 (line 64) [Step 1]:** Final line of verse 8 must end with "||"
+- **Sarga 36, Verse 11 (line 95) [Step 1]:** Unauthorized character(s) in shloka line: "̐" (U+0310)
+- **Sarga 37, Verse 22 (line 183) [Step 1]:** Parasavarṇa violation: word-internal "ṁc" must convert to class nasal (ṅ/ñ/ṇ/n/m)
+- **Sarga 37, Verse 32 (line 269) [Step 1]:** Non-ISO-15919 character(s) [e] (use ē, ō, r̥, ṁ)
+- **Sarga 37, Verse 32 (line 270) [Step 1]:** Non-ISO-15919 character(s) [o, ṃ, e] (use ē, ō, r̥, ṁ)
+- **Sarga 40, Verse 27 (line 214) [Step 1]:** Non-ISO-15919 character(s) [ṛ] (use ē, ō, r̥, ṁ)
+- **Sarga 43, Verse 11 (line 92) [Step 1]:** Non-final line 1 of verse 11 must end with single "|"
+- **Sarga 43, Verse 11 (line 93) [Step 1]:** Final line of verse 11 must end with "||"
+- **Sarga 44, Verse 23 (line 180) [Step 1]:** Non-ISO-15919 character(s) [ṛ] (use ē, ō, r̥, ṁ)
+- **Sarga 45, Verse 43 (line 364) [Step 1]:** Unauthorized character(s) in shloka line: "‌" (U+200C)
+- **Sarga 45, Verse 43 (line 364) [Step 5]:** Hidden zero-width or non-breaking space character found in shloka
+- **Sarga 48, Verse 25 (line 204) [Step 1]:** Non-final line 2 of verse 25 must end with single "|"
+
+## ⚠️ Warnings (Inspect Against Physical Gorakhpur Telugu Book)
+
+- **Sarga 1, Verse ? (line 238) [Step 1]:** Unrecognized line outside verse/meaning block: "--"
+- **Sarga 1, Verse ? (line 713) [Step 1]:** Unrecognized line outside verse/meaning block: "Rāma sent Hanumān to Bharata."
+- **Sarga 1, Verse 5 (line 47) [Step 5]:** Meaning line exceeds 80-char wrap limit (120 chars)
+- **Sarga 1, Verse 7 (line 63) [Step 5]:** Meaning line exceeds 80-char wrap limit (94 chars)
+- **Sarga 1, Verse 15 (line 135) [Step 5]:** Meaning line exceeds 80-char wrap limit (174 chars)
+- **Sarga 1, Verse 16 (line 150) [Step 5]:** Meaning line exceeds 80-char wrap limit (145 chars)
+- **Sarga 1, Verse 19 (line 177) [Step 5]:** Meaning line exceeds 80-char wrap limit (192 chars)
+- **Sarga 1, Verse 26 (line 224) [Step 5]:** Meaning line exceeds 80-char wrap limit (179 chars)
+- **Sarga 1, Verse 28 (line 237) [Step 5]:** Meaning line exceeds 80-char wrap limit (111 chars)
+- **Sarga 1, Verse 30 (line 251) [Step 5]:** Meaning line exceeds 80-char wrap limit (145 chars)
+- **Sarga 1, Verse 31 (line 259) [Step 5]:** Meaning line exceeds 80-char wrap limit (185 chars)
+- **Sarga 1, Verse 38 (line 317) [Step 5]:** Meaning line exceeds 80-char wrap limit (159 chars)
+- **Sarga 1, Verse 40 (line 331) [Step 5]:** Meaning line exceeds 80-char wrap limit (145 chars)
+- **Sarga 1, Verse 45 (line 371) [Step 5]:** Meaning line exceeds 80-char wrap limit (159 chars)
+- **Sarga 1, Verse 53 (line 437) [Step 5]:** Meaning line exceeds 80-char wrap limit (149 chars)
+- **Sarga 1, Verse 57 (line 470) [Step 5]:** Meaning line exceeds 80-char wrap limit (135 chars)
+- **Sarga 1, Verse 66 (line 543) [Step 5]:** Meaning line exceeds 80-char wrap limit (201 chars)
+- **Sarga 1, Verse 73 (line 602) [Step 5]:** Meaning line exceeds 80-char wrap limit (130 chars)
+- **Sarga 1, Verse 76 (line 625) [Step 5]:** Meaning line exceeds 80-char wrap limit (151 chars)
+- **Sarga 1, Verse 86 (line 705) [Step 5]:** Meaning line exceeds 80-char wrap limit (184 chars)
+- **Sarga 1, Verse 94 (line 770) [Step 5]:** Meaning line exceeds 80-char wrap limit (108 chars)
+- **Sarga 1, Verse 98 (line 802) [Step 5]:** Meaning line exceeds 80-char wrap limit (135 chars)
+- **Sarga 1, Verse 99 (line 809) [Step 5]:** Meaning line exceeds 80-char wrap limit (185 chars)
+- **Sarga 1, Verse 100 (line 816) [Step 5]:** Meaning line exceeds 80-char wrap limit (312 chars)
+- **Sarga 4, Verse 36 (line 313) [Step 5]:** Meaning line exceeds 80-char wrap limit (218 chars)
+- **Sarga 5, Verse 8 (line 68) [Step 5]:** Meaning line exceeds 80-char wrap limit (130 chars)
+- **Sarga 5, Verse 10 (line 85) [Step 5]:** Meaning line exceeds 80-char wrap limit (143 chars)
+- **Sarga 5, Verse 12 (line 101) [Step 5]:** Meaning line exceeds 80-char wrap limit (219 chars)
+- **Sarga 5, Verse 13 (line 108) [Step 5]:** Meaning line exceeds 80-char wrap limit (198 chars)
+- **Sarga 5, Verse 15 (line 124) [Step 5]:** Meaning line exceeds 80-char wrap limit (168 chars)
+- **Sarga 6, Verse 10 (line 90) [Step 5]:** Meaning line exceeds 80-char wrap limit (239 chars)
+- **Sarga 6, Verse 14 (line 124) [Step 5]:** Meaning line exceeds 80-char wrap limit (126 chars)
+- **Sarga 6, Verse 20 (line 177) [Step 5]:** Meaning line exceeds 80-char wrap limit (158 chars)
+- **Sarga 22, Verse 23 (line 202) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+
+## ℹ️ Metrical / Collation Notes (Epic Ārṣa Syllable Variants & Pāṭhas)
+
+- **Sarga 1, Verse 16 (line 139) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 17 (line 148) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 18 (line 156) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 35 (line 288) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 83 (line 679) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 6, Verse 5 (line 43) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 6, Verse 9 (line 79) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 6, Verse 25 (line 217) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 6, Verse 27 (line 238) [Step 2]:** Syllable count is 18 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 8, Verse 9 (line 73) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 9, Verse 3 (line 23) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 9, Verse 3 (line 24) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 10, Verse 14 (line 115) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 11, Verse 4 (line 31) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 14, Verse 37 (line 315) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 17, Verse 31 (line 259) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 18, Verse 6 (line 49) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 18, Verse 15 (line 125) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 18, Verse 25 (line 211) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 18, Verse 28 (line 236) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 19, Verse 6 (line 49) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 21, Verse 6 (line 46) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 23, Verse 10 (line 80) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 23, Verse 14 (line 113) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 24, Verse 31 (line 257) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 24 (line 196) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 32 (line 263) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 3 (line 20) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 4 (line 31) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 7 (line 57) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 9 (line 75) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 17 (line 137) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 29, Verse 31 (line 246) [Step 2]:** Syllable count is 18 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 31, Verse 18 (line 148) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 32, Verse 25 (line 205) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 33, Verse 10 (line 87) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 33, Verse 17 (line 147) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 22 (line 183) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 6 (line 47) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 21 (line 174) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 11 (line 91) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 25 (line 207) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 27 (line 225) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 16 (line 130) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 2 (line 15) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 46, Verse 21 (line 174) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 5 (line 41) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 11 (line 96) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 13 (line 110) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 14 (line 117) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 16 (line 134) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
