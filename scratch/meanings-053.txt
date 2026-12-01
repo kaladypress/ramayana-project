@@ -1,0 +1,39 @@
+1: Destroyer of foes, addressed thus by Vasiṣṭha, the wish-fulfilling cow Śabalā brought forth for each person whatever he desired according to his wish.
+2: She produced sugarcane, honey, parched grain, maireya, and fine āsavas, along with costly drinks and all kinds of food, both grand and simple.
+3: There were mountain-like heaps of steaming, rich boiled rice, savoury dishes, soups, and flowing channels of curds.
+4: There were also thousands of vessels brimming with ṣāḍava confections of every delicious flavor and sweets made with jaggery.
+5: Rāma, thoroughly satisfied by Vasiṣṭha, Viśvāmitra's entire army was completely content and crowded with joyful, well-fed people.
+6: The rājarṣi King Viśvāmitra himself was joyful and well satisfied, along with the ladies of his inner quarters and his brāhmaṇas and purohita.
+7: Honored together with his ministers, counselors, and servants, he was filled with supreme delight and spoke these words to Vasiṣṭha:
+8: "Revered sage, master of eloquent speech, I have been honored and most graciously hosted by you, who are yourself worthy of all honor; now please listen to the words I am about to speak.
+9: "Revered sage, give Śabalā to me in exchange for a hundred thousand cows, for she is a true gem, and the king has a right to all gems; therefore give Śabalā to me, since by dharma she belongs to me."
+10: Addressed thus by Viśvāmitra, the revered and righteous Vasiṣṭha, foremost of munis, replied to the king:
+11: "King, I will not give Śabalā away for a hundred thousand cows, nor even for hundreds of crores of cows, nor for heaps of silver.
+12: "Subduer of foes, she ought never to be parted from me; just as good renown belongs forever to a self-possessed man, Śabalā is forever mine.
+13: "On her depend my havya offerings to the devas and kavya offerings to the ancestors, my very livelihood, my agnihotra, and my bali and homa offerings.
+14: "Rājarṣi, the sacred utterances of svāhā and vaṣaṭ, as well as the various branches of sacred knowledge, all depend on her without a doubt.
+15: "In truth, she is my entire wealth and ever brings me joy; for many reasons, king, I will not give Śabalā to you."
+16: Addressed thus by Vasiṣṭha, Viśvāmitra, skilled in speech, grew far more insistent and spoke again in great agitation:
+17: "I will give you fourteen thousand elephants adorned with golden girths, neck-chains, and goads of gold.
+18: "I will also give you eight hundred golden chariots fitted with bells and each drawn by four white horses.
+19: "Man of noble vows, I will give you eleven thousand spirited horses of fine breed, born in lands famed for horses.
+20: "And I will give you ten million cows in the prime of life and of many distinct colors; give Śabalā to me!"
+21: Addressed thus by the wise Viśvāmitra, the revered sage said: "King, under no circumstances will I give Śabalā away.
+22: "For she alone is my gem, she alone is my wealth, she alone is my everything, and she alone is my very life.
+23: "King, my new-moon and full-moon yajñas, my yajñas complete with generous dakṣiṇā, and my various sacred rites are all none other than her.
+24: "Without a doubt, king, every one of my sacred rites has her as its root; what is the use of many words? I will not give away this wish-fulfilling cow!"
+@Food-Ingredients | Ikṣu (Sugarcane) - [Bala Kanda, Sarga 53, Verse 2, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Madhu (Honey) - [Bala Kanda, Sarga 53, Verse 2, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Lāja (Parched grain) - [Bala Kanda, Sarga 53, Verse 2, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Maireya and Varāsava (Spiced and fermented drinks / fine āsavas) - [Bala Kanda, Sarga 53, Verse 2, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Odana (Steaming, rich boiled rice) - [Bala Kanda, Sarga 53, Verse 3, Produced in mountain-like heaps by Śabalā]
+@Food-Ingredients | Mr̥ṣṭānna and Sūpa (Savoury dishes and soups) - [Bala Kanda, Sarga 53, Verse 3, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Dadhi (Curds / yogurt, flowing in channels) - [Bala Kanda, Sarga 53, Verse 3, Produced by Śabalā for Viśvāmitra's army]
+@Food-Ingredients | Ṣāḍava and Gauḍa (Confections of varied flavors and sweets made from jaggery) - [Bala Kanda, Sarga 53, Verse 4, Filling thousands of vessels at Vasiṣṭha's feast]
+@Jewelry-Clothing | Rajata (Silver) - [Bala Kanda, Sarga 53, Verse 11, Offered in heaps; refused by Vasiṣṭha in exchange for Śabalā]
+@Jewelry-Clothing | Hairaṇya kakṣyā, graiveya, and suvarṇa aṅkuśa (Golden girths, neck-chains, and golden goads for elephants) - [Bala Kanda, Sarga 53, Verse 17, Offered by Viśvāmitra to Vasiṣṭha]
+@Flora-Fauna | Kuñjara (Fourteen thousand elephants) - [Bala Kanda, Sarga 53, Verse 17, Offered by Viśvāmitra in exchange for Śabalā]
+@Flora-Fauna | Śvetāśva / Haya (White chariot horses and eleven thousand thoroughbred steeds) - [Bala Kanda, Sarga 53, Verse 18-19, Offered by Viśvāmitra in exchange for Śabalā]
+@Flora-Fauna | Go (Cows of various colors in the prime of life) - [Bala Kanda, Sarga 53, Verse 9, 11, 20, Offered by Viśvāmitra in exchange for Śabalā]
+@Colors-Shades | Śveta (White, describing the four-horse teams drawing golden chariots) - [Bala Kanda, Sarga 53, Verse 18, Offered by Viśvāmitra]
+@Architecture-Artifacts | Hairaṇya ratha with kiṅkiṇīka (Golden chariots adorned with small bells) - [Bala Kanda, Sarga 53, Verse 18, Eight hundred offered by Viśvāmitra to Vasiṣṭha]
