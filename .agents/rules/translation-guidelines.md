@@ -18,7 +18,7 @@ These rules apply whenever generating, editing, or reviewing English meanings/tr
 | "tiger among monkeys" / "leader of monkeys" | "tiger among Vānaras", "Hariśārdūla", "leader of Vānaras", "Hariyūthapa", or "Hanumān" |
 | "tiger among men" (for naraśārdūla / puruṣavyāghra / naravyāghra) | "greatest of men", "foremost of men", or the Sanskrit epithet |
 | lord | god, goddess, or preferably devathā(s) / devatā(s) |
-| Brāhmaṇa (as a vocative / form of address) | revered sage, great r̥ṣi, or the sage's name (e.g., Viśvāmitra, Bhr̥gu) |
+| Brāhmaṇa / "that brāhmaṇa" (as a vocative or third-person reference to a named sage) | revered sage, great r̥ṣi, or the sage's name (e.g., Viśvāmitra, Bhr̥gu) |
 | sacrifice (for yajña / kratu) | yajña (or kratu) |
 
 ### Character Names & Epithets
@@ -32,7 +32,7 @@ These rules apply whenever generating, editing, or reviewing English meanings/tr
 - Maintain reverence and dignity in the translation — this is sacred literature. Dignity comes from accuracy and clarity, **not** from old-fashioned or ornate English (see *Register* below).
 - Use transliterated Sanskrit terms (ISO-15919) where they convey meaning better than English equivalents.
 - **Sequential Meaning Flow:** When providing meanings for a block of verses, the narrative sequence of the meaning block MUST strictly mirror the sequential order of the ślokas themselves. Do not reorder or shuffle the concepts into a general summary; maintain the exact order as they appear in the original text.
-- When grouping meanings for multiple ślokas, do so within a Markdown blockquote. Prefix each line with `>` and start the block with the word "Meaning" bolded indicating the ślokas covered. For example:
+- **Per-Verse Default:** Write one meaning per śloka by default; do not group verses unless the user explicitly asks to combine specific verses. When grouping meanings for multiple ślokas, do so within a Markdown blockquote, prefixing each line with `>` and starting with the bolded range. For example:
   `> **Meaning 52-56:** ...`
   `> ...continuation of translation...`
 - **CRITICAL:** Wrap meaning lines to ~80 characters for readability, ensuring every wrapped line starts with `> `. Do not output one single long line for the entire blockquote.
@@ -55,7 +55,7 @@ Older English translations of the Rāmāyaṇa imposed a Western, Biblical/Shake
 2. **Everyday modern vocabulary.** Prefer the common word over the literary one.
 3. **Short, clear sentences.** Break long Sanskrit compounds and clause chains into natural English sentences while keeping the śloka order.
 4. **Dialogue must sound spoken.** Characters should sound like real people talking — contractions ("you're", "don't") are allowed, especially in heated or crude speech (e.g., the Rākṣasīs).
-5. **Accuracy first.** Plain does not mean loose — every idea in the śloka must still be present, in order.
+5. **Accuracy first.** Plain does not mean loose — every idea in the śloka must still be present, in order. Never silently inject extra glosses or commentary-only expansions that are not in the śloka (place traditional commentary background in `Foot-Notes` instead).
 6. **Vocatives:** Avoid the archaic "O ...!" where possible. Use "O" only in genuine invocations/prayers.
    - **Front-load vocatives:** Place address terms (`Rāma`, `Kākutstha`, `Raghunandana`, `king`, etc.) at the **start** of the sentence or speech rather than wedging them mid-sentence (`"..., Kākutstha, ..."`) or tacking them onto the very end (`"..., king."`), which disrupts English reading flow.
    - **Deduplicate double vocatives:** When a single śloka has two vocatives for the same listener (e.g., `rāma` + `vīra`, or `manujādhipa` + `rājan`), merge them or keep one clean opening address rather than interrupting the sentence twice.
@@ -65,8 +65,13 @@ Older English translations of the Rāmāyaṇa imposed a Western, Biblical/Shake
    - Use **periods or semicolons** to break long descriptive chains or independent clauses into separate, clean sentences.
    - Use a **colon (`:`)** or direct verb objects when introducing lists or enumerations.
    - Use **normal Subject–Verb–Object word order** instead of left-dislocation summary structures (*"He perceived their laughter, their speech, and their every movement"*, NEVER *"Their laughter, their speech... — he perceived it all"*).
+8. **No sentence fragments:** Ensure each meaning block reads cleanly as a complete sentence or a clearly punctuated continuation.
+9. **Unambiguous subjects & active voice:** Disambiguate pronouns and shared epithets whenever multiple actors are present (e.g., clarify `Kākutstha` when both Rāma and Lakṣmaṇa are present). Prefer active subjects over vague passives ("until Viśvāmitra awakened him", not "until he was awakened").
+10. **Clarify metaphorical or personified terms:** Make implicit categories explicit where a first-time reader without Sanskrit would otherwise be lost (e.g., "the divine astras known as the sons of Kr̥śāśva").
+11. **Clean lists & enumerations:** In long enumerations, drop literal dual/filler words ("these two", "both") and move mid-list vocatives (", Rāghava;") to the start of the sentence so they do not read like list items.
+12. **Avoid nearby word repetition:** Check each verse and its immediate neighbors for repeated words or epithets (e.g., "illustrious" in consecutive verses, "mighty-armed ... mighty", "the sage ... the sage").
 
-### Banned Archaisms
+### Banned Archaisms & Stiff Literalisms
 
 | ❌ Do NOT use | ✅ Use instead |
 |---|---|
@@ -84,6 +89,9 @@ Older English translations of the Rāmāyaṇa imposed a Western, Biblical/Shake
 | apartments (for rooms) | quarters / rooms / palace |
 | whereupon, thereupon, hither, thither, ere, wherefore | then, after that, here, there, before, why |
 | utterly dejected / bereft | completely broken / heartbroken / without |
+| shape-shifting | able to take any form at will |
+| demonstrated | showed |
+| hosts (for armies / crowds / groups) | ranks / assemblies / troops |
 
 ### Self-Check
 
@@ -183,8 +191,8 @@ The Sanskrit word *aṅga* does NOT map to English "limb." It encompasses form, 
 Use this workflow for every new sarga. It changes **how** meanings are written into files, never **what** the translation rules above require.
 
 1. **Read the target sarga once** — `qa-review/<kanda>/sarga-NNN.txt` with `view_file`.
-3. **Do NOT read tracking logs in full.** New entries are appended by the script; duplicates across sargas are acceptable.
-4. **Write ONE compact scratch file** `scratch/meanings-NNN.txt` with `write_to_file`:
+2. **Do NOT read tracking logs in full.** New entries are appended by the script; duplicates across sargas are acceptable.
+3. **Write ONE compact scratch file** `scratch/meanings-NNN.txt` with `write_to_file`:
    ```
    1: Meaning text on one line — no "> " prefix, no manual wrapping.
    17-18: Grouped meaning; the key must match the verse block (first-last).
@@ -194,6 +202,6 @@ Use this workflow for every new sarga. It changes **how** meanings are written i
    ```
    - One entry per `=== meaning ===` placeholder. A block's key is its first and last verse number.
    - `@<LogFile> | <entry>` lines append to `qa-review/<kanda>/<LogFile>` (created automatically if it is a standard log and does not yet exist).
-6. **If the report shows missing/unused entries**, fix only those lines in the scratch file and re-run. Do not re-read the whole sarga.
-7. **Never** use `multi_replace_file_content` for bulk meaning insertion, and never rebuild the sarga from `source/`.
-8. **Final reply:** a short list of items needing user review (doubtful readings, glossary additions) — no recap of the meanings.
+4. **If the report shows missing/unused entries**, fix only those lines in the scratch file and re-run. Do not re-read the whole sarga.
+5. **Never** use `multi_replace_file_content` for bulk meaning insertion, and never rebuild the sarga from `source/`.
+6. **Final reply:** a short list of items needing user review (doubtful readings, glossary additions) — no recap of the meanings.
