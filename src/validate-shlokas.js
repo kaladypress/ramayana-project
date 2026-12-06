@@ -88,7 +88,7 @@ function parseQaSarga(filePath) {
       continue;
     }
 
-    if (trimmed.startsWith('=== Sarga') || trimmed === '---' || trimmed === 'Om') {
+    if (trimmed.startsWith('=== Sarga') || trimmed.startsWith('### ') || trimmed === '---' || trimmed === 'Om') {
       curVerse = null;
       curMeaning = null;
       continue;

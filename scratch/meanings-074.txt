@@ -1,0 +1,58 @@
+1: When the night had passed, the great muni Viśvāmitra took leave of both kings and departed for the northern mountain.
+2: After Viśvāmitra had left, King Daśaratha took leave of Vaideha, the ruler of Mithilā, and promptly set out for his own city.
+3: King Janaka escorted the departing monarch as he set out, and the king of the Videhas presented abundant bridal gifts.
+4: The sovereign of Mithilā gave many hundreds of thousands of cows, the finest woolen blankets, and tens of millions of linen garments.
+5: The father of those brides also gave elephants, horses, chariots, and foot soldiers, divine in appearance and richly adorned, along with the finest maidservants and male attendants.
+6: Filled with supreme joy, he presented unmatched bridal wealth of unwrought gold, fine gold, pearls, and coral.
+7: Having given this abundant wealth and taken leave of King Daśaratha, the ruler of Mithilā returned to his own home in Mithilā.
+8: King Daśaratha, the ruler of Ayodhyā, placed all the r̥ṣis at the forefront and marched onward with his great-souled sons, his army, and his attendants.
+9: As that foremost of men traveled along with the assembly of r̥ṣis and the Raghu princes, birds began uttering dreadful cries on every side.
+10: Meanwhile, all the wild beasts of the earth moved clockwise to their right. Seeing these signs, that preeminent king questioned Vasiṣṭha:
+11: "The birds are ominous and fierce, yet the wild beasts move to our right. What does this heart-shaking portent mean? My mind is filled with anxiety."
+12: Hearing these words from King Daśaratha, the great r̥ṣi Vasiṣṭha spoke in a gentle voice: "Listen to what the outcome of these omens will be.
+13: "The cries pouring from the beaks of the birds foretell an approaching, terrible danger of divine origin, yet these wild beasts signify that it will subside in peace. Put away this distress."
+14: Even as they were speaking together there, a fierce wind suddenly arose, shaking the entire earth and toppling fine trees.
+15: The sun was shrouded in darkness, and none of the directions could be seen. Everything was blanketed in dust like ash, and the entire army seemed stunned and bewildered.
+16: Only Vasiṣṭha, the other r̥ṣis, and the king with his sons kept their awareness there, while all the rest were stunned out of their senses.
+17: Amid that dreadful darkness, the army, blanketed as though in ash, saw a formidable, terrifying figure wearing a crown of matted locks,
+18: unassailable as Mount Kailāsa and unbearable as Kālāgni, the fire of cosmic dissolution, that Bhārgava, son of Jamadagni and crusher of kings of kings,
+19: blazing as though with fiery splendor and impossible for ordinary people to look upon, carrying a battle-axe on his shoulder and holding a bow bright as lightning flashes along with a mighty arrow, looking like Hara, the destroyer of Tripura.
+20: Seeing that awe-inspiring, fearsome figure blazing like a fire,
+21: all the Vedic sages and munis led by Vasiṣṭha, devoted to japa and homa, gathered together and spoke among themselves:
+22: "Still incensed over the slaying of his father, surely he is not about to destroy the kṣatriyas again? Having already slain them once before, his fury subsided and his fever of wrath cooled; surely he does not intend to wipe out the kṣatriya line once more!"
+23: Saying this, the r̥ṣis took up offerings of arghya and spoke gentle words to the fearsome-looking Bhārgava, calling out, "Rāma! Rāma!"
+24: Accepting that respectful offering presented by the r̥ṣis, the mighty Rāma, son of Jamadagni, then addressed Rāma, the son of Daśaratha.
+@Flora-Fauna | Aśva (Richly adorned horses gifted by King Janaka as part of the royal bridal retinue) - [Bala Kanda, Sarga 74, Verse 5, Mithila]
+@Flora-Fauna | Druma (Stately trees toppled by the sudden fierce wind heralding Paraśurāma's arrival) - [Bala Kanda, Sarga 74, Verse 14, En route from Mithila to Ayodhya]
+@Flora-Fauna | Go (Many hundreds of thousands of cows gifted by King Janaka as bridal gifts) - [Bala Kanda, Sarga 74, Verse 4, Mithila]
+@Flora-Fauna | Hasti (Richly adorned elephants gifted by King Janaka as part of the royal bridal retinue) - [Bala Kanda, Sarga 74, Verse 5, Mithila]
+@Flora-Fauna | Mr̥ga (Wild terrestrial beasts moving clockwise to the right of King Daśaratha's party, signifying eventual peace) - [Bala Kanda, Sarga 74, Verse 10, 11, 13, En route from Mithila to Ayodhya]
+@Flora-Fauna | Pakṣin (Ominous birds uttering dreadful cries on all sides as King Daśaratha's retinue marches toward Ayodhyā) - [Bala Kanda, Sarga 74, Verse 9, 11, 13, En route from Mithila to Ayodhya]
+@Geography | Ayodhyā (Capital kingdom of King Daśaratha, toward which he sets out with his sons and retinue) - [Bala Kanda, Sarga 74, Verse 2, 8, Referenced]
+@Geography | Kailāsa (Sacred Himalayan mountain to which the unassailable Paraśurāma is compared) - [Bala Kanda, Sarga 74, Verse 18, Referenced]
+@Geography | Mithilā (Capital city of King Janaka, which he re-enters after escorting Daśaratha and bestowing bridal gifts) - [Bala Kanda, Sarga 74, Verse 2, 4, 7, Mithila]
+@Geography | Tripura (The three aerial cities destroyed by Śiva, referenced in comparing Paraśurāma to Hara) - [Bala Kanda, Sarga 74, Verse 19, Referenced]
+@Geography | Uttaraparvata (The northern mountain, the Himālaya, to which the great muni Viśvāmitra departs after the weddings) - [Bala Kanda, Sarga 74, Verse 1, Referenced]
+@Geography | Videha (Kingdom ruled by King Janaka) - [Bala Kanda, Sarga 74, Verse 2, 3, Mithila]
+@Architecture-Artifacts | Ratha (Richly adorned chariots gifted by King Janaka as part of the royal bridal retinue) - [Bala Kanda, Sarga 74, Verse 5, Mithila]
+@Weapons | Dhanus (Bow bright as flashes of lightning grasped by Paraśurāma) - [Bala Kanda, Sarga 74, Verse 19, En route from Mithila to Ayodhya]
+@Weapons | Paraśu (Battle-axe carried slung over the shoulder of Paraśurāma, son of Jamadagni) - [Bala Kanda, Sarga 74, Verse 19, En route from Mithila to Ayodhya]
+@Weapons | Śaramukhya (Foremost arrow held in hand by Paraśurāma alongside his bow) - [Bala Kanda, Sarga 74, Verse 19, En route from Mithila to Ayodhya]
+@Jewelry-Clothing | Hiraṇya (Unwrought gold or silver bullion presented by King Janaka as bridal wealth) - [Bala Kanda, Sarga 74, Verse 6, Mithila]
+@Jewelry-Clothing | Kambala (Finest woolen blankets presented in vast numbers by King Janaka as bridal gifts) - [Bala Kanda, Sarga 74, Verse 4, Mithila]
+@Jewelry-Clothing | Kṣauma (Tens of millions of fine linen garments presented by King Janaka as bridal gifts) - [Bala Kanda, Sarga 74, Verse 4, Mithila]
+@Jewelry-Clothing | Muktā (Pearls presented by King Janaka as bridal wealth) - [Bala Kanda, Sarga 74, Verse 6, Mithila]
+@Jewelry-Clothing | Suvarṇa (Fine wrought gold presented by King Janaka as bridal wealth) - [Bala Kanda, Sarga 74, Verse 6, Mithila]
+@Jewelry-Clothing | Vidruma (Coral presented by King Janaka as bridal wealth) - [Bala Kanda, Sarga 74, Verse 6, Mithila]
+@glossary-terms | Bhārgava / Jāmadagnya (Patronymic epithets of Paraśurāma as a descendant of Bhr̥gu and son of Jamadagni) - [Bala Kanda, Sarga 74, Verse 18, 23, 24, En route from Mithila to Ayodhya]
+@glossary-terms | Dāśarathi (Son of Daśaratha; patronymic epithet of Śrī Rāma used to distinguish him from Rāma Jāmadagnya) - [Bala Kanda, Sarga 74, Verse 24, En route from Mithila to Ayodhya]
+@glossary-terms | Hara (Name of Śiva, invoked here as Tripuraghna, the destroyer of Tripura) - [Bala Kanda, Sarga 74, Verse 19, Referenced]
+@glossary-terms | Homa (Vedic fire offering rite practiced daily by Vasiṣṭha and the munis) - [Bala Kanda, Sarga 74, Verse 21, En route from Mithila to Ayodhya]
+@glossary-terms | Japa (Disciplined, meditative recitation of sacred mantras practiced by Vasiṣṭha and the munis) - [Bala Kanda, Sarga 74, Verse 21, En route from Mithila to Ayodhya]
+@glossary-terms | Kālāgni (The cosmic fire of universal dissolution at the end of an age, to which Paraśurāma's unbearable splendor is compared) - [Bala Kanda, Sarga 74, Verse 18, Referenced]
+@glossary-terms | Kanyādhana (Bridal wealth and gifts bestowed by a bride's father upon his daughters at marriage) - [Bala Kanda, Sarga 74, Verse 3, 6, Mithila]
+@glossary-terms | Kṣatra (The kṣatriya warrior order, previously defeated by Paraśurāma to avenge his father Jamadagni) - [Bala Kanda, Sarga 74, Verse 22, Referenced]
+@glossary-terms | Naravyāghra (Foremost of men; honorific epithet applied to King Daśaratha) - [Bala Kanda, Sarga 74, Verse 9, En route from Mithila to Ayodhya]
+@Foot-Notes | [Bala Kanda, Sarga 74, Verse 6] Classical commentators explain the pairing of hiraṇya and suvarṇa either as unwrought gold bullion and wrought gold ornaments, or as silver (rajata) and gold.
+@Foot-Notes | [Bala Kanda, Sarga 74, Verses 9-13] Traditional commentaries explain the science of omens (śakuna-śāstra) invoked by Vasiṣṭha: harsh cries of birds indicate an approaching threat from a formidable, exalted figure, whereas terrestrial animals moving clockwise to the right (pradakṣiṇa) promise that the crisis will conclude safely and auspiciously.
+@Foot-Notes | [Bala Kanda, Sarga 74, Verse 22] Classical commentators note that the sages refer to Paraśurāma's earlier campaign against tyrannical kṣatriya rulers after King Kārtavīrya Arjuna's sons slew his father, the sage Jamadagni.
