@@ -1,0 +1,52 @@
+1: "Valiant Rāma, son of Daśaratha, reports of your extraordinary prowess are heard everywhere, and I have heard in full about your breaking of the bow.
+2: "Your breaking of that bow was astonishing and unimaginable. Hearing of it, I have come here bringing another splendid bow.
+3: "Take this mighty, fearsome-looking bow of Jamadagni, draw it to the full with an arrow, and show your strength.
+4: "Then, once I have seen your strength in drawing this bow, I will offer you single combat, a duel worthy of your celebrated valor."
+5: Hearing those words of his, King Daśaratha, downcast in face and deeply distressed, joined his palms in reverence and spoke:
+6: "Your anger against the kṣatriyas has subsided, and you are a renowned, revered sage. Please grant assurance of safety to my young sons.
+7: "Born in the lineage of the Bhārgavas, who are dedicated to Vedic study and sacred vows, you gave your pledge to the thousand-eyed Indra and laid down your weapons.
+8: "Devoted to dharma, you gifted the earth to Kāśyapa, retired to the forest, and made Mount Mahendra your home.
+9: "Great muni, you have now come here for my complete ruin. If Rāma alone is slain, none of us will survive."
+10: Even as Daśaratha was speaking in this way, the formidable Jāmadagnya completely disregarded his words and addressed Rāma alone:
+11: "These two supreme, divine bows, renowned throughout the worlds, are sturdy, powerful, and preeminent, masterfully crafted by Viśvakarman.
+12: "Kākutstha, best of men, the devatās gave one of them to Tryambaka when he was eager for battle; it was the destroyer of Tripura, and it is the one you broke. This second bow, unassailable in its might, was given to Viṣṇu by the foremost devatās.
+13: "Rāma, this is that brilliantly radiant bow of Viṣṇu, equal in strength to the bow of Rudra.
+14: "Back then, all the devatās questioned Pitāmaha Brahmā, eager to discover the relative strength of Śitikaṇṭha Śiva and Viṣṇu.
+15: "Understanding the devatās' intention, Pitāmaha, foremost among the truthful, stirred up a conflict between the two of them.
+16: "Out of that conflict broke out a great, hair-raising battle between Śitikaṇṭha and Viṣṇu, each eager to defeat the other.
+17: "Then Śiva's bow of fearsome might was rendered slack, and by Viṣṇu's single resonant huṅkāra, the three-eyed Mahādeva was frozen motionless.
+18: "Then the devatās assembled together with the throngs of r̥ṣis and Cāraṇas, and at their pleading, those two supreme devatās grew calm and ended the strife there.
+19: "Seeing Śiva's bow rendered slack by Viṣṇu's prowess, the devatās along with the assemblies of r̥ṣis judged Viṣṇu to be the greater.
+20: "Deeply angered, the renowned Rudra placed that bow together with its arrows into the hands of the royal sage Devarāta in the kingdom of Videha.
+21: "Rāma, and Viṣṇu entrusted this bow of his, the conqueror of enemy cities, as a sacred trust to the Bhārgava sage R̥cīka.
+22: "The intensely radiant R̥cīka in turn gave this divine bow to his son of unmatched deeds, my great-souled father Jamadagni.
+23: "While my father, endowed with the power of tapas, had laid aside his weapons, Arjuna gave way to a base mindset and brought about his death.
+24: "Hearing of that cruel, unwarranted murder of my father, I raged and wiped out the kṣatriyas over and over again, generation after generation as they arose.
+25: "Rāma, after conquering the entire earth, at the conclusion of a yajña I offered it as dakṣiṇā to the great-souled, righteous Kāśyapa.
+26: "Having given it away, I made Mount Mahendra my home, endowed with the power of tapas, and I have been living there happily, practicing austerities on that mountain frequented by the devatās.
+27: "Mighty Rāma, hearing that the bow had been broken today by you of supreme valor, I hurried here at once.
+28: "Rāma, upholding the dharma of a kṣatriya, take hold of this great, supreme bow of Viṣṇu, handed down from my father and grandfather.
+29: "Kākutstha, fit this arrow, conqueror of enemy cities, onto this finest of bows. If you are able to do so, I will then offer you single combat."
+@Geography | Mahendra (Sacred mountain where Paraśurāma retired to live in tapas after gifting the earth to Kāśyapa) - [Bala Kanda, Sarga 75, Verse 8, 26, Referenced]
+@Geography | Tripura (The three aerial cities destroyed by Śiva using his divine bow) - [Bala Kanda, Sarga 75, Verse 12, Referenced]
+@Geography | Videha (Kingdom ruled by the royal sage Devarāta, to whom Rudra entrusted his bow and arrows) - [Bala Kanda, Sarga 75, Verse 20, Referenced]
+@Weapons | Jāmadagnya Dhanus / Vaiṣṇava Dhanus (The supreme divine bow crafted by Viśvakarman and given by the devatās to Viṣṇu, entrusted to R̥cīka, passed to Jamadagni, and carried by Paraśurāma) - [Bala Kanda, Sarga 75, Verse 2, 3, 4, 11, 12, 13, 21, 22, 28, 29, En route from Mithila to Ayodhya]
+@Weapons | Śaiva Dhanus / Raudra Dhanus (The supreme divine bow crafted by Viśvakarman and given by the devatās to Tryambaka Śiva, used to destroy Tripura, later entrusted to King Devarāta of Videha and broken by Rāma) - [Bala Kanda, Sarga 75, Verse 1, 2, 11, 12, 13, 17, 19, 20, 27, Referenced]
+@Weapons | Śara / Sāyaka (Arrow, conqueror of enemy cities, held by Paraśurāma for Rāma to fit to the Vaiṣṇava bow; also the arrows given by Rudra with his bow to Devarāta) - [Bala Kanda, Sarga 75, Verse 3, 20, 29, En route from Mithila to Ayodhya]
+@glossary-terms | Cāraṇa (Class of celestial bards and wanderers who assembled with the devatās and r̥ṣis to pacify Śiva and Viṣṇu) - [Bala Kanda, Sarga 75, Verse 18, Referenced]
+@glossary-terms | Dakṣiṇā (Sacred gift offered to an officiating priest or sage at the completion of a yajña, here the entire earth given by Paraśurāma to Kāśyapa) - [Bala Kanda, Sarga 75, Verse 25, Referenced]
+@glossary-terms | Dvandvayuddha (Single combat or duel between two warriors) - [Bala Kanda, Sarga 75, Verse 4, 29, En route from Mithila to Ayodhya]
+@glossary-terms | Huṅkāra (Resonant, thunderous syllable "hum" uttered by Viṣṇu that froze Śiva and slackened his bow) - [Bala Kanda, Sarga 75, Verse 17, Referenced]
+@glossary-terms | Kāśyapa (The great sage Kaśyapa, to whom Paraśurāma gifted the entire earth as dakṣiṇā at the end of a yajña) - [Bala Kanda, Sarga 75, Verse 8, 25, Referenced]
+@glossary-terms | Kṣatradharma (The warrior code and sacred duty of a kṣatriya) - [Bala Kanda, Sarga 75, Verse 28, En route from Mithila to Ayodhya]
+@glossary-terms | Mahādeva (Great Devatā; epithet of Śiva) - [Bala Kanda, Sarga 75, Verse 17, Referenced]
+@glossary-terms | Pitāmaha (The Grandfather of the worlds; epithet of Brahmā) - [Bala Kanda, Sarga 75, Verse 14, 15, Referenced]
+@glossary-terms | Rājarṣi (Royal sage; title applied to King Devarāta of Videha) - [Bala Kanda, Sarga 75, Verse 20, Referenced]
+@glossary-terms | Sahasrākṣa (The thousand-eyed one; epithet of Indra, before whom Paraśurāma vowed to lay down his weapons) - [Bala Kanda, Sarga 75, Verse 7, Referenced]
+@glossary-terms | Śitikaṇṭha (The dark-throated or blue-throated one; epithet of Śiva) - [Bala Kanda, Sarga 75, Verse 14, 16, Referenced]
+@glossary-terms | Trilocana (The three-eyed one; epithet of Śiva) - [Bala Kanda, Sarga 75, Verse 17, Referenced]
+@glossary-terms | Tryambaka (The three-eyed one; epithet of Śiva to whom the devatās presented one of Viśvakarman's two bows) - [Bala Kanda, Sarga 75, Verse 12, Referenced]
+@glossary-terms | Viśvakarman (The divine architect and craftsman of the devatās who fashioned the two bows of Śiva and Viṣṇu) - [Bala Kanda, Sarga 75, Verse 11, Referenced]
+@Foot-Notes | [Bala Kanda, Sarga 75, Verses 14-19] Classical commentators note that the contest between Śiva and Viṣṇu was staged by Brahmā solely to satisfy the devatās' curiosity about their relative martial prowess, and that the slackening (jr̥mbhaṇa) of Śiva's bow by Viṣṇu's huṅkāra reflects the cosmic play between the two supreme devatās before they were pacified by the r̥ṣis and Cāraṇas.
+@Foot-Notes | [Bala Kanda, Sarga 75, Verses 20-22] Traditional commentaries trace the lineage of the two divine bows: Śiva gave his bow to Devarāta, an ancestor of King Janaka of Videha, while Viṣṇu entrusted his bow to the Bhārgava sage R̥cīka, father of Jamadagni and grandfather of Paraśurāma.
+@Foot-Notes | [Bala Kanda, Sarga 75, Verses 23-24] Classical commentators explain that the Arjuna named here is King Kārtavīrya Arjuna of the Haihaya dynasty (not the Pāṇḍava Arjuna of the Mahābhārata), whose conflict with the sage Jamadagni over the wish-fulfilling cow Kāmadhenu led to Jamadagni's murder and Paraśurāma's subsequent campaigns against tyrannical kṣatriya rulers.
