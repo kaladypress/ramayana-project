@@ -10,7 +10,7 @@ avēkṣamāṇō hanumān dadarśa śayanāsanam ||
 
 ---
 2.
-dāṁtakāṁcanacitrāṁgaiḥ vaiḍūryaiśca varāsanaiḥ |
+dāntakāñcanacitrāṅgaiḥ vaiḍūryaiśca varāsanaiḥ |
 mahārhāstaraṇōpētaiḥ upapannaṁ mahādhanaiḥ ||
 
 > **Meaning 2:** It was furnished with costly and splendid seats adorned with
@@ -18,8 +18,8 @@ mahārhāstaraṇōpētaiḥ upapannaṁ mahādhanaiḥ ||
 
 ---
 3.
-tasyacaikatamē dēśē sōgrya’mālā vibhūṣitam |
-dadarśa pāṁḍuracchatraṁ tārādhipatisannibham ||
+tasyacaikatamē dēśē sōgrya'mālā vibhūṣitam |
+dadarśa pāṇḍuracchatraṁ tārādhipatisannibham ||
 
 > **Meaning 3:** In one part of it, he saw a bright white umbrella decorated
 > with fine garlands, shining like the full moon.
@@ -34,8 +34,8 @@ aśōkamālāvitataṁ dadarśa paramāsanam ||
 
 ---
 5.
-vālavyajanahastābhiḥ vījyamānaṁ samaṁtataḥ |
-gaṁdhaiśca vividhairjuṣṭaṁ varadhūpēna dhūpitam ||
+vālavyajanahastābhiḥ vījyamānaṁ samantataḥ |
+gandhaiśca vividhairjuṣṭaṁ varadhūpēna dhūpitam ||
 
 > **Meaning 5:** It was fanned on all sides by women holding yak-tail whisks,
 > scented with diverse perfumes, and fragrant with the smoke of rich incense.
@@ -43,7 +43,7 @@ gaṁdhaiśca vividhairjuṣṭaṁ varadhūpēna dhūpitam ||
 ---
 6.
 paramāstaraṇāstīrṇaṁ āvikājinasaṁvr̥tam |
-dāmabhirvaramālyānāṁ samaṁtādupaśōbhitam ||
+dāmabhirvaramālyānāṁ samantādupaśōbhitam ||
 
 > **Meaning 6:** It was spread with luxurious coverings, draped with soft
 > sheepskin and deer-pelt rugs, and adorned on all sides with strands of choice
@@ -51,7 +51,7 @@ dāmabhirvaramālyānāṁ samaṁtādupaśōbhitam ||
 
 ---
 7.
-tasmin jīmūtasaṁkāśaṁ pradīptōttamakuṁḍalam |
+tasmin jīmūtasaṅkāśaṁ pradīptōttamakuṇḍalam |
 lōhitākṣaṁ mahābāhuṁ mahārajatavāsasam ||
 
 > **Meaning 7:** Reclining upon it, dark as a rain cloud, wearing glowing
@@ -59,8 +59,8 @@ lōhitākṣaṁ mahābāhuṁ mahārajatavāsasam ||
 
 ---
 8.
-lōhitēnānuliptāṁgaṁ caṁdanēna sugaṁdhinā |
-saṁdhyāraktamivākāśē tōyadaṁ sataṭidgaṇam ||
+lōhitēnānuliptāṅgaṁ candanēna sugandhinā |
+sandhyāraktamivākāśē tōyadaṁ sataṭidgaṇam ||
 
 > **Meaning 8:** his body anointed with fragrant red sandalwood, looking like a
 > cloud reddened by twilight in the sky accompanied by flashes of lightning,
@@ -68,7 +68,7 @@ saṁdhyāraktamivākāśē tōyadaṁ sataṭidgaṇam ||
 ---
 9.
 vr̥tamābharaṇairdivyaiḥ surūpaṁ kāmarūpiṇam |
-savr̥kṣavanagulmāḍhyaṁ prasuptamiva maṁdaram ||
+savr̥kṣavanagulmāḍhyaṁ prasuptamiva mandaram ||
 
 > **Meaning 9:** adorned with divine ornaments, handsome and capable of changing
 > forms at will, appearing like Mount Mandara asleep with all its trees,
@@ -92,7 +92,7 @@ bhāsvarē śayanē vīraṁ prasuptaṁ rākṣasādhipam ||
 
 ---
 12.
-niśśvasaṁtaṁ yathā nāgaṁ rāvaṇaṁ vānararṣabhaḥ |
+niśśvasantaṁ yathā nāgaṁ rāvaṇaṁ vānararṣabhaḥ |
 āsādya paramōdvignaḥ sōpāsarpat subhītavat ||
 
 > **Meaning 12:** Coming near Rāvaṇa as he hissed in his sleep like a venomous
@@ -101,7 +101,7 @@ niśśvasaṁtaṁ yathā nāgaṁ rāvaṇaṁ vānararṣabhaḥ |
 
 ---
 13.
-athārōhaṇamāsādya vēdikāṁtaramāśritaḥ |
+athārōhaṇamāsādya vēdikāntaramāśritaḥ |
 suptaṁ rākṣasaśārdūlaṁ prēkṣatē sma mahākapiḥ ||
 
 > **Meaning 13:** Then, climbing the steps and taking shelter on another
@@ -109,8 +109,8 @@ suptaṁ rākṣasaśārdūlaṁ prēkṣatē sma mahākapiḥ ||
 
 ---
 14.
-śuśubhē rākṣasēṁdrasya svapata śśayanōttamam |
-gaṁdhahastini saṁviṣṭē yathā prasravaṇaṁ mahat ||
+śuśubhē rākṣasēndrasya svapata śśayanōttamam |
+gandhahastini saṁviṣṭē yathā prasravaṇaṁ mahat ||
 
 > **Meaning 14:** That splendid couch looked magnificent with the sleeping king
 > of Rākṣasas upon it, like a vast plateau of Mount Prasravaṇa with a lordly
@@ -118,8 +118,8 @@ gaṁdhahastini saṁviṣṭē yathā prasravaṇaṁ mahat ||
 
 ---
 15.
-kāṁcanāṁgadasannaddhau ca dadarśa sa mahātmanaḥ |
-vikṣiptau rākṣasēṁdrasya bhujāviṁdradhvajōpamau ||
+kāñcanāṅgadasannaddhau ca dadarśa sa mahātmanaḥ |
+vikṣiptau rākṣasēndrasya bhujāvindradhvajōpamau ||
 
 > **Meaning 15:** He saw the outstretched arms of that mighty king of Rākṣasas,
 > bound with golden armlets and resembling the banner-poles of Indra.
@@ -135,8 +135,8 @@ vajrōllikhitapīnāṁsau viṣṇucakraparikṣatau ||
 
 ---
 17.
-pīnau samasujātāṁsau saṁgatau balasaṁyutau |
-sulakṣaṇanakhāṁguṣṭau svaṁgulītalalakṣitau ||
+pīnau samasujātāṁsau saṅgatau balasaṁyutau |
+sulakṣaṇanakhāṅguṣṭau svaṅgulītalalakṣitau ||
 
 > **Meaning 17:** Well-proportioned and thick-set, symmetrical and powerful,
 > with auspicious nails, thumbs, and fingers marked with clear lines,
@@ -144,23 +144,23 @@ sulakṣaṇanakhāṁguṣṭau svaṁgulītalalakṣitau ||
 ---
 18.
 saṁhatau parighākārau vr̥ttau karikarōpamau |
-vikṣiptau śayanē śubhrē paṁcaśīrṣāvivōragau ||
+vikṣiptau śayanē śubhrē pañcaśīrṣāvivōragau ||
 
 > **Meaning 18:** massive as iron bars, rounded like the trunks of elephants,
 > those arms lay flung across the white couch like two five-headed serpents.
 
 ---
 19.
-śaśakṣatajakalpēna suśītēna sugaṁdhinā |
-caṁdanēna parārdhyēna svanuliptau svalaṁkr̥tau ||
+śaśakṣatajakalpēna suśītēna sugandhinā |
+candanēna parārdhyēna svanuliptau svalaṅkr̥tau ||
 
 > **Meaning 19:** They were richly anointed with the finest, cooling red
 > sandalwood paste, crimson as hare's blood, and adorned with elegant ornaments.
 
 ---
 20.
-uttamastrī vimr̥ditau gaṁdhōttamaniṣēvitau |
-yakṣapannaga gaṁdharva dēvadānavarāviṇau ||
+uttamastrī vimr̥ditau gandhōttamaniṣēvitau |
+yakṣapannaga gandharva dēvadānavarāviṇau ||
 
 > **Meaning 20:** Caressed by noble women, fragrant with choice perfumes, those
 > arms had made Yakṣas, Pannagas, Gandharvas, devas, and Dānavas weep in terror.
@@ -168,7 +168,7 @@ yakṣapannaga gaṁdharva dēvadānavarāviṇau ||
 ---
 21.
 dadarśa sa kapistasya bāhū śayanasaṁsthitau |
-maṁdarasyāṁtarē suptau mahāhī ruṣitāviva ||
+mandarasyāntarē suptau mahāhī ruṣitāviva ||
 
 > **Meaning 21:** The Kapi saw his arms resting on the bed like two great
 > venomous serpents asleep in a gorge of Mount Mandara.
@@ -176,7 +176,7 @@ maṁdarasyāṁtarē suptau mahāhī ruṣitāviva ||
 ---
 22.
 tābhyāṁ sa paripūrṇābhyāṁ bhujābhyāṁ rākṣasēśvaraḥ |
-śuśubhē’calasaṁkāśaḥ śr̥ṁgābhyāmiva maṁdaraḥ ||
+śuśubhē'calasaṅkāśaḥ śr̥ṅgābhyāmiva mandaraḥ ||
 
 > **Meaning 22:** With those two powerful arms, the king of Rākṣasas looked
 > magnificent like a mountain, resembling Mount Mandara with its two lofty
@@ -185,7 +185,7 @@ tābhyāṁ sa paripūrṇābhyāṁ bhujābhyāṁ rākṣasēśvaraḥ |
 ---
 23.
 cūtapunnāga surabhiḥ vakulōttamasaṁyutaḥ |
-mr̥ṣṭānnarasa saṁyuktaḥ pānagaṁdhapurassaraḥ ||
+mr̥ṣṭānnarasa saṁyuktaḥ pānagandhapurassaraḥ ||
 
 > **Meaning 23:** Fragrant with mango and punnāga blossoms, combined with the
 > scent of choice bakula flowers, carrying the aroma of delicious food and the
@@ -201,15 +201,15 @@ tasya rākṣasasiṁhasya niścakrāma mahāmukhāt |
 
 ---
 25.
-muktāmaṇivicitrēṇa kāṁcanēna virājitam |
-makuṭēnāpavr̥ttēna kuṁḍalōjvalitānanam ||
+muktāmaṇivicitrēṇa kāñcanēna virājitam |
+makuṭēnāpavr̥ttēna kuṇḍalōjvalitānanam ||
 
 > **Meaning 25:** His face was illuminated by gleaming earrings, while his
 > golden crown, patterned with pearls and gems, was tilted slightly to one side.
 
 ---
 26.
-raktacaṁdanadigdhēna tathā hārēṇa śōbhinā |
+raktacandanadigdhēna tathā hārēṇa śōbhinā |
 pīnāyataviśālēna vakṣasābhivirājitam ||
 
 > **Meaning 26:** He was splendid with his broad, thick, and expansive chest,
@@ -217,7 +217,7 @@ pīnāyataviśālēna vakṣasābhivirājitam ||
 
 ---
 27.
-pāṁḍarēṇāpaviddhēna kṣaumēṇa kṣatajēkṣaṇam |
+pāṇḍarēṇāpaviddhēna kṣaumēṇa kṣatajēkṣaṇam |
 mahārhēṇa susaṁvītaṁ pītēnōttamavāsasā ||
 
 > **Meaning 27:** His red eyes were closed, his white silk upper cloth was
@@ -225,16 +225,16 @@ mahārhēṇa susaṁvītaṁ pītēnōttamavāsasā ||
 
 ---
 28.
-māṣarāśipratīkāśaṁ niśśvasaṁtaṁ bhujaṁgavat |
-gāṁgē mahati tōyāṁtē prasuptamiva kuṁjaram ||
+māṣarāśipratīkāśaṁ niśśvasantaṁ bhujaṅgavat |
+gāṅgē mahati tōyāntē prasuptamiva kuñjaram ||
 
 > **Meaning 28:** Dark as a heap of black beans, hissing like a serpent, he
 > looked like a great elephant asleep by the waters of the sacred Gaṅgā.
 
 ---
 29.
-caturbhiḥ kāṁcanairdīpaiḥ dīpyamānacaturdiśam |
-prakāśīkr̥ta sarvāṁgaṁ mēghaṁ vidyudgaṇairiva ||
+caturbhiḥ kāñcanairdīpaiḥ dīpyamānacaturdiśam |
+prakāśīkr̥ta sarvāṅgaṁ mēghaṁ vidyudgaṇairiva ||
 
 > **Meaning 29:** With four golden lamps blazing in the four corners, his entire
 > form was illuminated, looking like a dark cloud lit up by clusters of
@@ -242,7 +242,7 @@ prakāśīkr̥ta sarvāṁgaṁ mēghaṁ vidyudgaṇairiva ||
 
 ---
 30.
-pādamūlagatāścāpi dadarśa sumahātmanaḥ
+pādamūlagatāścāpi dadarśa sumahātmanaḥ |
 patnīssa priyabhāryasya tasya rakṣaḥpatērgr̥hē ||
 
 > **Meaning 30:** In that mansion of the king of Rākṣasas, who was devoted to
@@ -250,7 +250,7 @@ patnīssa priyabhāryasya tasya rakṣaḥpatērgr̥hē ||
 
 ---
 31.
-śaśiprakāśavadanāḥ cārukuṁḍalabhūṣitāḥ |
+śaśiprakāśavadanāḥ cārukuṇḍalabhūṣitāḥ |
 amlānamālyābharaṇā dadarśa hariyūthapaḥ ||
 
 > **Meaning 31:** The Hari troop leader saw women with faces bright as the moon,
@@ -258,7 +258,7 @@ amlānamālyābharaṇā dadarśa hariyūthapaḥ ||
 
 ---
 32.
-nr̥ttavāditrakuśalāḥ rākṣasēṁdrabhujāṁkagāḥ |
+nr̥ttavāditrakuśalāḥ rākṣasēndrabhujāṅkagāḥ |
 varābharaṇadhāriṇyaḥ niṣaṇṇā dadr̥śē hariḥ ||
 
 > **Meaning 32:** The Hari saw women skilled in dance and instrumental music,
@@ -267,15 +267,15 @@ varābharaṇadhāriṇyaḥ niṣaṇṇā dadr̥śē hariḥ ||
 
 ---
 33.
-vajravaiḍūrya garbhāṇi śravaṇāṁtēṣu yōṣitām |
-dadarśa tāpanīyāni kuṁḍalānyaṁgadāni ca ||
+vajravaiḍūrya garbhāṇi śravaṇāntēṣu yōṣitām |
+dadarśa tāpanīyāni kuṇḍalānyaṅgadāni ca ||
 
 > **Meaning 33:** He saw golden earrings set with diamonds and cat's-eye gems
 > dangling from their ears, and fine armlets on their arms.
 
 ---
 34.
-tāsāṁ caṁdrōpamairvaktraiḥ śubhairlalitakuṁḍalaiḥ |
+tāsāṁ candrōpamairvaktraiḥ śubhairlalitakuṇḍalaiḥ |
 virarāja vimānaṁ tat nabhastārāgaṇairiva ||
 
 > **Meaning 34:** With their moon-like faces and graceful, gleaming earrings,
@@ -283,7 +283,7 @@ virarāja vimānaṁ tat nabhastārāgaṇairiva ||
 
 ---
 35.
-madavyāyāmakhinnāstāḥ rākṣasēṁdrasya yōṣitaḥ |
+madavyāyāmakhinnāstāḥ rākṣasēndrasya yōṣitaḥ |
 tēṣu tēṣvavakāśēṣu prasuptā stanumadhyamāḥ ||
 
 > **Meaning 35:** Exhausted from drinking and dancing, those slender-waisted
@@ -291,15 +291,15 @@ tēṣu tēṣvavakāśēṣu prasuptā stanumadhyamāḥ ||
 
 ---
 36.
-aṁgahāraistathaivānyā kōmalairnr̥ttaśālinī |
-vinyastaśubhasarvāṁgī prasuptā varavarṇinī ||
+aṅgahāraistathaivānyā kōmalairnr̥ttaśālinī |
+vinyastaśubhasarvāṅgī prasuptā varavarṇinī ||
 
 > **Meaning 36:** Skilled in dance, one fair lady lay asleep with her graceful
 > form relaxed, frozen in a gentle dance posture.
 
 ---
 37.
-kācidvīṇāṁ pariṣvajya prasuptā saṁprakāśatē |
+kācidvīṇāṁ pariṣvajya prasuptā samprakāśatē |
 mahānadīprakīrṇēva nalinī pōtamāśritā ||
 
 > **Meaning 37:** One woman lay clasping her vīṇā, glowing like a lotus clinging
@@ -315,7 +315,7 @@ prasuptā bhāminī bhāti bālaputrēva vatsalā ||
 
 ---
 39.
-paṭahaṁ cārusarvāṁgī pīḍya śētē śubhastanī |
+paṭahaṁ cārusarvāṅgī pīḍya śētē śubhastanī |
 cirasya ramaṇaṁ labdhvā pariṣvajyēva bhāminī ||
 
 > **Meaning 39:** A radiant woman of faultless beauty slept pressing a paṭaha
@@ -332,31 +332,31 @@ rahaḥ priyatamaṁ gr̥hya sakāmēva ca kāminī ||
 
 ---
 41.
-vipaṁcīṁ parigr̥hyānyā niyatā nr̥ttaśālinī |
-nidrāvaśamanuprāptā sahakāṁtēva bhāminī ||
+vipañcīṁ parigr̥hyānyā niyatā nr̥ttaśālinī |
+nidrāvaśamanuprāptā sahakāntēva bhāminī ||
 
 > **Meaning 41:** Another dancer, clasping her vipañcī lute, had succumbed to
 > sleep as though resting beside her lover.
 
 ---
 42.
-anyā kanakasaṁkāśaiḥ mr̥dupīnairmanōramaiḥ
-mr̥daṁgaṁ paripīḍyāṁgaiḥ prasuptā mattalōcanā ||
+anyā kanakasaṅkāśaiḥ mr̥dupīnairmanōramaiḥ |
+mr̥daṅgaṁ paripīḍyāṅgaiḥ prasuptā mattalōcanā ||
 
 > **Meaning 42:** Another woman with languid eyes slept pressing her mr̥daṅga
 > drum against her soft, plump, golden form.
 
 ---
 43.
-bhujapārśvāṁtarasthēna kakṣagēṇa kr̥śōdarī |
-paṇavēva sahāniṁdyā suptā madakr̥tāṁśramā ||
+bhujapārśvāntarasthēna kakṣagēṇa kr̥śōdarī |
+paṇavēva sahānindyā suptā madakr̥tāṁśramā ||
 
 > **Meaning 43:** A slender-waisted, blameless woman, worn out by wine, slept
 > holding a paṇava drum under her arm and beside her flank.
 
 ---
 44.
-ḍiṁḍimaṁ parigr̥hyānyā tathaivāsakta ḍiṁḍimā |
+ḍiṇḍimaṁ parigr̥hyānyā tathaivāsakta ḍiṇḍimā |
 prasuptā taruṇaṁ vatsaṁ upagūhyēva bhāminī ||
 
 > **Meaning 44:** Another woman lay holding a ḍiṇḍima drum, clinging to it as
@@ -364,7 +364,7 @@ prasuptā taruṇaṁ vatsaṁ upagūhyēva bhāminī ||
 
 ---
 45.
-kācidāḍaṁbaraṁ nārī bhujasaṁyōgapīḍitam |
+kācidāḍambaraṁ nārī bhujasaṁyōgapīḍitam |
 kr̥tvā kamalapatrākṣī prasuptā madamōhitā ||
 
 > **Meaning 45:** Another lotus-eyed woman, overcome by wine, lay asleep
@@ -373,7 +373,7 @@ kr̥tvā kamalapatrākṣī prasuptā madamōhitā ||
 ---
 46.
 kalaśīmapavidhyānyā prasuptā bhāti bhāminī |
-vasaṁtē puṣpaśabalā mālēva parimārjitā ||
+vasantē puṣpaśabalā mālēva parimārjitā ||
 
 > **Meaning 46:** Another lovely woman lay asleep with her pitcher knocked
 > aside, looking like a colorful floral garland dropped in springtime.
@@ -388,8 +388,8 @@ upagūhyābalā suptā nidrābalaparājitā ||
 
 ---
 48.
-anyā kamalapatrākṣī pūrṇēṁdusadr̥śānanā |
-anyāmāliṁgya suśrōṇīṁ prasuptā madavihvalā ||
+anyā kamalapatrākṣī pūrṇēndusadr̥śānanā |
+anyāmāliṅgya suśrōṇīṁ prasuptā madavihvalā ||
 
 > **Meaning 48:** Another lotus-eyed woman with a face like the full moon, tipsy
 > with wine, slept embracing another graceful companion.
@@ -405,8 +405,8 @@ nipīḍya ca kucaissuptāḥ kāminyaḥ kāmukāniva ||
 
 ---
 50.
-tāsāmēkāṁtavinyastē śayānāṁ śayanē śubhē |
-dadarśa rūpasaṁpannāṁ aparāṁ sa kapiḥ striyam ||
+tāsāmēkāntavinyastē śayānāṁ śayanē śubhē |
+dadarśa rūpasampannāṁ aparāṁ sa kapiḥ striyam ||
 
 > **Meaning 50:** On a splendid couch set apart from the rest, the Kapi saw
 > another woman of exquisite beauty lying asleep.
@@ -414,24 +414,24 @@ dadarśa rūpasaṁpannāṁ aparāṁ sa kapiḥ striyam ||
 ---
 51.
 muktāmaṇisamāyuktaiḥ bhūṣaṇai ssuvibhūṣitām |
-vibhūṣayaṁtīmiva tat svaśriyā bhavanōttamam ||
+vibhūṣayantīmiva tat svaśriyā bhavanōttamam ||
 
 > **Meaning 51:** Adorned with jewelry of pearls and gems, she seemed to
 > illuminate that magnificent palace with her own natural radiance.
 
 ---
 52.
-gaurīṁ kanakavarṇāṁgīṁ iṣṭāmaṁtaḥ purēśvarīm |
-kapirmaṁḍōdarīṁ tatra śayānāṁ cārurūpiṇīm ||
+gaurīṁ kanakavarṇāṅgīṁ iṣṭāmantaḥ purēśvarīm |
+kapirmaṇḍōdarīṁ tatra śayānāṁ cārurūpiṇīm ||
 
-> **Meaning 52:** The Kapi saw the lovely Mandodarī lying there — fair,
+> **Meaning 52:** The Kapi saw the lovely Mandodarī lying there, fair,
 > golden-complexioned, the beloved queen of the inner palace.
 
 ---
 53.
 sa tāṁ dr̥ṣṭvā mahābāhuḥ bhūṣitāṁ mārutātmajaḥ |
-tarkayāmāsa sītēti rūpayauvanasaṁpadā |
-harṣēṇa mahatā yuktō nanaṁda hariyūthapaḥ ||
+tarkayāmāsa sītēti rūpayauvanasampadā |
+harṣēṇa mahatā yuktō nananda hariyūthapaḥ ||
 
 > **Meaning 53:** Seeing her adorned and endowed with such wealth of beauty and
 > youth, the mighty-armed son of Māruta assumed she must be Sītā; and the Hari
@@ -439,9 +439,9 @@ harṣēṇa mahatā yuktō nanaṁda hariyūthapaḥ ||
 
 ---
 54.
-āsphōṭayāmāsa cucuṁba pucchaṁ
-nanaṁda cikrīḍa jagau jagāma |
-staṁbhānarōhannipapāta bhūmau
+āsphōṭayāmāsa cucumba pucchaṁ
+nananda cikrīḍa jagau jagāma |
+stambhānarōhannipapāta bhūmau
 nidarśayan svāṁ prakr̥tiṁ kapīnām ||
 
 > **Meaning 54:** He slapped his arms, kissed his tail, rejoiced, pranced about,

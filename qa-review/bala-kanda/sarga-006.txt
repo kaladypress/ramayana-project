@@ -149,7 +149,7 @@ draṣṭuṁ śakyamayōdhyāyāṁ nāpi rājanyabhaktimān ||
 ---
 17.
 varṇēṣvagryacaturthēṣu dēvatātithipūjakāḥ |
-kr̥tajñāśca vadānyāśca śūrāḥ vikrama-saṁyutāḥ ||
+kr̥tajñāśca vadānyāśca śūrāḥ vikramasaṁyutāḥ ||
 
 > **Meaning 17:** Across all four varṇas, beginning with the brāhmaṇas, the
 > people worshipped the devatās and honored guests; all were grateful, generous,
@@ -158,7 +158,7 @@ kr̥tajñāśca vadānyāśca śūrāḥ vikrama-saṁyutāḥ ||
 ---
 18.
 dīrghāyuṣō narāḥ sarvē dharmaṁ satyaṁ ca saṁśritāḥ |
-sahitāḥ putra-pautraiḥ ca nityaṁ strībhiḥ purōttamē ||
+sahitāḥ putrapautraiḥ ca nityaṁ strībhiḥ purōttamē ||
 
 > **Meaning 18:** In that foremost of cities, all the people were blessed with
 > long life, devoted to dharma and truth, and lived happily in the company of
@@ -219,8 +219,8 @@ añjanādapi niṣkrāntairvāmanādapi ca dvipaiḥ ||
 
 ---
 25.
-bhadraiḥ mandraiḥ mr̥gaiḥ ca ēva bhadra-mandra-mr̥gaiḥ tathā |
-bhadra-mandraiḥ bhadra-mr̥gaiḥ mr̥ga-mandraiḥ ca sā purī |
+bhadraiḥ mandraiḥ mr̥gaiḥ ca ēva bhadramandramr̥gaiḥ tathā |
+bhadramandraiḥ bhadramr̥gaiḥ mr̥gamandraiḥ ca sā purī |
 nityamattaiḥ sadā pūrṇā nāgairacalasannibhaiḥ ||
 
 > **Meaning 25:** That city was perpetually filled with mountain-like elephants
@@ -240,7 +240,7 @@ yasyāṁ daśarathō rājā vasañjagadapālayat ||
 ---
 27.
 tāṁ purīṁ saḥ mahātējāḥ rājā daśarathō mahān |
-śaśāsa śamita-amitraḥ nakṣatrāṇi iva candramāḥ ||
+śaśāsa śamitāmitraḥ nakṣatrāṇi iva candramāḥ ||
 
 > **Meaning 27:** Having subdued all his enemies, the great and glorious King
 > Daśaratha ruled over that magnificent city, shining over it just as the moon
@@ -248,8 +248,8 @@ tāṁ purīṁ saḥ mahātējāḥ rājā daśarathō mahān |
 
 ---
 28.
-tāṁ satyanāmāṁ dr̥ḍhatōraṇārgalā;mgr̥hairvicitrairupaśōbhitāṁ śivām |
-purīmayōdhyāṁ nr̥sahasrasaṅkulāṁ; śaśāsa vai śakrasamō mahīpatiḥ ||
+tāṁ satyanāmāṁ dr̥ḍhatōraṇārgalāṁ gr̥hairvicitrairupaśōbhitāṁ śivām |
+purīmayōdhyāṁ nr̥sahasrasaṅkulāṁ śaśāsa vai śakrasamō mahīpatiḥ ||
 
 > **Meaning 28:** With its sturdy gateways and firm crossbars, adorned with
 > wondrous mansions and teeming with thousands of citizens, that auspicious city

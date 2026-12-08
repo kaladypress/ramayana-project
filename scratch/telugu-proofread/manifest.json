@@ -1,0 +1,99 @@
+{
+  "generatedAt": "2026-12-07T09:44:00-06:00",
+  "account": "kaladypress@gmail.com",
+  "driveFolder": {
+    "name": "Kalady Press - QA Proofread",
+    "id": "1PKyLdp51jDBYjzKocy2VUom2FkG8HsyN",
+    "url": "https://drive.google.com/drive/folders/1PKyLdp51jDBYjzKocy2VUom2FkG8HsyN"
+  },
+  "teluguProofreadDocs": [
+    {
+      "kanda": "bala-kanda",
+      "sargaStart": 1,
+      "sargaEnd": 25,
+      "verses": 838,
+      "flagged": 59,
+      "title": "Bala Kanda - Telugu Shlokas (Sargas 01-25)",
+      "docId": "1lwR-o-M2GgVJtjCjVX_5uYH8E6GRqD_iHf4Gjmt-AkQ",
+      "url": "https://docs.google.com/document/d/1lwR-o-M2GgVJtjCjVX_5uYH8E6GRqD_iHf4Gjmt-AkQ/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Bala Kanda - Telugu Shlokas (Sargas 01-25).baseline.txt"
+    },
+    {
+      "kanda": "bala-kanda",
+      "sargaStart": 26,
+      "sargaEnd": 50,
+      "verses": 685,
+      "flagged": 63,
+      "title": "Bala Kanda - Telugu Shlokas (Sargas 26-50)",
+      "docId": "1MtoCrb1nPxPS7zZNiDfRYlLfEtwjkCLOdh3oQzmXNB0",
+      "url": "https://docs.google.com/document/d/1MtoCrb1nPxPS7zZNiDfRYlLfEtwjkCLOdh3oQzmXNB0/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Bala Kanda - Telugu Shlokas (Sargas 26-50).baseline.txt"
+    },
+    {
+      "kanda": "bala-kanda",
+      "sargaStart": 51,
+      "sargaEnd": 77,
+      "verses": 725,
+      "flagged": 55,
+      "title": "Bala Kanda - Telugu Shlokas (Sargas 51-77)",
+      "docId": "1wDMx2o2BxfdGjXcSid0EpLKukirz9hgBAyLhWJyHP8E",
+      "url": "https://docs.google.com/document/d/1wDMx2o2BxfdGjXcSid0EpLKukirz9hgBAyLhWJyHP8E/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Bala Kanda - Telugu Shlokas (Sargas 51-77).baseline.txt"
+    },
+    {
+      "kanda": "sundara-kanda",
+      "sargaStart": 1,
+      "sargaEnd": 22,
+      "verses": 1056,
+      "flagged": 184,
+      "title": "Sundara Kanda - Telugu Shlokas (Sargas 01-22)",
+      "docId": "1A1oTCAv1C8ZkO3aKTpZAtXRyR4mAXaZJ0i95tYvq8w0",
+      "url": "https://docs.google.com/document/d/1A1oTCAv1C8ZkO3aKTpZAtXRyR4mAXaZJ0i95tYvq8w0/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Sundara Kanda - Telugu Shlokas (Sargas 01-22).baseline.txt"
+    },
+    {
+      "kanda": "sundara-kanda",
+      "sargaStart": 23,
+      "sargaEnd": 45,
+      "verses": 850,
+      "flagged": 129,
+      "title": "Sundara Kanda - Telugu Shlokas (Sargas 23-45)",
+      "docId": "18oLjQQ30yiH4DPNwrxeV1ReSCOoa1-3mb_Y_F7ui9-U",
+      "url": "https://docs.google.com/document/d/18oLjQQ30yiH4DPNwrxeV1ReSCOoa1-3mb_Y_F7ui9-U/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Sundara Kanda - Telugu Shlokas (Sargas 23-45).baseline.txt"
+    },
+    {
+      "kanda": "sundara-kanda",
+      "sargaStart": 46,
+      "sargaEnd": 68,
+      "verses": 967,
+      "flagged": 170,
+      "title": "Sundara Kanda - Telugu Shlokas (Sargas 46-68)",
+      "docId": "1CWjFweNBoTkt6F2v1tJG8jB8mDeFfGY-50PCPg7m2so",
+      "url": "https://docs.google.com/document/d/1CWjFweNBoTkt6F2v1tJG8jB8mDeFfGY-50PCPg7m2so/edit?usp=drivesdk",
+      "baselinePath": "scratch/telugu-proofread/Sundara Kanda - Telugu Shlokas (Sargas 46-68).baseline.txt"
+    }
+  ],
+  "storyMeaningsDocs": [
+    {
+      "kanda": "bala-kanda",
+      "sargas": 77,
+      "meaningBlocks": 2215,
+      "words": 51147,
+      "title": "Bala Kanda - Complete Story (Meanings Only)",
+      "docId": "1vcVwEDGSV357NJoS7jffz8SPUbOe2ev0HCFnZDrthVw",
+      "url": "https://docs.google.com/document/d/1vcVwEDGSV357NJoS7jffz8SPUbOe2ev0HCFnZDrthVw/edit?usp=drivesdk",
+      "markdownPath": "scratch/story-meanings/bala-kanda-story-meanings.md"
+    },
+    {
+      "kanda": "sundara-kanda",
+      "sargas": 68,
+      "meaningBlocks": 2524,
+      "words": 66585,
+      "title": "Sundara Kanda - Complete Story (Meanings Only)",
+      "docId": "1GmA0i3KBy4c0SG4uabfWS00F-g9AqNlwN8xL6dtM6ug",
+      "url": "https://docs.google.com/document/d/1GmA0i3KBy4c0SG4uabfWS00F-g9AqNlwN8xL6dtM6ug/edit?usp=drivesdk",
+      "markdownPath": "scratch/story-meanings/sundara-kanda-story-meanings.md"
+    }
+  ]
+}

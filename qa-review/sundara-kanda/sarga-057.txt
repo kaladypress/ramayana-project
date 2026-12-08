@@ -2,8 +2,8 @@
 
 ---
 1.
-āplutya ca mahāvegaḥ pakṣavān iva parvataḥ |
-bhujaṅgayakṣagandharvaprabuddhakamalotpalam ||
+āplutya ca mahāvēgaḥ pakṣavān iva parvataḥ |
+bhujaṅgayakṣagandharvaprabuddhakamalōtpalam ||
 
 > **Meaning 1:** Then the swift Hanumān leapt up like a winged mountain and sped
 > across the ocean of the sky. In that ocean, the serpents, Yakṣas, and
@@ -20,8 +20,8 @@ tiṣyaśravaṇakadambam abhraśaivalaśādvalam ||
 
 ---
 3.
-punarvasu mahāmīnaṁ lohitāṅgamahāgraham |
-airāvatamahādvīpaṁ svātīhaṁsaviloḍitam ||
+punarvasu mahāmīnaṁ lōhitāṅgamahāgraham |
+airāvatamahādvīpaṁ svātīhaṁsavilōḍitam ||
 
 > **Meaning 3:** Punarvasu was its great fish, Lohitāṅga (Mars) its great
 > crocodile, Airāvata its great island, and Svātī the swan gliding across its
@@ -29,9 +29,9 @@ airāvatamahādvīpaṁ svātīhaṁsaviloḍitam ||
 
 ---
 4.
-vātasaṁghātajātormiṁ candrāṁśuśiśirāmbumat |
+vātasaṅghātajātōrmiṁ candrāṁśuśiśirāmbumat |
 hanumān mārutagatir mahānaur iva sāgaram |
-apāram apariśrāntaḥ pupluve gaganārṇavam ||
+apāram apariśrāntaḥ pupluvē gaganārṇavam ||
 
 > **Meaning 4:** Its waves were raised by gusts of wind, and its waters were
 > cooled by moonbeams. Across that boundless ocean of the sky, Hanumān, moving
@@ -48,8 +48,8 @@ harann iva sanakṣatraṁ gaganaṁ sārkamaṇḍalam ||
 
 ---
 6.
-mārutasyālayaṁ śrīmān kapir vyomacaro mahān |
-hanūmān meghajālāni vikarṣann iva gacchati ||
+mārutasyālayaṁ śrīmān kapir vyōmacarō mahān |
+hanūmān mēghajālāni vikarṣann iva gacchati ||
 
 > **Meaning 6:** The glorious, mighty Kapi Hanumān, traveler of the sky, moved
 > through the realm of Māruta as if he were dragging the masses of clouds along
@@ -58,31 +58,31 @@ hanūmān meghajālāni vikarṣann iva gacchati ||
 ---
 7.
 pāṇḍurāruṇavarṇāni nīlamāñjiṣṭhakāni ca |
-haritāruṇavarṇāni mahābhrāṇi cakāśire ||
+haritāruṇavarṇāni mahābhrāṇi cakāśirē ||
 
-> **Meaning 7:** Great clouds shone all around him — white and reddish, dark
+> **Meaning 7:** Great clouds shone all around him: white and reddish, dark
 > blue and madder-red, green and crimson.
 
 ---
 8.
 praviśann abhrajālāni niṣkramaṁś ca punaḥ punaḥ |
-pracchannaś ca prakāśaś ca candramā iva lakṣyate ||
+pracchannaś ca prakāśaś ca candramā iva lakṣyatē ||
 
 > **Meaning 8:** Entering the banks of cloud and coming out again and again, now
 > hidden and now visible, he looked like the moon.
 
 ---
 9.
-vividhābhra ghanāpanna gōcarō dhavalāṁbaraḥ |
-dr̥śyādr̥śya tanurvīraḥ tadā caṁdrāyatē’ṁbarē || 
+vividhābhra ghanāpanna gōcarō dhavalāmbaraḥ |
+dr̥śyādr̥śya tanurvīraḥ tadā candrāyatē'mbarē ||
 
 > **Meaning 9:** Passing through dense clouds of every kind, the hero, wrapped
 > in white, his body now seen and now unseen, looked like the moon in the sky.
 
 ---
 10.
-tārkṣyāyamāṇō gaganē babhāsē vāyunaṁdanaḥ |
-dārayanmēghabr̥ṁdāni niṣpataṁśca punaḥ punaḥ || 
+tārkṣyāyamāṇō gaganē babhāsē vāyunandanaḥ |
+dārayanmēghabr̥ndāni niṣpataṁśca punaḥ punaḥ ||
 
 > **Meaning 10:** Vāyunandana shone in the sky like Tārkṣya himself, tearing
 > through the masses of cloud and bursting out of them again and again.
@@ -90,7 +90,7 @@ dārayanmēghabr̥ṁdāni niṣpataṁśca punaḥ punaḥ ||
 ---
 11.
 nadannādēna mahatā mēghasvana mahāsvanaḥ |
-pravarān rākṣasān hatvā nāma viśrāvya cātmanaḥ || 
+pravarān rākṣasān hatvā nāma viśrāvya cātmanaḥ ||
 
 > **Meaning 11:** Roaring with a mighty sound like the thunder of clouds, he
 > came back. He had killed the foremost Rākṣasas and made his own name known.
@@ -99,7 +99,7 @@ pravarān rākṣasān hatvā nāma viśrāvya cātmanaḥ ||
 12.
 ākulāṁ nagarīṁ kr̥tvā vyathayitvā ca rāvaṇam |
 ardayitvā balaṁ ghōraṁ vaidēhīmabhivādya ca |
-ājagāma mahātējāḥ punarmadhyēna sāgaram || 12 |
+ājagāma mahātējāḥ punarmadhyēna sāgaram ||
 
 > **Meaning 12:** He had thrown the city into turmoil, shaken Rāvaṇa, crushed
 > his fearsome army, and bowed to Vaidehī. Now that radiant hero was returning
@@ -107,8 +107,8 @@ ardayitvā balaṁ ghōraṁ vaidēhīmabhivādya ca |
 
 ---
 13.
-parvatēṁdraṁ sunābhaṁ ca samupaspr̥śya vīryavān |
-jyāmukta iva nārācō mahāvēgō’bhyupāgataḥ ||
+parvatēndraṁ sunābhaṁ ca samupaspr̥śya vīryavān |
+jyāmukta iva nārācō mahāvēgō'bhyupāgataḥ ||
 
 > **Meaning 13:** Touching Sunābha, the king of mountains, on the way, the
 > valiant one rushed on at tremendous speed, like an iron arrow released from a
@@ -116,8 +116,8 @@ jyāmukta iva nārācō mahāvēgō’bhyupāgataḥ ||
 
 ---
 14.
-sa kiṁ cid anusaṁprāptaḥ samālokya mahāgirim |
-mahendrameghasaṁkāśaṁ nanāda haripuṁgavaḥ ||
+sa kiṁ cid anusamprāptaḥ samālōkya mahāgirim |
+mahēndramēghasaṅkāśaṁ nanāda haripuṅgavaḥ ||
 
 > **Meaning 14:** When he had come a little closer and saw the great mountain
 > Mahendra, which looked like a towering mass of clouds, the Haripuṅgava let out
@@ -125,8 +125,8 @@ mahendrameghasaṁkāśaṁ nanāda haripuṁgavaḥ ||
 
 ---
 15.
-sa pūrayāmāsa kapiḥ diśō daśa samaṁtataḥ |
-nadannādēna mahatā mēghasvanamahāsvanaḥ || 
+sa pūrayāmāsa kapiḥ diśō daśa samantataḥ |
+nadannādēna mahatā mēghasvanamahāsvanaḥ ||
 
 > **Meaning 15:** With that loud roar, deep as thunder, the Kapi filled all ten
 > directions around him.
@@ -134,7 +134,7 @@ nadannādēna mahatā mēghasvanamahāsvanaḥ ||
 ---
 16.
 sa t    aṁ dēśamanuprāptaḥ suhr̥ddharśanalālasaḥ |
-nanāda hariśārdūlō lāṁgūlaṁ cāpyakaṁpayat || 
+nanāda hariśārdūlō lāṅgūlaṁ cāpyakampayat ||
 
 > **Meaning 16:** Reaching that region, eager to see his friends, Hariśārdūla
 > roared and swished his tail.
@@ -142,7 +142,7 @@ nanāda hariśārdūlō lāṁgūlaṁ cāpyakaṁpayat ||
 ---
 17.
 tasya nānadyamānasya suparṇacaritē pathi |
-phalatīvāsya ghōṣēṇa gaganaṁ sārkamaṁḍalam || 
+phalatīvāsya ghōṣēṇa gaganaṁ sārkamaṇḍalam ||
 
 > **Meaning 17:** As he roared again and again along the path that Suparṇa
 > travels, the whole sky, with the sun's disc, seemed to split apart at the
@@ -151,7 +151,7 @@ phalatīvāsya ghōṣēṇa gaganaṁ sārkamaṁḍalam ||
 ---
 18.
 yē tu tatrōttarē tīrē samudrasya mahābalāḥ |
-pūrvaṁ saṁviṣṭhitā śśūrāḥ vāyuputradidr̥kṣavaḥ || 18 ||
+pūrvaṁ saṁviṣṭhitā śśūrāḥ vāyuputradidr̥kṣavaḥ ||
 
 > **Meaning 18:** Meanwhile, the mighty heroes who had been waiting on the
 > northern shore of the ocean, eager to see Vāyuputra,
@@ -159,7 +159,7 @@ pūrvaṁ saṁviṣṭhitā śśūrāḥ vāyuputradidr̥kṣavaḥ || 18 ||
 ---
 19.
 mahatō vātanunnasya tōyadasyēva garjitam |
-śuśruvustē tadā ghōṣaṁ ūruvēgaṁ hanūmataḥ || 19 ||
+śuśruvustē tadā ghōṣaṁ ūruvēgaṁ hanūmataḥ ||
 
 > **Meaning 19:** heard the rushing sound of Hanumān's thighs as he flew, like
 > the rumble of a great cloud driven by the wind.
@@ -167,22 +167,22 @@ mahatō vātanunnasya tōyadasyēva garjitam |
 ---
 20.
 tē dīnavadanā ssarvē śuśruvuḥ kānanaukasaḥ |
-vānarēṁdrasya nirghōṣaṁ parjanyaninadōpamam ||
+vānarēndrasya nirghōṣaṁ parjanyaninadōpamam ||
 
 > **Meaning 20:** All those forest-dwellers, whose faces had been gloomy, heard
 > the roar of the great Vānara, like the rumbling of a rain cloud.
 
 ---
 21.
-niśamya nadato nādaṁ vānarās te samantataḥ |
-babhūvur utsukāḥ sarve suhr̥ddarśanakāṅkṣiṇaḥ ||
+niśamya nadatō nādaṁ vānarās tē samantataḥ |
+babhūvur utsukāḥ sarvē suhr̥ddarśanakāṅkṣiṇaḥ ||
 
 > **Meaning 21:** Hearing him roar, the Vānaras everywhere grew restless with
 > excitement, longing to see their friend.
 
 ---
 22.
-jāmbavān sa hariśreṣṭhaḥ prītisaṁhr̥ṣṭamānasaḥ |
+jāmbavān sa hariśrēṣṭhaḥ prītisaṁhr̥ṣṭamānasaḥ |
 upāmantrya harīn sarvān idaṁ vacanam abravīt ||
 
 > **Meaning 22:** Jāmbavān, best of the Haris, his heart thrilled with joy,
@@ -190,23 +190,23 @@ upāmantrya harīn sarvān idaṁ vacanam abravīt ||
 
 ---
 23.
-sarvathā kr̥takāryo ’sau hanūmān nātra saṁśayaḥ |
-na hy asyākr̥takāryasya nāda evaṁvidho bhavet ||
+sarvathā kr̥takāryō 'sau hanūmān nātra saṁśayaḥ |
+na hy asyākr̥takāryasya nāda ēvaṁvidhō bhavēt ||
 
-> **Meaning 23:** "Hanumān has succeeded completely — there's no doubt about it.
+> **Meaning 23:** "Hanumān has succeeded completely; there's no doubt about it.
 > If he had failed, he would never roar like this."
 
 ---
 24.
-tasyā bāhūruvegaṁ ca ninādaṁ ca mahātmanaḥ |
-niśamya harayo hr̥ṣṭāḥ samutpetus tatas tataḥ ||
+tasyā bāhūruvēgaṁ ca ninādaṁ ca mahātmanaḥ |
+niśamya harayō hr̥ṣṭāḥ samutpētus tatas tataḥ ||
 
 > **Meaning 24:** Hearing the rush of the great one's arms and thighs and his
 > roaring, the Haris jumped up joyfully, here and there.
 
 ---
 25.
-te nagāgrān nagāgrāṇi śikharāc chikharāṇi ca |
+tē nagāgrān nagāgrāṇi śikharāc chikharāṇi ca |
 prahr̥ṣṭāḥ samapadyanta hanūmantaṁ didr̥kṣavaḥ ||
 
 > **Meaning 25:** Delighted and eager to see Hanumān, they leapt from treetop to
@@ -214,7 +214,7 @@ prahr̥ṣṭāḥ samapadyanta hanūmantaṁ didr̥kṣavaḥ ||
 
 ---
 26.
-te prītāḥ pādapāgreṣu gr̥hya śākhāḥ supuṣpitāḥ |
+tē prītāḥ pādapāgrēṣu gr̥hya śākhāḥ supuṣpitāḥ |
 vāsāṁsīva prakāśāni samāvidhyanta vānarāḥ ||
 
 > **Meaning 26:** Perched happily on the treetops, the Vānaras grabbed flowering
@@ -230,23 +230,23 @@ girigahvarasaṁlīnō yathā garjati mārutaḥ |
 
 ---
 28.
-tam abhraghanasaṁkāśam āpatantaṁ mahākapim |
-dr̥ṣṭvā te vānarāḥ sarve tasthuḥ prāñjalayas tadā ||
+tam abhraghanasaṅkāśam āpatantaṁ mahākapim |
+dr̥ṣṭvā tē vānarāḥ sarvē tasthuḥ prāñjalayas tadā ||
 
 > **Meaning 28:** Seeing that great Kapi swooping down, looking like a dense
 > mass of clouds, all the Vānaras stood with their palms joined.
 
 ---
 29.
-tatas tu vegavāṁs tasya girer girinibhaḥ kapiḥ |
-nipapāta mahendrasya śikhare pādapākule ||
+tatas tu vēgavāṁs tasya girēr girinibhaḥ kapiḥ |
+nipapāta mahēndrasya śikharē pādapākulē ||
 
 > **Meaning 29:** Then the swift Kapi, huge as a mountain himself, came down on
 > the summit of Mahendra, which was thick with trees.
 
 ---
 30.
-harṣēṇāpūryamāṇō’sau ramyē parvata nirjharē |
+harṣēṇāpūryamāṇō'sau ramyē parvata nirjharē |
 chinnapakṣa ivākāśātpapāta dharaṇīdharaḥ ||
 
 > **Meaning 30:** Overflowing with joy, he landed beside a lovely mountain
@@ -255,16 +255,16 @@ chinnapakṣa ivākāśātpapāta dharaṇīdharaḥ ||
 
 ---
 31.
-tatas te prītamanasaḥ sarve vānarapuṁgavāḥ |
-hanūmantaṁ mahātmānaṁ parivāryopatasthire ||
+tatas tē prītamanasaḥ sarvē vānarapuṅgavāḥ |
+hanūmantaṁ mahātmānaṁ parivāryōpatasthirē ||
 
 > **Meaning 31:** Then all the foremost Vānaras, glad at heart, crowded around
 > the great-souled Hanumān and stood close to him.
 
 ---
 32.
-parivārya ca te sarve parāṁ prītim upāgatāḥ |
-prahr̥ṣṭavadanāḥ sarve tam arogam upāgatam ||
+parivārya ca tē sarvē parāṁ prītim upāgatāḥ |
+prahr̥ṣṭavadanāḥ sarvē tam arōgam upāgatam ||
 
 > **Meaning 32:** Gathered around him, they were overjoyed, their faces beaming,
 > to see him back safe and sound.
@@ -272,14 +272,14 @@ prahr̥ṣṭavadanāḥ sarve tam arogam upāgatam ||
 ---
 33.
 upāyanāni cādāya mūlāni ca phalāni ca |
-pratyarcayan hariśreṣṭhaṁ harayo mārutātmajam ||
+pratyarcayan hariśrēṣṭhaṁ harayō mārutātmajam ||
 
 > **Meaning 33:** Bringing gifts of roots and fruits, the Haris honored
 > Hariśreṣṭha, the son of Māruta.
 
 ---
 34.
-vinedur muditāḥ ke cic cakruḥ kila kilāṁ tathā |
+vinēdur muditāḥ kē cic cakruḥ kila kilāṁ tathā |
 hr̥ṣṭāḥ pādapaśākhāś ca āninyur vānararṣabhāḥ ||
 
 > **Meaning 34:** Some shouted with delight, others made joyful "kila-kila"
@@ -288,7 +288,7 @@ hr̥ṣṭāḥ pādapaśākhāś ca āninyur vānararṣabhāḥ ||
 ---
 35.
 hanūmāṁs tu gurūn vr̥ddhāñ jāmbavat pramukhāṁs tadā |
-kumāram aṅgadaṁ caiva so ’vandata mahākapiḥ ||
+kumāram aṅgadaṁ caiva sō 'vandata mahākapiḥ ||
 
 > **Meaning 35:** Then the great Kapi Hanumān bowed respectfully to the elders
 > and seniors, led by Jāmbavān, and to Prince Aṅgada.
@@ -296,15 +296,15 @@ kumāram aṅgadaṁ caiva so ’vandata mahākapiḥ ||
 ---
 36.
 sa tābhyāṁ pūjitaḥ pūjyaḥ kapibhiś ca prasāditaḥ |
-dr̥ṣṭā devīti vikrāntaḥ saṁkṣepeṇa nyavedayat ||
+dr̥ṣṭā dēvīti vikrāntaḥ saṅkṣēpēṇa nyavēdayat ||
 
 > **Meaning 36:** Honored by those two and fussed over by the Kapis, the valiant
 > Hanumān, himself worthy of honor, told them briefly, "I have seen the Devī."
 
 ---
 37.
-niṣasāda ca hastena gr̥hītvā vālinaḥ sutam |
-ramaṇīye vanoddeśe mahendrasya gires tadā ||
+niṣasāda ca hastēna gr̥hītvā vālinaḥ sutam |
+ramaṇīyē vanōddēśē mahēndrasya girēs tadā ||
 
 > **Meaning 37:** Taking Vāli's son by the hand, he sat down with him in a
 > lovely forest spot on Mount Mahendra.
@@ -312,40 +312,40 @@ ramaṇīye vanoddeśe mahendrasya gires tadā ||
 ---
 38.
 hanūmān abravīd dhr̥ṣṭas tadā tān vānararṣabhān |
-aśokavanikāsaṁsthā dr̥ṣṭā sā janakātmajā ||
+aśōkavanikāsaṁsthā dr̥ṣṭā sā janakātmajā ||
 
 > **Meaning 38:** Then Hanumān happily told those Vānararṣabhas, "I have seen
 > Janakātmajā in the Aśoka grove.
 
 ---
 39.
-rakṣyamāṇā sughorābhī rākṣasībhir aninditā |
-ekaveṇīdharā bālā rāmadarśanalālasā |
+rakṣyamāṇā sughōrābhī rākṣasībhir aninditā |
+ēkavēṇīdharā bālā rāmadarśanalālasā |
 upavāsapariśrāntā malinā jaṭilā kr̥śā ||
 
 > **Meaning 39:** That blameless young woman is guarded by terrifying Rākṣasīs.
 > She wears her hair in a single braid and longs only to see Rāma. She is worn
-> out from fasting — unwashed, her hair matted, and very thin."
+> out from fasting, unwashed, her hair matted, and very thin."
 
 ---
 40.
-tato dr̥ṣṭeti vacanaṁ mahārtham amr̥topamam |
-niśamya māruteḥ sarve muditā vānarā bhavan ||
+tatō dr̥ṣṭēti vacanaṁ mahārtham amr̥tōpamam |
+niśamya mārutēḥ sarvē muditā vānarā bhavan ||
 
-> **Meaning 40:** When they heard Māruti's words "I have seen her" — words full
-> of meaning and sweet as nectar — all the Vānaras were overjoyed.
+> **Meaning 40:** When they heard Māruti's words "I have seen her," words full
+> of meaning and sweet as nectar, all the Vānaras were overjoyed.
 
 ---
 41.
-kṣveḍanty anye nadanty anye garjanty anye mahābalāḥ |
-cakruḥ kila kilām anye pratigarjanti cāpare ||
+kṣvēḍanty anyē nadanty anyē garjanty anyē mahābalāḥ |
+cakruḥ kila kilām anyē pratigarjanti cāparē ||
 
 > **Meaning 41:** Some of those mighty ones whooped, some roared, some bellowed,
 > some made "kila-kila" sounds, and others roared back in answer.
 
 ---
 42.
-ke cid ucchritalāṅgūlāḥ prahr̥ṣṭāḥ kapikuñjarāḥ |
+kē cid ucchritalāṅgūlāḥ prahr̥ṣṭāḥ kapikuñjarāḥ |
 añcitāyatadīrghāṇi lāṅgūlāni pravivyadhuḥ ||
 
 > **Meaning 42:** Some of the Kapikuñjaras, thrilled, raised their tails high
@@ -353,8 +353,8 @@ añcitāyatadīrghāṇi lāṅgūlāni pravivyadhuḥ ||
 
 ---
 43.
-apare tu hanūmantaṁ vānarā vāraṇopamam |
-āplutya giriśr̥ṅgebhyaḥ saṁspr̥śanti sma harṣitāḥ ||
+aparē tu hanūmantaṁ vānarā vāraṇōpamam |
+āplutya giriśr̥ṅgēbhyaḥ saṁspr̥śanti sma harṣitāḥ ||
 
 > **Meaning 43:** Other Vānaras, full of joy, jumped down from the mountain
 > peaks just to touch Hanumān, who stood among them like a mighty elephant.
@@ -362,14 +362,14 @@ apare tu hanūmantaṁ vānarā vāraṇopamam |
 ---
 44.
 uktavākyaṁ hanūmantam aṅgadas tu tadābravīt |
-sarveṣāṁ harivīrāṇāṁ madhye vācam anuttamām ||
+sarvēṣāṁ harivīrāṇāṁ madhyē vācam anuttamām ||
 
 > **Meaning 44:** When Hanumān had finished speaking, Aṅgada addressed him in
 > the midst of all the Hari heroes with these excellent words:
 
 ---
 45.
-sattve vīrye na te kaś cit samo vānaravidyate |
+sattvē vīryē na tē kaś cit samō vānaravidyatē |
 yad avaplutya vistīrṇaṁ sāgaraṁ punar āgataḥ ||
 
 > **Meaning 45:** "Vānara, no one comes close to you in courage and valor. You
@@ -377,8 +377,8 @@ yad avaplutya vistīrṇaṁ sāgaraṁ punar āgataḥ ||
 
 ---
 46.
-jīvitasya pradātā naḥ tvam eko vānarottama |
-tvatprasādāt sameṣyāmaḥ siddhārthā rāghaveṇa saha ||
+jīvitasya pradātā naḥ tvam ēkō vānarōttama |
+tvatprasādāt samēṣyāmaḥ siddhārthā rāghavēṇa saha ||
 
 > **Meaning 46:** Best of Vānaras, you alone have given us back our lives.
 > Thanks to you, we will meet Rāghava with our mission accomplished.
@@ -391,8 +391,8 @@ ahō svāmini tē bhaktiḥ ahō vīryamahō dhr̥tiḥ ||
 
 ---
 48.
-diṣṭyā dr̥ṣṭā tvayā devī rāmapatnī yaśasvinī |
-diṣṭyā tyakṣyati kākutsthaḥ śokaṁ sītā viyogajam ||
+diṣṭyā dr̥ṣṭā tvayā dēvī rāmapatnī yaśasvinī |
+diṣṭyā tyakṣyati kākutsthaḥ śōkaṁ sītā viyōgajam ||
 
 > **Meaning 48:** How fortunate that you have seen the glorious Devī, Rāma's
 > wife! And how fortunate that Kākutstha will now let go of the grief he feels
@@ -400,16 +400,16 @@ diṣṭyā tyakṣyati kākutsthaḥ śokaṁ sītā viyogajam ||
 
 ---
 49.
-tato ’ṅgadaṁ hanūmantaṁ jāmbavantaṁ ca vānarāḥ |
-parivārya pramuditā bhejire vipulāḥ śilāḥ ||
+tatō 'ṅgadaṁ hanūmantaṁ jāmbavantaṁ ca vānarāḥ |
+parivārya pramuditā bhējirē vipulāḥ śilāḥ ||
 
 > **Meaning 49:** Then the Vānaras, overjoyed, gathered around Aṅgada, Hanumān,
 > and Jāmbavān and sat down on large boulders.
 
 ---
 50.
-upaviṣṭā girestasya śilāsu vipulāsu te |
-śrotukāmāḥ samudrasya laṅghanaṁ vānarottamāḥ ||
+upaviṣṭā girēstasya śilāsu vipulāsu tē |
+śrōtukāmāḥ samudrasya laṅghanaṁ vānarōttamāḥ ||
 
 > **Meaning 50:** Seated on the broad rocks of that mountain, the best of the
 > Vānaras were eager to hear about the crossing of the ocean
@@ -417,7 +417,7 @@ upaviṣṭā girestasya śilāsu vipulāsu te |
 ---
 51.
 darśanaṁ cāpi laṅkāyāḥ sītāyā rāvaṇasya ca |
-tasthuḥ prāñjalayaḥ sarve hanūmad vadanonmukhāḥ ||
+tasthuḥ prāñjalayaḥ sarvē hanūmad vadanōnmukhāḥ ||
 
 > **Meaning 51:** and how he had seen Laṅkā, Sītā, and Rāvaṇa. They all waited
 > with palms joined, their eyes fixed on Hanumān's face.
@@ -425,15 +425,15 @@ tasthuḥ prāñjalayaḥ sarve hanūmad vadanonmukhāḥ ||
 ---
 52.
 tasthau tatrāṅgadaḥ śrīmān vānarair bahubhir vr̥taḥ |
-upāsyamāno vibudhair divi devapatir yathā ||
+upāsyamānō vibudhair divi dēvapatir yathā ||
 
 > **Meaning 52:** The glorious Aṅgada sat there, surrounded by many Vānaras,
 > like the king of the devatās in heaven, attended by the devatās.
 
 ---
 53.
-hanūmatā kīrtimatā yaśasvinā; tathāṅgadenāṅgadabaddhabāhunā |
-mudā tadādhyāsitam unnataṁ mahan; mahīdharāgraṁ jvalitaṁ śriyābhavat ||
+hanūmatā kīrtimatā yaśasvinā tathāṅgadēnāṅgadabaddhabāhunā |
+mudā tadādhyāsitam unnataṁ mahan mahīdharāgraṁ jvalitaṁ śriyābhavat ||
 
 > **Meaning 53:** With the famous and glorious Hanumān and with Aṅgada, his arms
 > bound with armlets, sitting on it happily, that lofty mountain summit blazed

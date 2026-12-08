@@ -2,7 +2,7 @@
 
 ---
 1.
-tataḥ prasravaṇaṁ śailaṁ te gatvā citrakānanam |
+tataḥ prasravaṇaṁ śailaṁ tē gatvā citrakānanam |
 praṇamya śirasā rāmaṁ lakṣmaṇaṁ ca mahābalam ||
 
 > **Meaning 1:** Reaching Mount Prasravaṇa with its picturesque forests, they
@@ -18,40 +18,40 @@ pravr̥ttam atha sītāyāḥ pravaktum upacakramuḥ ||
 
 ---
 3.
-rāvaṇāntaḥpure rodhaṁ rākṣasībhiś ca tarjanam |
-rāme samanurāgaṁ ca yaś cāpi samayaḥ kr̥taḥ ||
+rāvaṇāntaḥpurē rōdhaṁ rākṣasībhiś ca tarjanam |
+rāmē samanurāgaṁ ca yaś cāpi samayaḥ kr̥taḥ ||
 
 > **Meaning 3:** They told of her confinement in Rāvaṇa's palace, the threats of
 > the Rākṣasīs, her deep love for Rāma, and the time limit that had been set.
 
 ---
 4.
-etad ākhyānti te sarve harayo rāma saṁnidhau |
-vaidehīm akṣatāṁ śrutvā rāmas tūttaram abravīt ||
+ētad ākhyānti tē sarvē harayō rāma sannidhau |
+vaidēhīm akṣatāṁ śrutvā rāmas tūttaram abravīt ||
 
 > **Meaning 4:** As all those Haris recounted this in Rāma's presence, hearing
 > that Vaidehī was unharmed, Rāma spoke in reply:
 
 ---
 5.
-kva sītā vartate devī kathaṁ ca mayi vartate |
-etan me sarvam ākhyāta vaidehīṁ prati vānarāḥ ||
+kva sītā vartatē dēvī kathaṁ ca mayi vartatē |
+ētan mē sarvam ākhyāta vaidēhīṁ prati vānarāḥ ||
 
 > **Meaning 5:** "Where is Devī Sītā living, and what are her feelings toward
 > me? Vānaras, tell me everything about Vaidehī!"
 
 ---
 6.
-rāmasya gaditaṁ śrutva harayo rāmasaṁnidhau |
-codayanti hanūmantaṁ sītāvr̥ttāntakovidam ||
+rāmasya gaditaṁ śrutva harayō rāmasannidhau |
+cōdayanti hanūmantaṁ sītāvr̥ttāntakōvidam ||
 
 > **Meaning 6:** Hearing Rāma's words, the Haris present before Rāma urged
 > Hanumān forward, for he knew the full account of Sītā.
 
 ---
 7.
-śrutvā tu vacanaṁ teṣāṁ hanūmān mārutātmajaḥ |
-praṇamya śirasā dēvyai sītāyai tāṃ diśaṃ prati | 
+śrutvā tu vacanaṁ tēṣāṁ hanūmān mārutātmajaḥ |
+praṇamya śirasā dēvyai sītāyai tāṁ diśaṁ prati |
 uvāca vākyaṁ vākyajñaḥ sītāyā darśanaṁ yathā ||
 
 > **Meaning 7:** Hearing their words, Hanumān, the son of Māruta and master of
@@ -60,23 +60,23 @@ uvāca vākyaṁ vākyajñaḥ sītāyā darśanaṁ yathā ||
 
 ---
 8.
-taṃ maṇiṃ kāñcanaṃ divyaṃ dīpyamānaṃ svatējasā|
-dattvā rāmāya hanumāṃstataḥ prāñjalirabravīt||
+taṁ maṇiṁ kāñcanaṁ divyaṁ dīpyamānaṁ svatējasā|
+dattvā rāmāya hanumāṁstataḥ prāñjalirabravīt||
 
 > **Meaning 8:** Handing Rāma that divine golden jewel blazing with its own
 > luster, Hanumān stood with joined palms and said:
 
 ---
 9.
-samudraṁ laṅghayitvāhaṁ śatayojanam āyatam |
-agacchaṁ jānakīṁ sītāṁ mārgamāṇo didr̥kṣayā ||
+samudraṁ laṅghayitvāhaṁ śatayōjanam āyatam |
+agacchaṁ jānakīṁ sītāṁ mārgamāṇō didr̥kṣayā ||
 
 > **Meaning 9:** "Leaping across the ocean a hundred yojanas wide, I went
 > searching for Jānakī Sītā, longing to see her.
 
 ---
 10.
-tatra laṅketi nagarī rāvaṇasya durātmanaḥ |
+tatra laṅkēti nagarī rāvaṇasya durātmanaḥ ||
 
 
 > **Meaning 10:** There lies the city called Laṅkā, belonging to the wicked
@@ -84,8 +84,8 @@ tatra laṅketi nagarī rāvaṇasya durātmanaḥ |
 
 ---
 11.
-dakṣiṇasya samudrasya tīre vasati dakṣiṇe |
-tatra dr̥ṣṭā mayā sītā rāvaṇāntaḥpure satī ||
+dakṣiṇasya samudrasya tīrē vasati dakṣiṇē |
+tatra dr̥ṣṭā mayā sītā rāvaṇāntaḥpurē satī ||
 
 
 > **Meaning 11:** situated on the southern shore of the southern sea. There I
@@ -93,8 +93,8 @@ tatra dr̥ṣṭā mayā sītā rāvaṇāntaḥpure satī ||
 
 ---
 12.
-saṁnyasya tvayi jīvantī rāmā rāma manoratham |
-dr̥ṣṭā me rākṣasī madhye tarjyamānā muhur muhuḥ ||
+sannyasya tvayi jīvantī rāmā rāma manōratham |
+dr̥ṣṭā mē rākṣasī madhyē tarjyamānā muhur muhuḥ ||
 
 
 > **Meaning 12:** Rāma, that lovely lady lives only by centering all her
@@ -103,8 +103,8 @@ dr̥ṣṭā me rākṣasī madhye tarjyamānā muhur muhuḥ ||
 
 ---
 13.
-rākṣasībhir virūpābhī rakṣitā pramadāvane |
-duḥkham āpadyate devī tavāduḥkhocitā satī ||
+rākṣasībhir virūpābhī rakṣitā pramadāvanē |
+duḥkham āpadyatē dēvī tavāduḥkhōcitā satī ||
 
 
 > **Meaning 13:** Guarded by hideous Rākṣasīs in the pleasure grove, your chaste
@@ -112,8 +112,8 @@ duḥkham āpadyate devī tavāduḥkhocitā satī ||
 
 ---
 14.
-rāvaṇāntaḥpure ruddhvā rākṣasībhiḥ surakṣitā |
-ekaveṇīdharā dīnā tvayi cintāparāyaṇā ||
+rāvaṇāntaḥpurē ruddhvā rākṣasībhiḥ surakṣitā |
+ēkavēṇīdharā dīnā tvayi cintāparāyaṇā ||
 
 
 > **Meaning 14:** Confined in Rāvaṇa's palace grounds and closely watched by
@@ -122,7 +122,7 @@ ekaveṇīdharā dīnā tvayi cintāparāyaṇā ||
 
 ---
 15.
-adhaḥśayyā vivarṇāṅgī padminīva himāgame |
+adhaḥśayyā vivarṇāṅgī padminīva himāgamē |
 rāvaṇād vinivr̥ttārthā martavyakr̥taniścayā ||
 
 
@@ -132,7 +132,7 @@ rāvaṇād vinivr̥ttārthā martavyakr̥taniścayā ||
 
 ---
 16.
-devī kathaṁ cit kākutstha tvanmanā mārgitā mayā |
+dēvī kathaṁ cit kākutstha tvanmanā mārgitā mayā |
 ikṣvākuvaṁśavikhyātiṁ śanaiḥ kīrtayatānagha ||
 
 
@@ -143,16 +143,16 @@ ikṣvākuvaṁśavikhyātiṁ śanaiḥ kīrtayatānagha ||
 ---
 17.
 sa mayā naraśārdūla viśvāsam upapāditā |
-tataḥ saṁbhāṣitā devī sarvam arthaṁ ca darśitā ||
+tataḥ sambhāṣitā dēvī sarvam arthaṁ ca darśitā ||
 
 
-> **Meaning 17:** Tiger among men, I won her confidence, and then spoke with the
-> devī and explained the entire situation to her.
+> **Meaning 17:** Foremost of men, I won her confidence, and then spoke with
+> the devī and explained the entire situation to her.
 
 ---
 18.
 rāmasugrīvasakhyaṁ ca śrutvā prītim upāgatā |
-niyataḥ samudācāro bhaktiś cāsyās tathā tvayi ||
+niyataḥ samudācārō bhaktiś cāsyās tathā tvayi ||
 
 > **Meaning 18:** Hearing of the friendship between Rāma and Sugrīva, she was
 > overjoyed. Her conduct remains steadfast, and her devotion to you is
@@ -160,40 +160,40 @@ niyataḥ samudācāro bhaktiś cāsyās tathā tvayi ||
 
 ---
 19.
-evaṁ mayā mahābhāgā dr̥ṣṭā janakanandinī |
-ugreṇa tapasā yuktā tvadbhaktyā puruṣarṣabha ||
+ēvaṁ mayā mahābhāgā dr̥ṣṭā janakanandinī |
+ugrēṇa tapasā yuktā tvadbhaktyā puruṣarṣabha ||
 
 > **Meaning 19:** Foremost of men, thus did I see the illustrious daughter of
 > Janaka, engaged in severe austerity and wholly devoted to you.
 
 ---
 20.
-abhijñānaṁ ca me dattaṁ yathāvr̥ttaṁ tavāntike |
-citrakūṭe mahāprājña vāyasaṁ prati rāghava ||
+abhijñānaṁ ca mē dattaṁ yathāvr̥ttaṁ tavāntikē |
+citrakūṭē mahāprājña vāyasaṁ prati rāghava ||
 
-> **Meaning 20:** Wise Rāghava, she gave me a token of recognition — the
+> **Meaning 20:** Wise Rāghava, she gave me a token of recognition: the
 > incident with the crow that happened in your presence at Citrakūṭa.
 
 ---
 21.
-vijñāpyaś ca nara vyāghro rāmo vāyusuta tvayā |
-akhileneha yad dr̥ṣṭam iti mām āha jānakī ||
+vijñāpyaś ca nara vyāghrō rāmō vāyusuta tvayā |
+akhilēnēha yad dr̥ṣṭam iti mām āha jānakī ||
 
 > **Meaning 21:** Jānakī said to me: 'Son of Vāyu, you must report everything
-> you have seen here to Rāma, that tiger among men.'
+> you have seen here to Rāma, that foremost of men.'
 
 ---
 22.
-ayaṁcāsmai pradātavyaṁ yatnāt suparirakṣitam |
-bruvatā vacanāny evaṁ sugrīvasyopaśr̥ṇvataḥ ||
+ayañcāsmai pradātavyaṁ yatnāt suparirakṣitam |
+bruvatā vacanāny ēvaṁ sugrīvasyōpaśr̥ṇvataḥ ||
 
 > **Meaning 22:** And while speaking these words within Sugrīva's hearing, she
 > added: 'This jewel, preserved with great care, must be given to him.'
 
 ---
 23.
-eṣa cūḍāmaṇiḥ śrīmān mayā te yatnarakṣitaḥ |
-manaḥśilāyās tikalas taṁ smarasveti cābravīt ||
+ēṣa cūḍāmaṇiḥ śrīmān mayā tē yatnarakṣitaḥ |
+manaḥśilāyās tikalas taṁ smarasvēti cābravīt ||
 
 > **Meaning 23:** She said, 'This splendid crest jewel has been carefully
 > guarded by me for you. And remember the tilaka of red arsenic paste you drew
@@ -201,8 +201,8 @@ manaḥśilāyās tikalas taṁ smarasveti cābravīt ||
 
 ---
 24.
-eṣa niryātitaḥ śrīmān mayā te vārisaṁbhavaḥ |
-etaṁ dr̥ṣṭvā pramodiṣye vyasane tvām ivānagha ||
+ēṣa niryātitaḥ śrīmān mayā tē vārisambhavaḥ |
+ētaṁ dr̥ṣṭvā pramōdiṣyē vyasanē tvām ivānagha ||
 
 > **Meaning 24:** 'Faultless one, this splendid gem born of the sea is now sent
 > to you by me. In my sorrow, seeing it used to bring me joy, as if I were
@@ -211,7 +211,7 @@ etaṁ dr̥ṣṭvā pramodiṣye vyasane tvām ivānagha ||
 ---
 25.
 jīvitaṁ dhārayiṣyāmi māsaṁ daśarathātmaja |
-ūrdhvaṁ māsān na jīveyaṁ rakṣasāṁ vaśam āgatā ||
+ūrdhvaṁ māsān na jīvēyaṁ rakṣasāṁ vaśam āgatā ||
 
 > **Meaning 25:** 'Son of Daśaratha, I will hold on to my life for one month
 > more; fallen into the clutches of the Rākṣasas, I cannot survive beyond a
@@ -220,16 +220,16 @@ jīvitaṁ dhārayiṣyāmi māsaṁ daśarathātmaja |
 ---
 26.
 iti mām abravīt sītā kr̥śāṅgī dharma cāriṇī |
-rāvaṇāntaḥpure ruddhā mr̥gīvotphullalocanā ||
+rāvaṇāntaḥpurē ruddhā mr̥gīvōtphullalōcanā ||
 
-> **Meaning 26:** So Sītā spoke to me — slender, walking the path of dharma,
-> confined in Rāvaṇa's palace grounds, her wide eyes like those of a frightened
+> **Meaning 26:** So Sītā spoke to me, slender and walking the path of dharma,
+> confined in Rāvaṇa's palace grounds with wide eyes like those of a frightened
 > doe.
 
 ---
 27.
-etad eva mayākhyātaṁ sarvaṁ rāghava yad yathā |
-sarvathā sāgarajale saṁtāraḥ pravidhīyatām ||
+ētad ēva mayākhyātaṁ sarvaṁ rāghava yad yathā |
+sarvathā sāgarajalē santāraḥ pravidhīyatām ||
 
 > **Meaning 27:** Rāghava, I have reported all this to you exactly as it took
 > place. Now, by all means, let arrangements be made to cross the waters of the
@@ -237,8 +237,8 @@ sarvathā sāgarajale saṁtāraḥ pravidhīyatām ||
 
 ---
 28.
-tau jātāśvāsau rājaputrau viditvā; tac cābhijñānaṁ rāghavāya pradāya |
-devyā cākhyātaṁ sarvam evānupūrvyād; vācā saṁpūrṇaṁ vāyuputraḥ śaśaṁsa ||
+tau jātāśvāsau rājaputrau viditvā tac cābhijñānaṁ rāghavāya pradāya |
+dēvyā cākhyātaṁ sarvam ēvānupūrvyād vācā sampūrṇaṁ vāyuputraḥ śaśaṁsa ||
 
 > **Meaning 28:** Seeing that the two princes were comforted, and having handed
 > that token of recognition to Rāghava, the son of Vāyu related in full speech

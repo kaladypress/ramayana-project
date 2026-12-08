@@ -3,7 +3,7 @@
 ---
 1.
 sa sāgaramanādhr̥ṣyam atikramya mahābalaḥ |
-trikūṭaśikhare laṅkāṁ sthitāṁ svastho dadarśa ha ||
+trikūṭaśikharē laṅkāṁ sthitāṁ svasthō dadarśa ha ||
 
 > **Meaning 1:** Having crossed the unassailable ocean, the immensely powerful
 > hero stood composed and looked upon Laṅkā perched on the peak of Mount
@@ -11,15 +11,15 @@ trikūṭaśikhare laṅkāṁ sthitāṁ svastho dadarśa ha ||
 
 ---
 2.
-tataḥ pādapamuktena puṣpavarṣeṇa vīryavān |
-abhivr̥ṣṭaḥ sthitastatra babhau puṣpamayo yathā ||
+tataḥ pādapamuktēna puṣpavarṣēṇa vīryavān |
+abhivr̥ṣṭaḥ sthitastatra babhau puṣpamayō yathā ||
 
 > **Meaning 2:** As the valiant one paused there, showered by a rain of blossoms
 > shed by the trees, he shone as if formed entirely of flowers.
 
 ---
 3.
-yojanānāṁ śataṁ śrīmāṁstīrtvāpyuttamavikramaḥ |
+yōjanānāṁ śataṁ śrīmāṁstīrtvāpyuttamavikramaḥ |
 aniśvasan kapistatra na glānimadhigacchati ||
 
 > **Meaning 3:** Though the glorious Kapi of supreme prowess had traversed a
@@ -27,16 +27,16 @@ aniśvasan kapistatra na glānimadhigacchati ||
 
 ---
 4.
-śatānyahaṁ yojanānāṁ krameyaṁ subahūnyapi |
-kiṁ punaḥ sāgarasyāntaṁ saṁkhyātaṁ śatayojanam ||
+śatānyahaṁ yōjanānāṁ kramēyaṁ subahūnyapi |
+kiṁ punaḥ sāgarasyāntaṁ saṅkhyātaṁ śatayōjanam ||
 
 > **Meaning 4:** "I could easily cross many hundreds of yojanas, so what is this
 > ocean whose span measures a mere hundred yojanas?"
 
 ---
 5.
-sa tu vīryavatāṁ śreṣṭhaḥ plavatāmapi cottamaḥ |
-jagāma vegavān laṅkāṁ laṅghayitvā mahodadhim ||
+sa tu vīryavatāṁ śrēṣṭhaḥ plavatāmapi cōttamaḥ |
+jagāma vēgavān laṅkāṁ laṅghayitvā mahōdadhim ||
 
 > **Meaning 5:** Foremost among the mighty and greatest of those who leap,
 > endowed with tremendous speed, he pressed on toward Laṅkā after crossing the
@@ -45,23 +45,23 @@ jagāma vegavān laṅkāṁ laṅghayitvā mahodadhim ||
 ---
 6.
 śādvalāni ca nīlāni gandhavanti vanāni ca |
-gaṇḍavanti ca madhyena jagāma nagavanti ca ||
+gaṇḍavanti ca madhyēna jagāma nagavanti ca ||
 
 > **Meaning 6:** He passed through dark green meadows, fragrant woods, rocky
 > foothills, and hill ranges.
 
 ---
 7.
-śailāṁśca tarusaṁchannān vanarājīśca puṣpitāḥ |
-abhicakrāma tejasvī hanumān plavagarṣabhaḥ ||
+śailāṁśca tarusañchannān vanarājīśca puṣpitāḥ |
+abhicakrāma tējasvī hanumān plavagarṣabhaḥ ||
 
 > **Meaning 7:** The radiant Hanumān, bull among the Plavagas, strode across
 > tree-covered hills and flowering forest groves.
 
 ---
 8.
-sa tasminn acale tiṣṭhan vanānyupavanāni ca |
-sa nagāgre ca tāṁ laṅkāṁ dadarśa pavanātmajaḥ ||
+sa tasminn acalē tiṣṭhan vanānyupavanāni ca |
+sa nagāgrē ca tāṁ laṅkāṁ dadarśa pavanātmajaḥ ||
 
 > **Meaning 8:** Standing upon that mountain, the son of Pavana looked upon the
 > forests, the pleasure gardens, and the city of Laṅkā perched on the mountain
@@ -70,7 +70,7 @@ sa nagāgre ca tāṁ laṅkāṁ dadarśa pavanātmajaḥ ||
 ---
 9.
 saralān karṇikārāṁśca kharjūrāṁśca supuṣpitān |
-priyālān muculindāṁśca kuṭajān ketakān api ||
+priyālān muculindāṁśca kuṭajān kētakān api ||
 
 > **Meaning 9:** He saw Sarala, Karṇikāra, and Kharjūra trees in full bloom,
 > along with Priyāla, Muculinda, Kuṭaja, and Ketaka trees.
@@ -78,7 +78,7 @@ priyālān muculindāṁśca kuṭajān ketakān api ||
 ---
 10.
 priyaṅgūn gandhapūrṇāṁśca nīpān saptacchadāṁstathā |
-asanān kovidārāṁśca karavīrāṁśca puṣpitān ||
+asanān kōvidārāṁśca karavīrāṁśca puṣpitān ||
 
 > **Meaning 10:** He saw fragrant Priyaṅgu, Nīpa, and Saptacchada trees, as well
 > as Asana, Kovidāra, and blossoming Karavīra trees.
@@ -93,7 +93,7 @@ pādapān vihagākīrṇān pavanādhūtamastakān ||
 
 ---
 12.
-haṁsakāraṇḍavākīrṇā vāpīḥ padmotpalāyutāḥ |
+haṁsakāraṇḍavākīrṇā vāpīḥ padmōtpalāyutāḥ |
 ākrīḍān vividhān ramyān vividhāṁśca jalāśayān ||
 
 > **Meaning 12:** He saw stepped pools covered with lotuses and blue
@@ -102,7 +102,7 @@ haṁsakāraṇḍavākīrṇā vāpīḥ padmotpalāyutāḥ |
 
 ---
 13.
-saṁtatān vividhair vr̥kṣaiḥ sarvartuphalapuṣpitaiḥ |
+santatān vividhair vr̥kṣaiḥ sarvartuphalapuṣpitaiḥ |
 udyānāni ca ramyāṇi dadarśa kapikuñjaraḥ ||
 
 > **Meaning 13:** The Kapikuñjara surveyed the charming gardens filled with
@@ -111,14 +111,14 @@ udyānāni ca ramyāṇi dadarśa kapikuñjaraḥ ||
 ---
 14.
 samāsādya ca lakṣmīvām̐llaṅkāṁ rāvaṇapālitām |
-parikhābhiḥ sapadmābhiḥ sotpalābhiralaṁkr̥tām ||
+parikhābhiḥ sapadmābhiḥ sōtpalābhiralaṅkr̥tām ||
 
 > **Meaning 14:** Approaching Laṅkā, ruled by Rāvaṇa, the glorious hero saw it
 > encircled by defensive moats adorned with white lotuses and blue water-lilies.
 
 ---
 15.
-sītāpaharaṇārthena rāvaṇena surakṣitām |
+sītāpaharaṇārthēna rāvaṇēna surakṣitām |
 samantād vicaradbhiśca rākṣasairugradhanvibhiḥ ||
 
 > **Meaning 15:** Because of his abduction of Sītā, Rāvaṇa had fortified it
@@ -126,8 +126,8 @@ samantād vicaradbhiśca rākṣasairugradhanvibhiḥ ||
 
 ---
 16.
-kāñcanenāvr̥tāṁ ramyāṁ prākāreṇa mahāpurīm |
-gr̥haiśca grahasaṁkāśaiḥ śāradāṁbudasannibhaiḥ ||
+kāñcanēnāvr̥tāṁ ramyāṁ prākārēṇa mahāpurīm |
+gr̥haiśca grahasaṅkāśaiḥ śāradāmbudasannibhaiḥ ||
 
 > **Meaning 16:** The beautiful great city was enclosed by a golden rampart and
 > filled with sky-high mansions resembling heavenly bodies and pale autumn
@@ -135,7 +135,7 @@ gr̥haiśca grahasaṁkāśaiḥ śāradāṁbudasannibhaiḥ ||
 
 ---
 17.
-pāṁḍurābhiḥ pratōlībhiḥ uccābhirabhisaṁvr̥tām |
+pāṇḍurābhiḥ pratōlībhiḥ uccābhirabhisaṁvr̥tām |
 aṭṭālakaśatākīrṇāṁ patākādhvajamālinīm ||
 
 > **Meaning 17:** It was lined with broad, gleaming white avenues, crowded with
@@ -143,8 +143,8 @@ aṭṭālakaśatākīrṇāṁ patākādhvajamālinīm ||
 
 ---
 18.
-toraṇaiḥ kāñcanair divyair latāpaṅktivicitritaiḥ |
-dadarśa hanumām̐llaṅkāṁ divi devapurīmiva ||
+tōraṇaiḥ kāñcanair divyair latāpaṅktivicitritaiḥ |
+dadarśa hanumām̐llaṅkāṁ divi dēvapurīmiva ||
 
 > **Meaning 18:** With its splendid golden gateways carved with rows of
 > flowering creepers, Hanumān saw Laṅkā looking like the celestial city of the
@@ -161,16 +161,16 @@ dadarśa sa kapiḥ śrīmān puramākāśagaṁ yathā ||
 
 ---
 20.
-pālitāṁ rākṣasendreṇa nirmitāṁ viśvakarmaṇā |
-plavamānāmivākāśe dadarśa hanumān purīm ||
+pālitāṁ rākṣasēndrēṇa nirmitāṁ viśvakarmaṇā |
+plavamānāmivākāśē dadarśa hanumān purīm ||
 
 > **Meaning 20:** Built by Viśvakarmā and ruled by the king of the Rākṣasas, the
 > city seemed to Hanumān as if floating in mid-air.
 
 ---
 21.
-vapraprākārajaghanāṁ vipulāṁbunavāṁbarām |
-śataghnīśūlakēśāṁtāṁ aṭṭālakavataṁsakām ||
+vapraprākārajaghanāṁ vipulāmbunavāmbarām |
+śataghnīśūlakēśāntāṁ aṭṭālakavataṁsakām ||
 
 > **Meaning 21:** Its earthworks and ramparts were like hips, the vast
 > surrounding waters like a new garment, its spiked catapults and tridents like
@@ -178,15 +178,15 @@ vapraprākārajaghanāṁ vipulāṁbunavāṁbarām |
 
 ---
 22.
-manasēva kr̥tāṁ laṁkāṁ nirmitāṁ viśvakarmaṇā |
-dvāramuttaramāsādya ciṁtayāmāsa vānaraḥ ||
+manasēva kr̥tāṁ laṅkāṁ nirmitāṁ viśvakarmaṇā |
+dvāramuttaramāsādya cintayāmāsa vānaraḥ ||
 
 > **Meaning 22:** Laṅkā seemed fashioned purely out of thought by Viśvakarmā;
 > having reached its northern gate, the Vānara paused in contemplation.
 
 ---
 23.
-kailāsaśikharaprakhyāṁ ālikhaṁtīmivāṁbaram |
+kailāsaśikharaprakhyāṁ ālikhantīmivāmbaram |
 ḍīyamānāmivākāśaṁ ucchritairbhavanōttamaiḥ ||
 
 > **Meaning 23:** Rising like the peak of Mount Kailāsa, scraping the firmament
@@ -194,8 +194,8 @@ kailāsaśikharaprakhyāṁ ālikhaṁtīmivāṁbaram |
 
 ---
 24.
-saṁpūrṇāṁ rākṣasair ghorair nāgair bhogavatīmiva |
-acintyāṁ sukr̥tāṁ spaṣṭāṁ kuberādhyuṣitāṁ purā ||
+sampūrṇāṁ rākṣasair ghōrair nāgair bhōgavatīmiva |
+acintyāṁ sukr̥tāṁ spaṣṭāṁ kubērādhyuṣitāṁ purā ||
 
 > **Meaning 24:** teeming with fierce Rākṣasas like Bhogavatī with venomous
 > serpents, it was unimaginably grand, flawlessly built, beautifully planned,
@@ -204,7 +204,7 @@ acintyāṁ sukr̥tāṁ spaṣṭāṁ kuberādhyuṣitāṁ purā ||
 ---
 25.
 daṁṣṭribhir bahubhiḥ śūraiḥ śūlapaṭṭiśapāṇibhiḥ |
-rakṣitāṁ rākṣasair ghoraiḥ guhāmāśīviṣairiva ||
+rakṣitāṁ rākṣasair ghōraiḥ guhāmāśīviṣairiva ||
 
 > **Meaning 25:** It was guarded by numerous fierce and valiant fanged Rākṣasas
 > bearing spears and battleaxes, like a cave guarded by deadly vipers.
@@ -212,15 +212,15 @@ rakṣitāṁ rākṣasair ghoraiḥ guhāmāśīviṣairiva ||
 ---
 26.
 tasyāśca mahatīṁ guptiṁ sāgaraṁ ca nirīkṣya saḥ |
-rāvaṇaṁ ca ripuṁ ghoraṁ cintayāmāsa vānaraḥ ||
+rāvaṇaṁ ca ripuṁ ghōraṁ cintayāmāsa vānaraḥ ||
 
 > **Meaning 26:** Surveying its massive fortifications, the vast ocean, and the
 > dread enemy Rāvaṇa, the Vānara thought to himself:
 
 ---
 27.
-āgatyāpīha harayo bhaviṣyanti nirarthakāḥ |
-na hi yuddhena vai laṅkā śakyā jetuṁ surairapi ||
+āgatyāpīha harayō bhaviṣyanti nirarthakāḥ |
+na hi yuddhēna vai laṅkā śakyā jētuṁ surairapi ||
 
 > **Meaning 27:** "Even if the Haris manage to reach here, their coming will be
 > in vain, for Laṅkā cannot be conquered in battle even by the devatās.
@@ -235,8 +235,8 @@ prāpyāpi sa mahābāhuḥ kiṁ kariṣyati rāghavaḥ ||
 
 ---
 29.
-avakāśo na sāntvasya rākṣaseṣvabhigamyate |
-na dānasya na bhedasya naiva yuddhasya dr̥śyate ||
+avakāśō na sāntvasya rākṣasēṣvabhigamyatē |
+na dānasya na bhēdasya naiva yuddhasya dr̥śyatē ||
 
 > **Meaning 29:** Among these Rākṣasas there is no scope for gentle persuasion,
 > no room for bribery, no possibility of sowing division, and no chance of
@@ -244,7 +244,7 @@ na dānasya na bhedasya naiva yuddhasya dr̥śyate ||
 
 ---
 30.
-caturṇāmeva hi gatir vānarāṇāṁ mahātmanām |
+caturṇāmēva hi gatir vānarāṇāṁ mahātmanām |
 vāliputrasya nīlasya mama rājñaśca dhīmataḥ ||
 
 > **Meaning 30:** Only four of the great Vānaras can make the crossing here:
@@ -252,7 +252,7 @@ vāliputrasya nīlasya mama rājñaśca dhīmataḥ ||
 
 ---
 31.
-yāvaj jānāmi vaidehīṁ yadi jīvati vā na vā |
+yāvaj jānāmi vaidēhīṁ yadi jīvati vā na vā |
 tatraiva cintayiṣyāmi dr̥ṣṭvā tāṁ janakātmajām ||
 
 > **Meaning 31:** First let me find out whether Vaidehī is still alive or not;
@@ -261,23 +261,23 @@ tatraiva cintayiṣyāmi dr̥ṣṭvā tāṁ janakātmajām ||
 ---
 32.
 tataḥ sa cintayāmāsa muhūrtaṁ kapikuñjaraḥ |
-giriśr̥ṅge sthitastasmin rāmasyābhyudaye rataḥ ||
+giriśr̥ṅgē sthitastasmin rāmasyābhyudayē rataḥ ||
 
 > **Meaning 32:** Standing upon that mountain peak, the Kapikuñjara, devoted to
 > Rāma's welfare, reflected for a while:
 
 ---
 33.
-anena rūpeṇa mayā na śakyā rakṣasāṁ purī |
-praveṣṭuṁ rākṣasair guptā krūrairbalasamanvitaiḥ ||
+anēna rūpēṇa mayā na śakyā rakṣasāṁ purī |
+pravēṣṭuṁ rākṣasair guptā krūrairbalasamanvitaiḥ ||
 
 > **Meaning 33:** "In this present form, it is impossible for me to enter the
 > city of the Rākṣasas, guarded by cruel and mighty demons.
 
 ---
 34.
-ugraujaso mahāvīryo balavantaśca rākṣasāḥ |
-vañcanīyā mayā sarve jānakīṁ parimārgitā ||
+ugraujasō mahāvīryō balavantaśca rākṣasāḥ |
+vañcanīyā mayā sarvē jānakīṁ parimārgitā ||
 
 > **Meaning 34:** These Rākṣasas possess fierce energy, immense prowess, and
 > great physical strength; I must slip past all of them while searching for
@@ -285,8 +285,8 @@ vañcanīyā mayā sarve jānakīṁ parimārgitā ||
 
 ---
 35.
-lakṣyālakṣyeṇa rūpeṇa rātrau laṅkā purī mayā |
-praveṣṭuṁ prāptakālaṁ me kr̥tyaṁ sādhayituṁ mahat ||
+lakṣyālakṣyēṇa rūpēṇa rātrau laṅkā purī mayā |
+pravēṣṭuṁ prāptakālaṁ mē kr̥tyaṁ sādhayituṁ mahat ||
 
 > **Meaning 35:** To accomplish this great mission, the right moment has come
 > for me to enter the city of Laṅkā by night in an unnoticeable form."
@@ -301,24 +301,24 @@ hanūmāṁścintayāmāsa viniḥśvasya muhurmuhuḥ ||
 
 ---
 37.
-kenopāyena paśyeyaṁ maithilīṁ janakātmajām |
-adr̥ṣṭo rākṣasendreṇa rāvaṇena durātmanā ||
+kēnōpāyēna paśyēyaṁ maithilīṁ janakātmajām |
+adr̥ṣṭō rākṣasēndrēṇa rāvaṇēna durātmanā ||
 
 > **Meaning 37:** "By what means can I see Maithilī, Janaka's daughter, without
 > being seen by the wicked Rāvaṇa, king of the Rākṣasas?
 
 ---
 38.
-na vinaśyet kathaṁ kāryaṁ rāmasya viditātmanaḥ |
-ekāmekaśca paśyeyaṁ rahite janakātmajām ||
+na vinaśyēt kathaṁ kāryaṁ rāmasya viditātmanaḥ |
+ēkāmēkaśca paśyēyaṁ rahitē janakātmajām ||
 
 > **Meaning 38:** How can the mission of the wise Rāma remain safe from ruin?
 > How can I meet Janaka's daughter alone in seclusion?
 
 ---
 39.
-bhūtāścārtho vipadyante deśakālavirodhitāḥ |
-viklavaṁ dūtamāsādya tamaḥ sūryodaye yathā ||
+bhūtāścārthō vipadyantē dēśakālavirōdhitāḥ |
+viklavaṁ dūtamāsādya tamaḥ sūryōdayē yathā ||
 
 > **Meaning 39:** Even well-conceived plans come to grief when undertaken out of
 > season and place, or when handled by an indecisive envoy, just as darkness
@@ -326,7 +326,7 @@ viklavaṁ dūtamāsādya tamaḥ sūryodaye yathā ||
 
 ---
 40.
-arthānarthāntare buddhir niścitāpi na śobhate |
+arthānarthāntarē buddhir niścitāpi na śōbhatē |
 ghātayanti hi kāryāṇi dūtāḥ paṇḍitamāninaḥ ||
 
 > **Meaning 40:** Even a firm intellect falters in discerning between gain and
@@ -335,31 +335,31 @@ ghātayanti hi kāryāṇi dūtāḥ paṇḍitamāninaḥ ||
 
 ---
 41.
-na vinaśyet kathaṁ kāryaṁ vaiklavyaṁ na kathaṁ bhavet |
-laṅghanaṁ ca samudrasya kathaṁ nu na vr̥thā bhavet ||
+na vinaśyēt kathaṁ kāryaṁ vaiklavyaṁ na kathaṁ bhavēt |
+laṅghanaṁ ca samudrasya kathaṁ nu na vr̥thā bhavēt ||
 
 > **Meaning 41:** How can this mission remain unharmed? How can I avoid making a
 > blunder? And how can my leap across the ocean not go to waste?
 
 ---
 42.
-mayi dr̥ṣṭe tu rakṣobhī rāmasya viditātmanaḥ |
-bhaved vyarthamidaṁ kāryaṁ rāvaṇānarthamicchataḥ ||
+mayi dr̥ṣṭē tu rakṣōbhī rāmasya viditātmanaḥ |
+bhavēd vyarthamidaṁ kāryaṁ rāvaṇānarthamicchataḥ ||
 
 > **Meaning 42:** If the Rākṣasas catch sight of me, this mission of the wise
 > Rāma, who seeks Rāvaṇa's destruction, will end in failure.
 
 ---
 43.
-na hi śakyaṁ kva cit sthātumavijñātena rākṣasaiḥ |
-api rākṣasarūpeṇa kimutānyena kena cit ||
+na hi śakyaṁ kva cit sthātumavijñātēna rākṣasaiḥ |
+api rākṣasarūpēṇa kimutānyēna kēna cit ||
 
 > **Meaning 43:** It is impossible to remain anywhere here unnoticed by the
-> Rākṣasas, even in the disguise of a Rākṣasa — let alone in any other form!
+> Rākṣasas, even in the disguise of a Rākṣasa, let alone in any other form!
 
 ---
 44.
-vāyurapyatra nājñātaścared iti matir mama |
+vāyurapyatra nājñātaścarēd iti matir mama |
 na hyasty aviditaṁ kiṁ cid rākṣasānāṁ balīyasām ||
 
 > **Meaning 44:** I think even the wind cannot move here undetected, for nothing
@@ -367,16 +367,16 @@ na hyasty aviditaṁ kiṁ cid rākṣasānāṁ balīyasām ||
 
 ---
 45.
-ihāhaṁ yadi tiṣṭhāmi svena rūpeṇa saṁvr̥taḥ |
-vināśamupayāsyāmi bharturarthaśca hīyate ||
+ihāhaṁ yadi tiṣṭhāmi svēna rūpēṇa saṁvr̥taḥ |
+vināśamupayāsyāmi bharturarthaśca hīyatē ||
 
 > **Meaning 45:** If I stay here in my natural form, I will meet destruction,
 > and my master's objective will be lost.
 
 ---
 46.
-tad ahaṁ svena rūpeṇa rajanyāṁ hrasvatāṁ gataḥ |
-laṅkāmabhipatiṣyāmi rāghavasyārthasiddhaye ||
+tad ahaṁ svēna rūpēṇa rajanyāṁ hrasvatāṁ gataḥ |
+laṅkāmabhipatiṣyāmi rāghavasyārthasiddhayē ||
 
 > **Meaning 46:** Therefore, shrinking my form to a tiny size under cover of
 > night, I will enter Laṅkā for the success of Rāghava's mission.
@@ -391,15 +391,15 @@ vicinvan bhavanaṁ sarvaṁ drakṣyāmi janakātmajām ||
 
 ---
 48.
-iti saṁcintya hanumān sūryasyāstamayaṁ kapiḥ |
-ācakāṅkṣe tadā vīrā vaidehyā darśanotsukaḥ |
+iti sañcintya hanumān sūryasyāstamayaṁ kapiḥ |
+ācakāṅkṣē tadā vīrā vaidēhyā darśanōtsukaḥ ||
 
 > **Meaning 48:** Having resolved on this, the heroic Kapi Hanumān, eager to see
 > Vaidehī, waited for sunset.
 
 ---
 49.
-sūryē cāstaṁgatē rātrau dēhaṁ saṁkṣipya mārutiḥ |
+sūryē cāstaṅgatē rātrau dēhaṁ saṅkṣipya mārutiḥ |
 pr̥ṣadaṁśakamātra ssan babhūvādbhutadarśanaḥ ||
 
 > **Meaning 49:** When the sun had set and night fell, Māruti shrank his body to
@@ -407,8 +407,8 @@ pr̥ṣadaṁśakamātra ssan babhūvādbhutadarśanaḥ ||
 
 ---
 50.
-pradoṣakāle hanumāṁstūrṇamutpatya vīryavān |
-praviveśa purīṁ ramyāṁ suvibhaktamahāpatham ||
+pradōṣakālē hanumāṁstūrṇamutpatya vīryavān |
+pravivēśa purīṁ ramyāṁ suvibhaktamahāpatham ||
 
 > **Meaning 50:** At dusk, the valiant Hanumān leaped up swiftly and entered the
 > charming city with its well-proportioned, broad avenues.
@@ -416,7 +416,7 @@ praviveśa purīṁ ramyāṁ suvibhaktamahāpatham ||
 ---
 51.
 prāsādamālāvitatāṁ stambhaiḥ kāñcanarājataiḥ |
-śātakumbhamayair jālair gandharvanagaropamām ||
+śātakumbhamayair jālair gandharvanagarōpamām ||
 
 > **Meaning 51:** With its rows of mansions supported by pillars of gold and
 > silver and adorned with golden lattice windows, it looked like a city of the
@@ -425,7 +425,7 @@ prāsādamālāvitatāṁ stambhaiḥ kāñcanarājataiḥ |
 ---
 52.
 saptabhaumāṣṭabhaumaiśca sa dadarśa mahāpurīm |
-talaiḥ sphāṭikasaṁpūrṇaiḥ kārtasvaravibhūṣitaiḥ ||
+talaiḥ sphāṭikasampūrṇaiḥ kārtasvaravibhūṣitaiḥ ||
 
 > **Meaning 52:** He saw that great city filled with seven- and eight-storied
 > mansions whose floors were inlaid with crystal and embellished with gold.
@@ -433,15 +433,15 @@ talaiḥ sphāṭikasaṁpūrṇaiḥ kārtasvaravibhūṣitaiḥ ||
 ---
 53.
 vaidūryamaṇicitraiśca muktājālavibhūṣitaiḥ |
-talaiḥ śuśubhire tāni bhavanānyatra rakṣasām ||
+talaiḥ śuśubhirē tāni bhavanānyatra rakṣasām ||
 
 > **Meaning 53:** The mansions of the Rākṣasas shone resplendent with floors
 > inlaid with cat's-eye gems and decorated with networks of pearls.
 
 ---
 54.
-kāñcanāni vicitrāṇi toraṇāni ca rakṣasām |
-laṅkāmuddyotayāmāsuḥ sarvataḥ samalaṁkr̥tām ||
+kāñcanāni vicitrāṇi tōraṇāni ca rakṣasām |
+laṅkāmuddyōtayāmāsuḥ sarvataḥ samalaṅkr̥tām ||
 
 > **Meaning 54:** The ornate golden gateway arches of the Rākṣasas illuminated
 > the splendidly adorned city of Laṅkā on all sides.
@@ -449,17 +449,17 @@ laṅkāmuddyotayāmāsuḥ sarvataḥ samalaṁkr̥tām ||
 ---
 55.
 acintyāmadbhutākārāṁ dr̥ṣṭvā laṅkāṁ mahākapiḥ |
-āsīd viṣaṇṇo hr̥ṣṭaśca vaidehyā darśanotsukaḥ ||
+āsīd viṣaṇṇō hr̥ṣṭaśca vaidēhyā darśanōtsukaḥ ||
 
 > **Meaning 55:** Seeing Laṅkā, unfathomable and wondrous in form, the Mahākapi
 > felt both dejection and wonder, yet remained eager to find Vaidehī.
 
 ---
 56.
-sa pāṇḍurodviddhavimānamālinīṁ
- mahārhajāmbūnadajālatoraṇām |
+sa pāṇḍurōdviddhavimānamālinīṁ
+mahārhajāmbūnadajālatōraṇām |
 yaśasvināṁ rāvaṇabāhupālitāṁ
-  kṣapācarair bhīmabalaiḥ samāvr̥tām ||
+kṣapācarair bhīmabalaiḥ samāvr̥tām ||
 
 > **Meaning 56:** He saw the glorious city ringed with towering white palaces,
 > fitted with costly golden lattice-work arches, guarded by the mighty arms of
@@ -467,10 +467,10 @@ yaśasvināṁ rāvaṇabāhupālitāṁ
 
 ---
 57.
-candro ’pi sācivyamivāsya kurvaṁs
- tārāgaṇair madhyagato virājan
-jyotsnāvitānena vitatya lokam
- uttiṣṭhate naikasahasraraśmiḥ ||
+candrō 'pi sācivyamivāsya kurvaṁs
+tārāgaṇair madhyagatō virājan |
+jyōtsnāvitānēna vitatya lōkam
+uttiṣṭhatē naikasahasraraśmiḥ ||
 
 > **Meaning 57:** As if offering him help, the moon rose with thousands of rays,
 > spreading a canopy of moonlight over the earth and shining brightly in the
@@ -479,9 +479,9 @@ jyotsnāvitānena vitatya lokam
 ---
 58.
 śaṅkhaprabhaṁ kṣīramr̥ṇālavarṇam
- udgacchamānaṁ vyavabhāsamānam  |
+udgacchamānaṁ vyavabhāsamānam  |
 dadarśa candraṁ sa kapipravīraḥ
- poplūyamānaṁ sarasīva haṁsaṁ ||
+pōplūyamānaṁ sarasīva haṁsaṁ ||
 
 > **Meaning 58:** The heroic Kapipravīra saw the radiant moon ascending,
 > gleaming like a white conch shell and pale as milk or lotus stalks, swimming

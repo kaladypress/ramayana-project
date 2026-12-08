@@ -2,8 +2,8 @@
 
 ---
 1.
-senāpatīn pañca sa tu pramāpitān hanūmatā sānucarān savāhanān |
-samīkṣya rājā samaroddhatonmukhaṁ kumāram akṣaṁ prasamaikṣatāgrataḥ ||
+sēnāpatīn pañca sa tu pramāpitān hanūmatā sānucarān savāhanān |
+samīkṣya rājā samarōddhatōnmukhaṁ kumāram akṣaṁ prasamaikṣatāgrataḥ ||
 
 > **Meaning 1:** The king saw that Hanumān had killed his five commanders along
 > with their followers and vehicles. Then he looked at Prince Akṣa, who stood
@@ -11,8 +11,8 @@ samīkṣya rājā samaroddhatonmukhaṁ kumāram akṣaṁ prasamaikṣatāgrat
 
 ---
 2.
-sa tasya dr̥ṣṭyarpaṇasaṁpracoditaḥ pratāpavān kāñcanacitrakārmukaḥ |
-samutpapātātha sadasy udīritaḥ dvijātimukhyairhaviṣeva pāvakaḥ ||
+sa tasya dr̥ṣṭyarpaṇasampracōditaḥ pratāpavān kāñcanacitrakārmukaḥ |
+samutpapātātha sadasy udīritaḥ dvijātimukhyairhaviṣēva pāvakaḥ ||
 
 > **Meaning 2:** Spurred by that glance, the glorious Akṣa, carrying a bow
 > decorated with gold, sprang up from the assembly, like a fire rising when the
@@ -20,7 +20,7 @@ samutpapātātha sadasy udīritaḥ dvijātimukhyairhaviṣeva pāvakaḥ ||
 
 ---
 3.
-tato mahad bāladivākaraprabhaṁ prataptajāmbūnadajālasaṁtatam |
+tatō mahad bāladivākaraprabhaṁ prataptajāmbūnadajālasantatam |
 rathāṁ samāsthāya yayau sa vīryavān mahāhariṁ taṁ prati nairr̥tarṣabhaḥ ||
 
 > **Meaning 3:** Then that mighty bull among the Rākṣasas mounted a huge
@@ -29,8 +29,8 @@ rathāṁ samāsthāya yayau sa vīryavān mahāhariṁ taṁ prati nairr̥tar�
 
 ---
 4.
-tatastapaḥsaṁgrahasaṁcayārjitaṁ prataptajāmbūnadajālaśobhitam |
-patākinaṁ ratnavibhūṣitadhvajaṁ manojavāṣṭāśvavaraiḥ suyojitam ||
+tatastapaḥsaṅgrahasañcayārjitaṁ prataptajāmbūnadajālaśōbhitam |
+patākinaṁ ratnavibhūṣitadhvajaṁ manōjavāṣṭāśvavaraiḥ suyōjitam ||
 
 > **Meaning 4:** The chariot had been won by the force of his accumulated
 > austerities. It shone with a net of molten gold and carried flags and banners,
@@ -39,8 +39,8 @@ patākinaṁ ratnavibhūṣitadhvajaṁ manojavāṣṭāśvavaraiḥ suyojitam 
 
 ---
 5.
-surāsurādhr̥ṣyam asaṁgacāriṇaṁ raviprabhaṁ vyomacaraṁ samāhitam |
-satūṇam aṣṭāsinibaddhabandhuraṁ yathākramāveśitaśaktitomaram ||
+surāsurādhr̥ṣyam asaṅgacāriṇaṁ raviprabhaṁ vyōmacaraṁ samāhitam |
+satūṇam aṣṭāsinibaddhabandhuraṁ yathākramāvēśitaśaktitōmaram ||
 
 > **Meaning 5:** Neither gods nor asuras could stand against it. Nothing could
 > block its path, and it moved through the sky blazing like the sun. It was
@@ -49,7 +49,7 @@ satūṇam aṣṭāsinibaddhabandhuraṁ yathākramāveśitaśaktitomaram ||
 
 ---
 6.
-virājamānaṁ pratipūrṇavastunā sahemadāmnā śaśisūryavarvasā |
+virājamānaṁ pratipūrṇavastunā sahēmadāmnā śaśisūryavarvasā |
 divākarābhaṁ ratham āsthitastataḥ sa nirjagāmāmaratulyavikramaḥ ||
 
 > **Meaning 6:** The chariot gleamed, packed with supplies and hung with golden
@@ -58,8 +58,8 @@ divākarābhaṁ ratham āsthitastataḥ sa nirjagāmāmaratulyavikramaḥ ||
 
 ---
 7.
-sa pūrayan khaṁ ca mahīṁ ca sācalāṁ turaṁgamataṅgamahārathasvanaiḥ |
-balaiḥ sametaiḥ sa hi toraṇasthitaṁ samartham āsīnam upāgamat kapim ||
+sa pūrayan khaṁ ca mahīṁ ca sācalāṁ turaṅgamataṅgamahārathasvanaiḥ |
+balaiḥ samētaiḥ sa hi tōraṇasthitaṁ samartham āsīnam upāgamat kapim ||
 
 > **Meaning 7:** With the roar of his horses, elephants and great chariots he
 > filled the sky and the earth with its mountains. Together with his troops, he
@@ -67,8 +67,8 @@ balaiḥ sametaiḥ sa hi toraṇasthitaṁ samartham āsīnam upāgamat kapim |
 
 ---
 8.
-sa taṁ samāsādya hariṁ harīkṣaṇaḥ yugāntakālāgnim iva prajākṣaye |
-avasthitaṁ vismitajātasaṁbhramaḥ samaikṣatākṣo bahumānacakṣuṣā ||
+sa taṁ samāsādya hariṁ harīkṣaṇaḥ yugāntakālāgnim iva prajākṣayē |
+avasthitaṁ vismitajātasambhramaḥ samaikṣatākṣō bahumānacakṣuṣā ||
 
 > **Meaning 8:** Akṣa came up to Hari, who stood there like the fire at the end
 > of an age when all creatures perish. Astonished and uneasy, the tawny-eyed
@@ -76,8 +76,8 @@ avasthitaṁ vismitajātasaṁbhramaḥ samaikṣatākṣo bahumānacakṣuṣā
 
 ---
 9.
-sa tasya vegaṁ ca kapermahātmanaḥ parākramaṁ cāriṣu pārthivātmajaḥ |
-vicārayan khaṁ ca balaṁ mahābalaḥ himakṣaye sūrya ivābhivardhate ||
+sa tasya vēgaṁ ca kapērmahātmanaḥ parākramaṁ cāriṣu pārthivātmajaḥ |
+vicārayan khaṁ ca balaṁ mahābalaḥ himakṣayē sūrya ivābhivardhatē ||
 
 > **Meaning 9:** Akṣa, mighty son of the king, weighed the speed of the
 > great-souled Kapi and his prowess against enemies, and measured his own
@@ -87,7 +87,7 @@ vicārayan khaṁ ca balaṁ mahābalaḥ himakṣaye sūrya ivābhivardhate ||
 ---
 10.
 sa jātamanyuḥ prasamīkṣya vikramaṁ sthiraḥ sthitaḥ saṁyati durnivāraṇam |
-samāhitātmā hanumantam āhave pracodayām āsa śaraistribhiḥ śitaiḥ ||
+samāhitātmā hanumantam āhavē pracōdayām āsa śaraistribhiḥ śitaiḥ ||
 
 > **Meaning 10:** Provoked to anger, Akṣa saw Hanumān's valor, a force no one
 > could hold back in battle. Steady and focused, he struck Hanumān in the fight
@@ -95,7 +95,7 @@ samāhitātmā hanumantam āhave pracodayām āsa śaraistribhiḥ śitaiḥ ||
 
 ---
 11.
-tataḥ kapiṁ taṁ prasamīkṣya garvitaṁ jitaśramaṁ śatruparājayorjitam |
+tataḥ kapiṁ taṁ prasamīkṣya garvitaṁ jitaśramaṁ śatruparājayōrjitam |
 avaikṣatākṣaḥ samudīrṇamānasaḥ sabāṇapāṇiḥ pragr̥hītakārmukaḥ ||
 
 > **Meaning 11:** Then Akṣa looked at the proud Kapi, who had shaken off his
@@ -104,8 +104,8 @@ avaikṣatākṣaḥ samudīrṇamānasaḥ sabāṇapāṇiḥ pragr̥hītakār
 
 ---
 12.
-sa hemaniṣkāṅgadacārukuṇḍalaḥ samāsasādāśu parākramaḥ kapim |
-tayorbabhūvāpratimaḥ samāgamaḥ surāsurāṇām api saṁbhramapradaḥ ||
+sa hēmaniṣkāṅgadacārukuṇḍalaḥ samāsasādāśu parākramaḥ kapim |
+tayōrbabhūvāpratimaḥ samāgamaḥ surāsurāṇām api sambhramapradaḥ ||
 
 > **Meaning 12:** Wearing gold chains, armlets and lovely earrings, the valiant
 > prince quickly closed in on Kapi. The meeting of those two was beyond compare,
@@ -114,7 +114,7 @@ tayorbabhūvāpratimaḥ samāgamaḥ surāsurāṇām api saṁbhramapradaḥ |
 ---
 13.
 rarāsa bhūmirna tatāpa bhānumān vavau na vāyuḥ pracacāla cācalaḥ |
-kapeḥ kumārasya ca vīkṣya saṁyugaṁ nanāda ca dyaurudadhiśca cukṣubhe ||
+kapēḥ kumārasya ca vīkṣya saṁyugaṁ nanāda ca dyaurudadhiśca cukṣubhē ||
 
 > **Meaning 13:** The earth roared, the sun gave no heat, and the wind stopped
 > blowing. The mountains trembled, the sky thundered and the ocean churned, as
@@ -122,8 +122,8 @@ kapeḥ kumārasya ca vīkṣya saṁyugaṁ nanāda ca dyaurudadhiśca cukṣub
 
 ---
 14.
-tataḥ sa vīraḥ sumukhān patatriṇaḥ suvarṇapuṅkhān saviṣān ivoragān |
-samādhisaṁyogavimokṣatattvavic charān atha trīn kapimūrdhny apātayat ||
+tataḥ sa vīraḥ sumukhān patatriṇaḥ suvarṇapuṅkhān saviṣān ivōragān |
+samādhisaṁyōgavimōkṣatattvavic charān atha trīn kapimūrdhny apātayat ||
 
 > **Meaning 14:** Then the hero, who knew the secrets of aiming and releasing,
 > shot three arrows into Kapi's head. They had fine tips and golden feathers,
@@ -131,8 +131,8 @@ samādhisaṁyogavimokṣatattvavic charān atha trīn kapimūrdhny apātayat ||
 
 ---
 15.
-sa taiḥ śarairmūrdhni samaṁ nipātitaiḥ kṣarann asr̥gdigdhavivr̥ttalocanaḥ |
-navoditādityanibhaḥ śarāṁśumān vyarājatāditya ivāṁśumālikaḥ ||
+sa taiḥ śarairmūrdhni samaṁ nipātitaiḥ kṣarann asr̥gdigdhavivr̥ttalōcanaḥ |
+navōditādityanibhaḥ śarāṁśumān vyarājatāditya ivāṁśumālikaḥ ||
 
 > **Meaning 15:** Struck on the head by those arrows all at once, Hanumān
 > streamed blood and his eyes rolled, smeared with it. Wreathed in the rays of
@@ -140,8 +140,8 @@ navoditādityanibhaḥ śarāṁśumān vyarājatāditya ivāṁśumālikaḥ ||
 
 ---
 16.
-tataḥ sa piṅgādhipamantrisattamaḥ samīkṣya taṁ rājavarātmajaṁ raṇe |
-udagracitrāyudhacitrakārmukaṁ jaharṣa cāpūryata cāhavonmukhaḥ ||
+tataḥ sa piṅgādhipamantrisattamaḥ samīkṣya taṁ rājavarātmajaṁ raṇē |
+udagracitrāyudhacitrakārmukaṁ jaharṣa cāpūryata cāhavōnmukhaḥ ||
 
 > **Meaning 16:** Then Hanumān, the finest counselor of the Vānara king, saw the
 > prince in battle with his colorful weapons and bow raised. He rejoiced and
@@ -149,8 +149,8 @@ udagracitrāyudhacitrakārmukaṁ jaharṣa cāpūryata cāhavonmukhaḥ ||
 
 ---
 17.
-sa mandarāgrastha ivāṁśumālī vivr̥ddhakopo balavīryasaṁyutaḥ |
-kumāram akṣaṁ sabalaṁ savāhanaṁ dadāha netrāgnimarīcibhistadā ||
+sa mandarāgrastha ivāṁśumālī vivr̥ddhakōpō balavīryasaṁyutaḥ |
+kumāram akṣaṁ sabalaṁ savāhanaṁ dadāha nētrāgnimarīcibhistadā ||
 
 > **Meaning 17:** Like the sun on the peak of Mandara, with his anger swelling
 > and full of strength and valor, Kapi seemed to burn Prince Akṣa, with his army
@@ -158,8 +158,8 @@ kumāram akṣaṁ sabalaṁ savāhanaṁ dadāha netrāgnimarīcibhistadā ||
 
 ---
 18.
-tataḥ sa bāṇāsanaśakrakārmukaḥ śarapravarṣo yudhi rākṣasāmbudaḥ |
-śarān mumocāśu harīśvarācale balāhako vr̥ṣṭim ivācalottame ||
+tataḥ sa bāṇāsanaśakrakārmukaḥ śarapravarṣō yudhi rākṣasāmbudaḥ |
+śarān mumōcāśu harīśvarācalē balāhakō vr̥ṣṭim ivācalōttamē ||
 
 > **Meaning 18:** Then Akṣa, whose bow was like Indra's, a cloud of Rākṣasas
 > raining arrows, loosed shaft after shaft at Hanumān, who stood like a
@@ -167,8 +167,8 @@ tataḥ sa bāṇāsanaśakrakārmukaḥ śarapravarṣo yudhi rākṣasāmbuda�
 
 ---
 19.
-tataḥ kapistaṁ raṇacaṇḍavikramaṁ vivr̥ddhatejobalavīryasāyakam |
-kumāram akṣaṁ prasamīkṣya saṁyuge nanāda harṣād ghanatulyavikramaḥ ||
+tataḥ kapistaṁ raṇacaṇḍavikramaṁ vivr̥ddhatējōbalavīryasāyakam |
+kumāram akṣaṁ prasamīkṣya saṁyugē nanāda harṣād ghanatulyavikramaḥ ||
 
 > **Meaning 19:** Seeing Akṣa in battle, fierce in valor, with his arrows,
 > energy, strength and prowess grown huge, Kapi roared with joy, his valor like
@@ -176,8 +176,8 @@ kumāram akṣaṁ prasamīkṣya saṁyuge nanāda harṣād ghanatulyavikrama�
 
 ---
 20.
-sa bālabhāvād yudhi vīryadarpitaḥ pravr̥ddhamanyuḥ kṣatajopamekṣaṇaḥ |
-samāsasādāpratimaṁ raṇe kapiṁ gajo mahākūpam ivāvr̥taṁ tr̥ṇaiḥ ||
+sa bālabhāvād yudhi vīryadarpitaḥ pravr̥ddhamanyuḥ kṣatajōpamēkṣaṇaḥ |
+samāsasādāpratimaṁ raṇē kapiṁ gajō mahākūpam ivāvr̥taṁ tr̥ṇaiḥ ||
 
 > **Meaning 20:** Out of youth and pride in his strength, Akṣa's anger rose and
 > his eyes turned red as blood. He charged the matchless Kapi like an elephant
@@ -185,8 +185,8 @@ samāsasādāpratimaṁ raṇe kapiṁ gajo mahākūpam ivāvr̥taṁ tr̥ṇai�
 
 ---
 21.
-sa tena bāṇaiḥ prasabhaṁ nipātitaiḥ cakāra nādaṁ ghananādaniḥsvanaḥ |
-samutpapātāśu nabhaḥ sa mārutiḥ bhujoruvikṣepaṇa ghoradarśanaḥ ||
+sa tēna bāṇaiḥ prasabhaṁ nipātitaiḥ cakāra nādaṁ ghananādaniḥsvanaḥ |
+samutpapātāśu nabhaḥ sa mārutiḥ bhujōruvikṣēpaṇa ghōradarśanaḥ ||
 
 > **Meaning 21:** Struck by his arrows, loosed with great force, Māruti gave out
 > a roar like a thundercloud. He swung his arms and thighs and leapt up quickly
@@ -195,7 +195,7 @@ samutpapātāśu nabhaḥ sa mārutiḥ bhujoruvikṣepaṇa ghoradarśanaḥ ||
 ---
 22.
 samutpatantaṁ samabhidravad balī sa rākṣasānāṁ pravaraḥ pratāpavān |
-rathī rathaśreṣṭhatamaḥ kirañ śaraiḥ payodharaḥ śailam ivāśmavr̥ṣṭibhiḥ ||
+rathī rathaśrēṣṭhatamaḥ kirañ śaraiḥ payōdharaḥ śailam ivāśmavr̥ṣṭibhiḥ ||
 
 > **Meaning 22:** As Hanumān rose, the mighty and glorious Akṣa, foremost of the
 > Rākṣasas and the best of charioteers, rushed at him, showering arrows like a
@@ -203,8 +203,8 @@ rathī rathaśreṣṭhatamaḥ kirañ śaraiḥ payodharaḥ śailam ivāśmavr
 
 ---
 23.
-sa tāñ śarāṁstasya vimokṣayan kapiḥ cacāra vīraḥ pathi vāyusevite |
-śarāntare mārutavad viniṣpatan manojavaḥ saṁyati caṇḍavikramaḥ ||
+sa tāñ śarāṁstasya vimōkṣayan kapiḥ cacāra vīraḥ pathi vāyusēvitē |
+śarāntarē mārutavad viniṣpatan manōjavaḥ saṁyati caṇḍavikramaḥ ||
 
 > **Meaning 23:** The hero Kapi evaded his arrows and ranged along the path the
 > wind frequents. Swift as thought and fierce in battle, he darted out through the
@@ -212,7 +212,7 @@ sa tāñ śarāṁstasya vimokṣayan kapiḥ cacāra vīraḥ pathi vāyusevite
 
 ---
 24.
-tam āttabāṇāsanam āhavonmukhaṁ kham āstr̥ṇantaṁ vividhaiḥ śarottamaiḥ |
+tam āttabāṇāsanam āhavōnmukhaṁ kham āstr̥ṇantaṁ vividhaiḥ śarōttamaiḥ |
 avaikṣatākṣaṁ bahumānacakṣuṣā jagāma cintāṁ ca sa mārutātmajaḥ ||
 
 > **Meaning 24:** Hanumān watched Akṣa, who had taken up his bow, eager for
@@ -221,8 +221,8 @@ avaikṣatākṣaṁ bahumānacakṣuṣā jagāma cintāṁ ca sa mārutātmaja
 
 ---
 25.
-tataḥ śarairbhinnabhujāntaraḥ kapiḥ kumāravaryeṇa mahātmanā nadan |
-mahābhujaḥ karmaviśeṣatattvavid vicintayām āsa raṇe parākramam ||
+tataḥ śarairbhinnabhujāntaraḥ kapiḥ kumāravaryēṇa mahātmanā nadan |
+mahābhujaḥ karmaviśēṣatattvavid vicintayām āsa raṇē parākramam ||
 
 > **Meaning 25:** Then Kapi, his chest pierced by arrows from that noble prince,
 > roared. The mighty-armed one, who understood the true nature of every kind of
@@ -230,8 +230,8 @@ mahābhujaḥ karmaviśeṣatattvavid vicintayām āsa raṇe parākramam ||
 
 ---
 26.
-abālavad bāladivākaraprabhaḥ karoty ayaṁ karma mahan mahābalaḥ |
-na cāsya sarvāhavakarmaśobhinaḥ pramāpaṇe me matiratra jāyate ||
+abālavad bāladivākaraprabhaḥ karōty ayaṁ karma mahan mahābalaḥ |
+na cāsya sarvāhavakarmaśōbhinaḥ pramāpaṇē mē matiratra jāyatē ||
 
 > **Meaning 26:** "He doesn't fight like a boy. He shines like the young sun and
 > performs great deeds with great strength. When I see him shine in every kind
@@ -239,8 +239,8 @@ na cāsya sarvāhavakarmaśobhinaḥ pramāpaṇe me matiratra jāyate ||
 
 ---
 27.
-ayaṁ mahātmā ca mahāṁśca vīryataḥ samāhitaścātisahaśca saṁyuge |
-asaṁśayaṁ karmaguṇodayād ayaṁ sanāgayakṣairmunibhiśca pūjitaḥ ||
+ayaṁ mahātmā ca mahāṁśca vīryataḥ samāhitaścātisahaśca saṁyugē |
+asaṁśayaṁ karmaguṇōdayād ayaṁ sanāgayakṣairmunibhiśca pūjitaḥ ||
 
 > **Meaning 27:** "He is noble and mighty. In battle he is focused and can take
 > any blow. There is no doubt that Nāgas, Yakṣas and sages honor him for the
@@ -248,8 +248,8 @@ asaṁśayaṁ karmaguṇodayād ayaṁ sanāgayakṣairmunibhiśca pūjitaḥ |
 
 ---
 28.
-parākramotsāhavivr̥ddhamānasaḥ samīkṣate māṁ pramukhāgataḥ sthitaḥ |
-parākramo hy asya manāṁsi kampayet surāsurāṇām api śīghrakāriṇaḥ ||
+parākramōtsāhavivr̥ddhamānasaḥ samīkṣatē māṁ pramukhāgataḥ sthitaḥ |
+parākramō hy asya manāṁsi kampayēt surāsurāṇām api śīghrakāriṇaḥ ||
 
 > **Meaning 28:** "His mind has grown strong with valor and zeal, and he stands
 > facing me and watches me. His prowess could shake the minds of even gods and
@@ -257,8 +257,8 @@ parākramo hy asya manāṁsi kampayet surāsurāṇām api śīghrakāriṇaḥ
 
 ---
 29.
-na khalv ayaṁ nābhibhaved upekṣitaḥ parākramo hy asya raṇe vivardhate |
-pramāpaṇaṁ tv eva mamāsya rocate na vardhamānaḥ agnirupekṣituṁ kṣamaḥ ||
+na khalv ayaṁ nābhibhavēd upēkṣitaḥ parākramō hy asya raṇē vivardhatē |
+pramāpaṇaṁ tv ēva mamāsya rōcatē na vardhamānaḥ agnirupēkṣituṁ kṣamaḥ ||
 
 > **Meaning 29:** "If I ignore him, he will surely overpower me, because his
 > prowess keeps growing in this fight. I prefer to kill him. A fire that is
@@ -266,8 +266,8 @@ pramāpaṇaṁ tv eva mamāsya rocate na vardhamānaḥ agnirupekṣituṁ kṣ
 
 ---
 30.
-iti pravegaṁ tu parasya tarkayan svakarmayogaṁ ca vidhāya vīryavān |
-cakāra vegaṁ tu mahābalastadā matiṁ ca cakre asya vadhe mahākapiḥ ||
+iti pravēgaṁ tu parasya tarkayan svakarmayōgaṁ ca vidhāya vīryavān |
+cakāra vēgaṁ tu mahābalastadā matiṁ ca cakrē asya vadhē mahākapiḥ ||
 
 > **Meaning 30:** Judging the enemy's onrush this way, and settling his own plan
 > of action, mighty Kapi gathered up his speed and fixed his mind on killing
@@ -275,8 +275,8 @@ cakāra vegaṁ tu mahābalastadā matiṁ ca cakre asya vadhe mahākapiḥ ||
 
 ---
 31.
-sa tasya tān aṣṭahayān mahājavān samāhitān bhārasahān vivartane |
-jaghāna vīraḥ pathi vāyusevite talaprahālaiḥ pavanātmajaḥ kapiḥ ||
+sa tasya tān aṣṭahayān mahājavān samāhitān bhārasahān vivartanē |
+jaghāna vīraḥ pathi vāyusēvitē talaprahālaiḥ pavanātmajaḥ kapiḥ ||
 
 > **Meaning 31:** Then the hero Hanumān, son of the Wind, killed Akṣa's eight
 > great horses in the wind-swept sky with blows of his palm. They were swift and
@@ -284,7 +284,7 @@ jaghāna vīraḥ pathi vāyusevite talaprahālaiḥ pavanātmajaḥ kapiḥ ||
 
 ---
 32.
-tatastalenābhihato mahārathaḥ sa tasya piṅgādhipamantrinirjitaḥ |
+tatastalēnābhihatō mahārathaḥ sa tasya piṅgādhipamantrinirjitaḥ |
 sa bhagnanīḍaḥ parimuktakūbaraḥ papāta bhūmau hatavājirambarāt ||
 
 > **Meaning 32:** Struck by the palm of the counselor of the Vānara king, the
@@ -293,8 +293,8 @@ sa bhagnanīḍaḥ parimuktakūbaraḥ papāta bhūmau hatavājirambarāt ||
 
 ---
 33.
-sa taṁ parityajya mahāratho rathaṁ sakārmukaḥ khaḍgadharaḥ kham utpatat |
-tapaḥ abhiyogād r̥ṣirugravīryavān vihāya dehaṁ marutām ivālayam ||
+sa taṁ parityajya mahārathō rathaṁ sakārmukaḥ khaḍgadharaḥ kham utpatat |
+tapaḥ abhiyōgād r̥ṣirugravīryavān vihāya dēhaṁ marutām ivālayam ||
 
 > **Meaning 33:** Akṣa left that chariot behind and sprang into the sky, holding
 > his bow and sword. He was a great chariot-warrior, like a sage of fierce power
@@ -302,8 +302,8 @@ tapaḥ abhiyogād r̥ṣirugravīryavān vihāya dehaṁ marutām ivālayam ||
 
 ---
 34.
-tataḥ kapistaṁ vicarantam ambare patatrirājānilasiddhasevite |
-sametya taṁ mārutavegavikramaḥ krameṇa jagrāha ca pādayordr̥ḍham ||
+tataḥ kapistaṁ vicarantam ambarē patatrirājānilasiddhasēvitē |
+samētya taṁ mārutavēgavikramaḥ kramēṇa jagrāha ca pādayōrdr̥ḍham ||
 
 > **Meaning 34:** Then Kapi, with the speed and valor of the wind, went after
 > him as he moved through the sky, where the king of birds, the wind and the
@@ -311,17 +311,17 @@ sametya taṁ mārutavegavikramaḥ krameṇa jagrāha ca pādayordr̥ḍham ||
 
 ---
 35.
-sa taṁ samāvidhya sahasraśaḥ kapiḥ mahoragaṁ gr̥hya ivāṇḍajeśvaraḥ |
-mumoca vegāt pitr̥tulyavikramaḥ mahītale saṁyati vānarottamaḥ ||
+sa taṁ samāvidhya sahasraśaḥ kapiḥ mahōragaṁ gr̥hya ivāṇḍajēśvaraḥ |
+mumōca vēgāt pitr̥tulyavikramaḥ mahītalē saṁyati vānarōttamaḥ ||
 
-> **Meaning 35:** Whirling him around thousands of times, as Garuḍa, lord of
+> **Meaning 35:** Whirling him around thousands of times, as Garuḍa, king of
 > birds, seizes a great serpent, Kapi, whose valor matched his father's, hurled
 > him down onto the ground in the fight, with great speed.
 
 ---
 36.
-sa bhagnabāhūrukaṭīśiro dharaḥ kṣarann asr̥n nirmathitāsthilocanaḥ |
-sa bhinnasaṁdhiḥ pravikīrṇabandhanaḥ hataḥ kṣitau vāyusutena rākṣasaḥ ||
+sa bhagnabāhūrukaṭīśirō dharaḥ kṣarann asr̥n nirmathitāsthilōcanaḥ |
+sa bhinnasandhiḥ pravikīrṇabandhanaḥ hataḥ kṣitau vāyusutēna rākṣasaḥ ||
 
 > **Meaning 36:** Akṣa's arms, thighs, waist and head were broken. Blood
 > streamed from him, his bones and eyes were crushed, his joints were smashed
@@ -330,19 +330,19 @@ sa bhinnasaṁdhiḥ pravikīrṇabandhanaḥ hataḥ kṣitau vāyusutena rāk�
 
 ---
 37.
-mahākapirbhūmitale nipīḍya taṁ cakāra rakṣaḥ adhipatermahad bhayam |
-maharṣibhiścakracarairmahāvrataiḥ sametya bhūtaiśca sayakṣapannagaiḥ |
-suraiśca sendrairbhr̥śajātavismayaiḥ hate kumāre sa kapirnirīkṣitaḥ ||
+mahākapirbhūmitalē nipīḍya taṁ cakāra rakṣaḥ adhipatērmahad bhayam |
+maharṣibhiścakracarairmahāvrataiḥ samētya bhūtaiśca sayakṣapannagaiḥ |
+suraiśca sēndrairbhr̥śajātavismayaiḥ hatē kumārē sa kapirnirīkṣitaḥ ||
 
 > **Meaning 37:** Mahākapi pressed him into the ground and struck great fear
-> into the lord of the Rākṣasas. Great sages, Cakracaras, those firm in their
-> vows, beings with Yakṣas and Nāgas, and the devatās with Indra all watched the
-> Kapi in deep amazement when the prince was killed.
+> into the king of the Rākṣasas. Great sages, Cakracaras, those firm in their
+> vows, beings with Yakṣas and Nāgas, and the devatās with Indra all watched
+> the Kapi in deep amazement when the prince was killed.
 
 ---
 38.
-nihatya taṁ vajrasutopamaprabhaṁ kumāram akṣaṁ kṣatajopamekṣaṇam |
-tad eva vīraḥ abhijagāma toraṇaṁ kr̥takṣaṇaḥ kāla iva prajākṣaye ||
+nihatya taṁ vajrasutōpamaprabhaṁ kumāram akṣaṁ kṣatajōpamēkṣaṇam |
+tad ēva vīraḥ abhijagāma tōraṇaṁ kr̥takṣaṇaḥ kāla iva prajākṣayē ||
 
 > **Meaning 38:** Having killed Prince Akṣa, who shone like the son of
 > Vajra-wielding Indra and whose eyes were red as blood, the hero went back to

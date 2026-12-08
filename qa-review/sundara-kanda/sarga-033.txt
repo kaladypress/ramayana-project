@@ -7,7 +7,7 @@ vinītavēṣaḥ kr̥paṇaḥ praṇipatyōpasr̥tya ca ||
 
 2.
 tāmabravīnmahātējā hanūmānmārutātmajaḥ |
-śirasyaṁjalimādhāya sītāṁ madhurayā girā ||
+śirasyañjalimādhāya sītāṁ madhurayā girā ||
 
 > **Meaning 1-2:** Climbing down from the tree, his face glowing like coral,
 > humble in bearing and meek in manner, the radiant Hanumān, son of the Wind,
@@ -17,7 +17,7 @@ tāmabravīnmahātējā hanūmānmārutātmajaḥ |
 ---
 3.
 kā nu padmapalāśākṣi kliṣṭakauśēyavāsini |
-drumasya śākhāmālaṁbya tiṣṭhasi tvamaniṁditē ||
+drumasya śākhāmālambya tiṣṭhasi tvamaninditē ||
 
 > **Meaning 3:** "Who are you, lady of flawless beauty, with eyes like lotus
 > petals and garments of soiled silk, standing here clinging to the branch of
@@ -26,14 +26,14 @@ drumasya śākhāmālaṁbya tiṣṭhasi tvamaniṁditē ||
 ---
 4.
 kimarthaṁ tava nētrābhyāṁ vāri sravati śōkajam |
-puṁḍarīkapalāśābhyāṁ viprakīrṇamivōdakam ||
+puṇḍarīkapalāśābhyāṁ viprakīrṇamivōdakam ||
 
 > **Meaning 4:** "Why do tears of grief stream from your eyes, like drops of
 > water scattered from the petals of a white lotus?
 
 ---
 5.
-surāṇāmasurāṇāṁ vā nāgagaṁdharvarakṣasām |
+surāṇāmasurāṇāṁ vā nāgagandharvarakṣasām |
 yakṣāṇāṁ kinnarāṇāṁ vā kā tvaṁ bhavasi śōbhanē ||
 
 > **Meaning 5:** "O graceful lady, who are you? Are you one of the devas or asuras,
@@ -49,9 +49,9 @@ vasūnāṁ vā varārōhē dēvatā pratibhāsi mē ||
 
 ---
 7.
-kiṁ nu caṁdramasā hīnā patitā vibudhālayāt |
+kiṁ nu candramasā hīnā patitā vibudhālayāt |
 rōhiṇī jyōtiṣāṁ śrēṣṭhā śrēṣṭhā sarvaguṇānvitā |
-kā tvaṁ bhavasi kalyāṇi tvamaniṁditalōcanē ||
+kā tvaṁ bhavasi kalyāṇi tvamaninditalōcanē ||
 
 > **Meaning 7:** "Are you Rohiṇī, finest of the stars and graced with every
 > virtue, fallen from the realm of the gods and parted from the Moon? Who are
@@ -60,7 +60,7 @@ kā tvaṁ bhavasi kalyāṇi tvamaniṁditalōcanē ||
 ---
 8.
 kōpādvā yadi vā mōhāt bhartāramasitēkṣaṇē |
-vasiṣṭhaṁ kōpayitvā tvaṁ nāsi kalyāṇyaruṁdhatī ||
+vasiṣṭhaṁ kōpayitvā tvaṁ nāsi kalyāṇyarundhatī ||
 
 > **Meaning 8:** "Or, dark-eyed lady, are you the blessed Arundhatī, who in a
 > moment of anger or confusion provoked her husband Vasiṣṭha and came here?
@@ -77,14 +77,14 @@ asmāllōkādamuṁ lōkaṁ gataṁ tvamanuśōcasi ||
 ---
 10.
 rōdanādatiniśśvāsāt bhūmisaṁsparśanādapi |
-na tvāṁ dēvīmahaṁ manyē rājña ssaṁjñāvadhāraṇāt ||
+na tvāṁ dēvīmahaṁ manyē rājña ssañjñāvadhāraṇāt ||
 
 > **Meaning 10:** "Yet from your weeping, your deep sighs, your feet touching
 > the earth, and the royal marks you bear, I do not think you are a goddess.
 
 ---
 11.
-vyaṁjanāni ca tē yāni lakṣaṇāni ca lakṣayē |
+vyañjanāni ca tē yāni lakṣaṇāni ca lakṣayē |
 mahiṣī bhūmipālasya rājakanyāsi mē matā ||
 
 > **Meaning 11:** "From the signs and features I see in you, I take you to be
@@ -96,7 +96,7 @@ rāvaṇēna janasthānāt balādapahr̥tā yadi |
 sītā tvamasi bhadraṁ tē tanmamācakṣva pr̥cchataḥ ||
 
 > **Meaning 12:** "If you are Sītā, carried off by force from Janasthāna by
-> Rāvaṇa — may all be well with you — then tell me, for I ask.
+> Rāvaṇa (may all be well with you), then tell me, for I ask.
 
 ---
 13.
@@ -109,7 +109,7 @@ tapasā cānvitō vēṣaḥ tvaṁ rāmamahiṣī dhruvam ||
 ---
 14.
 sā tasya vacanaṁ śrutvā rāmakīrtanaharṣitā |
-uvāca vākyaṁ vaidēhī hanūmaṁtaṁ drumāśritam ||
+uvāca vākyaṁ vaidēhī hanūmantaṁ drumāśritam ||
 
 > **Meaning 14:** Hearing his words and overjoyed at the praise of Rāma,
 > Vaidehī spoke to Hanumān as he stood by the tree:
@@ -119,14 +119,13 @@ uvāca vākyaṁ vaidēhī hanūmaṁtaṁ drumāśritam ||
 pr̥thivyāṁ rājasiṁhānāṁ mukhyasya viditātmanaḥ |
 snuṣā daśarathasyāhaṁ śatrusainyapratāpinaḥ ||
 
-> **Meaning 15:** "I am the daughter-in-law of Daśaratha — foremost among the
-> lion-like kings of the earth, deeply wise, and the scourge of enemy
-> armies.
+> **Meaning 15:** "I am the daughter-in-law of Daśaratha, foremost among the
+> lion-like kings of the earth, deeply wise, and the scourge of enemy armies.
 
 ---
 16.
 duhitā janakasyāhaṁ vaidēhasya mahātmanaḥ |
-sītā ca nāma nāmnā’haṁ bhāryā rāmasya dhīmataḥ ||
+sītā ca nāma nāmnā'haṁ bhāryā rāmasya dhīmataḥ ||
 
 > **Meaning 16:** "I am the daughter of great-souled Janaka, king of Videha. My
 > name is Sītā, and I am the wife of wise Rāma.
@@ -134,14 +133,14 @@ sītā ca nāma nāmnā’haṁ bhāryā rāmasya dhīmataḥ ||
 ---
 17.
 samā dvādaśa tatrāhaṁ rāghavasya nivēśanē |
-bhuṁjānā mānuṣān bhōgān sarvakāmasamr̥ddhinī ||
+bhuñjānā mānuṣān bhōgān sarvakāmasamr̥ddhinī ||
 
 > **Meaning 17:** "For twelve years I lived in Rāghava's palace, enjoying every
 > human pleasure, with every wish fulfilled.
 
 ---
 18.
-tatra trayōdaśē varṣē rājyēnēkṣvākunaṁdanam |
+tatra trayōdaśē varṣē rājyēnēkṣvākunandanam |
 abhiṣēcayituṁ rājā sōpādhyāyaḥ pracakramē ||
 
 > **Meaning 18:** "Then, in the thirteenth year, the king, together with his
@@ -150,7 +149,7 @@ abhiṣēcayituṁ rājā sōpādhyāyaḥ pracakramē ||
 
 ---
 19.
-tasmin saṁbhriyamāṇē tu rāghavasyābhiṣēcanē |
+tasmin sambhriyamāṇē tu rāghavasyābhiṣēcanē |
 kaikēyī nāma bhartāraṁ dēvī vacanamabravīt ||
 
 > **Meaning 19:** "While everything was being gathered for Rāghava's
@@ -159,7 +158,7 @@ kaikēyī nāma bhartāraṁ dēvī vacanamabravīt ||
 ---
 20.
 na pibēyaṁ na khādēyaṁ pratyahaṁ mama bhōjanam |
-ēṣa mē jīvitasyāṁtō rāmō yadyabhiṣicyatē ||
+ēṣa mē jīvitasyāntō rāmō yadyabhiṣicyatē ||
 
 > **Meaning 20:** "'If Rāma is crowned, that will be the end of my life. From
 > this day on, I will neither drink nor eat my daily food.
@@ -178,7 +177,7 @@ sa rājā satyavāgdēvyāḥ varadānamanusmaran |
 mumōha vacanaṁ śrutvā kaikēyyāḥ krūramapriyam ||
 
 > **Meaning 22:** "The king, ever true to his word, remembered the boons he had
-> granted the queen — and on hearing Kaikeyī's cruel, bitter words, he fainted.
+> granted the queen, and on hearing Kaikeyī's cruel, bitter words, he fainted.
 
 ---
 23.
@@ -198,7 +197,7 @@ manasā pūrvamāsādya vācā pratigr̥hītavān ||
 
 ---
 25.
-dadyānna pratigr̥hṇīyāt na brūyāt kiṁcidapriyam |
+dadyānna pratigr̥hṇīyāt na brūyāt kiñcidapriyam |
 api jīvitahētōrvā rāma ssatyaparākramaḥ ||
 
 > **Meaning 25:** "For Rāma, whose valour rests on truth, only gives and never
@@ -218,13 +217,13 @@ visr̥jya manasā rājyaṁ jananyai māṁ samādiśat ||
 sāhaṁ tasyāgratastūrṇaṁ prasthitā vanacāriṇī |
 na hi mē tēna hīnāyā vāsa ssvargē api rōcatē ||
 
-> **Meaning 27:** "But I set out at once, ahead of him, to live in the forest —
+> **Meaning 27:** "But I set out at once, ahead of him, to live in the forest,
 > for without him, even a home in heaven would hold no joy for me.
 
 ---
 28.
-prāgēva tu mahābhāgaḥ saumitrirmitranaṁdanaḥ |
-pūrvajasyānuyātrārthē drumacīrairalaṁkr̥taḥ ||
+prāgēva tu mahābhāgaḥ saumitrirmitranandanaḥ |
+pūrvajasyānuyātrārthē drumacīrairalaṅkr̥taḥ ||
 
 > **Meaning 28:** "Even before us, the noble son of Sumitrā,Lakṣmaṇa, who brings joy to his
 > friends, had dressed himself in garments of bark to follow his elder brother.
@@ -232,15 +231,15 @@ pūrvajasyānuyātrārthē drumacīrairalaṁkr̥taḥ ||
 ---
 29.
 tē vayaṁ bharturādēśaṁ bahumānya dr̥ḍhavratāḥ |
-praviṣṭā ssma purā’dr̥ṣṭaṁ vanaṁ gaṁbhīradarśanam ||
+praviṣṭā ssma purā'dr̥ṣṭaṁ vanaṁ gambhīradarśanam ||
 
 > **Meaning 29:** "Honouring our king's command and firm in our vows, we entered
 > the deep, forbidding forest, a place we had never seen before.
 
 ---
 30.
-vasatō daṁḍakāraṇyē tasyāhamamitaujasaḥ |
-rakṣasā’pahr̥tā bhāryā rāvaṇēna durātmanā ||
+vasatō daṇḍakāraṇyē tasyāhamamitaujasaḥ |
+rakṣasā'pahr̥tā bhāryā rāvaṇēna durātmanā ||
 
 > **Meaning 30:** "While we were living in the Daṇḍaka forest, I, the wife of
 > Śrī Rāma, the hero of boundless might, was carried off by the wicked rākṣasa

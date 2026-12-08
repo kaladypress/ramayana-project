@@ -2,8 +2,8 @@
 
 ---
 1.
-sa tasya madhye bhavanasya vānaraḥ latāgr̥hāṁścitragr̥hān niśāgr̥hān |
-jagāma sītāṁ prati darśanotsukaḥ na caiva tāṁ paśyati cārudarśanām ||
+sa tasya madhyē bhavanasya vānaraḥ latāgr̥hāṁścitragr̥hān niśāgr̥hān |
+jagāma sītāṁ prati darśanōtsukaḥ na caiva tāṁ paśyati cārudarśanām ||
 
 > **Meaning 1:** In the center of that palace complex, eager to see Sītā, the
 > Vānara explored bower houses, picture galleries, and night chambers, but he
@@ -11,8 +11,8 @@ jagāma sītāṁ prati darśanotsukaḥ na caiva tāṁ paśyati cārudarśanā
 
 ---
 2.
-sa cintayām āsa tato mahākapiḥ priyām apaśyan raghunandanasya tām |
-dhruvaṁ nu sītā mriyate yathā na me vicinvato darśanam eti maithilī ||
+sa cintayām āsa tatō mahākapiḥ priyām apaśyan raghunandanasya tām |
+dhruvaṁ nu sītā mriyatē yathā na mē vicinvatō darśanam ēti maithilī ||
 
 > **Meaning 2:** Not finding the beloved of the joy of Raghu, the great Kapi
 > thought in distress: "Surely Sītā must be dead, since Maithilī is nowhere to
@@ -20,8 +20,8 @@ dhruvaṁ nu sītā mriyate yathā na me vicinvato darśanam eti maithilī ||
 
 ---
 3.
-sā rākṣasānāṁ pravareṇa bālā svaśīlasaṁrakṣaṇa tat parā satī |
-anena nūnaṁ pratiduṣṭakarmaṇā hatā bhaved āryapathe pare sthitā ||
+sā rākṣasānāṁ pravarēṇa bālā svaśīlasaṁrakṣaṇa tat parā satī |
+anēna nūnaṁ pratiduṣṭakarmaṇā hatā bhavēd āryapathē parē sthitā ||
 
 > **Meaning 3:** Devoted to guarding her virtue and steadfast on the noble path,
 > that chaste young woman has surely been killed by this villainous king of
@@ -30,16 +30,16 @@ anena nūnaṁ pratiduṣṭakarmaṇā hatā bhaved āryapathe pare sthitā ||
 ---
 4.
 virūparūpā vikr̥tā vivarcasaḥ mahānanā dīrghavirūpadarśanāḥ |
-samīkṣya sā rākṣasarājayoṣitaḥ bhayād vinaṣṭā janakeśvarātmajā ||
+samīkṣya sā rākṣasarājayōṣitaḥ bhayād vinaṣṭā janakēśvarātmajā ||
 
 > **Meaning 4:** Or perhaps the daughter of King Janaka died of sheer terror
-> upon seeing the wives of the Rākṣasa king — misshapen, deformed, pale,
+> upon seeing the wives of the Rākṣasa king, misshapen, deformed, pale,
 > huge-faced, and grotesque in appearance.
 
 ---
 5.
 sītām adr̥ṣṭvā hy anavāpya pauruṣaṁ vihr̥tya kālaṁ saha vānaraiściram |
-na me ’sti sugrīvasamīpagā gatiḥ sutīkṣṇadaṇḍo balavāṁśca vānaraḥ ||
+na mē 'sti sugrīvasamīpagā gatiḥ sutīkṣṇadaṇḍō balavāṁśca vānaraḥ ||
 
 > **Meaning 5:** Without finding Sītā, failing in this feat of courage, and
 > having spent so much time away with the Vānaras, I cannot return to Sugrīva;
@@ -47,8 +47,8 @@ na me ’sti sugrīvasamīpagā gatiḥ sutīkṣṇadaṇḍo balavāṁśca v�
 
 ---
 6.
-dr̥ṣṭam antaḥpuraṁ sarvaṁ dr̥ṣṭvā rāvaṇayoṣitaḥ |
-na sītā dr̥śyate sādhvī vr̥thā jāto mama śramaḥ ||
+dr̥ṣṭam antaḥpuraṁ sarvaṁ dr̥ṣṭvā rāvaṇayōṣitaḥ |
+na sītā dr̥śyatē sādhvī vr̥thā jātō mama śramaḥ ||
 
 > **Meaning 6:** I have searched the entire inner palace and seen all of
 > Rāvaṇa's wives, but the virtuous Sītā is nowhere to be found. All my toil has
@@ -56,7 +56,7 @@ na sītā dr̥śyate sādhvī vr̥thā jāto mama śramaḥ ||
 
 ---
 7.
-kiṁ nu māṁ vānarāḥ sarve gataṁ vakṣyanti saṁgatāḥ |
+kiṁ nu māṁ vānarāḥ sarvē gataṁ vakṣyanti saṅgatāḥ |
 gatvā tatra tvayā vīra kiṁ kr̥taṁ tad vadasva naḥ ||
 
 > **Meaning 7:** What will all the gathered Vānaras say to me when I return?
@@ -65,7 +65,7 @@ gatvā tatra tvayā vīra kiṁ kr̥taṁ tad vadasva naḥ ||
 ---
 8.
 adr̥ṣṭvā kiṁ pravakṣyāmi tām ahaṁ janakātmajām |
-dhruvaṁ prāyam upeṣyanti kālasya vyativartane ||
+dhruvaṁ prāyam upēṣyanti kālasya vyativartanē ||
 
 > **Meaning 8:** If I have not seen the daughter of Janaka, what will I tell
 > them? With the time limit expired, they will surely resolve to fast unto
@@ -81,8 +81,8 @@ gataṁ pāraṁ samudrasya vānarāśca samāgatāḥ ||
 
 ---
 10.
-anirvedaḥ śriyo mūlam anirvedaḥ paraṁ sukham |
-bhūyastāvad viceṣyāmi na yatra vicayaḥ kr̥taḥ ||
+anirvēdaḥ śriyō mūlam anirvēdaḥ paraṁ sukham |
+bhūyastāvad vicēṣyāmi na yatra vicayaḥ kr̥taḥ ||
 
 > **Meaning 10:** "Perseverance is the root of all success; non-despondency is
 > the highest happiness. I will search once more in places I have not yet
@@ -90,16 +90,16 @@ bhūyastāvad viceṣyāmi na yatra vicayaḥ kr̥taḥ ||
 
 ---
 11.
-anirvedo hi satataṁ sarvārtheṣu pravartakaḥ |
-karoti saphalaṁ jantoḥ karma yac ca karoti saḥ ||
+anirvēdō hi satataṁ sarvārthēṣu pravartakaḥ |
+karōti saphalaṁ jantōḥ karma yac ca karōti saḥ ||
 
 > **Meaning 11:** Relentless determination drives every purposeful effort; it
 > brings to fruition whatever action a living being undertakes.
 
 ---
 12.
-tasmād anirveda kr̥taṁ yatnaṁ ceṣṭe ’ham uttamam |
-adr̥ṣṭāṁśca viceṣyāmi deśān rāvaṇapālitān ||
+tasmād anirvēda kr̥taṁ yatnaṁ cēṣṭē 'ham uttamam |
+adr̥ṣṭāṁśca vicēṣyāmi dēśān rāvaṇapālitān ||
 
 > **Meaning 12:** Therefore, shaking off all despair, I will make the utmost
 > effort and scour every unseen corner of the realms ruled by Rāvaṇa."
@@ -116,7 +116,7 @@ citraśālāśca vicitā bhūyaḥ krīḍāgr̥hāṇi ca ||
 ---
 14.
 niṣkuṭāntararathyāśca vimānāni ca sarvaśaḥ |
-iti saṁcintya bhūyo ’pi vicetum upacakrame ||
+iti sañcintya bhūyō 'pi vicētum upacakramē ||
 
 > **Meaning 14:** The paths between inner gardens and the aerial chambers were
 > searched on every side." Reflecting thus, he set out to search yet again.
@@ -141,8 +141,8 @@ praviśan niṣpataṁścāpi prapatann utpatann api ||
 ---
 17.
 sarvam apy avakāśaṁ sa vicacāra mahākapiḥ |
-caturaṅgulamātro ’pi nāvakāśaḥ sa vidyate |
-rāvaṇāntaḥpure tasmin yaṁ kapirna jagāma saḥ ||
+caturaṅgulamātrō 'pi nāvakāśaḥ sa vidyatē |
+rāvaṇāntaḥpurē tasmin yaṁ kapirna jagāma saḥ ||
 
 > **Meaning 17:** the great Kapi roamed through every available space. There was
 > not even four finger-breadths of space in Rāvaṇa's inner palace that the Kapi
@@ -150,15 +150,16 @@ rāvaṇāntaḥpure tasmin yaṁ kapirna jagāma saḥ ||
 
 ---
 18.
-prākarāntararathyāśca vedikaścaityasaṁśrayāḥ |
-śvabhrāśca puṣkariṇyaśca sarvaṁ tenāvalokitam ||
+prākarāntararathyāśca vēdikaścaityasaṁśrayāḥ |
+śvabhrāśca puṣkariṇyaśca sarvaṁ tēnāvalōkitam ||
 
-> **Meaning 18:** The avenues between inner walls, the platforms around shrines,
-> underground pits, and lotus ponds — everything was scrutinized by him.
+> **Meaning 18:** The avenues between inner walls, the platforms around
+> shrines, underground pits, and lotus ponds; everything was scrutinized by
+> him.
 
 ---
 19.
-rākṣasyo vividhākārā virūpā vikr̥tāstathā |
+rākṣasyō vividhākārā virūpā vikr̥tāstathā |
 dr̥ṣṭā hanūmatā tatra na tu sā janakātmajā ||
 
 > **Meaning 19:** Rākṣasīs of diverse forms, deformed and grotesque, were seen
@@ -166,7 +167,7 @@ dr̥ṣṭā hanūmatā tatra na tu sā janakātmajā ||
 
 ---
 20.
-rūpeṇāpratimā loke varā vidyādhara striyaḥ |
+rūpēṇāpratimā lōkē varā vidyādhara striyaḥ |
 dr̥ṣṭā hanūmatā tatra na tu rāghavanandinī ||
 
 > **Meaning 20:** Vidyādhara women of peerless beauty on earth were seen there
@@ -174,7 +175,7 @@ dr̥ṣṭā hanūmatā tatra na tu rāghavanandinī ||
 
 ---
 21.
-nāgakanyā varārohāḥ pūrṇacandranibhānanāḥ |
+nāgakanyā varārōhāḥ pūrṇacandranibhānanāḥ |
 dr̥ṣṭā hanūmatā tatra na tu sītā sumadhyamā ||
 
 > **Meaning 21:** Nāga maidens of graceful bearing, with faces like the full
@@ -182,7 +183,7 @@ dr̥ṣṭā hanūmatā tatra na tu sītā sumadhyamā ||
 
 ---
 22.
-pramathya rākṣasendreṇa nāgakanyā balād dhr̥tāḥ |
+pramathya rākṣasēndrēṇa nāgakanyā balād dhr̥tāḥ |
 dr̥ṣṭā hanūmatā tatra na sā janakanandinī ||
 
 > **Meaning 22:** Nāga maidens overpowered and abducted by force by the king of
@@ -190,7 +191,7 @@ dr̥ṣṭā hanūmatā tatra na sā janakanandinī ||
 
 ---
 23.
-so ’paśyaṁstāṁ mahābāhuḥ paśyaṁścānyā varastriyaḥ |
+sō 'paśyaṁstāṁ mahābāhuḥ paśyaṁścānyā varastriyaḥ |
 viṣasāda mahābāhuḥ hanūmān mārutātmajaḥ ||
 
 > **Meaning 23:** Failing to find Sītā while seeing all those other noble women,
@@ -198,7 +199,7 @@ viṣasāda mahābāhuḥ hanūmān mārutātmajaḥ ||
 
 ---
 24.
-udyogaṁ vānarendrāṇaṁ plavanaṁ sāgarasya ca |
+udyōgaṁ vānarēndrāṇaṁ plavanaṁ sāgarasya ca |
 vyarthaṁ vīkṣyānilasutaḥ cintāṁ punarupāgamat ||
 
 > **Meaning 24:** Seeing the great efforts of the Vānara chiefs and his own leap
@@ -208,7 +209,7 @@ vyarthaṁ vīkṣyānilasutaḥ cintāṁ punarupāgamat ||
 ---
 25.
 avatīrya vimānāc ca hanūmān mārutātmajaḥ |
-cintām upajagāmātha śokopahatacetanaḥ ||
+cintām upajagāmātha śōkōpahatacētanaḥ ||
 
 > **Meaning 25:** Descending from the aerial palace, Hanumān, the son of Māruta,
 > was weighed down with sorrow, his mind reeling with anxious thoughts.

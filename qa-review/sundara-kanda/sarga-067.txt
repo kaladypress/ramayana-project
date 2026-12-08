@@ -2,16 +2,16 @@
 
 ---
 1.
-evam uktas tu hanumān rāghaveṇa mahātmanā |
-sītāyā bhāṣitaṁ sarvaṁ nyavedayata rāghave ||
+ēvam uktas tu hanumān rāghavēṇa mahātmanā |
+sītāyā bhāṣitaṁ sarvaṁ nyavēdayata rāghavē ||
 
 > **Meaning 1:** Addressed thus by the great-souled Rāghava, Hanumān reported to
 > Rāghava everything Sītā had said:
 
 ---
 2.
-idam uktavatī devī jānakī puruṣarṣabha |
-pūrvavr̥ttam abhijñānaṁ citrakūṭe yathā tatham ||
+idam uktavatī dēvī jānakī puruṣarṣabha |
+pūrvavr̥ttam abhijñānaṁ citrakūṭē yathā tatham ||
 
 > **Meaning 2:** "Foremost of men, Devī Jānakī spoke these words, recalling in
 > full truth the past token of recognition that took place on Citrakūṭa:
@@ -19,15 +19,15 @@ pūrvavr̥ttam abhijñānaṁ citrakūṭe yathā tatham ||
 ---
 3.
 sukhasuptā tvayā sārdhaṁ jānakī pūrvam utthitā |
-vāyasaḥ sahasotpatya virarāda stanāntare ||
+vāyasaḥ sahasōtpatya virarāda stanāntarē ||
 
 > **Meaning 3:** 'Having slept peacefully with you, Jānakī woke up first.
 > Suddenly a crow flew down and clawed at her breast.
 
 ---
 4.
-paryāyeṇa ca suptas tvaṁ devyaṅke bharatāgraja |
-punaś ca kila pakṣī sa devyā janayati vyathām ||
+paryāyēṇa ca suptas tvaṁ dēvyaṅkē bharatāgraja |
+punaś ca kila pakṣī sa dēvyā janayati vyathām ||
 
 > **Meaning 4:** In turn you fell asleep, elder brother of Bharata, resting in
 > the devī's lap. Then that bird came back and began tormenting the devī again.
@@ -35,31 +35,31 @@ punaś ca kila pakṣī sa devyā janayati vyathām ||
 ---
 5.
 tataḥ punar upāgamya virarāda bhr̥śaṁ kila |
-tatas tvaṁ bodhitas tasyāḥ śoṇitena samukṣitaḥ ||
+tatas tvaṁ bōdhitas tasyāḥ śōṇitēna samukṣitaḥ ||
 
 > **Meaning 5:** Returning once more, he tore into her flesh viciously. You were
 > awakened then, sprinkled by drops of her blood.
 
 ---
 6.
-vāyasena ca tenaiva satataṁ bādhyamānayā |
-bodhitaḥ kila devyās tvaṁ sukhasuptaḥ paraṁtapa ||
+vāyasēna ca tēnaiva satataṁ bādhyamānayā |
+bōdhitaḥ kila dēvyās tvaṁ sukhasuptaḥ parantapa ||
 
 > **Meaning 6:** Scorcher of foes, sleeping so peacefully, you were awakened by
 > the devī as she was relentlessly harassed by that crow.
 
 ---
 7.
-tāṁ tu dr̥ṣṭvā mahābāho rāditāṁ ca stanāntare |
-āśīviṣa iva kruddho niḥśvasann abhyabhāṣathāḥ ||
+tāṁ tu dr̥ṣṭvā mahābāhō rāditāṁ ca stanāntarē |
+āśīviṣa iva kruddhō niḥśvasann abhyabhāṣathāḥ ||
 
 > **Meaning 7:** Mighty-armed hero, seeing her torn at the breast, you hissed in
 > fury like a venomous serpent and said:
 
 ---
 8.
-nakhāgraiḥ kena te bhīru dāritaṁ tu stanāntaram |
-kaḥ krīḍati saroṣeṇa pañcavaktreṇa bhoginā ||
+nakhāgraiḥ kēna tē bhīru dāritaṁ tu stanāntaram |
+kaḥ krīḍati sarōṣēṇa pañcavaktrēṇa bhōginā ||
 
 > **Meaning 8:** "Gentle lady, who has ripped your breast with sharp claws? Who
 > is trifling with an enraged five-hooded serpent?"
@@ -67,7 +67,7 @@ kaḥ krīḍati saroṣeṇa pañcavaktreṇa bhoginā ||
 ---
 9.
 nirīkṣamāṇaḥ sahasā vāyasaṁ samavaikṣatāḥ |
-nakhaiḥ sarudhirais tīkṣṇair mām evābhimukhaṁ sthitam ||
+nakhaiḥ sarudhirais tīkṣṇair mām ēvābhimukhaṁ sthitam ||
 
 > **Meaning 9:** Glancing around, you suddenly caught sight of the crow standing
 > right in front of me, its sharp claws stained with blood.
@@ -83,15 +83,15 @@ dharāntaracaraḥ śīghraṁ pavanasya gatau samaḥ ||
 
 ---
 11.
-tatas tasmin mahābāho kopasaṁvartitekṣaṇaḥ |
-vāyase tvaṁ kr̥tvāḥ krūrāṁ matiṁ matimatāṁ vara ||
+tatas tasmin mahābāhō kōpasaṁvartitēkṣaṇaḥ |
+vāyasē tvaṁ kr̥tvāḥ krūrāṁ matiṁ matimatāṁ vara ||
 
 > **Meaning 11:** Mighty-armed prince, best among the wise, your eyes rolling in
 > wrath, you resolved on a dreadful punishment for that crow.
 
 ---
 12.
-sa darbhaṁ saṁstarād gr̥hya brahmāstreṇa nyayojayaḥ |
+sa darbhaṁ saṁstarād gr̥hya brahmāstrēṇa nyayōjayaḥ |
 sa dīpta iva kālāgnir jajvālābhimukhaḥ khagam ||
 
 > **Meaning 12:** You pulled a blade of darbha grass from your mat and charged
@@ -100,8 +100,8 @@ sa dīpta iva kālāgnir jajvālābhimukhaḥ khagam ||
 
 ---
 13.
-sa tvaṁ pradīptaṁ cikṣepa darbhaṁ taṁ vāyasaṁ prati |
-tatas tu vāyasaṁ dīptaḥ sa darbho ’nujagāma ha ||
+sa tvaṁ pradīptaṁ cikṣēpa darbhaṁ taṁ vāyasaṁ prati |
+tatas tu vāyasaṁ dīptaḥ sa darbhō 'nujagāma ha ||
 
 > **Meaning 13:** You hurled that blazing grass blade at the crow, and the
 > burning darbha pursued the bird relentlessly.
@@ -109,7 +109,7 @@ tatas tu vāyasaṁ dīptaḥ sa darbho ’nujagāma ha ||
 ---
 14.
 sa pitrā ca parityaktaḥ suraiḥ sarvair maharṣibhiḥ |
-trīm̐l lokān saṁparikramya trātāraṁ nādhigacchati ||
+trīm̐l lōkān samparikramya trātāraṁ nādhigacchati ||
 
 > **Meaning 14:** Abandoned by his father, by all the gods, and by the great
 > r̥ṣis, he traversed all three worlds but found no protector anywhere.
@@ -124,7 +124,7 @@ vadhārham api kākutstha kr̥payā paripālayaḥ ||
 
 ---
 16.
-mogham astraṁ na śakyaṁ tu kartum ity eva rāghava |
+mōgham astraṁ na śakyaṁ tu kartum ity ēva rāghava |
 tatas tasyākṣikākasya hinasti sma sa dakṣiṇam ||
 
 > **Meaning 16:** Knowing that the divine weapon could never go in vain,
@@ -132,31 +132,31 @@ tatas tasyākṣikākasya hinasti sma sa dakṣiṇam ||
 
 ---
 17.
-rāma tvāṁ sa namaskr̥tvā rājño daśarathasya ca |
-visr̥ṣṭas tu tadā kākaḥ pratipede kham ālayam ||
+rāma tvāṁ sa namaskr̥tvā rājñō daśarathasya ca |
+visr̥ṣṭas tu tadā kākaḥ pratipēdē kham ālayam ||
 
 > **Meaning 17:** Bowing low to you and to King Daśaratha, the crow was released
 > and flew back into the sky to his home.
 
 ---
 18.
-evam astravidāṁ śreṣṭhaḥ sattvavāñ śīlavān api |
-kimartham astraṁ rakṣaḥsu na yojayasi rāghava ||
+ēvam astravidāṁ śrēṣṭhaḥ sattvavāñ śīlavān api |
+kimartham astraṁ rakṣaḥsu na yōjayasi rāghava ||
 
 > **Meaning 18:** Rāghava, you are foremost among masters of weapons, powerful
-> and righteous — why then do you not unleash your weapons upon the Rākṣasas?
+> and righteous; why then do you not unleash your weapons upon the Rākṣasas?
 
 ---
 19.
 na nāgā nāpi gandharvā nāsurā na marudgaṇāḥ |
-tava rāma mukhe sthātuṁ śaktāḥ pratisamādhitum ||
+tava rāma mukhē sthātuṁ śaktāḥ pratisamādhitum ||
 
 > **Meaning 19:** Neither Nāgas, nor Gandharvas, nor Asuras, nor the hosts of
 > the Maruts are able to stand before you and counter you in battle, Rāma!
 
 ---
 20.
-tava vīryavataḥ kaccin mayi yady asti saṁbhramaḥ |
+tava vīryavataḥ kaccin mayi yady asti sambhramaḥ |
 kṣipraṁ suniśitair bāṇair hanyatāṁ yudhi rāvaṇaḥ ||
 
 > **Meaning 20:** If you, full of valor, still have any tender regard for me,
@@ -164,31 +164,31 @@ kṣipraṁ suniśitair bāṇair hanyatāṁ yudhi rāvaṇaḥ ||
 
 ---
 21.
-bhrātur ādeśam ādāya lakṣmaṇo vā paraṁtapaḥ |
-sa kimarthaṁ naravaro na māṁ rakṣati rāghavaḥ ||
+bhrātur ādēśam ādāya lakṣmaṇō vā parantapaḥ |
+sa kimarthaṁ naravarō na māṁ rakṣati rāghavaḥ ||
 
 > **Meaning 21:** Or Lakṣmaṇa, the scorcher of foes, acting on his brother's
-> command — why does that best of men, born of Raghu, not rescue me?
+> command, why does that best of men, born of Raghu, not rescue me?
 
 ---
 22.
-śaktau tau puruṣavyāghrau vāyvagnisamatejasau |
-surāṇām api durdharṣau kimarthaṁ mām upekṣataḥ ||
+śaktau tau puruṣavyāghrau vāyvagnisamatējasau |
+surāṇām api durdharṣau kimarthaṁ mām upēkṣataḥ ||
 
-> **Meaning 22:** Those two tigers among men are capable and match wind and fire
-> in brilliance, unassailable even by the gods — why do they ignore me?
+> **Meaning 22:** Those two tigers among men are capable and match wind and
+> fire in brilliance, unassailable even by the gods; why do they ignore me?
 
 ---
 23.
 mamaiva duṣkr̥taṁ kiṁ cin mahad asti na saṁśayaḥ |
-samarthau sahitau yan māṁ nāpekṣete paraṁtapau ||
+samarthau sahitau yan māṁ nāpēkṣētē parantapau ||
 
 > **Meaning 23:** Surely I must have committed some grave past sin, for both
 > those scorchers of foes, powerful though they are, do not look after me.'
 
 ---
 24.
-vaidehyā vacanaṁ śrutvā karuṇaṁ sāśrubhāṣitam |
+vaidēhyā vacanaṁ śrutvā karuṇaṁ sāśrubhāṣitam |
 punar apy aham āryāṁ tām idaṁ vacanam abruvam ||
 
 > **Meaning 24:** Hearing these piteous words spoken in tears by Vaidehī, I
@@ -196,8 +196,8 @@ punar apy aham āryāṁ tām idaṁ vacanam abruvam ||
 
 ---
 25.
-tvacchokavimukho rāmo devi satyena te śape |
-rāme duḥkhābhibhūte ca lakṣmaṇaḥ paritapyate ||
+tvacchōkavimukhō rāmō dēvi satyēna tē śapē |
+rāmē duḥkhābhibhūtē ca lakṣmaṇaḥ paritapyatē ||
 
 > **Meaning 25:** 'Devī, I swear to you in truth: Rāma has turned his back on
 > all joys in his grief for you; and with Rāma overwhelmed by sorrow, Lakṣmaṇa
@@ -205,7 +205,7 @@ rāme duḥkhābhibhūte ca lakṣmaṇaḥ paritapyate ||
 
 ---
 26.
-kathaṁ cid bhavatī dr̥ṣṭā na kālaḥ pariśocitum |
+kathaṁ cid bhavatī dr̥ṣṭā na kālaḥ pariśōcitum |
 imaṁ muhūrtaṁ duḥkhānām antaṁ drakṣyasi bhāmini ||
 
 > **Meaning 26:** Now that you have been found after great effort, this is no
@@ -214,55 +214,55 @@ imaṁ muhūrtaṁ duḥkhānām antaṁ drakṣyasi bhāmini ||
 
 ---
 27.
-tāv ubhau naraśārdūlau rājaputrāv ariṁdamau |
-tvaddarśanakr̥totsāhau laṅkāṁ bhasmīkariṣyataḥ ||
+tāv ubhau naraśārdūlau rājaputrāv arindamau |
+tvaddarśanakr̥tōtsāhau laṅkāṁ bhasmīkariṣyataḥ ||
 
 > **Meaning 27:** Those two princes, tigers among men and tamers of enemies,
 > fueled by the eagerness to see you, will burn Laṅkā to ashes.
 
 ---
 28.
-hatvā ca samare raudraṁ rāvaṇaṁ saha bāndhavam |
-rāghavas tvāṁ mahābāhuḥ svāṁ purīṁ nayate dhruvam ||
+hatvā ca samarē raudraṁ rāvaṇaṁ saha bāndhavam |
+rāghavas tvāṁ mahābāhuḥ svāṁ purīṁ nayatē dhruvam ||
 
 > **Meaning 28:** Slaying the ferocious Rāvaṇa in battle along with all his
 > kinsmen, the mighty-armed Rāghava will surely escort you back to his own city.
 
 ---
 29.
-yat tu rāmo vijānīyād abhijñānam anindite |
-prītisaṁjananaṁ tasya pradātuṁ tattvam arhasi ||
+yat tu rāmō vijānīyād abhijñānam aninditē |
+prītisañjananaṁ tasya pradātuṁ tattvam arhasi ||
 
 > **Meaning 29:** Blameless lady, please give me a token of recognition that
 > Rāma will recognize, something that will bring joy to his heart.'
 
 ---
 30.
-sābhivīkṣya diśaḥ sarvā veṇyudgrathanam uttamam |
-muktvā vastrād dadau mahyaṁ maṇim etaṁ mahābala ||
+sābhivīkṣya diśaḥ sarvā vēṇyudgrathanam uttamam |
+muktvā vastrād dadau mahyaṁ maṇim ētaṁ mahābala ||
 
 > **Meaning 30:** Mighty hero, glancing in all directions, she untied this
-> splendid jewel from her upper garment — once worn in her braid — and handed it
+> splendid jewel from her upper garment, once worn in her braid, and handed it
 > to me.
 
 ---
 31.
-pratigr̥hya maṇiṁ divyaṁ tava heto raghūttama |
-śirasā saṁpraṇamyainām aham āgamane tvare ||
+pratigr̥hya maṇiṁ divyaṁ tava hētō raghūttama |
+śirasā sampraṇamyainām aham āgamanē tvarē ||
 
 > **Meaning 31:** Best of Raghus, receiving that divine jewel for your sake, I
 > bowed my head to her in reverence and hastened to depart.
 
 ---
 32.
-gamane ca kr̥totsāham avekṣya varavarṇinī |
+gamanē ca kr̥tōtsāham avēkṣya varavarṇinī |
 vivardhamānaṁ ca hi mām uvāca janakātmajā ||
 > **Meaning 32:** Seeing me expand my body, eager to set off on the return leap,
 > the radiant daughter of Janaka spoke to me,
 
 ---
 33.
-aśrupūrṇamukhī dīnā bāṣpasaṁdigdhabhāṣiṇī ||
+aśrupūrṇamukhī dīnā bāṣpasandigdhabhāṣiṇī ||
 
 > **Meaning 33:** her face bathed in tears, brokenhearted, her voice choked with
 > sobs.
@@ -277,12 +277,12 @@ māmuvāca tataḥ sītā subhagō'si mahākapē||
 
 ---
 35.
-yaddrakṣyasi mahābāhuṃ rāmaṃ kamalalōcanam|
-lakṣmaṇaṃ ca mahābāhuṃ dēvaraṃ mē yaśasvinam||
+yaddrakṣyasi mahābāhuṁ rāmaṁ kamalalōcanam|
+lakṣmaṇaṁ ca mahābāhuṁ dēvaraṁ mē yaśasvinam||
 
 36.
-sītayā caivamuktō'hamabruvaṃ maithilīṃ tadā|
-pṛṣṭhamārōha mē dēvi kṣipraṃ janakanandini||
+sītayā caivamuktō'hamabruvaṁ maithilīṁ tadā|
+pr̥ṣṭhamārōha mē dēvi kṣipraṁ janakanandini||
 
 > **Meaning 35-36:** for you will see the mighty-armed, lotus-eyed Rāma, and my
 > glorious brother-in-law, the mighty-armed Lakṣmaṇa.' When Sītā said this to
@@ -290,38 +290,38 @@ pṛṣṭhamārōha mē dēvi kṣipraṃ janakanandini||
 
 ---
 37.
-yāvattē darśayāmyādya sugrīvaṃ sahalakṣmaṇam|
-rāghavaṃ ca mahābhāgē bhartāramasitēkṣaṇē||
+yāvattē darśayāmyādya sugrīvaṁ sahalakṣmaṇam|
+rāghavaṁ ca mahābhāgē bhartāramasitēkṣaṇē||
 
 > **Meaning 37:** Noble, dark-eyed lady, today itself I will bring you before
 > Sugrīva, Lakṣmaṇa, and your husband Rāghava.'
 
 ---
 38.
-sābravīnmāṃ tatō dēvī naiṣa dharmō mahākapē|
-yattē pṛṣṭhaṃ niṣēvē'haṃ svavaśā haripuṅgava||
+sābravīnmāṁ tatō dēvī naiṣa dharmō mahākapē|
+yattē pr̥ṣṭhaṁ niṣēvē'haṁ svavaśā haripuṅgava||
 > **Meaning 38:** Then the devī said to me, 'Great Kapi, bull among Haris, it is
 > against dharma for me to mount your back of my own free will.
 
 ---
 39.
-purā ca yadahaṃ vīra spṛṣṭā gātrēṣu rakṣasā|
-tatrāhaṃ kiṃ kariṣyāmi kālēnōpanipīḍitā||
+purā ca yadahaṁ vīra spr̥ṣṭā gātrēṣu rakṣasā|
+tatrāhaṁ kiṁ kariṣyāmi kālēnōpanipīḍitā||
 
 > **Meaning 39:** Hero, when the Rākṣasa touched my body earlier, what could I
 > do, helpless as I was and crushed by circumstance?
 
 ---
 40.
-gaccha tvaṃ kapiśārdūla yatra tau nṛpatēḥ sutau|
-ityēvaṃ māṃ samābhāṣya bhūyaḥ sandēṣṭumāsthitā||
+gaccha tvaṁ kapiśārdūla yatra tau nr̥patēḥ sutau|
+ityēvaṁ māṁ samābhāṣya bhūyaḥ sandēṣṭumāsthitā||
 
 > **Meaning 40:** Go, tiger among Kapis, to where those two sons of the king
 > are.' Speaking thus to me, she proceeded to give me another message:
 
 ---
 41.
-hanuman siṁhasaṁkāśau tāv ubhau rāmalakṣmaṇau |
+hanuman siṁhasaṅkāśau tāv ubhau rāmalakṣmaṇau |
 sugrīvaṁ ca sahāmātyaṁ sarvān brūyā anāmayam ||
 
 > **Meaning 41:** 'Hanumān, greet both lion-like brothers, Rāma and Lakṣmaṇa,
@@ -330,15 +330,15 @@ sugrīvaṁ ca sahāmātyaṁ sarvān brūyā anāmayam ||
 ---
 42.
 yathā ca sa mahābāhur māṁ tārayati rāghavaḥ |
-asmād duḥkhāmbusaṁrodhāt tat samādhātum arhasi ||
+asmād duḥkhāmbusaṁrōdhāt tat samādhātum arhasi ||
 
 > **Meaning 42:** And you must present matters in such a way that the
 > mighty-armed Rāghava rescues me from this ocean of misery.
 
 ---
 43.
-imaṁ ca tīvraṁ mama śokavegaṁ; rakṣobhir ebhiḥ paribhartsanaṁ ca |
-brūyās tu rāmasya gataḥ samīpaṁ; śivaś ca te ’dhvāstu haripravīra ||
+imaṁ ca tīvraṁ mama śōkavēgaṁ rakṣōbhir ēbhiḥ paribhartsanaṁ ca |
+brūyās tu rāmasya gataḥ samīpaṁ śivaś ca tē 'dhvāstu haripravīra ||
 
 > **Meaning 43:** When you reach Rāma's side, tell him of the intense flood of
 > my grief and the constant threats from these Rākṣasas. May your journey be
@@ -346,8 +346,8 @@ brūyās tu rāmasya gataḥ samīpaṁ; śivaś ca te ’dhvāstu haripravīra 
 
 ---
 44.
-etat tavāryā nr̥parājasiṁha; sītā vacaḥ prāha viṣādapūrvam |
-etac ca buddhvā gaditaṁ mayā tvaṁ; śraddhatsva sītāṁ kuśalāṁ samagrām ||
+ētat tavāryā nr̥parājasiṁha sītā vacaḥ prāha viṣādapūrvam |
+ētac ca buddhvā gaditaṁ mayā tvaṁ śraddhatsva sītāṁ kuśalāṁ samagrām ||
 
 > **Meaning 44:** Lion among kings, your noble Sītā spoke these sorrowful words.
 > Hearing what I have recounted, you may rest assured that Sītā is entirely safe

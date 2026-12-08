@@ -2,7 +2,7 @@
 
 ---
 1.
-tāṁ tu rāma kathāṁ śrutvā vaidehī vānararṣabhāt |
+tāṁ tu rāma kathāṁ śrutvā vaidēhī vānararṣabhāt |
 uvāca vacanaṁ sāntvam idaṁ madhurayā girā ||
 
 > **Meaning 1:** After hearing that account of Rāma from the foremost of the
@@ -10,7 +10,7 @@ uvāca vacanaṁ sāntvam idaṁ madhurayā girā ||
 
 ---
 2.
-kva te rāmeṇa saṁsargaḥ kathaṁ jānāsi lakṣmaṇam |
+kva tē rāmēṇa saṁsargaḥ kathaṁ jānāsi lakṣmaṇam |
 vānarāṇāṁ narāṇāṁ ca katham āsīt samāgamaḥ ||
 
 > **Meaning 2:** "Where did you come into contact with Rāma? How do you know
@@ -19,7 +19,7 @@ vānarāṇāṁ narāṇāṁ ca katham āsīt samāgamaḥ ||
 ---
 3.
 yāni rāmasya liṅgāni lakṣmaṇasya ca vānara |
-tāni bhūyaḥ samācakṣva na māṁ śokaḥ samāviśet ||
+tāni bhūyaḥ samācakṣva na māṁ śōkaḥ samāviśēt ||
 
 > **Meaning 3:** "Vānara, describe once more the marks of Rāma and of
 > Lakṣmaṇa, so that grief does not overwhelm me.
@@ -27,23 +27,23 @@ tāni bhūyaḥ samācakṣva na māṁ śokaḥ samāviśet ||
 ---
 4.
 kīdr̥śaṁ tasya saṁsthānaṁ rūpaṁ rāmasya kīdr̥śam |
-katham ūrū kathaṁ bāhū lakṣmaṇasya ca śaṁsa me ||
+katham ūrū kathaṁ bāhū lakṣmaṇasya ca śaṁsa mē ||
 
 > **Meaning 4:** "What is his build like? What does Rāma look like? What are
 > his thighs like, and his arms? And tell me about Lakṣmaṇa too."
 
 ---
 5.
-evam uktastu vaidehyā hanūmān mārutātmajaḥ |
-tato rāmaṁ yathātattvam ākhyātum upacakrame ||
+ēvam uktastu vaidēhyā hanūmān mārutātmajaḥ |
+tatō rāmaṁ yathātattvam ākhyātum upacakramē ||
 
 > **Meaning 5:** Asked this by Vaidehī, Hanumān, the son of Māruta, began to
 > describe Rāma exactly as he truly is.
 
 ---
 6.
-jānantī bata diṣṭyā māṁ vaidehi paripr̥cchasi |
-bhartuḥ kamalapatrākṣi saṁkhyānaṁ lakṣmaṇasya ca ||
+jānantī bata diṣṭyā māṁ vaidēhi paripr̥cchasi |
+bhartuḥ kamalapatrākṣi saṅkhyānaṁ lakṣmaṇasya ca ||
 
 > **Meaning 6:** "How fortunate, O lotus-eyed Vaidehī! You already know, and
 > still you question me about the features of your husband and of Lakṣmaṇa."
@@ -51,39 +51,39 @@ bhartuḥ kamalapatrākṣi saṁkhyānaṁ lakṣmaṇasya ca ||
 ---
 7.
 yāni rāmasya cihnāni lakṣmaṇasya ca yāni vai |
-lakṣitāni viśālākṣi vadataḥ śr̥ṇu tāni me ||
+lakṣitāni viśālākṣi vadataḥ śr̥ṇu tāni mē ||
 
 > **Meaning 7:** "Wide-eyed one, listen as I tell you the marks I have noticed
 > on Rāma and on Lakṣmaṇa.
 
 ---
 8.
-rāmaḥ kamalapatrākṣaḥ sarvabhūtamanoharaḥ |
-rūpadākṣiṇyasaṁpannaḥ prasūto janakātmaje ||
+rāmaḥ kamalapatrākṣaḥ sarvabhūtamanōharaḥ |
+rūpadākṣiṇyasampannaḥ prasūtō janakātmajē ||
 
 > **Meaning 8:** "Daughter of Janaka, Rāma is lotus-eyed and wins the hearts of
 > all beings. He was born gifted with beauty and graciousness.
 
 ---
 9.
-tejasādityasaṁkāśaḥ kṣamayā pr̥thivīsamaḥ |
-br̥haspatisamo buddhyā yaśasā vāsavopamaḥ ||
+tējasādityasaṅkāśaḥ kṣamayā pr̥thivīsamaḥ |
+br̥haspatisamō buddhyā yaśasā vāsavōpamaḥ ||
 
 > **Meaning 9:** "In radiance he is like the sun, in patience equal to the
 > earth, in wisdom like Br̥haspati, and in fame like Indra.
 
 ---
 10.
-rakṣitā jīvalokasya svajanasya ca rakṣitā |
-rakṣitā svasya vr̥ttasya dharmasya ca paraṁtapaḥ ||
+rakṣitā jīvalōkasya svajanasya ca rakṣitā |
+rakṣitā svasya vr̥ttasya dharmasya ca parantapaḥ ||
 
 > **Meaning 10:** "He protects the world of the living, and he protects his own
 > people. That scorcher of foes guards his own conduct and guards dharma.
 
 ---
 11.
-rāmo bhāmini lokasya cāturvarṇyasya rakṣitā |
-maryādānāṁ ca lokasya kartā kārayitā ca saḥ ||
+rāmō bhāmini lōkasya cāturvarṇyasya rakṣitā |
+maryādānāṁ ca lōkasya kartā kārayitā ca saḥ ||
 
 > **Meaning 11:** "Noble lady, Rāma is the protector of the world and of the
 > four varṇas. He observes the bounds of right conduct for the world himself,
@@ -91,7 +91,7 @@ maryādānāṁ ca lokasya kartā kārayitā ca saḥ ||
 
 ---
 12.
-arciṣmān arcitaḥ atyarthaṁ brahmacaryavrate sthitaḥ |
+arciṣmān arcitaḥ atyarthaṁ brahmacaryavratē sthitaḥ |
 sādhūnām upakārajñaḥ pracārajñaśca karmaṇām ||
 
 > **Meaning 12:** "He is radiant and deeply honored, steadfast in his vow of
@@ -102,16 +102,16 @@ sādhūnām upakārajñaḥ pracārajñaśca karmaṇām ||
 ---
 13.
 rājavidyāvinītaśca brāhmaṇānām upāsitā |
-śrutavāñ śīlasaṁpannaḥ vinītaśca paraṁtapaḥ ||
+śrutavāñ śīlasampannaḥ vinītaśca parantapaḥ ||
 
 > **Meaning 13:** "He is trained in the science of kingship and serves the
-> brāhmaṇas with respect. He is learned and of fine character — humble, yet a
+> brāhmaṇas with respect. He is learned and of fine character, humble, yet a
 > scorcher of foes.
 
 ---
 14.
-yajurvedavinītaśca vedavidbhiḥ supūjitaḥ |
-dhanurvede ca vede ca vedāṅgeṣu ca niṣṭhitaḥ ||
+yajurvēdavinītaśca vēdavidbhiḥ supūjitaḥ |
+dhanurvēdē ca vēdē ca vēdāṅgēṣu ca niṣṭhitaḥ ||
 
 > **Meaning 14:** "He is schooled in the Yajurveda and highly honored by those
 > who know the Vedas. He is accomplished in Dhanurveda, in the R̥gveda and
@@ -119,8 +119,8 @@ dhanurvede ca vede ca vedāṅgeṣu ca niṣṭhitaḥ ||
 
 ---
 15.
-vipulāṁso mahābāhuḥ kambugrīvaḥ śubhānanaḥ |
-gūḍhajatruḥ sutāmrākṣaḥ rāmo devi janaiḥ śrutaḥ ||
+vipulāṁsō mahābāhuḥ kambugrīvaḥ śubhānanaḥ |
+gūḍhajatruḥ sutāmrākṣaḥ rāmō dēvi janaiḥ śrutaḥ ||
 
 > **Meaning 15:** "O Devī, Rāma is broad-shouldered and mighty-armed, with a
 > neck shaped like a conch and an auspicious face. His collarbones are well
@@ -128,7 +128,7 @@ gūḍhajatruḥ sutāmrākṣaḥ rāmo devi janaiḥ śrutaḥ ||
 
 ---
 16.
-dundubhisvananirghoṣaḥ snigdhavarṇaḥ pratāpavān |
+dundubhisvananirghōṣaḥ snigdhavarṇaḥ pratāpavān |
 samaḥ samavibhaktāṅgaḥ varṇaṁ śyāmaṁ samāśritaḥ ||
 
 > **Meaning 16:** "His voice is deep and resonant like a dundubhi drum. His complexion is
@@ -137,16 +137,16 @@ samaḥ samavibhaktāṅgaḥ varṇaṁ śyāmaṁ samāśritaḥ ||
 
 ---
 17.
-tristhirastripralaṁbaśca trisamastriṣu cōnnataḥ |
-tritāmrastriṣu ca snigdhō gaṁbhīrastriṣu nityaśaḥ || 17 ||
+tristhirastripralambaśca trisamastriṣu cōnnataḥ |
+tritāmrastriṣu ca snigdhō gambhīrastriṣu nityaśaḥ ||
 
 18.
-trivalīvāṁstryavanataḥ caturvyaṁgastriśīrṣavān |
+trivalīvāṁstryavanataḥ caturvyaṅgastriśīrṣavān |
 catuṣkalaścaturlēkhaḥ catuṣkiṣkuścatussamaḥ ||
 
 > **Meaning 17-18:** "He bears the auspicious physical signs detailed in the traditional science of marks. He is firm in three places: his chest, wrists, and fists. He is extended in three: his eyebrows, arms, and generative organs. He is perfectly proportioned in three: his hair, generative organs, and knees. He is elevated in three: his chest, abdomen, and navel.
-He possesses a coppery-red hue in the corners of his eyes, his nails, palms, and the soles of his feet. He is glossy in three places: his hair, the lines of his feet, and his generative organs. He is deep and majestic in three: his voice, his gait, and his navel. He bears three folds of skin upon his abdomen and three auspicious lines upon his neck. He is gently hollowed at his breast, nipples, and the lines of his feet, while his neck, back, calves, and generative organs are robust and short.
-He bears three whorls of hair upon his crown. He possesses four distinct lines—upon his forehead, the base of his thumbs, his palms, and his soles—indicating his mastery of the four Vedas and his longevity. He stands exactly four cubits (ninety-six aṅgulas) tall, and his arms, knees, thighs, and calves are perfectly symmetrical and evenly matched.
+> He possesses a coppery-red hue in the corners of his eyes, his nails, palms, and the soles of his feet. He is glossy in three places: his hair, the lines of his feet, and his generative organs. He is deep and majestic in three: his voice, his gait, and his navel. He bears three folds of skin upon his abdomen and three auspicious lines upon his neck. He is gently hollowed at his breast, nipples, and the lines of his feet, while his neck, back, calves, and generative organs are robust and short.
+> He bears three whorls of hair upon his crown. He possesses four distinct lines (upon his forehead, the base of his thumbs, his palms, and his soles) indicating his mastery of the four Vedas and his longevity. He stands exactly four cubits (ninety-six aṅgulas) tall, and his arms, knees, thighs, and calves are perfectly symmetrical and evenly matched.
 
 ---
 19.
@@ -157,68 +157,68 @@ mahauṣṭhahanunāsaśca pañcasnigdhaḥ aṣṭavaṁśavān ||
 
 ---
 20.
-daśapadmo daśabr̥hat tribhirvyāpto dviśuklavān |
-ṣaḍunnato navatanuḥ tribhirvyāpnoti rāghavaḥ ||
+daśapadmō daśabr̥hat tribhirvyāptō dviśuklavān |
+ṣaḍunnatō navatanuḥ tribhirvyāpnōti rāghavaḥ ||
 
 > **Meaning 20:** Rāghava possesses ten features as beautiful as lotuses: his face, his eyes, his mouth, his tongue, his lips, his jaws, his nipples, his nails, his hands, and his feet. He bears ten broad and majestic features: his head, his forehead, his ears, his neck, his chest, his heart, his mouth, his hands, his feet, and his back. He is filled with three world-renowned excellences: his radiance, his fame, and his prosperity. He possesses pure whiteness in his teeth and his eyes, perfectly reflecting the absolute purity of both his paternal and maternal lineages.
 He is elevated in six places: his armpits, his abdomen, his chest, his nose, his shoulders, and his forehead. He possesses nine attributes that are extraordinarily fine and subtle: his finger joints, the hair of his head, his body hair, his nails, his skin, his generative organ, his mustache, his vision, and his intellect. He excels across three times, flawlessly practicing Dharma, Artha, and Kāma during the morning, noon, and afternoon.
 
 ---
 21.
-satyadharmaparaḥ śrīmān saṁgrahānugrahe rataḥ |
-deśakālavibhāgajñaḥ sarvalokapriyaṁvadaḥ ||
+satyadharmaparaḥ śrīmān saṅgrahānugrahē rataḥ |
+dēśakālavibhāgajñaḥ sarvalōkapriyaṁvadaḥ ||
 
 > **Meaning 21:** "He is devoted to truth and dharma, and is graced with immense fortune. He takes joy in welcoming others and acting with boundless kindness. He understands the exact nature of time and place, and speaks with a gentle grace to all.
 
 ---
 22.
 bhrātā ca tasya dvaimātraḥ saumitriraparājitaḥ |
-anurāgeṇa rūpeṇa guṇaiścaiva tathāvidhaḥ ||
+anurāgēṇa rūpēṇa guṇaiścaiva tathāvidhaḥ ||
 
 > **Meaning 22:** "His brother Saumitri is a peerless, unconquered warrior. As the beloved son of two mothers, Kausalyā and Sumitrā, he is the exact reflection of Rāma in his deep devotion, his physical form, and his noble virtues.
 
 ---
 23.
-sa suvarṇacchaviśśrīmān rāmaśśyāmo mahāyaśāḥ |
+sa suvarṇacchaviśśrīmān rāmaśśyāmō mahāyaśāḥ |
 tāvubhau naraśārdūlau tvaddarśanasamutsukau ||
 
 24.
 vicinvantau mahīṁ kr̥tsnām asmābhirabhisaṅgatau |
-tvām eva mārgamāṇo tau vicarantau vasuṁdharām ||
+tvām ēva mārgamāṇō tau vicarantau vasundharām ||
 
 
 > **Meaning 23-24:** "While the illustrious Rāma is dark as a raincloud, Lakṣmaṇa possesses a radiant golden complexion. Those two tigers among men are profoundly yearning to see you. Searching only for you, those two brothers scoured the earth, wandering its four corners until they met us.
 
 ---
 25.
-dadarśaturmr̥gapatiṁ pūrvajenāvaropitam |
-r̥śyamūkasya pr̥ṣṭhe tu bahupādapasaṁkule |
+dadarśaturmr̥gapatiṁ pūrvajēnāvarōpitam |
+r̥śyamūkasya pr̥ṣṭhē tu bahupādapasaṅkulē |
 bhrāturbhāryārtam āsīnaṁ sugrīvaṁ priyadarśanam ||
 
 > **Meaning 25:** "While wandering, they chanced upon the glorious king of the Vanaras, Sugriva. He was seated on the slopes of Mount Rishyamuka, which was thickly covered with trees, grieving intensely for the wife who had been forcibly taken from him by his elder brother, Vālī.
 
 ---
 26.
-vayaṁ tu harirājaṁ taṁ sugrīvaṁ satyasaṁgaram |
-paricaryāmahe rājyāt pūrvajenāvaropitam ||
+vayaṁ tu harirājaṁ taṁ sugrīvaṁ satyasaṅgaram |
+paricaryāmahē rājyāt pūrvajēnāvarōpitam ||
 
 > **Meaning 26:** "We serve that king of the Haris, Sugrīva, who is true to his word and who was driven from his kingdom by his elder brother.
 
 ---
 27.
-tatastau cīravasanau dhanuḥpravarapāṇinau |
+tatastau cīravasanau dhanuḥpravarapāṇinau ||
 
 28.
-r̥śyamūkasya śailasya ramyaṁ deśam upāgatau |
+r̥śyamūkasya śailasya ramyaṁ dēśam upāgatau |
 sa tau dr̥ṣṭvā naravyāghrau dhanvinau vānararṣabhaḥ ||
 
 > **Meaning 27-28:** "Then those two, dressed in bark garments and holding excellent bows, arrived at a lovely spot on Mount Ṛśyamūka. When that bull among vānaras saw those tigers among men.
 
 ---
 29.
-avapluto girestasya śikharaṁ bhayamohitaḥ |
-tataḥ sa śikhare tasmin vānarendro vyavasthitaḥ |
-tayoḥ samīpaṁ mām eva preṣayām āsa satvaraḥ ||
+avaplutō girēstasya śikharaṁ bhayamōhitaḥ |
+tataḥ sa śikharē tasmin vānarēndrō vyavasthitaḥ |
+tayōḥ samīpaṁ mām ēva prēṣayām āsa satvaraḥ ||
 
 > **Meaning 29:** "Seeing them, sugrīva panicked and leapt up to the summit of the mountain.
 > Settling on that peak, the king of the vānaras quickly sent me alone to
@@ -234,7 +234,7 @@ tāv ahaṁ puruṣavyāghrau sugrīvavacanāt prabhū ||
 
 ---
 31.
-rūpalakṣaṇasaṁpannau kr̥tāñjalirupasthitaḥ |
+rūpalakṣaṇasampannau kr̥tāñjalirupasthitaḥ |
 tau parijñātatattvārthau mayā prītisamanvitau ||
 
 
@@ -244,42 +244,42 @@ tau parijñātatattvārthau mayā prītisamanvitau ||
 
 ---
 32.
-pr̥ṣṭham āropya taṁ deśaṁ prāpitau puruṣarṣabhau |
-niveditau ca tattvena sugrīvāya mahātmane ||
+pr̥ṣṭham ārōpya taṁ dēśaṁ prāpitau puruṣarṣabhau |
+nivēditau ca tattvēna sugrīvāya mahātmanē ||
 
 > **Meaning 32:** "and I carried those two bulls among men on my back to that
 > place. There I introduced them truthfully to the great-souled Sugrīva.
 
 ---
 33.
-tayoranyonyasaṁbhāṣād bhr̥śaṁ prītirajāyata |
-tatra tau kīrtisaṁpannau harīśvaranareśvarau |
+tayōranyōnyasambhāṣād bhr̥śaṁ prītirajāyata |
+tatra tau kīrtisampannau harīśvaranarēśvarau |
 parasparakr̥tāśvāsau kathayā pūrvavr̥ttayā ||
 
 > **Meaning 33:** "As they talked with each other, a deep affection grew
-> between them. There, those two renowned ones — the king of the Haris and the
-> king of men — reassured each other by sharing what had happened to them
+> between them. There, those two renowned ones, the king of the Haris and the
+> king of men, reassured each other by sharing what had happened to them
 > before.
 
 ---
 34.
 tatassa svāntayāmāsa sugrīvaṁ lakṣmaṇāgrajaḥ |
-strīhetorvālinā bhrātrā nirastam uru tejasā ||
+strīhētōrvālinā bhrātrā nirastam uru tējasā ||
 
 > **Meaning 34:** "Then Lakṣmaṇa's elder brother comforted Sugrīva, who had been
 > driven out over a woman by his brother Vālī, a being of immense might.
 
 ---
 35.
-tatastvan nāśajaṁ śokaṁ rāmasyākliṣṭakarmaṇaḥ |
-lakṣmaṇo vānarendrāya sugrīvāya nyavedayat ||
+tatastvan nāśajaṁ śōkaṁ rāmasyākliṣṭakarmaṇaḥ |
+lakṣmaṇō vānarēndrāya sugrīvāya nyavēdayat ||
 
 > **Meaning 35:** "After that, Lakṣmaṇa told Sugrīva, king of the vānaras,
-> about the grief that Rāma — tireless in all he does — felt at losing you.
+> about the grief that Rāma, tireless in all he does, felt at losing you.
 
 ---
 36.
-sa śrutvā vānarendrastu lakṣmaṇeneritaṁ vacaḥ |
+sa śrutvā vānarēndrastu lakṣmaṇēnēritaṁ vacaḥ |
 tadāsīn niṣprabhaḥ atyarthaṁ grahagrasta ivāṁśumān ||
 
 > **Meaning 36:** "When the vānara king heard what Lakṣmaṇa said, he lost all
@@ -287,11 +287,11 @@ tadāsīn niṣprabhaḥ atyarthaṁ grahagrasta ivāṁśumān ||
 
 ---
 37.
-tatastvadgātraśobhīni rakṣasā hriyamāṇayā |
-yāny ābharaṇajālāni pātitāni mahītale ||
+tatastvadgātraśōbhīni rakṣasā hriyamāṇayā |
+yāny ābharaṇajālāni pātitāni mahītalē ||
 
-> **Meaning 37:** "Then all the ornaments that had graced your body — the ones
-> you dropped to the ground as the rākṣasa was carrying you off —
+> **Meaning 37:** "Then all the ornaments that had graced your body, the ones
+> you dropped to the ground as the rākṣasa was carrying you off,
 
 ---
 38.
@@ -303,22 +303,22 @@ saṁhr̥ṣṭā darśayām āsuḥ gatiṁ tu na vidustava ||
 
 ---
 39.
-tāni rāmāya dattāni mayaivopahr̥tāni ca |
+tāni rāmāya dattāni mayaivōpahr̥tāni ca ||
 
 
 > **Meaning 39:** "Earlier, when those ornaments fell to the earth with a ringing sound, it was I who gathered them and handed them over to Sugrīva.
 
 ---
 40.
-svanavanty avakīrṇanti tasmin vihatacetasi |
-tāny aṅke darśanīyāni kr̥tvā bahuvidhaṁ tataḥ ||
+svanavanty avakīrṇanti tasmin vihatacētasi |
+tāny aṅkē darśanīyāni kr̥tvā bahuvidhaṁ tataḥ ||
 
 
 > **Meaning 40:** "Sugrīva then presented those jewels to Śrī Rāma. The moment he beheld them, his mind was shattered and he lost consciousness. Then, placing your beautiful ornaments in his lap, the divine-formed Rāma grieved in countless ways.
 
 ---
 41.
-tena devaprakāśena devena paridevitam |
+tēna dēvaprakāśēna dēvēna paridēvitam |
 paśyatastasyā rudataḥ tāmyataśca punaḥ punaḥ ||
 
 
@@ -326,10 +326,10 @@ paśyatastasyā rudataḥ tāmyataśca punaḥ punaḥ ||
 
 ---
 42.
-prādīpayan dāśaratheḥ tāni śokahutāśanam ||
+prādīpayan dāśarathēḥ tāni śōkahutāśanam ||
 
 43.
-śayitaṁ ca ciraṁ tena duḥkhārtena mahātmanā |
+śayitaṁ ca ciraṁ tēna duḥkhārtēna mahātmanā |
 mayāpi vividhairvākyaiḥ kr̥cchrād utthāpitaḥ punaḥ ||
 
 > **Meaning 42-43:** "n this way, the sight of those very ornaments continuously fanned the fire of his grief. Stricken with sorrow, the great-souled one lay on the ground for a long time. With many kinds of words, I managed with great difficulty to get him back on his feet.
@@ -337,7 +337,7 @@ mayāpi vividhairvākyaiḥ kr̥cchrād utthāpitaḥ punaḥ ||
 ---
 44.
 tāni dr̥ṣṭvā mahārhāṇi darśayitvā muhurmuhuḥ |
-rāghavaḥ sahasaumitriḥ sugrīve sa nyavedayat ||
+rāghavaḥ sahasaumitriḥ sugrīvē sa nyavēdayat ||
 
 > **Meaning 44:** "After looking at those precious ornaments and showing them
 > again and again, Rāghava, together with Saumitri, handed them over to
@@ -345,14 +345,14 @@ rāghavaḥ sahasaumitriḥ sugrīve sa nyavedayat ||
 
 ---
 45.
-sa tavādarśanād ārye rāghavaḥ paritapyate |
-mahatā jvalatā nityam agninevāgniparvataḥ ||
+sa tavādarśanād āryē rāghavaḥ paritapyatē |
+mahatā jvalatā nityam agninēvāgniparvataḥ ||
 
 > **Meaning 45:** "Noble lady, unable to see you, Rāghava is continually consumed by grief, blazing like a mighty mountain engulfed in a great flame.
 
 ---
 46.
-tvatkr̥te tam anidrā ca śokaścintā ca rāghavam |
+tvatkr̥tē tam anidrā ca śōkaścintā ca rāghavam |
 tāpayanti mahātmānam agnyagāram ivāgnayaḥ ||
 
 > **Meaning 46:** "Because of you, sleeplessness, grief, and worry torment the
@@ -360,8 +360,8 @@ tāpayanti mahātmānam agnyagāram ivāgnayaḥ ||
 
 ---
 47.
-tavādarśanaśokena rāghavaḥ pravicālyate |
-mahatā bhūmikampena mahān iva śiloccayaḥ ||
+tavādarśanaśōkēna rāghavaḥ pravicālyatē |
+mahatā bhūmikampēna mahān iva śilōccayaḥ ||
 
 > **Meaning 47:** "The grief of not seeing you shakes Rāghava to his core, like the
 > way a great earthquake shakes a mighty mountain.
@@ -369,7 +369,7 @@ mahatā bhūmikampena mahān iva śiloccayaḥ ||
 ---
 48.
 kānānāni suramyāṇi nadīprasravaṇāni ca |
-caran na ratim āpnoti tvam apaśyan nr̥pātmaje ||
+caran na ratim āpnōti tvam apaśyan nr̥pātmajē ||
 
 > **Meaning 48:** "Princess, he wanders through lovely forests, past rivers and
 > waterfalls, but without you he finds no joy in any of it.
@@ -377,15 +377,15 @@ caran na ratim āpnoti tvam apaśyan nr̥pātmaje ||
 ---
 49.
 sa tvāṁ manujaśārdūlaḥ kṣipraṁ prāpsyati rāghavaḥ |
-samitrabāndhavaṁ hatvā rāvaṇaṁ janakātmaje ||
+samitrabāndhavaṁ hatvā rāvaṇaṁ janakātmajē ||
 
-> **Meaning 49:** "Daughter of Janaka, Rāghava, that tiger among men, will soon
+> **Meaning 49:** "Daughter of Janaka, Rāghava, that foremost of men, will soon
 > win you back after killing Rāvaṇa along with his allies and kinsmen.
 
 ---
 50.
 sahitau rāmasugrīvāv ubhāv akurutāṁ tadā |
-samayaṁ vālinaṁ hantuṁ tava cānveṣaṇaṁ tathā ||
+samayaṁ vālinaṁ hantuṁ tava cānvēṣaṇaṁ tathā ||
 
 > **Meaning 50:** "Then Rāma and Sugrīva together made a pact: to kill Vālī,
 > and to search for you.
@@ -393,11 +393,11 @@ samayaṁ vālinaṁ hantuṁ tava cānveṣaṇaṁ tathā ||
 ---
 51.
 tatastābhyāṁ kumārābhyāṁ vīrābhyāṁ sa harīśvaraḥ |
-kiṣkindhāṁ samupāgamya vālī yuddhe nipātitaḥ ||
+kiṣkindhāṁ samupāgamya vālī yuddhē nipātitaḥ ||
 
 52.
-tato nihatya tarasā rāmo vālinam āhave |
-sarvarkṣaharisaṁghānāṁ sugrīvam akarot patim ||
+tatō nihatya tarasā rāmō vālinam āhavē |
+sarvarkṣaharisaṅghānāṁ sugrīvam akarōt patim ||
 
 > **Meaning 51-52:** "After that, the vānara king went to Kiṣkindhā with those
 > two heroic princes, and Vālī was struck down in battle. Having swiftly slain
@@ -406,8 +406,8 @@ sarvarkṣaharisaṁghānāṁ sugrīvam akarot patim ||
 
 ---
 53.
-rāmasugrīvayoraikyaṁ devy evaṁ samajāyata |
-hanūmantaṁ ca māṁ viddhi tayordūtam ihāgatam ||
+rāmasugrīvayōraikyaṁ dēvy ēvaṁ samajāyata |
+hanūmantaṁ ca māṁ viddhi tayōrdūtam ihāgatam ||
 
 > **Meaning 53:** "That, devī, is how the alliance between Rāma and Sugrīva came
 > about. Know that I am Hanumān, their messenger, who has come here.
@@ -415,7 +415,7 @@ hanūmantaṁ ca māṁ viddhi tayordūtam ihāgatam ||
 ---
 54.
 svarājyaṁ prāpya sugrīvaḥ samanīya mahāharīn |
-tvadarthaṁ preṣayām āsa diśo daśa mahābalān ||
+tvadarthaṁ prēṣayām āsa diśō daśa mahābalān ||
 
 > **Meaning 54:** "Once he had regained his kingdom, Sugrīva gathered the great
 > vānaras and, for your sake, sent those mighty warriors out in all ten
@@ -423,7 +423,7 @@ tvadarthaṁ preṣayām āsa diśo daśa mahābalān ||
 
 ---
 55.
-ādiṣṭā vānarendreṇa sugrīveṇa mahaujasaḥ |
+ādiṣṭā vānarēndrēṇa sugrīvēṇa mahaujasaḥ |
 adrirājapratīkāśāḥ sarvataḥ prasthitā mahīm ||
 
 > **Meaning 55:** "Commanded by Sugrīva, king of the vānaras, those powerful
@@ -434,13 +434,13 @@ adrirājapratīkāśāḥ sarvataḥ prasthitā mahīm ||
 
 56.
 tatastē mārgamāṇā vai sugrīvavacanāturāḥ |
-caranti vasudhāṁ kr̥tsnāṁ vayam anye ca vānarāḥ ||
+caranti vasudhāṁ kr̥tsnāṁ vayam anyē ca vānarāḥ ||
 
-> **Meaning 56:** "Pressed by Sugrīva's orders, they are roaming the whole earth
-> searching for you — we and the other vānaras alike.
+> **Meaning 56:** "Pressed by Sugrīva's orders, they are roaming the whole
+> earth searching for you, we and the other vānaras alike.
 
 57.
-aṅgado nāma lakṣmīvān vālisūnurmahābalaḥ |
+aṅgadō nāma lakṣmīvān vālisūnurmahābalaḥ |
 prasthitaḥ kapiśārdūlaḥ tribhāgabalasaṁvr̥taḥ ||
 
 > **Meaning 57:** "The splendid Aṅgada, mighty son of Vālī and a tiger among
@@ -448,15 +448,15 @@ prasthitaḥ kapiśārdūlaḥ tribhāgabalasaṁvr̥taḥ ||
 
 ---
 58.
-teṣāṁ no vipranaṣṭānāṁ vindhye parvatasattame |
-bhr̥śaṁ śokaparītanām ahorātragaṇā gatāḥ ||
+tēṣāṁ nō vipranaṣṭānāṁ vindhyē parvatasattamē |
+bhr̥śaṁ śōkaparītanām ahōrātragaṇā gatāḥ ||
 
 > **Meaning 58:** "We lost our way on the Vindhya, finest of mountains, and many
 > days and nights went by while we were overwhelmed with grief.
 
 ---
 59.
-te vayaṁ kāryanairāśyāt kālasyātikrameṇa ca |
+tē vayaṁ kāryanairāśyāt kālasyātikramēṇa ca |
 bhayācca kapirājasya prāṇāṁstyaktuṁ vyavasthitāḥ ||
 
 > **Meaning 59:** "Despairing of our mission, having overrun the time we were
@@ -465,37 +465,37 @@ bhayācca kapirājasya prāṇāṁstyaktuṁ vyavasthitāḥ ||
 ---
 60.
 vicitya vanadurgāṇi giriprasravaṇāni ca |
-anāsādya padaṁ devyāḥ prāṇāṁstyaktuṁ vyavasthitāḥ ||
+anāsādya padaṁ dēvyāḥ prāṇāṁstyaktuṁ vyavasthitāḥ ||
 
 > **Meaning 60:** "We had searched dense forests, mountains, and waterfalls
 > without finding any trace of the devī, so we resolved to give up our lives.
 
 ---
 61.
-tatastasya girermūrdhni vayaṁ prāyopaveśmahe |
-dṛṣṭvā prāyopaviṣṭāṁśca sarvānvānarapuṁgavān ||
+tatastasya girērmūrdhni vayaṁ prāyōpavēśmahē |
+dr̥ṣṭvā prāyōpaviṣṭāṁśca sarvānvānarapuṅgavān ||
 
 62.
-bhr̥śaṁ śokārṇave magnaḥ paryadevayad aṅgadaḥ |
-tava nāśaṁ ca vaidehi vālinaśca tathā vadham |
-prāyopaveśam asmākaṁ maraṇaṁ ca jaṭāyuṣaḥ ||
+bhr̥śaṁ śōkārṇavē magnaḥ paryadēvayad aṅgadaḥ |
+tava nāśaṁ ca vaidēhi vālinaśca tathā vadham |
+prāyōpavēśam asmākaṁ maraṇaṁ ca jaṭāyuṣaḥ ||
 
 > **Meaning 61-62:** "So we sat down on the summit of that mountain to fast
 > until death. Seeing all those bull-like vānaras fasting to die, Aṅgada sank
-> into an ocean of grief and lamented — Vaidehī — your loss, the killing of
-> Vālī, our fast unto death, and the death of Jaṭāyu.
+> into an ocean of grief and lamented, Vaidehī, your loss, the killing of Vālī,
+> our fast unto death, and the death of Jaṭāyu.
 
 ---
 63.
-teṣāṁ naḥ svāmisaṁdeśān nirāśānāṁ mumūrṣatām |
-kāryahetorivāyātaḥ śakunirvīryavān mahān ||
+tēṣāṁ naḥ svāmisandēśān nirāśānāṁ mumūrṣatām |
+kāryahētōrivāyātaḥ śakunirvīryavān mahān ||
 
 > **Meaning 63:** "Since the appointed time set by our king had passed, we abandoned all hope. As we sat there preparing to fast unto death, a massive and powerful bird arrived, as if drawn by providence.
 
 ---
 64.
-gr̥dhrarājasya sodaryaḥ saṁpātirnāma gr̥dhrarāṭ |
-śrutvā bhrātr̥vadhaṁ kopād idaṁ vacanam abravīt ||
+gr̥dhrarājasya sōdaryaḥ sampātirnāma gr̥dhrarāṭ |
+śrutvā bhrātr̥vadhaṁ kōpād idaṁ vacanam abravīt ||
 
 > **Meaning 64:** "It was Sampāti, king of the vultures, own brother of the
 > vulture king Jaṭāyu. Hearing that his brother had been killed, he spoke these
@@ -503,45 +503,45 @@ gr̥dhrarājasya sodaryaḥ saṁpātirnāma gr̥dhrarāṭ |
 
 ---
 65.
-yavīyān kena me bhrātā hataḥ kva ca vināśitaḥ |
-etad ākhyātum icchāmi bhavadbhirvānarottamāḥ ||
+yavīyān kēna mē bhrātā hataḥ kva ca vināśitaḥ |
+ētad ākhyātum icchāmi bhavadbhirvānarōttamāḥ ||
 
 > **Meaning 65:** "'Who killed my younger brother? Where was he struck down? I
 > want you to tell me this, best of the vānaras.'
 
 ---
 66.
-aṅgadaḥ akathayat tasya janasthāne mahad vadham |
-rakṣasā bhīmarūpeṇa tvām uddiśya yathātatham ||
+aṅgadaḥ akathayat tasya janasthānē mahad vadham |
+rakṣasā bhīmarūpēṇa tvām uddiśya yathātatham ||
 
 > **Meaning 66:** "Aṅgada recounted to him how Jaṭāyu was brutally slain in Janasthāna by a terrifying rākṣasa, fighting for your sake.
 
 ---
 67.
-jaṭāyostu vadhaṁ śrutvā duḥkhitaḥ saḥ aruṇātmajaḥ |
-tvām āha sa varārohe vasantīṁ rāvaṇālaye ||
+jaṭāyōstu vadhaṁ śrutvā duḥkhitaḥ saḥ aruṇātmajaḥ |
+tvām āha sa varārōhē vasantīṁ rāvaṇālayē ||
 
 > **Meaning 67:** "Grieved to hear of Jaṭāyu's death, that son of Aruṇa told us,
 > graceful lady, that you were living in Rāvaṇa's palace.
 
 ---
 68.
-tasya tad vacanaṁ śrutvā saṁpāteḥ prītivardhanam |
-aṅgadapramukhāḥ sarve tataḥ saṁprasthitā vayam ||
+tasya tad vacanaṁ śrutvā sampātēḥ prītivardhanam |
+aṅgadapramukhāḥ sarvē tataḥ samprasthitā vayam ||
 
 > **Meaning 68:** "Hearing Sampāti's words, which filled us with joy, all of us,
 > led by Aṅgada, set out from there.
 
 69.
-vindhyādutthāya saṁprāptāḥ sāgarasyāntamuttaram |
-tvaddarśanakr̥totsāhā hr̥ṣṭāstuṣṭāḥ plavaṁgamāḥ ||
+vindhyādutthāya samprāptāḥ sāgarasyāntamuttaram |
+tvaddarśanakr̥tōtsāhā hr̥ṣṭāstuṣṭāḥ plavaṅgamāḥ ||
 
 > **Meaning 69:** "Rising from the Vindhya, we Plavaṅgamas reached the northern
-> shore of the ocean — glad and delighted, and eager to see you.
+> shore of the ocean, glad and delighted, and eager to see you.
 
 ---
 70.
-aṅgadapramukhāḥ sarve velopāntamupasthitāḥ ||
+aṅgadapramukhāḥ sarvē vēlōpāntamupasthitāḥ ||
 
 71.
 cintāṁ jagmuḥ punarbhītāstvaddarśanasamutsukāḥ |
@@ -554,7 +554,7 @@ athāhaṁ harisainyasya sāgaraṁ dr̥śya sīdataḥ ||
 
 ---
 72.
-vyavadhūya bhayaṁ tīvraṁ yojanānāṁ śataṁ plutaḥ |
+vyavadhūya bhayaṁ tīvraṁ yōjanānāṁ śataṁ plutaḥ |
 laṅkā cāpi mayā rātrau praviṣṭā rākṣasākulā ||
 
 
@@ -563,16 +563,16 @@ laṅkā cāpi mayā rātrau praviṣṭā rākṣasākulā ||
 
 ---
 73.
-rāvaṇaśca mayā dr̥ṣṭaḥ tvaṁ ca śokanipīḍitā |
-etat te sarvam ākhyātaṁ yathāvr̥ttam anindite ||
+rāvaṇaśca mayā dr̥ṣṭaḥ tvaṁ ca śōkanipīḍitā |
+ētat tē sarvam ākhyātaṁ yathāvr̥ttam aninditē ||
 
 > **Meaning 73:** "I saw Rāvaṇa, and I saw you, crushed by grief. Faultless
 > lady, I have now told you everything just as it happened.
 
 ---
 74.
-abhibhāṣasva māṁ devi dūto dāśaratheraham |
-taṁ māṁ rāmakr̥todyogaṁ tvannimittam ihāgatam ||
+abhibhāṣasva māṁ dēvi dūtō dāśarathēraham |
+taṁ māṁ rāmakr̥tōdyōgaṁ tvannimittam ihāgatam ||
 
 
 > **Meaning 74:** "Speak to me, devī. I am the messenger of Daśaratha's son. I
@@ -580,7 +580,7 @@ taṁ māṁ rāmakr̥todyogaṁ tvannimittam ihāgatam ||
 
 ---
 75.
-sugrīva sacivaṁ devi budhyasva pavanātmajam |
+sugrīva sacivaṁ dēvi budhyasva pavanātmajam |
 kuśalī tava kākutsthaḥ sarvaśastrabhr̥tāṁ varaḥ ||
 
 
@@ -589,8 +589,8 @@ kuśalī tava kākutsthaḥ sarvaśastrabhr̥tāṁ varaḥ ||
 
 ---
 76.
-gurorārādhane yuktaḥ lakṣmaṇaśca sulakṣaṇaḥ |
-tasya vīryavato devi bhartustava hite rataḥ ||
+gurōrārādhanē yuktaḥ lakṣmaṇaśca sulakṣaṇaḥ |
+tasya vīryavatō dēvi bhartustava hitē rataḥ ||
 
 
 > **Meaning 76:** "And Lakṣmaṇa, who bears every auspicious mark, is devoted to
@@ -599,8 +599,8 @@ tasya vīryavato devi bhartustava hite rataḥ ||
 
 ---
 77.
-aham ekastu saṁprāptaḥ sugrīvavacanād iha |
-mayeyam asahāyena caratā kāmarūpiṇā |
+aham ēkastu samprāptaḥ sugrīvavacanād iha |
+mayēyam asahāyēna caratā kāmarūpiṇā |
 dakṣiṇā dig anukrāntā tvanmārgavicayaiṣiṇā ||
 
 > **Meaning 77:** "I have come here alone, at Sugrīva's word. Traveling without
@@ -609,11 +609,11 @@ dakṣiṇā dig anukrāntā tvanmārgavicayaiṣiṇā ||
 
 ---
 78.
-diṣṭyāhaṁ harisainyānāṁ tvannāśam anuśocatām |
+diṣṭyāhaṁ harisainyānāṁ tvannāśam anuśōcatām ||
 
 79.
-apaneṣyāmi saṁtāpaṁ tavābhigamaśaṁsanāt |
-diṣṭyā hi na mama vyarthaṁ devi sāgaralaṅghanam ||
+apanēṣyāmi santāpaṁ tavābhigamaśaṁsanāt |
+diṣṭyā hi na mama vyarthaṁ dēvi sāgaralaṅghanam ||
 
 
 > **Meaning 78-79:** "How fortunate! For the vānara armies, who are grieving over
@@ -622,8 +622,8 @@ diṣṭyā hi na mama vyarthaṁ devi sāgaralaṅghanam ||
 
 ---
 80.
-prāpsyāmy aham idaṁ diṣṭyā tvaddarśanakr̥taṁ yaśaḥ ||
-rāghavaśca mahāvīryaḥ kṣipraṁ tvām abhipatsyate |
+prāpsyāmy aham idaṁ diṣṭyā tvaddarśanakr̥taṁ yaśaḥ |
+rāghavaśca mahāvīryaḥ kṣipraṁ tvām abhipatsyatē |
 samitrabāndhavaṁ hatvā rāvaṇaṁ rākṣasādhipam ||
 
 > **Meaning 80:** "By good fortune I will win the glory of having found you. And
@@ -632,34 +632,34 @@ samitrabāndhavaṁ hatvā rāvaṇaṁ rākṣasādhipam ||
 
 ---
 81.
-mālyavān nāma vaidehi girīṇām uttamo giriḥ |
-tato gacchati gokarṇaṁ parvataṁ kesarī hariḥ ||
+mālyavān nāma vaidēhi girīṇām uttamō giriḥ |
+tatō gacchati gōkarṇaṁ parvataṁ kēsarī hariḥ ||
 
 > **Meaning 81:** "Vaidehī, there is a mountain called Malyavān, the finest of
 > mountains. From there, the vānara Kesarī went to Mount Gokarṇa.
 
 ---
 82.
-sa ca devarṣibhirdr̥ṣṭaḥ pitā mama mahākapiḥ |
-tīrthe nadīpateḥ puṇye śambasādanam uddharat ||
+sa ca dēvarṣibhirdr̥ṣṭaḥ pitā mama mahākapiḥ |
+tīrthē nadīpatēḥ puṇyē śambasādanam uddharat ||
 
 > **Meaning 82:** "A rākṣasa named Śambasādana was causing havoc at a holy tīrtha on the ocean shore. When the devas and ṛṣis prayed to him, my father, Kesari, vanquished that rākṣasa.
 
 ---
 83.
-tasyāhaṁ hariṇaḥ kṣetre jāto vātena maithili |
-hanūmān iti vikhyātaḥ loke svenaiva karmaṇā ||
+tasyāhaṁ hariṇaḥ kṣētrē jātō vātēna maithili |
+hanūmān iti vikhyātaḥ lōkē svēnaiva karmaṇā ||
 
 
 > **Meaning 83:** "Maithilī, By the grace of Vāyudeva, I was born as a son to Añjanādevī, the wife of that king of Kapis. Because of my deeds, I gained renown in the world as Hanuman.
 
 ---
 84.
-viśvāsārthaṁ tu vaidehi bharturuktā mayā guṇāḥ |
-acirād rāghavo devīṁ tvāmito nayitā'naghe |
+viśvāsārthaṁ tu vaidēhi bharturuktā mayā guṇāḥ |
+acirād rāghavō dēvīṁ tvāmitō nayitā'naghē ||
 
 85.
-evaṁ viśvāsitā sītā hetubhiḥ śokakarśitā |
+ēvaṁ viśvāsitā sītā hētubhiḥ śōkakarśitā |
 upapannairabhijñānaiḥ dūtaṁ tam avagacchati ||
 
 > **Meaning 84-85:** "Vaidehī, I have described your husband's qualities so
@@ -669,16 +669,16 @@ upapannairabhijñānaiḥ dūtaṁ tam avagacchati ||
 
 ---
 86.
-atulaṁ ca gatā harṣaṁ praharṣeṇa tu jānakī |
-netrābhyāṁ vakrapakṣmābhyāṁ mumocānandajaṁ jalam ||
+atulaṁ ca gatā harṣaṁ praharṣēṇa tu jānakī |
+nētrābhyāṁ vakrapakṣmābhyāṁ mumōcānandajaṁ jalam ||
 
 > **Meaning 86:** Jānakī was filled with boundless joy, and from her eyes with
 > their curved lashes she shed tears of happiness.
 
 ---
 87.
-cāru taccānanaṁ tasyāḥ tāmraśuklāyatekṣaṇam |
-aśobhata viśālākṣyā rāhumukta ivoḍurāṭ ||
+cāru taccānanaṁ tasyāḥ tāmraśuklāyatēkṣaṇam |
+aśōbhata viśālākṣyā rāhumukta ivōḍurāṭ ||
 
 
 > **Meaning 87:** The lovely face of that wide-eyed lady, with its long eyes of
@@ -686,25 +686,25 @@ aśobhata viśālākṣyā rāhumukta ivoḍurāṭ ||
 
 ---
 88.
-hanūmantaṁ kapiṁ vyaktaṁ manyate nānyatheti sā |
-athovāca hanūmāṁstām uttaraṁ priyadarśanām ||
+hanūmantaṁ kapiṁ vyaktaṁ manyatē nānyathēti sā |
+athōvāca hanūmāṁstām uttaraṁ priyadarśanām ||
 
 > **Meaning 88:** She was now sure that he was truly Hanumān the Kapi and no one
 > else. Then Hanumān spoke again to that lovely lady:
 
 ---
 89.
-etatte sarvamākhyātaṁ samāśvasihi maithili |
-kiṁ karomi kathaṁ vā te rocate pratiyāmyahaṁ ||
+ētattē sarvamākhyātaṁ samāśvasihi maithili |
+kiṁ karōmi kathaṁ vā tē rōcatē pratiyāmyahaṁ ||
 
 90.
-hate asure saṁyati śambasādane kapipravīreṇa maharṣicodanāt |
-tataḥ asmi vāyuprabhavo hi maithili prabhāvatastatpratimaśca vānaraḥ ||
+hatē asurē saṁyati śambasādanē kapipravīrēṇa maharṣicōdanāt |
+tataḥ asmi vāyuprabhavō hi maithili prabhāvatastatpratimaśca vānaraḥ ||
 
 > **Meaning 89-90:** "I have told you everything. Take heart, Maithilī. What
 > can I do for you? What would you like? I will go back now. When the asura
 > Śambasādana was killed in battle by that great vānara hero at the urging of
-> the maharṣis, I was born from the Wind, Maithilī — and I am a vānara equal to
+> the maharṣis, I was born from the Wind, Maithilī, and I am a vānara equal to
 > him in power."
 
 ---

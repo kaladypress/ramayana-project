@@ -2,7 +2,7 @@
 
 ---
 1.
-ity uktāḥ sītayā ghoraṁ rākṣasyaḥ krodhamūrchitāḥ |
+ity uktāḥ sītayā ghōraṁ rākṣasyaḥ krōdhamūrchitāḥ |
 kāścij jagmustad ākhyātuṁ rāvaṇasya tarasvinaḥ ||
 
 > **Meaning 1:** Having been spoken to thus in fearsome words
@@ -11,12 +11,12 @@ kāścij jagmustad ākhyātuṁ rāvaṇasya tarasvinaḥ ||
 
 ---
 2.
-tataḥ sītām upāgamya rākṣasyo ghoradarśanāḥ |
-punaḥ paruṣam ekārtham anarthārtham athābruvan ||
+tataḥ sītām upāgamya rākṣasyō ghōradarśanāḥ |
+punaḥ paruṣam ēkārtham anarthārtham athābruvan ||
 
 3.
-hantedānīṁ tavānārye sīte pāpaviniścaye |
-rākṣasyo bhakṣayiṣyanti māṁsam etad yathāsukham ||
+hantēdānīṁ tavānāryē sītē pāpaviniścayē |
+rākṣasyō bhakṣayiṣyanti māṁsam ētad yathāsukham ||
 
 > **Meaning 2-3:** Then the terrifying Rākṣasīs approached Sītā again and
 > spoke harsh words aimed solely at her ruin: "Well then, you wretched and
@@ -25,7 +25,7 @@ rākṣasyo bhakṣayiṣyanti māṁsam etad yathāsukham ||
 
 ---
 4.
-sītāṁ tābhiranāryābhiḥ dr̥ṣṭvā saṁtarjitāṁ tadā |
+sītāṁ tābhiranāryābhiḥ dr̥ṣṭvā santarjitāṁ tadā |
 rākṣasī trijaṭāvr̥ddhā śayānā vākyam abravīt ||
 
 > **Meaning 4:** Seeing Sītā being thus threatened by those
@@ -37,52 +37,49 @@ rākṣasī trijaṭāvr̥ddhā śayānā vākyam abravīt ||
 ātmānaṁ khādatānāryā na sītāṁ bhakṣayiṣyatha |
 janakasya sutām iṣṭāṁ snuṣāṁ daśarathasya ca ||
 
-> **Meaning 5:** "Devour yourselves, O ignoble ones! You
-> shall not consume Sītā — the beloved daughter of Janaka
-> and the daughter-in-law of Daśaratha!"
+> **Meaning 5:** "Devour yourselves, O ignoble ones! You will not consume Sītā,
+> the beloved daughter of Janaka and the daughter-in-law of Daśaratha!"
 
 ---
 6.
-svapnaḥ hi adya mayā dr̥ṣṭaḥ dāruṇo romaharṣaṇaḥ |
+svapnaḥ hi adya mayā dr̥ṣṭaḥ dāruṇō rōmaharṣaṇaḥ |
 rākṣasānām abhāvāya bharturasyā bhavāya ca ||
 
-> **Meaning 6:** "For I have seen a dream today — dreadful
-> and hair-raising — portending the destruction of the
-> Rākṣasas and the triumph of her husband!"
+> **Meaning 6:** "For I have seen a dream today, dreadful and hair-raising,
+> portending the destruction of the Rākṣasas and the triumph of her husband!"
 
 ---
 7.
-evam uktāstrijaṭayā rākṣasyaḥ krodhamūrchitāḥ |
-sarvā evābruvan bhītāḥ trijaṭāṁ tām idaṁ vacaḥ ||
+ēvam uktāstrijaṭayā rākṣasyaḥ krōdhamūrchitāḥ |
+sarvā ēvābruvan bhītāḥ trijaṭāṁ tām idaṁ vacaḥ ||
 
-> **Meaning 7:** Hearing Trijaṭā speak thus, all those
-> Rākṣasīs — though intoxicated with anger — became
-> frightened and addressed her with these words:
+> **Meaning 7:** Hearing Trijaṭā speak thus, all those Rākṣasīs, though
+> intoxicated with anger, became frightened and addressed her with these words:
 
 ---
 8.
-kathayasva tvayā dr̥ṣṭaḥ svapne ayaṁ kīdr̥śo niśi |
-tāsāṁ śrutvā tu vacanaṁ rākṣasīnāṁ mukhodgatam ||
+kathayasva tvayā dr̥ṣṭaḥ svapnē ayaṁ kīdr̥śō niśi |
+tāsāṁ śrutvā tu vacanaṁ rākṣasīnāṁ mukhōdgatam ||
 
 9.
-uvāca vacanaṁ kāle trijaṭāsvapnasaṁśritam |
+uvāca vacanaṁ kālē trijaṭāsvapnasaṁśritam |
 gajadantamayīṁ divyāṁ śibikām antarikṣagām ||
 
 10.
-yuktāṁ vājisahasreṇa svayam āsthāya rāghavaḥ |
-śuklamālyāṁbaradharō lakṣmaṇēna sahāgataḥ ||
+yuktāṁ vājisahasrēṇa svayam āsthāya rāghavaḥ |
+śuklamālyāmbaradharō lakṣmaṇēna sahāgataḥ ||
 
-> **Meaning 8-10:** "Tell us about this dream you had tonight — what was it
+> **Meaning 8-10:** "Tell us about this dream you had tonight; what was it
 > like?" Hearing the Rākṣasīs' words, Trijaṭā told them about the dream she had
-> seen at dawn: "I saw Rāghava wearing white garlands and white garments. He had
-> mounted a divine ivory palanquin that flies through the sky, drawn by a
+> seen at dawn: "I saw Rāghava wearing white garlands and white garments. He
+> had mounted a divine ivory palanquin that flies through the sky, drawn by a
 > thousand horses, and Lakṣmaṇa was with him."
 
 ---
 11.
-svapne cādya mayā dr̥ṣṭā sītā śuklāmbarāvr̥tā |
-sāgareṇa parikṣiptaṁ śvetaparvatam āsthitā |
-rāmeṇa saṁgatā sītā bhāskareṇa prabhā yathā ||
+svapnē cādya mayā dr̥ṣṭā sītā śuklāmbarāvr̥tā |
+sāgarēṇa parikṣiptaṁ śvētaparvatam āsthitā |
+rāmēṇa saṅgatā sītā bhāskarēṇa prabhā yathā ||
 
 > **Meaning 11:** "In my dream today, I saw Sītā dressed in white garments,
 > seated on a white mountain surrounded by the ocean. She was united with Rāma,
@@ -93,20 +90,20 @@ rāmeṇa saṁgatā sītā bhāskareṇa prabhā yathā ||
 rāghavaśca mayā dr̥ṣṭaḥ caturdantaṁ mahāgajam ||
 
 13.
-ārūḍhaḥ śailasaṁkāśaṁ cacāra sahalakṣmaṇaḥ |
-tatastau naraśārdūlau dīpyamānau svatejasā ||
+ārūḍhaḥ śailasaṅkāśaṁ cacāra sahalakṣmaṇaḥ |
+tatastau naraśārdūlau dīpyamānau svatējasā ||
 
 14.
 śuklamālyāmbaradharau jānakīṁ paryupasthitau |
-tatastasya nagasyāgre ākāśasthasya dantinaḥ ||
+tatastasya nagasyāgrē ākāśasthasya dantinaḥ ||
 
 15.
 bhartrā parigr̥hītasya jānakī skandham āśritā |
-bharturaṅkāt samutpatya tataḥ kamalalocanā ||
+bharturaṅkāt samutpatya tataḥ kamalalōcanā ||
 
 16.
 candrasūryau mayā dr̥ṣṭā pāṇibhyāṁ parimārjatī |
-tatastābhyāṁ kumārābhyām āsthitaḥ sa gajottamaḥ |
+tatastābhyāṁ kumārābhyām āsthitaḥ sa gajōttamaḥ |
 sītayā ca viśālākṣyā laṅkāyā upari sthitaḥ ||
 
 > **Meaning 12-16:** "I saw Rāghava, together with Lakṣmaṇa,
@@ -123,12 +120,12 @@ sītayā ca viśālākṣyā laṅkāyā upari sthitaḥ ||
 
 ---
 17.
-pāṇḍurarṣabhayuktena rathenāṣṭayujā svayam |
+pāṇḍurarṣabhayuktēna rathēnāṣṭayujā svayam |
 ihōpayātaḥ kākutsthaḥ sītayā saha bhāryayā ||
 
 18.
-śuklamālyāmbaradharaḥ lakṣmaṇena samāgataḥ |
-lakṣmaṇena saha bhrātrā sītayā saha bhāryayā ||
+śuklamālyāmbaradharaḥ lakṣmaṇēna samāgataḥ |
+lakṣmaṇēna saha bhrātrā sītayā saha bhāryayā ||
 
 > **Meaning 17-18:** "Rāma, son of Raghu, himself came here in a
 > chariot yoked to eight white bulls, together with his wife
@@ -144,21 +141,19 @@ lakṣmaṇēna saha bhrātrā sītayā saha vīryavān |
 20.
 uttarāṁ diśamālōkya jagāma puruṣōttamaḥ |
 ēvaṁ svapnē mayā dr̥ṣṭō rāmō viṣṇuparākramaḥ |
-lakṣmaṇēna saha bhrātrā sītayā saha bhāryayā || 20 ||
+lakṣmaṇēna saha bhrātrā sītayā saha bhāryayā ||
 
 21.
 na hi rāmō mahātējāḥ śakyō jētuṁ surāsuraiḥ |
-rākṣasairvāpi cānyairvā svargaḥ pāpajanairiva || 21 ||
+rākṣasairvāpi cānyairvā svargaḥ pāpajanairiva ||
 
-> **Meaning 19-21:** "The valiant one, together with his
-> brother Lakṣmaṇa and his wife Sītā, ascended the divine
-> Puṣpaka Vimāna, resplendent as the sun, and gazing toward
-> the northern direction, Puruṣōttama departed. Thus in my
-> dream I beheld Rāma, whose prowess equals that of Viṣṇu,
-> together with his brother Lakṣmaṇa and his wife Sītā.
-> Indeed, the supremely radiant Rāma cannot be conquered by
-> Suras or Asuras, by Rākṣasas or any others — just as
-> Svarga cannot be attained by the sinful."
+> **Meaning 19-21:** "The valiant one, together with his brother Lakṣmaṇa and
+> his wife Sītā, ascended the divine Puṣpaka Vimāna, resplendent as the sun,
+> and gazing toward the northern direction, Puruṣōttama departed. Thus in my
+> dream I beheld Rāma, whose prowess equals that of Viṣṇu, together with his
+> brother Lakṣmaṇa and his wife Sītā. Indeed, the supremely radiant Rāma cannot
+> be conquered by Suras or Asuras, by Rākṣasas or any others, just as Svarga
+> cannot be attained by the sinful."
 
 ---
 22.
@@ -166,18 +161,16 @@ rāvaṇaśca mayā dr̥ṣṭaḥ kṣitau tailasamukṣitaḥ ||
 
 23.
 raktavāsāḥ pibanmattaḥ karavīrakr̥tasrajaḥ |
-vimānāt puṣpakād adya rāvaṇaḥ patito bhuvi ||
+vimānāt puṣpakād adya rāvaṇaḥ patitō bhuvi ||
 
-> **Meaning 22-23:** "I also saw Rāvaṇa, his body smeared
-> with oil, lying upon the ground. Clad in red garments,
-> drinking and intoxicated, wearing garlands of Karavīra
-> flowers — Rāvaṇa had fallen from the Puṣpaka Vimāna
-> to the earth."
+> **Meaning 22-23:** "I also saw Rāvaṇa, his body smeared with oil, lying upon
+> the ground. Clad in red garments, drinking and intoxicated, wearing garlands
+> of Karavīra flowers, Rāvaṇa had fallen from the Puṣpaka Vimāna to the earth."
 
 ---
 24.
 kr̥ṣyapāṇaḥ striyā dr̥ṣṭaḥ muṇḍaḥ kr̥ṣṇāmbaraḥ punaḥ |
-rathena kharayuktena raktamālyānulepanaḥ ||
+rathēna kharayuktēna raktamālyānulēpanaḥ ||
 
 > **Meaning 24:** "Then again he was seen being dragged by a
 > woman, his head shaven, clad in black garments, mounted
@@ -186,7 +179,7 @@ rathena kharayuktena raktamālyānulepanaḥ ||
 
 ---
 25.
-pibaṁstailaṁ hasan nr̥tyan bhrāṁtacittākulēṁdriyaḥ |
+pibaṁstailaṁ hasan nr̥tyan bhrāntacittākulēndriyaḥ |
 gardabhēna yayau śīghraṁ dakṣiṇāṁ diśamāsthitaḥ ||
 
 26.
@@ -194,58 +187,54 @@ punarēva mayā dr̥ṣṭō rāvaṇaḥ rākṣasēśvaraḥ |
 patitaḥ avākchirā bhūmau gardabhādbhayamōhitaḥ ||
 
 27.
-sahasōtthāya saṁbhrāṁtō bhayārtaḥ madavihvalaḥ |
+sahasōtthāya sambhrāntō bhayārtaḥ madavihvalaḥ |
 unmatta iva digvāsāḥ durvākyaṁ pralapan bahu ||
 
 28.
-durgaṁdhaṁ dussahaṁ ghōraṁ timiraṁ narakōpamam |
-malapaṁkaṁ praviśyāśu magnastatra sa rāvaṇaḥ ||
+durgandhaṁ dussahaṁ ghōraṁ timiraṁ narakōpamam |
+malapaṅkaṁ praviśyāśu magnastatra sa rāvaṇaḥ ||
 
 29.
 prasthitaḥ dakṣiṇām āśāṁ praviṣṭaḥ kardamaṁ hradam |
-kaṇṭhe baddhvā daśagrīvaṁ pramadā raktavāsinī ||
+kaṇṭhē baddhvā daśagrīvaṁ pramadā raktavāsinī ||
 
 30.
 kālī kardamaliptāṅgī diśaṁ yāmyāṁ prakarṣati |
-ēvaṁ tatra mayā dr̥ṣṭaḥ kuṁbhakarṇō niśācaraḥ ||
+ēvaṁ tatra mayā dr̥ṣṭaḥ kumbhakarṇō niśācaraḥ ||
 
-> **Meaning 25-30:** "Drinking oil, laughing, dancing — his
-> mind deranged, his senses in disarray — he swiftly rode
-> a donkey toward the southern direction. Again I saw
-> Rāvaṇa, the Rākṣaseśvara, fallen headlong to the earth,
-> bewildered with terror from the donkey. Rising suddenly,
-> agitated, stricken with fear, reeling with intoxication,
-> like a madman, clad in nothing, babbling foul words —
-> he quickly entered a foul-smelling, unbearable, dreadful,
-> dark pit of filth, resembling Naraka, and sank into it.
-> Having set out toward the southern direction, he entered a
-> muddy pool. A woman clad in red, dark-complexioned, her
-> body smeared with mud, binding Daśagrīva by the neck, was
-> dragging him toward the direction of Yama. Thus was
-> Kumbhakarṇa, the night-stalker, also seen by me there."
+> **Meaning 25-30:** "Drinking oil, laughing, and dancing, his mind deranged
+> and his senses in disarray, he swiftly rode a donkey toward the southern
+> direction. Again I saw Rāvaṇa, the Rākṣaseśvara, fallen headlong to the
+> earth, bewildered with terror from the donkey. Rising suddenly, agitated,
+> stricken with fear, reeling with intoxication, like a madman, clad in
+> nothing, babbling foul words, he quickly entered a foul-smelling, unbearable,
+> dreadful, dark pit of filth, resembling Naraka, and sank into it. Having set
+> out toward the southern direction, he entered a muddy pool. A woman clad in
+> red, dark-complexioned, her body smeared with mud, binding Daśagrīva by the
+> neck, was dragging him toward the direction of Yama. Thus was Kumbhakarṇa,
+> the night-stalker, also seen by me there."
 
 ---
 31.
 rāvaṇasya sutāssarvē dr̥ṣṭāstaila samukṣitāḥ |
-varāheṇa daśagrīvaḥ śiṁśumāreṇa cendrajit |
-uṣṭreṇa kumbhakarṇaśca prayāto dakṣiṇāṁ diśam ||
+varāhēṇa daśagrīvaḥ śiṁśumārēṇa cēndrajit |
+uṣṭrēṇa kumbhakarṇaśca prayātō dakṣiṇāṁ diśam ||
 
-> **Meaning 31:** "All the sons of Rāvaṇa were seen smeared
-> with oil. Daśagrīva upon a boar, Indrajit upon a
-> crocodile, and Kumbhakarṇa upon a camel — all heading
-> toward the southern direction."
+> **Meaning 31:** "All the sons of Rāvaṇa were seen smeared with oil. Daśagrīva
+> upon a boar, Indrajit upon a crocodile, and Kumbhakarṇa upon a camel, all
+> heading toward the southern direction."
 
 ---
 32.
 ēkastatra mayā dr̥ṣṭaḥ śvētacchatrō vibhīṣaṇaḥ ||
 
 33.
-śuklamālyāṁbaradharaḥ śuklagaṁdhānulēpanaḥ |
-śaṁkhaduṁdhubhinirghōṣaiḥ nr̥ttagītairalaṁkr̥taḥ ||
+śuklamālyāmbaradharaḥ śuklagandhānulēpanaḥ |
+śaṅkhadundhubhinirghōṣaiḥ nr̥ttagītairalaṅkr̥taḥ ||
 
 34.
-āruhya śailasaṁkāśaṁ mēghastanitanissvanam |
-caturdaṁtaṁ gajaṁ divyaṁ āstē tatra vibhīṣaṇaḥ ||
+āruhya śailasaṅkāśaṁ mēghastanitanissvanam |
+caturdantaṁ gajaṁ divyaṁ āstē tatra vibhīṣaṇaḥ ||
 
 35.
 caturbhi ssacivaissārthaṁ vaihāyasamupasthitaḥ ||
@@ -254,20 +243,18 @@ caturbhi ssacivaissārthaṁ vaihāyasamupasthitaḥ ||
 samājaśca mahān vr̥ttaḥ gītavāditraniḥsvanaḥ |
 pibatāṁ raktamālyānāṁ rakṣasāṁ raktavāsasām ||
 
-> **Meaning 32-36:** "But one alone was seen by me there —
-> Vibhīṣaṇa, under a white parasol. Wearing white garlands
-> and garments, anointed with white sandal paste, adorned
-> with the resounding of conches and drums and with dance and
-> song — Vibhīṣaṇa sat upon a divine four-tusked elephant,
-> massive as a mountain, thundering like a cloud. Accompanied
-> by four ministers, he hovered in the sky. A grand assembly
-> had gathered, resounding with music and instruments, of
-> Rākṣasas wearing red garlands and red garments, drinking."
+> **Meaning 32-36:** "But one alone was seen by me there: Vibhīṣaṇa, under a
+> white parasol. Wearing white garlands and garments, anointed with white
+> sandal paste, adorned with the resounding of conches and drums and with dance
+> and song, Vibhīṣaṇa sat upon a divine four-tusked elephant, massive as a
+> mountain, thundering like a cloud. Accompanied by four ministers, he hovered
+> in the sky. A grand assembly had gathered, resounding with music and
+> instruments, of Rākṣasas wearing red garlands and red garments, drinking."
 
 ---
 37.
-laṅkā ceyaṁ purī ramyā savājirathasaṁkulā |
-sāgare patitā dr̥ṣṭā bhagnagopuratoraṇā ||
+laṅkā cēyaṁ purī ramyā savājirathasaṅkulā |
+sāgarē patitā dr̥ṣṭā bhagnagōpuratōraṇā ||
 
 > **Meaning 37:** "This beautiful city of Laṅkā, teeming
 > with horses and chariots, was seen fallen into the ocean,
@@ -275,76 +262,71 @@ sāgare patitā dr̥ṣṭā bhagnagopuratoraṇā ||
 
 ---
 38.
-laṁkā dr̥ṣṭā mayā svapnē rāvaṇēnābhirakṣitā |
+laṅkā dr̥ṣṭā mayā svapnē rāvaṇēnābhirakṣitā |
 dagdhā rāmasya dūtēna vānarēṇa tarasvinā ||
 
 39.
-pītva tailaṁ pranr̥ttāśca prahasantyo mahāsvanāḥ |
-laṅkāyāṁ bhasmarūkṣāyāṁ sarvā rākṣasayoṣitaḥ ||
+pītva tailaṁ pranr̥ttāśca prahasantyō mahāsvanāḥ |
+laṅkāyāṁ bhasmarūkṣāyāṁ sarvā rākṣasayōṣitaḥ ||
 
-> **Meaning 38-39:** "In my dream, I saw the Laṅkā
-> protected by Rāvaṇa — set ablaze by a swift Vānara. In that Laṅkā, reduced to rough
-> ashes, all the Rākṣasa women had drunk oil and were
-> dancing wildly, laughing aloud with terrible cries."
+> **Meaning 38-39:** "In my dream, I saw the Laṅkā protected by Rāvaṇa, set
+> ablaze by a swift Vānara. In that Laṅkā, reduced to rough ashes, all the
+> Rākṣasa women had drunk oil and were dancing wildly, laughing aloud with
+> terrible cries."
 
 ---
 40.
-kumbhakarṇādayaśceme sarve rākṣasapuṁgavāḥ |
-raktaṁ nivasanaṁ gr̥hya praviṣṭā gomayahrade ||
+kumbhakarṇādayaścēmē sarvē rākṣasapuṅgavāḥ |
+raktaṁ nivasanaṁ gr̥hya praviṣṭā gōmayahradē ||
 
-> **Meaning 40:** "All the foremost Rākṣasas — Kumbhakarṇa
-> and the rest — wearing red garments, had entered a pool
-> of cow dung."
+> **Meaning 40:** "All the foremost Rākṣasas, Kumbhakarṇa and the rest, wearing
+> red garments, had entered a pool of cow dung."
 
 ---
 41.
-apagacchata naśyadhvaṁ sītām āpnoti rāghavaḥ |
-ghātayet paramāmarṣī sarvaiḥ sārdhaṁ hi rākṣasaiḥ ||
+apagacchata naśyadhvaṁ sītām āpnōti rāghavaḥ |
+ghātayēt paramāmarṣī sarvaiḥ sārdhaṁ hi rākṣasaiḥ ||
 
-> **Meaning 41:** "Begone! Perish! Rāghava shall recover
-> Sītā. That supremely wrathful one will slay all the
-> Rākṣasas together."
+> **Meaning 41:** "Begone! Perish! Rāghava will recover Sītā. That supremely
+> wrathful one will slay all the Rākṣasas together."
 
 ---
 42.
 priyāṁ bahumatāṁ bhāryāṁ vanavāsam anuvratām |
 bhartsitāṁ tarjitāṁ vāpi nānumaṁsyati rāghavaḥ ||
 
-> **Meaning 42:** "His beloved and highly esteemed wife, who
-> followed him loyally into the forest exile — whether
-> she is rebuked or threatened — Rāghava will never
-> forgive it."
+> **Meaning 42:** "His beloved and highly esteemed wife, who followed him
+> loyally into the forest exile: whether she is rebuked or threatened, Rāghava
+> will never forgive it."
 
 ---
 43.
-tad alaṁ krūravākyairvaḥ sāntvam evābhidhīyatām |
-abhiyācāma vaidehīm etad dhi mama rocate ||
+tad alaṁ krūravākyairvaḥ sāntvam ēvābhidhīyatām |
+abhiyācāma vaidēhīm ētad dhi mama rōcatē ||
 
-> **Meaning 43:** "Therefore, enough of your cruel words! Let
-> only soothing words be spoken. Let us entreat Vaidehī —
-> this is what I advise."
+> **Meaning 43:** "Therefore, enough of your cruel words! Let only soothing
+> words be spoken. Let us entreat Vaidehī; this is what I advise."
 
 ---
 44.
-yasyā hy evaṁ vidhaḥ svapnaḥ duḥkhitāyāḥ pradr̥śyate |
-sā duḥkhairbahubhirmuktā priyaṁ prāpnoty anuttamam ||
+yasyā hy ēvaṁ vidhaḥ svapnaḥ duḥkhitāyāḥ pradr̥śyatē |
+sā duḥkhairbahubhirmuktā priyaṁ prāpnōty anuttamam ||
 
 > **Meaning 44:** "When a dream like this is seen about a woman in sorrow, she will be freed from all her suffering and attain supreme happiness."
 
 ---
 45.
 bhartsitām api yācadhvaṁ rākṣasyaḥ kiṁ vivakṣayā |
-rāghavād dhi bhayaṁ ghoraṁ rākṣasānām upasthitam ||
+rāghavād dhi bhayaṁ ghōraṁ rākṣasānām upasthitam ||
 
-> **Meaning 45:** "Even though she has been threatened,
-> entreat her, O Rākṣasīs — what more is there to say?
-> For a terrible fear from Rāghava looms over all the
-> Rākṣasas."
+> **Meaning 45:** "Even though she has been threatened, entreat her, O
+> Rākṣasīs; what more is there to say? For a terrible fear from Rāghava looms
+> over all the Rākṣasas."
 
 ---
 46.
 praṇipāta prasannā hi maithilī janakātmajā |
-alam eṣā paritrātuṁ rākṣasyo mahato bhayāt ||
+alam ēṣā paritrātuṁ rākṣasyō mahatō bhayāt ||
 
 > **Meaning 46:** "Maithilī, the daughter of Janaka, is
 > gracious when approached with humility. She alone is
@@ -352,16 +334,16 @@ alam eṣā paritrātuṁ rākṣasyo mahato bhayāt ||
 
 ---
 47.
-api cāsyā viśālākṣyā na kiṁ cid upalakṣaye |
-viruddham api cāṅgeṣu susūkṣmam api lakṣmaṇam ||
+api cāsyā viśālākṣyā na kiṁ cid upalakṣayē |
+viruddham api cāṅgēṣu susūkṣmam api lakṣmaṇam ||
 
 > **Meaning 47:** "Moreover, I do not see even the slightest inauspicious mark
 > anywhere on the body of this wide-eyed princess."
 
 ---
 48.
-chāyā vaiguṇya mātraṁ tu śaṅke duḥkham upasthitam |
-aduḥkhārhām imāṁ devīṁ vaihāyasam upasthitām ||
+chāyā vaiguṇya mātraṁ tu śaṅkē duḥkham upasthitam |
+aduḥkhārhām imāṁ dēvīṁ vaihāyasam upasthitām ||
 
 > **Meaning 48:** "I suspect her suffering is merely a passing
 > shadow of ill fortune. This divine lady, who does not
@@ -369,17 +351,16 @@ aduḥkhārhām imāṁ devīṁ vaihāyasam upasthitām ||
 
 ---
 49.
-arthasiddhiṁ tu vaidehyāḥ paśyāmy aham upasthitām |
-rākṣasendravināśaṁ ca vijayaṁ rāghavasya ca ||
+arthasiddhiṁ tu vaidēhyāḥ paśyāmy aham upasthitām |
+rākṣasēndravināśaṁ ca vijayaṁ rāghavasya ca ||
 
-> **Meaning 49:** "I foresee the fulfilment of Vaidehī's
-> purpose drawing near — along with the destruction of the
-> Rākṣasendra and the victory of Rāghava."
+> **Meaning 49:** "I foresee the fulfilment of Vaidehī's purpose drawing near,
+> along with the destruction of the Rākṣasendra and the victory of Rāghava."
 
 ---
 50.
-nimittabhūtam etat tu śrotum asyā mahat priyam |
-dr̥śyate ca sphurac cakṣuḥ padmapatram ivāyatam ||
+nimittabhūtam ētat tu śrōtum asyā mahat priyam |
+dr̥śyatē ca sphurac cakṣuḥ padmapatram ivāyatam ||
 
 > **Meaning 50:** "This is an omen indicating that she will
 > soon hear tidings of great joy. See how her eye, broad as
@@ -387,28 +368,27 @@ dr̥śyate ca sphurac cakṣuḥ padmapatram ivāyatam ||
 
 ---
 51.
-īṣac ca hr̥ṣito vāsyā dakṣiṇāyā hy adakṣiṇaḥ |
-akasmād eva vaidehyā bāhurekaḥ prakampate ||
+īṣac ca hr̥ṣitō vāsyā dakṣiṇāyā hy adakṣiṇaḥ |
+akasmād ēva vaidēhyā bāhurēkaḥ prakampatē ||
 
 52.
-kareṇuhastapratimaḥ savyaścoruranuttamaḥ |
-vepan sūcayatīvāsyā rāghavaṁ purataḥ sthitam ||
+karēṇuhastapratimaḥ savyaścōruranuttamaḥ |
+vēpan sūcayatīvāsyā rāghavaṁ purataḥ sthitam ||
 
-> **Meaning 51-52:** "The inauspicious right side of her
-> garment is slightly ruffled. Suddenly, one arm of
-> Vaidehī's trembles of its own accord. And her left thigh,
-> exquisite as the trunk of a she-elephant — quivering, it
-> seems to herald that Rāghava stands before her."
+> **Meaning 51-52:** "The inauspicious right side of her garment is slightly
+> ruffled. Suddenly, one arm of Vaidehī's trembles of its own accord. And her
+> left thigh, exquisite as the trunk of a she-elephant, quivering; it seems to
+> herald that Rāghava stands before her."
 
 ---
 53.
-pakṣī ca śākhā nilayaṁ praviṣṭaḥ punaḥ punaścottamasāntvavādī |
-sukhāgatāṁ vācam udīrayāṇaḥ punaḥ punaścodayatīva hr̥ṣṭaḥ ||
+pakṣī ca śākhā nilayaṁ praviṣṭaḥ punaḥ punaścōttamasāntvavādī |
+sukhāgatāṁ vācam udīrayāṇaḥ punaḥ punaścōdayatīva hr̥ṣṭaḥ ||
 
-> **Meaning 53:** "A bird has entered its nest on a branch and is singing sweetly
-> again and again. It seems to comfort her and joyously urge her on, as if to
-> say, 'Sītā, do not fear! Rāma is right before you—speak words of welcome to
-> him!'"
+> **Meaning 53:** "A bird has entered its nest on a branch and is singing
+> sweetly again and again. It seems to comfort her and joyously urge her on, as
+> if to say, 'Sītā, do not fear! Rāma is right before you; speak words of
+> welcome to him!'"
 
 ---
 

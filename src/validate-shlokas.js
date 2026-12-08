@@ -38,8 +38,8 @@ const VULGATE_SITE = {
 
 // Tokenize an ISO-15919 string into ordered vowel and consonant tokens.
 // Also includes legacy IAST vowels (e, o, ṛ, ṝ, ḷ, ḹ) and ṃ so Step 2 syllable counts remain accurate even when Step 1 flags IAST characters.
-const TOKEN_RE = /(r\u0325\u0304|l\u0325\u0304|r\u0325|l\u0325|ai|au|kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[āīūēōaiueo\u1e5b\u1e5d\u1e37\u1e39]|[kgṅcjñṭḍṇtdnpbmyrlvśṣsh]|[ṁḥ\u1e43']|\s+|\|\|?)/g;
-const STRICT_ISO_TOKEN_RE = /(r\u0325\u0304|l\u0325\u0304|r\u0325|l\u0325|ai|au|kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[āīūēōaiu]|[kgṅcjñṭḍṇtdnpbmyrlvśṣsh]|[ṁḥ']|\s+|\|\|?)/g;
+const TOKEN_RE = /(r\u0325\u0304|l\u0325\u0304|r\u0325|l\u0325|ai|au|kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[āīūēōaiueo\u1e5b\u1e5d\u1e37\u1e39]|m\u0310|[kgṅcjñṭḍṇtdnpbmyrlvśṣsh]|[ṁḥ\u1e43']|\s+|\|\|?)/g;
+const STRICT_ISO_TOKEN_RE = /(r\u0325\u0304|l\u0325\u0304|r\u0325|l\u0325|ai|au|kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[āīūēōaiu]|m\u0310|[kgṅcjñṭḍṇtdnpbmyrlvśṣsh]|[ṁḥ']|\s+|\|\|?)/g;
 
 const VOWELS = new Set(['a', 'ā', 'i', 'ī', 'u', 'ū', 'r\u0325', 'r\u0325\u0304', 'l\u0325', 'l\u0325\u0304', 'ē', 'ō', 'ai', 'au', 'e', 'o', '\u1e5b', '\u1e5d', '\u1e37', '\u1e39']);
 const LONG_VOWELS = new Set(['ā', 'ī', 'ū', 'r\u0325\u0304', 'l\u0325\u0304', 'ē', 'ō', 'ai', 'au', 'e', 'o', '\u1e5d', '\u1e39']);
@@ -201,6 +201,13 @@ function runStep1(parsed) {
       continue;
     }
 
+    // Detect 4-line classical-metre verses (4 quarter-verse pādas, as opposed to 4-line Anuṣṭubh of ~16 syl/line).
+    // In 4-line classical metres, lines 1 and 3 (odd pādas) do not require a trailing "|"; line 2 ends with "|" and line 4 with "||".
+    const isFourLineClassical = v.lines.length === 4 && !v.lines.every(l => {
+      const c = analyzeLineSyllables(l.text).length;
+      return c >= 15 && c <= 17;
+    });
+
     // 1b. Danda, ISO-15919 whitelist, and Parasavarna check on each line
     v.lines.forEach((lObj, idx) => {
       const isLast = idx === v.lines.length - 1;
@@ -210,6 +217,10 @@ function runStep1(parsed) {
       if (isLast) {
         if (!line.endsWith('||')) {
           issues.push({ lineNo: lObj.lineNo, verse: v.label, step: 1, severity: 'ERROR', msg: `Final line of verse ${v.label} must end with "||"` });
+        }
+      } else if (isFourLineClassical && (idx === 0 || idx === 2)) {
+        if (line.endsWith('||')) {
+          issues.push({ lineNo: lObj.lineNo, verse: v.label, step: 1, severity: 'ERROR', msg: `Non-final line ${idx + 1} of verse ${v.label} must not end with "||"` });
         }
       } else {
         if (!line.endsWith('|') || line.endsWith('||')) {
@@ -307,7 +318,7 @@ function analyzeLineSyllables(lineText) {
     let followingConsonants = 0;
     let j = i + 1;
     while (j < tokens.length && !VOWELS.has(tokens[j])) {
-      if (tokens[j] === 'ṁ' || tokens[j] === 'ḥ') {
+      if (tokens[j] === 'ṁ' || tokens[j] === 'ḥ' || tokens[j] === 'm\u0310') {
         hasAnusvaraVisarga = true;
       } else if (CONSONANTS.has(tokens[j])) {
         followingConsonants++;

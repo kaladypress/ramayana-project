@@ -2,8 +2,8 @@
 
 ---
 1.
-tataḥ sa kiṁkarān hatvā hanūmān dhyānam āsthitaḥ |
-vanaṁ bhagnaṁ mayā caityaprāsādo na vināśitaḥ ||
+tataḥ sa kiṅkarān hatvā hanūmān dhyānam āsthitaḥ |
+vanaṁ bhagnaṁ mayā caityaprāsādō na vināśitaḥ ||
 
 
 
@@ -12,21 +12,21 @@ vanaṁ bhagnaṁ mayā caityaprāsādo na vināśitaḥ ||
 
 ---
 2.
-tasmāt prāsādam apy evam imaṁ vidhvaṁsayāmy aham |
-iti saṁcintya hanumān manasā darśayan balam ||
+tasmāt prāsādam apy ēvam imaṁ vidhvaṁsayāmy aham |
+iti sañcintya hanumān manasā darśayan balam ||
 
 3.
-caityaprāsādam āplutya meruśr̥ṅgam ivonnatam |
-āruroha hariśreṣṭhaḥ hanūmān mārutātmajaḥ ||
+caityaprāsādam āplutya mēruśr̥ṅgam ivōnnatam |
+ārurōha hariśrēṣṭhaḥ hanūmān mārutātmajaḥ ||
 
 > **Meaning 2-3:** So I'll tear down this palace too." With that thought,
 > Hanumān, best of the Haris, decided to show his strength. He leapt onto the
-> Caitya palace, which rose high like the peak of Meru, and climbed up it —
+> Caitya palace, which rose high like the peak of Meru, and climbed up it,
 > Hanumān, son of Māruta.
 
 ---
 4.
-āruhya girisaṁkāśaṁ prāsādaṁ hariyūthapaḥ |
+āruhya girisaṅkāśaṁ prāsādaṁ hariyūthapaḥ |
 babhau sa sumahātējāḥ pratisūrya ivōditaḥ ||
 
 > **Meaning 4:** Having climbed the palace, which looked like a mountain,
@@ -35,8 +35,8 @@ babhau sa sumahātējāḥ pratisūrya ivōditaḥ ||
 
 ---
 5.  
-saṁpradhr̥ṣya ca durdharṣaḥ caityaprāsādam unnatam |
-hanūmān prajvalam̐l lakṣmyā pāriyātropamaḥ abhavat ||
+sampradhr̥ṣya ca durdharṣaḥ caityaprāsādam unnatam |
+hanūmān prajvalam̐l lakṣmyā pāriyātrōpamaḥ abhavat ||
 
 > **Meaning 5:** Hanumān, unstoppable, overpowered the towering Caitya palace.
 > Blazing with radiance, he stood there like the Pāriyātra mountain.
@@ -44,15 +44,15 @@ hanūmān prajvalam̐l lakṣmyā pāriyātropamaḥ abhavat ||
 ---
 6.
 sa bhūtvā tu mahākāyaḥ hanūmān mārutātmajaḥ |
-dhr̥ṣṭam āsphoṭayām āsa laṅkāṁ śabdena pūrayan ||
+dhr̥ṣṭam āsphōṭayām āsa laṅkāṁ śabdēna pūrayan ||
 
 > **Meaning 6:** Then Hanumān, son of Māruta, grew to a huge size. He slapped
 > his arms boldly and filled all of Laṅkā with the sound.
 
 ---
 7.
-tasyāsphoṭitaśabdena mahatā śrotraghātinā |
-peturvihaṁgā gaganād uccaiścedam aghoṣayat ||
+tasyāsphōṭitaśabdēna mahatā śrōtraghātinā |
+pēturvihaṅgā gaganād uccaiścēdam aghōṣayat ||
 
 > **Meaning 7:** That loud, ear-splitting slap made birds fall from the sky.
 > Then he shouted these words in a booming voice:
@@ -60,14 +60,14 @@ peturvihaṁgā gaganād uccaiścedam aghoṣayat ||
 ---
 8.
 astravijjayatāṁ rāmaḥ lakṣmaṇaśca mahābalaḥ |
-rājā jayati sugrīvaḥ rāghaveṇābhipālitaḥ ||
+rājā jayati sugrīvaḥ rāghavēṇābhipālitaḥ ||
 
 > **Meaning 8:** "Victory to Rāma, the master of weapons, and to mighty
 > Lakṣmaṇa! Victory to King Sugrīva, who is protected by Rāghava!
 
 ---
 9.
-dāsaḥ ahaṁ kosalendrasya rāmasyākliṣṭakarmaṇaḥ |
+dāsaḥ ahaṁ kōsalēndrasya rāmasyākliṣṭakarmaṇaḥ |
 hanumāñ śatrusainyānāṁ nihantā mārutātmajaḥ ||
 
 > **Meaning 9:** I am the servant of Rāma, king of Kosala, whose deeds are never
@@ -75,7 +75,7 @@ hanumāñ śatrusainyānāṁ nihantā mārutātmajaḥ ||
 
 ---
 10.
-na rāvaṇasahasraṁ me yuddhe pratibalaṁ bhavet |
+na rāvaṇasahasraṁ mē yuddhē pratibalaṁ bhavēt |
 śilābhistu praharataḥ pādapaiśca sahasraśaḥ ||
 
 > **Meaning 10:** Even a thousand Rāvaṇas could not match me in battle, as I
@@ -84,14 +84,14 @@ na rāvaṇasahasraṁ me yuddhe pratibalaṁ bhavet |
 ---
 11.
 ardayitvā purīṁ laṅkām abhivādya ca maithilīm |
-samr̥ddhārtho gamiṣyāmi miṣatāṁ sarvarakṣasām ||
+samr̥ddhārthō gamiṣyāmi miṣatāṁ sarvarakṣasām ||
 
 > **Meaning 11:** I will crush the city of Laṅkā, bow to Maithilī, and leave
 > with my purpose fulfilled, while all the Rākṣasas look on."
 
 ---
 12.
-evam uktvā vimānasthaḥ caityasthān haripuṁgavaḥ |
+ēvam uktvā vimānasthaḥ caityasthān haripuṅgavaḥ |
 nanāda bhīmanirhrādaḥ rakṣasāṁ janayan bhayam ||
 
 > **Meaning 12:** Having said this from atop the palace, Hanumān, bull among the
@@ -99,12 +99,12 @@ nanāda bhīmanirhrādaḥ rakṣasāṁ janayan bhayam ||
 
 ---
 13.
-tena śabdena mahatā caityapālāḥ śataṁ yayuḥ |
+tēna śabdēna mahatā caityapālāḥ śataṁ yayuḥ |
 gr̥hītvā vividhān astrān prāsān khaḍgān paraśvadhān ||
 
 14.
-visr̥janto mahākṣayā mārutiṁ paryavārayan |
-tē gadābhirvicitrābhiḥ parighaiḥ kāṁcanāṁgadaiḥ ||
+visr̥jantō mahākṣayā mārutiṁ paryavārayan |
+tē gadābhirvicitrābhiḥ parighaiḥ kāñcanāṅgadaiḥ ||
 > **Meaning 13-14:** At that great roar, a hundred guards of the Caitya palace
 > rushed out. They carried many kinds of weapons: spears, swords and axes. With
 > fierce eyes they hurled them and surrounded Māruti, striking with colorful
@@ -113,7 +113,7 @@ tē gadābhirvicitrābhiḥ parighaiḥ kāṁcanāṁgadaiḥ ||
 ---
 15.
 ājaghnurvānaraśrēṣṭhaṁ bāṇaiścādityasannibhaiḥ |
-āvarta iva gaṅgāyāḥ toyasya vipulo mahān ||
+āvarta iva gaṅgāyāḥ tōyasya vipulō mahān ||
 
 
 > **Meaning 15:** They struck the best of the Vānaras with arrows that blazed
@@ -122,21 +122,21 @@ tē gadābhirvicitrābhiḥ parighaiḥ kāṁcanāṁgadaiḥ ||
 
 ---
 16.
-parikṣipya hariśreṣṭhaṁ sa babhau rakṣasāṁ gaṇaḥ |
-tato vātātmajaḥ kruddhaḥ bhīmarūpaṁ samāsthitaḥ ||
+parikṣipya hariśrēṣṭhaṁ sa babhau rakṣasāṁ gaṇaḥ |
+tatō vātātmajaḥ kruddhaḥ bhīmarūpaṁ samāsthitaḥ ||
 
 > **Meaning 16:** The mass of Rākṣasas, closing in around Hariśreṣṭha, looked
 > magnificent. Then Vātātmaja flew into a rage and took on a terrifying form.
 
 ---
 17.
-prāsādasya mahāṁstasya stambhaṁ hemapariṣkr̥tam |
-utpāṭayitvā vegena hanūmān mārutātmajaḥ ||
+prāsādasya mahāṁstasya stambhaṁ hēmapariṣkr̥tam |
+utpāṭayitvā vēgēna hanūmān mārutātmajaḥ ||
 
 
 18.
 tatastaṁ bhrāmayām āsa śatadhāraṁ mahābalaḥ |
-tatra cāgnissamabhavat prāsādaścāpyadahyata || 18 ||
+tatra cāgnissamabhavat prāsādaścāpyadahyata ||
 
 > **Meaning 17-18:** Hanumān, son of Māruta, tore a huge pillar decorated with
 > gold out of that palace in one forceful pull. Mighty Hanumān whirled it
@@ -145,8 +145,8 @@ tatra cāgnissamabhavat prāsādaścāpyadahyata || 18 ||
 
 ---
 19.
-dahyamānaṁ tatō dr̥ṣṭvā prāsādaṁ hariyūthapaḥ
-sa rākṣasaśataṁ hatvā vajreṇendra ivāsurān |
+dahyamānaṁ tatō dr̥ṣṭvā prāsādaṁ hariyūthapaḥ |
+sa rākṣasaśataṁ hatvā vajrēṇēndra ivāsurān |
 antarikṣasthitaḥ śrīmān idaṁ vacanam abravīt ||
 
 > **Meaning 19:** Seeing the palace burning, Hanumān, leader of the Hari troops,
@@ -158,8 +158,8 @@ antarikṣasthitaḥ śrīmān idaṁ vacanam abravīt ||
 mādr̥śānāṁ sahasrāṇi visr̥ṣṭāni mahātmanām ||
 
 21.
-balināṁ vānarendrāṇāṁ sugrīvavaśavartinām |
-aṭaṁti vasudhāṁ kr̥tsnāṁ vayamanyē ca vānarāḥ || 21 ||
+balināṁ vānarēndrāṇāṁ sugrīvavaśavartinām |
+aṭanti vasudhāṁ kr̥tsnāṁ vayamanyē ca vānarāḥ ||
 
 > **Meaning 20-21:** "Thousands of great and powerful Vānara chiefs like me have
 > been sent out, living under Sugrīva's command. We and many other Vānaras are
@@ -170,8 +170,9 @@ aṭaṁti vasudhāṁ kr̥tsnāṁ vayamanyē ca vānarāḥ || 21 ||
 daśanāgabalāḥ kēcit kēciddaśaguṇōttarāḥ |
 kēcinnāgasahasrasya babhūvustulyavikramāḥ ||
 
-saṁti caughabalāḥ kēcit kēcidvāyubalōpamāḥ |
-apramēyabalāścānyē tatrāsan hariyūthapāḥ || 23 ||
+23.
+santi caughabalāḥ kēcit kēcidvāyubalōpamāḥ |
+apramēyabalāścānyē tatrāsan hariyūthapāḥ ||
 
 > **Meaning 22-23:** Some have the strength of ten elephants, some ten times more.
 > Some match a thousand elephants in valor. Some are as strong as a flood, and
@@ -180,7 +181,7 @@ apramēyabalāścānyē tatrāsan hariyūthapāḥ || 23 ||
 
 ---
 24.
-īdr̥gvidhaistu haribhiḥ vr̥tō daṁtanakhāyudhaiḥ |
+īdr̥gvidhaistu haribhiḥ vr̥tō dantanakhāyudhaiḥ |
 śatai śśatasahasraiśca kōṭībhirayutairapi ||
 
 > **Meaning 24:** Surrounded by Haris like these, armed with teeth and claws, in
@@ -189,9 +190,9 @@ apramēyabalāścānyē tatrāsan hariyūthapāḥ || 23 ||
 ---
 25.
 āgamiṣyati sugrīvaḥ sarvēṣāṁ vō niṣūdanaḥ |
-nēyamasti purī laṁkā na yūyaṁ na ca rāvaṇaḥ |
-yasmādikṣvākunāthēna baddhaṁ vairaṁ mahātmanā || 25 ||
+nēyamasti purī laṅkā na yūyaṁ na ca rāvaṇaḥ |
+yasmādikṣvākunāthēna baddhaṁ vairaṁ mahātmanā ||
 
-> **Meaning 25:** Sugrīva will come, and he will be the end of every one of you.
-> This city of Laṅkā will not remain, nor will you, nor Rāvaṇa — because the
-> great ruler of the Ikṣvākus has declared this feud."
+> **Meaning 25:** Sugrīva will come, and he will be the end of every one of
+> you. This city of Laṅkā will not remain, nor will you, nor Rāvaṇa, because
+> the great ruler of the Ikṣvākus has declared this feud."

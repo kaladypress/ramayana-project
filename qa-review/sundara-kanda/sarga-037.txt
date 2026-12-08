@@ -3,7 +3,7 @@
 ---
 1.
 sītā tad vacanaṁ śrutvā pūrṇacandranibhānanā |
-hanūmantam uvācedaṁ dharmārthasahitaṁ vacaḥ ||
+hanūmantam uvācēdaṁ dharmārthasahitaṁ vacaḥ ||
 
 > **Meaning 1:** Hearing those words, Sītā, whose face was like the full moon,
 > said this to Hanumān, words full of dharma and good sense:
@@ -11,32 +11,32 @@ hanūmantam uvācedaṁ dharmārthasahitaṁ vacaḥ ||
 ---
 2.
 amr̥taṁ viṣasaṁsr̥ṣṭaṁ tvayā vānarabhāṣitam |
-yacca nānyamanā rāmaḥ yacca śokaparāyaṇaḥ ||
+yacca nānyamanā rāmaḥ yacca śōkaparāyaṇaḥ ||
 
 > **Meaning 2:** "Vānara, what you have told me is nectar mixed with poison:
 > that Rāma thinks of nothing else but me, and that he is sunk in grief.
 
 ---
 3.
-aiśvarye vā suvistīrṇe vyasane vā sudāruṇe |
-rajjveva puruṣaṁ baddhvā kr̥tāntaḥ parikarṣati ||
+aiśvaryē vā suvistīrṇē vyasanē vā sudāruṇē |
+rajjvēva puruṣaṁ baddhvā kr̥tāntaḥ parikarṣati ||
 
 > **Meaning 3:** "Whether a person is in great prosperity or in terrible
 > misfortune, fate ties him up as if with a rope and drags him along.
 
 ---
 4.
-vidhirnūnam asaṁhāryaḥ prāṇināṁ plavagottama |
-saumitriṁ māṁ ca rāmaṁ ca vyasanaiḥ paśya mohitān ||
+vidhirnūnam asaṁhāryaḥ prāṇināṁ plavagōttama |
+saumitriṁ māṁ ca rāmaṁ ca vyasanaiḥ paśya mōhitān ||
 
 > **Meaning 4:** "Best of the Plavagas, destiny surely cannot be avoided by any
-> living being. Look at Saumitri, at me, and at Rāma — all of us bewildered by
+> living being. Look at Saumitri, at me, and at Rāma, all of us bewildered by
 > misfortune.
 
 ---
 5.
-śokasyāsya kadā pāraṁ rāghavaḥ adhigamiṣyati |
-plavamānaḥ pariśrāntaḥ hatanauḥ sāgare yathā ||
+śōkasyāsya kadā pāraṁ rāghavaḥ adhigamiṣyati |
+plavamānaḥ pariśrāntaḥ hatanauḥ sāgarē yathā ||
 
 > **Meaning 5:** "When will Rāghava reach the far shore of this grief, like a
 > shipwrecked man, worn out, struggling to stay afloat in the ocean?
@@ -51,7 +51,7 @@ laṅkām unmūlitāṁ kr̥tvā kadā drakṣyati māṁ patiḥ ||
 
 ---
 7.
-sa vācyaḥ saṁtvarasveti yāvad eva na pūryate |
+sa vācyaḥ santvarasvēti yāvad ēva na pūryatē |
 ayaṁ saṁvatsaraḥ kālaḥ tāvad dhi mama jīvitam ||
 
 > **Meaning 7:** "Tell him to hurry. I will stay alive only until this year runs
@@ -59,31 +59,31 @@ ayaṁ saṁvatsaraḥ kālaḥ tāvad dhi mama jīvitam ||
 
 ---
 8.
-vartate daśamo māsaḥ dvau tu śeṣau plavaṁgama |
-rāvaṇena nr̥śaṁsena samayo yaḥ kr̥to mama ||
+vartatē daśamō māsaḥ dvau tu śēṣau plavaṅgama |
+rāvaṇēna nr̥śaṁsēna samayō yaḥ kr̥tō mama ||
 
 > **Meaning 8:** "This is the tenth month, Plavaṅgama; only two remain of the
 > time limit that cruel Rāvaṇa set for me.
 
 ---
 9.
-vibhīṣaṇena ca bhrātrā mama niryātanaṁ prati |
-anunītaḥ prayatnena na ca tat kurute matim ||
+vibhīṣaṇēna ca bhrātrā mama niryātanaṁ prati |
+anunītaḥ prayatnēna na ca tat kurutē matim ||
 
 > **Meaning 9:** "His brother Vibhīṣaṇa tried hard to persuade him to return me to srirama,
 > but Rāvaṇa will not even consider it.
 
 ---
 10.
-mama pratipradānaṁ hi rāvaṇasya na rocate |
-rāvaṇaṁ mārgate saṁkhye mr̥tyuḥ kālavaśaṁ gatam ||
+mama pratipradānaṁ hi rāvaṇasya na rōcatē |
+rāvaṇaṁ mārgatē saṅkhyē mr̥tyuḥ kālavaśaṁ gatam ||
 
 > **Meaning 10:** "Rāvaṇa does not like the idea of giving me back. Death is
 > hunting for him in battle, and he is already in the grip of Time.
 
 ---
 11.
-jyeṣṭhā kanyānalā nama vibhīṣaṇasutā kape |
+jyēṣṭhā kanyānalā nama vibhīṣaṇasutā kapē |
 tayā mamaitad ākhyātaṁ mātrā prahitayā svayam ||
 
 > **Meaning 11:** "Kapi, Vibhīṣaṇa's eldest daughter, a girl named Analā, told
@@ -91,24 +91,24 @@ tayā mamaitad ākhyātaṁ mātrā prahitayā svayam ||
 
 ---
 12.
-avindhyo nāma medhāvī vidvān rākṣasapuṁgavaḥ |
-dhr̥timāñ śīlavān vr̥ddhaḥ rāvaṇasya susaṁmataḥ ||
+avindhyō nāma mēdhāvī vidvān rākṣasapuṅgavaḥ |
+dhr̥timāñ śīlavān vr̥ddhaḥ rāvaṇasya susammataḥ ||
 
-> **Meaning 12:** "There is a wise and learned rākṣasa chief named Avindhya —
+> **Meaning 12:** "There is a wise and learned rākṣasa chief named Avindhya,
 > steady, of good character, elderly, and highly respected by Rāvaṇa.
 
 ---
 13.
-rāmāt kṣayam anuprāptaṁ rakṣasāṁ pratyacodayat |
-na ca tasyāpi duṣṭātmā śr̥ṇoti vacanaṁ hitam ||
+rāmāt kṣayam anuprāptaṁ rakṣasāṁ pratyacōdayat |
+na ca tasyāpi duṣṭātmā śr̥ṇōti vacanaṁ hitam ||
 
 > **Meaning 13:** "He warned Rāvaṇa that the rākṣasas would be destroyed by
 > Rāma. But that wicked one will not listen even to his good advice.
 
 ---
 14.
-āśaṁseti hariśreṣṭha kṣipraṁ māṁ prāpsyate patiḥ |
-antarātmā hi me śuddhaḥ tasmiṁśca bahavo guṇāḥ ||
+āśaṁsēti hariśrēṣṭha kṣipraṁ māṁ prāpsyatē patiḥ |
+antarātmā hi mē śuddhaḥ tasmiṁśca bahavō guṇāḥ ||
 
 > **Meaning 14:** "Best of the Haris, My husband will soon win me back,
 > because my heart is pure, and he has so many virtues.
@@ -116,7 +116,7 @@ antarātmā hi me śuddhaḥ tasmiṁśca bahavo guṇāḥ ||
 ---
 15.
 utsāhaḥ pauruṣaṁ sattvam ānr̥śaṁsyaṁ kr̥tajñatā |
-vikramaśca prabhāvaśca santi vānararāghave ||
+vikramaśca prabhāvaśca santi vānararāghavē ||
 
 > **Meaning 15:** "Vānara, Rāghava has energy, manliness, strength of spirit,
 > kindness, gratitude, valor, and power.
@@ -124,7 +124,7 @@ vikramaśca prabhāvaśca santi vānararāghave ||
 ---
 16.
 caturdaśasahasrāṇi rākṣasānāṁ jaghāna yaḥ |
-janasthāne vinā bhrātrā śatruḥ kastasya nodvijet ||
+janasthānē vinā bhrātrā śatruḥ kastasya nōdvijēt ||
 
 > **Meaning 16:** "He killed fourteen thousand rākṣasas at Janasthāna without
 > even his brother's help. What enemy would not tremble before him?
@@ -132,46 +132,46 @@ janasthāne vinā bhrātrā śatruḥ kastasya nodvijet ||
 ---
 17.
 na sa śakyastulayituṁ vyasanaiḥ puruṣarṣabhaḥ |
-ahaṁ tasyānubhāvajñā śakrasyeva pulomajā ||
+ahaṁ tasyānubhāvajñā śakrasyēva pulōmajā ||
 
 > **Meaning 17:** "That bull among men cannot be shaken by misfortune. I know
 > his greatness, just as Sacidevi knows Indra's.
 
 ---
 18.
-śarajālāṁśumāñ śūraḥ kape rāmadivākaraḥ |
-śatrurakṣomayaṁ toyam upaśoṣaṁ nayiṣyati ||
+śarajālāṁśumāñ śūraḥ kapē rāmadivākaraḥ |
+śatrurakṣōmayaṁ tōyam upaśōṣaṁ nayiṣyati ||
 
 > **Meaning 18:** "O Kapi, just as the sun dries up water with its rays, the heroic Rāma will dry up the enemy rākṣasa host with his arrows."
 
 ---
 19.
-iti saṁjalpamānāṁ tāṁ rāmārthe śokakarśitām |
-aśrusaṁpūrṇavadanām uvāca hanumān kapiḥ ||
+iti sañjalpamānāṁ tāṁ rāmārthē śōkakarśitām |
+aśrusampūrṇavadanām uvāca hanumān kapiḥ ||
 
 > **Meaning 19:** As she spoke like this, wasted by grief over Rāma, her face
 > flooded with tears, the Kapi Hanumān said to her:
 
 ---
 20.
-śrutvaiva tu vaco mahyaṁ kṣipram eṣyati rāghavaḥ |
-camūṁ prakarṣan mahatīṁ haryr̥kṣagaṇasaṁkulām ||
+śrutvaiva tu vacō mahyaṁ kṣipram ēṣyati rāghavaḥ |
+camūṁ prakarṣan mahatīṁ haryr̥kṣagaṇasaṅkulām ||
 
 > **Meaning 20:** "As soon as he hears my report, Rāghava will come quickly,
 > leading a vast army teeming with hosts of Haris and Ṛkṣas.
 
 ---
 21.
-atha vā mocayiṣyāmi tām adyaiva hi rākṣasāt |
-asmād duḥkhād upāroha mama pr̥ṣṭham anindite ||
+atha vā mōcayiṣyāmi tām adyaiva hi rākṣasāt |
+asmād duḥkhād upārōha mama pr̥ṣṭham aninditē ||
 
 > **Meaning 21:** "Or else I will free you from this rākṣasa today, and from
 > this misery. Faultless lady, climb onto my back.
 
 ---
 22.
-tvaṁ hi pr̥ṣṭhagatāṁ kr̥tvā saṁtariṣyāmi sāgaram |
-śaktirasti hi me voḍhuṁ laṅkām api sarāvaṇām ||
+tvaṁ hi pr̥ṣṭhagatāṁ kr̥tvā santariṣyāmi sāgaram |
+śaktirasti hi mē vōḍhuṁ laṅkām api sarāvaṇām ||
 
 > **Meaning 22:** "With you on my back, I will cross the ocean. I have the
 > strength to carry even Laṅkā itself, along with Rāvaṇa.
@@ -186,30 +186,30 @@ prāpayiṣyāmi śakrāya havyaṁ hutam ivānalaḥ ||
 
 ---
 24.
-drakṣyasy adyaiva vaidehi rāghavaṁ sahalakṣmaṇam |
-vyavasāya samāyuktaṁ viṣṇuṁ daityavadhe yathā ||
+drakṣyasy adyaiva vaidēhi rāghavaṁ sahalakṣmaṇam |
+vyavasāya samāyuktaṁ viṣṇuṁ daityavadhē yathā ||
 
 > **Meaning 24:** "Vaidehī, today you will see Rāghava together with Lakṣmaṇa,
 > full of resolve, like Viṣṇu set on destroying the daityas.
 
 ---
 25.
-tvaddarśanakr̥totsāham āśramasthaṁ mahābalam |
-puraṁdaram ivāsīnaṁ nāgarājasya mūrdhani ||
+tvaddarśanakr̥tōtsāham āśramasthaṁ mahābalam |
+purandaram ivāsīnaṁ nāgarājasya mūrdhani ||
 
 > **Meaning 25:** "You will see that mighty one, eager to see you, sitting in
 > his hermitage like Purandara seated on the head of the king of elephants.
 
 ---
 26.
-pr̥ṣṭham āroha me devi mā vikāṅkṣasva śobhane |
-yogam anviccha rāmeṇa śaśāṅkeneva rohiṇī ||
+pr̥ṣṭham ārōha mē dēvi mā vikāṅkṣasva śōbhanē |
+yōgam anviccha rāmēṇa śaśāṅkēnēva rōhiṇī ||
 
 > **Meaning 26:** "Climb onto my back, devī. Do not hesitate, O auspicious one. Seek your union with Rāma, as Rohiṇī seeks the moon.
 
 ---
 27.
-kathayantīva candreṇa sūryeṇeva suvarcalā |
+kathayantīva candrēṇa sūryēṇēva suvarcalā |
 matpr̥ṣṭham adhiruhya tvaṁ tarākāśamahārṇavam ||
 
 > **Meaning 27:** "Seated upon my back, cross this great ocean through the sky,
@@ -217,8 +217,8 @@ matpr̥ṣṭham adhiruhya tvaṁ tarākāśamahārṇavam ||
 
 ---
 28.
-na hi me saṁprayātasya tvām ito nayataḥ aṅgane |
-anugantuṁ gatiṁ śaktāḥ sarve laṅkānivāsinaḥ ||
+na hi mē samprayātasya tvām itō nayataḥ aṅganē |
+anugantuṁ gatiṁ śaktāḥ sarvē laṅkānivāsinaḥ ||
 
 > **Meaning 28:** "Gracious lady, once I set out carrying you away from here,
 > none of the inhabitants of Laṅkā will be able to follow my path.
@@ -226,14 +226,14 @@ anugantuṁ gatiṁ śaktāḥ sarve laṅkānivāsinaḥ ||
 ---
 29.
 yathaivāham iha prāptaḥ tathaivāham asaṁśayam |
-yāsyāmi paśya vaidehi tvām udyamya vihāyasaṁ ||
+yāsyāmi paśya vaidēhi tvām udyamya vihāyasaṁ ||
 
 > **Meaning 29:** "Just as I came here, Vaidehī, I will go back without a doubt,
 > lifting you up into the sky. Just watch."
 
 ---
 30.
-maithilī tu hariśreṣṭhāc chrutvā vacanam adbhutam |
+maithilī tu hariśrēṣṭhāc chrutvā vacanam adbhutam |
 harṣavismitasarvāṅgī hanūmantam athābravīt ||
 
 > **Meaning 30:** Hearing these astonishing words from the best of the Haris,
@@ -242,16 +242,16 @@ harṣavismitasarvāṅgī hanūmantam athābravīt ||
 
 ---
 31.
-hanūman dūram adhvanaṁ kathaṁ māṁ voḍhum icchasi |
-tad eva khalu te manye kapitvaṁ hariyūthapa ||
+hanūman dūram adhvanaṁ kathaṁ māṁ vōḍhum icchasi |
+tad ēva khalu tē manyē kapitvaṁ hariyūthapa ||
 
 > **Meaning 31:** "Hanumān, how can you want to carry me so far? Leader of the
 > Hari troops, I think this is just your vanara nature showing.
 
 ---
 32.
-kathaṁ vālpaśarīrastvaṁ mām ito netum icchasi |
-sakāśaṁ mānavendrasya bharturme plavagarṣabha ||
+kathaṁ vālpaśarīrastvaṁ mām itō nētum icchasi |
+sakāśaṁ mānavēndrasya bharturmē plavagarṣabha ||
 
 > **Meaning 32:** "Bull among Plavagas, with that small body of yours, how do
 > you expect to take me from here to my husband, the king of men?"
@@ -266,16 +266,16 @@ cintayām āsa lakṣmīvān navaṁ paribhavaṁ kr̥tam ||
 
 ---
 34.
-na me jānāti sattvaṁ vā prabhāvaṁ vāsitekṣaṇā |
-tasmāt paśyatu vaidehī yad rūpaṁ mama kāmataḥ ||
+na mē jānāti sattvaṁ vā prabhāvaṁ vāsitēkṣaṇā |
+tasmāt paśyatu vaidēhī yad rūpaṁ mama kāmataḥ ||
 
 > **Meaning 34:** He thought, "The dark-eyed Vaidehī doesn't know my strength or
 > my power. So let her see the form I can take at will."
 
 ---
 35.
-iti saṁcintya hanumāṁḥ tadā plavagasattamaḥ |
-darśayām āsa vaidehyāḥ svarūpam arimardanaḥ ||
+iti sañcintya hanumāṁḥ tadā plavagasattamaḥ |
+darśayām āsa vaidēhyāḥ svarūpam arimardanaḥ ||
 
 > **Meaning 35:** With this thought, Hanumān, the best of the Plavagas and
 > crusher of enemies, then showed Vaidehī his true form.
@@ -283,47 +283,47 @@ darśayām āsa vaidehyāḥ svarūpam arimardanaḥ ||
 ---
 36.
 sa tasmāt pādapād dhīmān āplutya plavagarṣabhaḥ |
-tato vardhitum ārebhe sītāpratyayakāraṇāt ||
+tatō vardhitum ārēbhē sītāpratyayakāraṇāt ||
 
 > **Meaning 36:** The wise bull among Plavagas leapt down from that tree, and
 > then began to grow, to win Sītā's trust.
 
 ---
 37.
-merumandārasaṁkāśaḥ babhau dīptānalaprabhaḥ |
-agrato vyavatasthe ca sītāyā vānararṣabhaḥ ||
+mērumandārasaṅkāśaḥ babhau dīptānalaprabhaḥ |
+agratō vyavatasthē ca sītāyā vānararṣabhaḥ ||
 
 > **Meaning 37:** Like Meru or Mandara, blazing like a fire, the bull among
 > vānaras stood before Sītā.
 
 ---
 38.
-hariḥ parvatasaṁkāśaḥ tāmravaktro mahābalaḥ |
-vajradaṁṣṭranakho bhīmaḥ vaidehīm idam abravīt ||
+hariḥ parvatasaṅkāśaḥ tāmravaktrō mahābalaḥ |
+vajradaṁṣṭranakhō bhīmaḥ vaidēhīm idam abravīt ||
 
 > **Meaning 38:** That mighty Hari, huge as a mountain, with a coppery face and
 > fearsome teeth and nails like vajras, said this to Vaidehī:
 
 ---
 39.
-saparvatavanoddeśāṁ sāṭṭaprākāratoraṇām |
-laṅkām imāṁ sanathāṁ vā nayituṁ śaktirasti me ||
+saparvatavanōddēśāṁ sāṭṭaprākāratōraṇām |
+laṅkām imāṁ sanathāṁ vā nayituṁ śaktirasti mē ||
 
 > **Meaning 39:** "I have the strength to carry off this Laṅkā, with its
-> mountains and forests, its towers, ramparts, and gateways — even with its
-> lord.
+> mountains and forests, its towers, ramparts, and gateways, even with its
+> king.
 
 ---
 40.
-tad avasthāpya tāṁ buddhiḥ alaṁ devi vikāṅkṣayā |
-viśokaṁ kuru vaidehi rāghavaṁ sahalakṣmaṇam ||
+tad avasthāpya tāṁ buddhiḥ alaṁ dēvi vikāṅkṣayā |
+viśōkaṁ kuru vaidēhi rāghavaṁ sahalakṣmaṇam ||
 
 > **Meaning 40:** "So make up your mind, devī. Enough hesitation. Vaidehī, free
 > Rāghava and Lakṣmaṇa from their grief."
 
 ---
 41.
-taṁ dr̥ṣṭvācalasaṁkāśam uvāca janakātmajā |
+taṁ dr̥ṣṭvācalasaṅkāśam uvāca janakātmajā |
 padmapatraviśālākṣī mārutasyaurasaṁ sutam ||
 
 > **Meaning 41:** Seeing him, huge as a mountain, the daughter of Janaka,
@@ -331,23 +331,23 @@ padmapatraviśālākṣī mārutasyaurasaṁ sutam ||
 
 ---
 42.
-tava sattvaṁ balaṁ caiva vijānāmi mahākape |
-vāyoriva gatiṁ cāpi tejaścāgnirivādbhutam ||
+tava sattvaṁ balaṁ caiva vijānāmi mahākapē |
+vāyōriva gatiṁ cāpi tējaścāgnirivādbhutam ||
 
 > **Meaning 42:** "Great Kapi, I know your strength of spirit and your power. I
 > know you move like the wind and blaze with a wondrous energy like fire.
 
 ---
 43.
-prākr̥taḥ anyaḥ kathaṁ cemāṁ bhūmim āgantum arhati |
-udadheraprameyasya pāraṁ vānarapuṁgava ||
+prākr̥taḥ anyaḥ kathaṁ cēmāṁ bhūmim āgantum arhati |
+udadhērapramēyasya pāraṁ vānarapuṅgava ||
 
 > **Meaning 43:** "How could anyone ordinary reach this land on the far shore of
 > the boundless ocean, bull among vānaras?
 
 ---
 44.
-jānāmi gamane śaktiṁ nayane cāpi te mama |
+jānāmi gamanē śaktiṁ nayanē cāpi tē mama |
 avaśyaṁ sāmpradhāryāśu kāryasiddhirihātmanaḥ ||
 
 > **Meaning 44:** "I know you have the strength to go, and to carry me as well.
@@ -355,8 +355,8 @@ avaśyaṁ sāmpradhāryāśu kāryasiddhirihātmanaḥ ||
 
 ---
 45.
-ayuktaṁ tu kapiśreṣṭha mayā gantuṁ tvayā saha |
-vāyuvegasavegasya vego māṁ mohayet tava ||
+ayuktaṁ tu kapiśrēṣṭha mayā gantuṁ tvayā saha |
+vāyuvēgasavēgasya vēgō māṁ mōhayēt tava ||
 
 > **Meaning 45:** "Best of the Kapis, it is not right for me to go with you. You
 > move as fast as the wind, and your speed could make me faint.
@@ -364,15 +364,15 @@ vāyuvegasavegasya vego māṁ mohayet tava ||
 ---
 46.
 aham ākāśam āsaktā upary upari sāgaram |
-prapateyaṁ hi te pr̥ṣṭhād bhayād vegena gacchataḥ ||
+prapatēyaṁ hi tē pr̥ṣṭhād bhayād vēgēna gacchataḥ ||
 
 > **Meaning 46:** "High in the sky, far above the ocean, I could fall from your
 > back out of fear, with you moving so fast.
 
 ---
 47.
-patitā sāgare cāhaṁ timinakrajhaṣākule |
-bhayeyam āśu vivaśā yādasām annam uttamam ||
+patitā sāgarē cāhaṁ timinakrajhaṣākulē |
+bhayēyam āśu vivaśā yādasām annam uttamam ||
 
 > **Meaning 47:** "And if I fell into the ocean, teeming with timis, crocodiles,
 > and fish, I would quickly become, helpless, a choice meal for the sea
@@ -380,8 +380,8 @@ bhayeyam āśu vivaśā yādasām annam uttamam ||
 
 ---
 48.
-na ca śakṣye tvayā sārdhaṁ gantuṁ śatruvināśana |
-kalatravati saṁdehaḥ tvayy api syād asaṁśayam ||
+na ca śakṣyē tvayā sārdhaṁ gantuṁ śatruvināśana |
+kalatravati sandēhaḥ tvayy api syād asaṁśayam ||
 
 > **Meaning 48:** "O destroyer of foes, I do not have the courage to travel with
 > you. For in the effort to protect me, your own safety would surely be placed in
@@ -390,7 +390,7 @@ kalatravati saṁdehaḥ tvayy api syād asaṁśayam ||
 ---
 49.
 hriyamāṇāṁ tu māṁ dr̥ṣṭvā rākṣasā bhīmavikramāḥ |
-anugaccheyurādiṣṭā rāvaṇena durātmanā ||
+anugacchēyurādiṣṭā rāvaṇēna durātmanā ||
 
 > **Meaning 49:** "When they see me being carried off, the rākṣasas, terrible in
 > their valor, would chase after us on the orders of wicked Rāvaṇa.
@@ -398,14 +398,14 @@ anugaccheyurādiṣṭā rāvaṇena durātmanā ||
 ---
 50.
 taistvaṁ parivr̥taḥ śūraiḥ śūlam udgara pāṇibhiḥ |
-bhavestvaṁ saṁśayaṁ prāptaḥ mayā vīra kalatravān ||
+bhavēstvaṁ saṁśayaṁ prāptaḥ mayā vīra kalatravān ||
 
 > **Meaning 50:** "Hero, surrounded by those warriors with spears and maces in
 > their hands, you would be in danger because you had me to protect.
 
 ---
 51.
-sāyudhā bahavo vyomni rākṣasāstvaṁ nirāyudhaḥ |
+sāyudhā bahavō vyōmni rākṣasāstvaṁ nirāyudhaḥ |
 kathaṁ śakṣyasi saṁyātuṁ māṁ caiva parirakṣitum ||
 
 > **Meaning 51:** "There would be many armed rākṣasas in the sky, and you have
@@ -413,8 +413,8 @@ kathaṁ śakṣyasi saṁyātuṁ māṁ caiva parirakṣitum ||
 
 ---
 52.
-yudhyamānasya rakṣobhiḥ tatastaiḥ krūrakarmabhiḥ |
-prapateyaṁ hi te pr̥ṣṭhad bhayārtā kapisattama ||
+yudhyamānasya rakṣōbhiḥ tatastaiḥ krūrakarmabhiḥ |
+prapatēyaṁ hi tē pr̥ṣṭhad bhayārtā kapisattama ||
 
 > **Meaning 52:** "Best of the Kapis, while you fought with those cruel
 > rākṣasas, I would fall from your back in terror.
@@ -422,31 +422,31 @@ prapateyaṁ hi te pr̥ṣṭhad bhayārtā kapisattama ||
 ---
 53.
 atha rakṣāṁsi bhīmāni mahānti balavanti ca |
-kathaṁ cit sāmparāye tvāṁ jayeyuḥ kapisattama ||
+kathaṁ cit sāmparāyē tvāṁ jayēyuḥ kapisattama ||
 
 > **Meaning 53:** "And those huge, powerful, fearsome rākṣasas might somehow
 > defeat you in battle, best of the Kapis.
 
 ---
 54.
-atha vā yudhyamānasya pateyaṁ vimukhasya te |
-patitāṁ ca gr̥hītvā māṁ nayeyuḥ pāparākṣasāḥ ||
+atha vā yudhyamānasya patēyaṁ vimukhasya tē |
+patitāṁ ca gr̥hītvā māṁ nayēyuḥ pāparākṣasāḥ ||
 
 > **Meaning 54:** "Or while you were fighting and had turned away, I might fall,
 > and those wicked rākṣasas would seize me and carry me off.
 
 ---
 55.
-māṁ vā hareyustvaddhastād viśaseyurathāpi vā |
-avyavasthau hi dr̥śyete yuddhe jayaparājayau ||
+māṁ vā harēyustvaddhastād viśasēyurathāpi vā |
+avyavasthau hi dr̥śyētē yuddhē jayaparājayau ||
 
 > **Meaning 55:** "They might snatch me from your hands, or even kill me. In
 > battle, victory and defeat are never certain.
 
 ---
 56.
-ahaṁ vāpi vipadyeyaṁ rakṣobhirabhitarjitā |
-tvatprayatno hariśreṣṭha bhaven niṣphala eva tu ||
+ahaṁ vāpi vipadyēyaṁ rakṣōbhirabhitarjitā |
+tvatprayatnō hariśrēṣṭha bhavēn niṣphala ēva tu ||
 
 > **Meaning 56:** "Or I might die of fright from the rākṣasas' threats, and then
 > all your effort, best of the Haris, would be wasted.
@@ -454,15 +454,15 @@ tvatprayatno hariśreṣṭha bhaven niṣphala eva tu ||
 ---
 57.
 kāmaṁ tvam api paryāptaḥ nihantuṁ sarvarākṣasān |
-rāghavasya yaśo hīyet tvayā śastaistu rākṣasaiḥ ||
+rāghavasya yaśō hīyēt tvayā śastaistu rākṣasaiḥ ||
 
 > **Meaning 57:** "Of course, you are quite able to kill all the rākṣasas. But
 > if you killed them, Rāghava's glory would be diminished.
 
 ---
 58.
-atha vādāya rakṣāṁsi nyasyeyuḥ saṁvr̥te hi mām |
-yatra te nābhijānīyuḥ harayo nāpi rāghavaḥ ||
+atha vādāya rakṣāṁsi nyasyēyuḥ saṁvr̥tē hi mām |
+yatra tē nābhijānīyuḥ harayō nāpi rāghavaḥ ||
 
 > **Meaning 58:** "Or the rākṣasas might take me and hide me somewhere secret,
 > where neither the Haris nor Rāghava could find me.
@@ -470,7 +470,7 @@ yatra te nābhijānīyuḥ harayo nāpi rāghavaḥ ||
 ---
 59.
 ārambhastu madarthaḥ ayaṁ tatastava nirarthakaḥ |
-tvayā hi saha rāmasya mahān āgamane guṇaḥ ||
+tvayā hi saha rāmasya mahān āgamanē guṇaḥ ||
 
 > **Meaning 59:** "Then all your effort on my behalf would be for nothing. But
 > if Rāma comes here with you, much good will come of it.
@@ -485,8 +485,8 @@ bhrātr̥̄ṇāṁ ca mahābāhaḥ tava rājakulasya ca ||
 
 ---
 61.
-tau nirāśau madarthe tu śokasaṁtāpakarśitau |
-saha sarvarkṣaharibhiḥ tyakṣyataḥ prāṇasaṁgraham ||
+tau nirāśau madarthē tu śōkasantāpakarśitau |
+saha sarvarkṣaharibhiḥ tyakṣyataḥ prāṇasaṅgraham ||
 
 > **Meaning 61:** "If those two lose all hope for me, worn down by grief and
 > anguish, they will give up their lives, along with all the Ṛkṣas and Haris.
@@ -494,7 +494,7 @@ saha sarvarkṣaharibhiḥ tyakṣyataḥ prāṇasaṁgraham ||
 ---
 62.
 bharturbhaktiṁ puraskr̥tya rāmād anyasya vānara |
-nāhaṁ spraṣṭuṁ padā gātram iccheyaṁ vānarottama ||
+nāhaṁ spraṣṭuṁ padā gātram icchēyaṁ vānarōttama ||
 
 > **Meaning 62:** "Vānara, best of the vānaras, out of devotion to my husband I
 > would not willingly touch the body of anyone but Rāma, not even with my foot.
@@ -509,8 +509,8 @@ anīśā kiṁ kariṣyāmi vināthā vivaśā satī ||
 
 ---
 64.
-yadi rāmo daśagrīvam iha hatvā sarākṣasaṁ |
-mām ito gr̥hya gaccheta tat tasya sadr̥śaṁ bhavet ||
+yadi rāmō daśagrīvam iha hatvā sarākṣasaṁ |
+mām itō gr̥hya gacchēta tat tasya sadr̥śaṁ bhavēt ||
 
 > **Meaning 64:** "If Rāma kills Daśagrīva here along with the rākṣasas, and
 > takes me away from here himself, that would be worthy of him.
@@ -518,7 +518,7 @@ mām ito gr̥hya gaccheta tat tasya sadr̥śaṁ bhavet ||
 ---
 65.
 śrutā hi dr̥ṣṭāśca mayā parākramā mahātmanastasya raṇāvamardinaḥ |
-na devagandharvabhujaṁgarākṣasā bhavanti rāmeṇa samā hi saṁyuge ||
+na dēvagandharvabhujaṅgarākṣasā bhavanti rāmēṇa samā hi saṁyugē ||
 
 > **Meaning 65:** "I have heard of, and seen, the mighty deeds of that
 > great-souled Sri Rama, who crushes all in battle. Neither devas, gandharvas, nāgas,
@@ -527,28 +527,28 @@ na devagandharvabhujaṁgarākṣasā bhavanti rāmeṇa samā hi saṁyuge ||
 ---
 66.
 samīkṣya taṁ saṁyati citrakārmukaṁ mahābalaṁ vāsavatulyavikramam |
-salakṣmaṇaṁ ko viṣaheta rāghavaṁ hutāśanaṁ dīptam ivānileritam ||
+salakṣmaṇaṁ kō viṣahēta rāghavaṁ hutāśanaṁ dīptam ivānilēritam ||
 
 > **Meaning 66:** "Who could stand against Rāghava with Lakṣmaṇa, when they see
-> him in battle with his splendid bow — mighty, as valiant as Indra, blazing
+> him in battle with his splendid bow, mighty, as valiant as Indra, blazing
 > like a fire fanned by the wind?
 
 ---
 67.
 salakṣmaṇaṁ rāghavam ājimardanaṁ diśāgajaṁ mattam iva vyavasthitam |
-saheta ko vānaramukhya saṁyuge yugāntasūryapratimaṁ śarārciṣam ||
+sahēta kō vānaramukhya saṁyugē yugāntasūryapratimaṁ śarārciṣam ||
 
 > **Meaning 67:** "Chief of the vānaras, who could withstand Rāghava with
-> Lakṣmaṇa in battle — that crusher of armies, standing firm like a maddened
+> Lakṣmaṇa in battle, that crusher of armies, standing firm like a maddened
 > elephant of the quarters, his arrows blazing like the sun during pralaya?
 
 ---
 68.
-sa me hariśreṣṭha salakṣmaṇaṁ patiṁ sayūthapaṁ kṣipram ihopapādaya |
-cirāya rāmaṁ prati śokakarśitāṁ kuruṣva māṁ vānaramukhya harṣitām ||
+sa mē hariśrēṣṭha salakṣmaṇaṁ patiṁ sayūthapaṁ kṣipram ihōpapādaya |
+cirāya rāmaṁ prati śōkakarśitāṁ kuruṣva māṁ vānaramukhya harṣitām ||
 
-> **Meaning 68:** "So, best of the Haris, chief of the vānaras, bring my husband
-> here quickly, with Lakṣmaṇa and the troop leaders. I have long been worn thin
-> with grief for Rāma — make me happy again."
+> **Meaning 68:** "So, best of the Haris, chief of the vānaras, bring my
+> husband here quickly, with Lakṣmaṇa and the troop leaders. I have long been
+> worn thin with grief for Rāma; make me happy again."
 
 ---

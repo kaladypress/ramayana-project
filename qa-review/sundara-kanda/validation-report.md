@@ -1,0 +1,3001 @@
+# 5-Step Validation Report — sundara-kanda
+* **Sargas Scanned:** 68
+* **Total Shlokas:** 2873
+* **Total Meaning Blocks:** 2524
+* **Summary:** 2 Errors | 1586 Warnings | 1399 Notes
+
+## ❌ Errors (Must Fix Before KDP Compilation)
+
+- **Sarga 1, Verse 203 (line 1370) [Step 1]:** Verse numbering gap/jump: expected 201., found 203.
+- **Sarga 53, Verse 11 (line 72) [Step 1]:** Verse numbering gap/jump: expected 9., found 11.
+
+## ⚠️ Warnings (Inspect Against Physical Gorakhpur Telugu Book)
+
+- **Sarga 1, Verse 85 (line 572) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 1, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "sītāyāśśatrukarśanaḥ" vs vulgate "sītāyāḥ"; "iyēṣa" vs vulgate "śatrukarśanaḥ"; "padam" vs vulgate "iyēṣa"
+- **Sarga 1, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "vaidūryavarṇēṣu" vs vulgate "vaiḍūryavarṇēṣu"; "dhīrassalilakalpēṣu" vs vulgate "dhīraḥ"; "vicacāra" vs vulgate "salilakalpēṣu"
+- **Sarga 1, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (98% match): "dhīmān" vs vulgate "dhīmānurasā"; "urasā" vs vulgate "pādapān"; "pādapān" vs vulgate "haran"
+- **Sarga 1, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (94% match): "nīlalōhitamāñjiṣṭhapadmavarṇaissitāsitaiḥ" vs vulgate "nīlalōhitamāñjiṣṭhapatravarṇaiḥ"; "svabhāvavihitaiścitraiḥ" vs vulgate "sitāsitaiḥ"; "dhātubhissamalaṅkr̥tam" vs vulgate "svabhāvavihitaiścitrairdhātubhiḥ"
+- **Sarga 1, Verse 6 (line 43) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "kāmarūpibhir" vs vulgate "kāmarūpibhirāviṣṭamabhīkṣṇaṁ"; "āviṣṭam" vs vulgate "saparicchidaiḥ"; "abhīkṣṇaṁ" vs vulgate "yakṣakinnaragandharvairdēvaklpaiśca"
+- **Sarga 1, Verse 11 (line 83) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "niṣpramāṇa" vs vulgate "niṣpramāṇaśarīraḥ"; "śarīraḥ" vs vulgate "san"; "sam̐l" vs vulgate "lilaṅghayiṣurarṇavam"
+- **Sarga 1, Verse 12 (line 92) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "cacālācalāś" vs vulgate "cacālācalaścāpi"; "cāru" vs vulgate "muhūrtaṁ"; "muhūrtaṁ" vs vulgate "kapipīḍitaḥ"
+- **Sarga 1, Verse 15 (line 110) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "pīḍyamānas" vs vulgate "pīḍyamānastu"; "tu" vs vulgate "balinā"; "balinā" vs vulgate "mahēndrastēna"
+- **Sarga 1, Verse 20 (line 145) [Step 3]:** Letter/word difference vs vulgate #20 (96% match): "tās" vs vulgate "tāstadā"; "tadā" vs vulgate "saviṣairdaṣṭāḥ"; "saviṣair" vs vulgate "kupitaistairmahāśilāḥ"
+- **Sarga 1, Verse 22 (line 162) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "bhidyatē" vs vulgate "bhidyatē'yaṁ"; "'yaṁ" vs vulgate "girirbhūtairiti"; "girir" vs vulgate "mattvā"
+- **Sarga 1, Verse 23 (line 171) [Step 3]:** Letter/word difference vs vulgate #23 (97% match): "haimam" vs vulgate "haimamāsavabhājanam"; "āsanabhājanam" vs vulgate "pātraṇi"; "pātrāṇi" vs vulgate "ca"
+- **Sarga 1, Verse 25 (line 184) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "kr̥takaṇṭhaguṇāḥ" vs vulgate "kr̥takṇṭhaguṇāḥ"; "raktamālyānulēpanāḥ" vs vulgate "rktamālyānulēpanāḥ"; "raktākṣāḥ" vs vulgate "rktakṣāḥ"
+- **Sarga 1, Verse 29 (line 212) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "mahāvēgaṁ" vs vulgate "mahāvēgaḥ"
+- **Sarga 1, Verse 31 (line 227) [Step 3]:** Letter/word difference vs vulgate #31 (99% match): "śśrutvā" vs vulgate "śrutvā"
+- **Sarga 1, Verse 32 (line 231) [Step 3]:** Letter/word difference vs vulgate #32 (97% match): "ca" vs vulgate "sumahānādaṁ"; "mahānādaṁ" vs vulgate "sumahāniva"; "sumahān" vs vulgate "tōyadaḥ"
+- **Sarga 1, Verse 33 (line 235) [Step 3]:** Letter/word difference vs vulgate #33 (95% match): "ānupūrvyāc" vs vulgate "ānupūrvyēṇa"; "ca" vs vulgate "vr̥ttaṁ"; "vr̥ttaṁ" vs vulgate "ca"
+- **Sarga 1, Verse 34 (line 247) [Step 3]:** Letter/word difference vs vulgate #34 (96% match): "lāṅgūlam" vs vulgate "lāṅgūlamāviddhamāttavēgasya"; "āviddhaṁ" vs vulgate "pr̥ṣṭhataḥ"; "ativēgasya" vs vulgate "dadr̥śē"
+- **Sarga 1, Verse 35 (line 256) [Step 3]:** Letter/word difference vs vulgate #35 (97% match): "saṁstambhayām" vs vulgate "saṁstambhayāmāsa"; "āsa" vs vulgate "mahāparighasannibhau"; "mahāparighasannibhau" vs vulgate "sasāda"
+- **Sarga 1, Verse 36 (line 260) [Step 3]:** Letter/word difference vs vulgate #36 (99% match): "śrīmāṁs" vs vulgate "śrīmāṁstathaiva"; "tathaiva" vs vulgate "ca"; "ca" vs vulgate "śirōdharām"
+- **Sarga 1, Verse 37 (line 264) [Step 3]:** Letter/word difference vs vulgate #37 (99% match): "mārgam" vs vulgate "mārgamālōkayandūrādūrdhvaṁ"; "ālōkayan" vs vulgate "praṇihitēkṣaṇaḥ"; "dūrād" vs vulgate "rurōdha"
+- **Sarga 1, Verse 39 (line 282) [Step 3]:** Letter/word difference vs vulgate #39 (99% match): "gacchēt" vs vulgate "gaccēttadvadgamiṣyāmi"; "tadvad" vs vulgate "laṅkāṁ"; "gamiṣyāmi" vs vulgate "rāvaṇapālitām"
+- **Sarga 1, Verse 41 (line 290) [Step 3]:** Letter/word difference vs vulgate #41 (97% match): "drakṣyāmi" vs vulgate "drakṣyāmyakr̥taśramaḥ"; "kr̥taśramaḥ" vs vulgate "baddhvā"; "baddhvā" vs vulgate "rākṣasarājānamānayiṣyāmi"
+- **Sarga 1, Verse 47 (line 328) [Step 3]:** Letter/word difference vs vulgate #47 (95% match): "ūruvēgōddhatā" vs vulgate "ūruvēgōtthitā"; "kapim" vs vulgate "kapimanvayuḥ"; "anvayuḥ" vs vulgate "prasthitaṁ"
+- **Sarga 1, Verse 48 (line 332) [Step 3]:** Letter/word difference vs vulgate #48 (99% match): "tam" vs vulgate "tamūruvēgōnmathitāḥsālāścanyē"; "ūruvēgōnmathitāḥ" vs vulgate "nagōttamāḥ"; "sālāś" vs vulgate "anujagmurhanūmantaṁ"
+- **Sarga 1, Verse 50 (line 351) [Step 3]:** Letter/word difference vs vulgate #50 (98% match): "sāravantō" vs vulgate "sāravantō'tha"; "'tha" vs vulgate "yē"; "yē" vs vulgate "vr̥kṣā"
+- **Sarga 1, Verse 68 (line 467) [Step 3]:** Letter/word difference vs vulgate #68 (95% match): "tasyāṅgavēgēna" vs vulgate "tasyōruvēgēna"
+- **Sarga 1, Verse 69 (line 471) [Step 3]:** Letter/word difference vs vulgate #69 (99% match): "sāgarasyōrmijālānām" vs vulgate "sāgarasyōōrmijālānāmurasā"; "urasā" vs vulgate "śailavarṣmaṇām"; "śailavarṣmaṇām" vs vulgate "abhighnaṁstu"
+- **Sarga 1, Verse 72 (line 493) [Step 3]:** Letter/word difference vs vulgate #72 (96% match): "mērumandara" vs vulgate "mērumandarasaṅkāśānuddhatān"; "saṅkāśān" vs vulgate "sa"; "uddhatānsa" vs vulgate "mahārṇavē"
+- **Sarga 1, Verse 73 (line 497) [Step 3]:** Letter/word difference vs vulgate #73 (96% match): "vēgasamr̥ddhūtaṁ" vs vulgate "vēgasamuddhūtaṁ"; "ambarasthaṁ" vs vulgate "ambarsthaṁ"; "śāradābhramivā" vs vulgate "śāradābhramivātatam"
+- **Sarga 1, Verse 75 (line 513) [Step 3]:** Letter/word difference vs vulgate #75 (97% match): "samīkṣyātha" vs vulgate "samīkṣyatha"; "suparṇam" vs vulgate "suparṇa"
+- **Sarga 1, Verse 82 (line 548) [Step 3]:** Letter/word difference vs vulgate #82 (99% match): "praviśannabhrajālāni" vs vulgate "praviśannabhrajālāniniṣpataṁśca"; "niṣpataṁśca" vs vulgate "punaḥ"; "punaḥ" vs vulgate "praccannaśca"
+- **Sarga 1, Verse 83 (line 562) [Step 3]:** Letter/word difference vs vulgate #83 (95% match): "plavagaṁ" vs vulgate "plavaṅgaṁ"; "vavr̥ṣuḥ" vs vulgate "vavarṣuḥ"; "puṣpavarṣāṇi" vs vulgate "puṣpavarṣaṇi"
+- **Sarga 1, Verse 84 (line 566) [Step 3]:** Letter/word difference vs vulgate #84 (93% match): "vānarēśvaram" vs vulgate "vānarōttamam"; "rāmakāryārthasiddhayē" vs vulgate "rāmakāryādthasiddhayē"
+- **Sarga 1, Verse 85 (line 570) [Step 3]:** Letter/word difference vs vulgate #85 (98% match): "r̥ṣayas" vs vulgate "r̥ṣayastuṣṭuvuścaiva"; "tuṣṭuvuś" vs vulgate "plavamānaṁ"; "cainaṁ" vs vulgate "vihāyasā"
+- **Sarga 1, Verse 111 (line 739) [Step 3]:** Letter/word difference vs vulgate #112 (98% match): "kr̥tavān" vs vulgate "kr̥tāvankarma"; "karma" vs vulgate "tvamidaṁ"; "tvam" vs vulgate "vānarōttama"
+- **Sarga 1, Verse 112 (line 743) [Step 3]:** Letter/word difference vs vulgate #113 (99% match): "rāghāvasya" vs vulgate "rāghavasya"; "jātair" vs vulgate "jātairudadhiḥ"; "udadhiḥ" vs vulgate "parivardhitaḥ"
+- **Sarga 1, Verse 117 (line 780) [Step 3]:** Letter/word difference vs vulgate #118 (99% match): "asmākam" vs vulgate "asmākamapi"; "api" vs vulgate "sambandhaḥ"; "sambandhaḥ" vs vulgate "kapimukhya"
+- **Sarga 1, Verse 119 (line 795) [Step 3]:** Letter/word difference vs vulgate #120 (92% match): "kila" vs vulgate "kilapūjārhaḥ"; "pūjārhaḥ" vs vulgate "prākr̥tō'pi"; "prākr̥tō" vs vulgate "vijānatā"
+- **Sarga 1, Verse 122 (line 818) [Step 3]:** Letter/word difference vs vulgate #123 (99% match): "pakṣiṇō" vs vulgate "pakṣiṇō'bhavan"; "'bhavan" vs vulgate "tē"; "tē" vs vulgate "hi"
+- **Sarga 1, Verse 123 (line 822) [Step 3]:** Letter/word difference vs vulgate #124 (99% match): "tatas" vs vulgate "tatastēṣu"; "tēṣu" vs vulgate "prayātēṣu"; "prayātēṣu" vs vulgate "dēvasaṅghaḥ"
+- **Sarga 1, Verse 124 (line 833) [Step 3]:** Letter/word difference vs vulgate #125 (98% match): "sahasrākṣaḥ" vs vulgate "sahasrāakṣaḥ"; "pakṣāṁś" vs vulgate "pakṣān"
+- **Sarga 1, Verse 125 (line 837) [Step 3]:** Letter/word difference vs vulgate #126 (99% match): "vajram" vs vulgate "vajramudyamya"; "udyamya" vs vulgate "dēvarāṭ"; "dēvarāṭ" vs vulgate "tatō'haṁ"
+- **Sarga 1, Verse 128 (line 856) [Step 3]:** Letter/word difference vs vulgate #129 (99% match): "tasminnēvaṁ" vs vulgate "asminnēvaṅgatē"; "gatē" vs vulgate "kāryē"; "kāryē" vs vulgate "sāgarasya"
+- **Sarga 1, Verse 130 (line 876) [Step 3]:** Letter/word difference vs vulgate #131 (99% match): "ēvam" vs vulgate "ēvamuktaḥ"; "uktaḥ" vs vulgate "kapiśrēṣṭhastaṁ"; "kapiśrēṣṭhas" vs vulgate "nagōttamamabravīt"
+- **Sarga 1, Verse 131 (line 880) [Step 3]:** Letter/word difference vs vulgate #132 (97% match): "ahaś" vs vulgate "ahaścāpyativartatē"; "cāpy" vs vulgate "pratijñā"; "ativartatē" vs vulgate "ca"
+- **Sarga 1, Verse 140 (line 933) [Step 3]:** Letter/word difference vs vulgate #141 (92% match): "kr̥taṁ" vs vulgate "tē"; "tē" vs vulgate "sumahadvikrāntasya"; "sumahad" vs vulgate "hanūmataḥ"
+- **Sarga 1, Verse 142 (line 941) [Step 3]:** Letter/word difference vs vulgate #143 (99% match): "praharṣam" vs vulgate "praharṣamagamadvipulaṁ"; "agamat" vs vulgate "parvatōttamaḥ"; "vipulaṁ" vs vulgate "dēvatānāṁ"
+- **Sarga 1, Verse 143 (line 945) [Step 3]:** Letter/word difference vs vulgate #144 (99% match): "babhūvāvasthitas" vs vulgate "babhūvāvasthitastadā"; "tadā" vs vulgate "hanumāṁśca"; "hanūmāṁś" vs vulgate "muhūrtēna"
+- **Sarga 1, Verse 144 (line 965) [Step 3]:** Letter/word difference vs vulgate #145 (99% match): "siddhāś" vs vulgate "siddhāśca"; "ca" vs vulgate "paramarṣayaḥ"; "paramarṣayaḥ" vs vulgate "abrūvan"
+- **Sarga 1, Verse 145 (line 974) [Step 3]:** Letter/word difference vs vulgate #146 (99% match): "śrīmān" vs vulgate "śrīmānplavatē"; "plavatē" vs vulgate "sāgarōpari"; "sāgarōpari" vs vulgate "hanumānnāma"
+- **Sarga 1, Verse 146 (line 978) [Step 3]:** Letter/word difference vs vulgate #147 (93% match): "rūpam" vs vulgate "rūpamāsthāya"; "āsthāya" vs vulgate "sughōraṁ"; "sughōraṁ" vs vulgate "parvatōpamam"
+- **Sarga 1, Verse 147 (line 982) [Step 3]:** Letter/word difference vs vulgate #148 (99% match): "balam" vs vulgate "balamicchāmahē"; "icchāmahē" vs vulgate "jñātuṁ"; "jñātuṁ" vs vulgate "bhūyaścāsya"
+- **Sarga 1, Verse 150 (line 1007) [Step 3]:** Letter/word difference vs vulgate #151 (99% match): "pradiṣṭas" vs vulgate "pradiṣṭastvamīśvarairvānararṣabha"; "tvam" vs vulgate "ahaṁ"; "īśvarair" vs vulgate "tvā"
+- **Sarga 1, Verse 153 (line 1023) [Step 3]:** Letter/word difference vs vulgate #154 (97% match): "asya" vs vulgate "anyakāryaviṣaktasya"; "kāryaviṣaktasya" vs vulgate "baddhavairasya"; "baddhavairasya" vs vulgate "rākṣasaiḥ"
+- **Sarga 1, Verse 154 (line 1027) [Step 3]:** Letter/word difference vs vulgate #155 (97% match): "dūtō" vs vulgate "dūtō'haṁ"; "'haṁ" vs vulgate "gamiṣyē"; "gamiṣyē" vs vulgate "rāmakāraṇāt"
+- **Sarga 1, Verse 156 (line 1046) [Step 3]:** Letter/word difference vs vulgate #157 (94% match): "abravīnnātivartēnmāṁ" vs vulgate "abravīnnātivartēta"
+- **Sarga 1, Verse 162 (line 1083) [Step 3]:** Letter/word difference vs vulgate #163 (96% match): "surasāpy" vs vulgate "surasā"; "āsyaṁ" vs vulgate "cāsyaṁ"; "viṁśadyōjanam" vs vulgate "viṁśadyōjanamāyatam"
+- **Sarga 1, Verse 164 (line 1097) [Step 3]:** Letter/word difference vs vulgate #165 (96% match): "ṣaṣṭiyōjanam" vs vulgate "ṣaṣṭiyōjanamāyatam"; "āyatam" vs vulgate "tathaiva"; "tathaiva" vs vulgate "hanumānvīraḥ"
+- **Sarga 1, Verse 169 (line 1130) [Step 3]:** Letter/word difference vs vulgate #169 (96% match): "namō" vs vulgate "namō'stu"; "'stu" vs vulgate "tē"; "tē" vs vulgate "gamiṣyē"
+- **Sarga 1, Verse 171 (line 1144) [Step 3]:** Letter/word difference vs vulgate #171 (98% match): "samānaya" vs vulgate "samānayasva"; "ca" vs vulgate "vaidēhīṁ"; "vaidēhīṁ" vs vulgate "rāghavēṇa"
+- **Sarga 1, Verse 172 (line 1155) [Step 3]:** Letter/word difference vs vulgate #172 (99% match): "tat" vs vulgate "tattr̥tīyaṁ"; "tr̥tīyaṁ" vs vulgate "hanumatō"; "hanumatō" vs vulgate "dr̥ṣṭvā"
+- **Sarga 1, Verse 173 (line 1159) [Step 3]:** Letter/word difference vs vulgate #173 (99% match): "sāgaram" vs vulgate "sāgaramanādhr̥ṣyamabhyētya"; "anādhr̥ṣyam" vs vulgate "varuṇālayam"; "abhyētya" vs vulgate "jagāmākāśamāviśya"
+- **Sarga 1, Verse 177 (line 1181) [Step 3]:** Letter/word difference vs vulgate #177 (96% match): "bahatā" vs vulgate "vahatā"; "havyam" vs vulgate "havyamatyarthaṁ"; "atyantaṁ" vs vulgate "sēvitē"
+- **Sarga 1, Verse 179 (line 1189) [Step 3]:** Letter/word difference vs vulgate #179 (99% match): "vitatō" vs vulgate "vitatē"
+- **Sarga 1, Verse 183 (line 1244) [Step 3]:** Letter/word difference vs vulgate #183 (97% match): "dīrghasya" vs vulgate "dīrġhasya"; "bhaviṣyāmy" vs vulgate "bhaviṣyāmyahāmāśitā"; "aham" vs vulgate "idaṁ"
+- **Sarga 1, Verse 185 (line 1259) [Step 3]:** Letter/word difference vs vulgate #185 (96% match): "sahasā" vs vulgate "tarasā"; "paṅgūkr̥taparākramaḥ" vs vulgate "pañūkr̥taparākramaḥ"; "mahānaur" vs vulgate "mahānauriva"
+- **Sarga 1, Verse 186 (line 1263) [Step 3]:** Letter/word difference vs vulgate #186 (96% match): "vīkṣamāṇas" vs vulgate "vīkṣimāṇastataḥ"; "tataḥ" vs vulgate "kapiḥ"; "kapiḥ" vs vulgate "dadarśa"
+- **Sarga 1, Verse 190 (line 1289) [Step 3]:** Letter/word difference vs vulgate #190 (96% match): "prasārayām" vs vulgate "prasārayāmāsa"; "āsa" vs vulgate "pātāḷāntarasannibham"; "pātālāmbarasannibham" vs vulgate "ghanarājīva"
+- **Sarga 1, Verse 191 (line 1299) [Step 3]:** Letter/word difference vs vulgate #191 (99% match): "tatas" vs vulgate "tatastasyā"; "tasyā" vs vulgate "vivr̥taṁ"; "vikr̥taṁ" vs vulgate "sumahanmukham"
+- **Sarga 1, Verse 197 (line 1338) [Step 3]:** Letter/word difference vs vulgate #197 (99% match): "bhūtānyākāśacārīṇi" vs vulgate "bhūtānyākāśacārīṇī"; "mahat" vs vulgate "mahatsattvaṁ"; "sattvaṁ" vs vulgate "tvayā"
+- **Sarga 1, Verse 204 (line 1374) [Step 3]:** Letter/word difference vs vulgate #202 (99% match): "sāgarānūpān" vs vulgate "sāgarānūpaṁ"
+- **Sarga 1, Verse 205 (line 1378) [Step 3]:** Letter/word difference vs vulgate #203 (97% match): "mukhāny" vs vulgate "mukhānyapi"; "api" vs vulgate "vilōkayan"; "vilōkayan" vs vulgate "sa"
+- **Sarga 1, Verse 206 (line 1382) [Step 3]:** Letter/word difference vs vulgate #204 (99% match): "nirundhantam" vs vulgate "nirundhantamivākāśaṁ"; "ivākāśaṁ" vs vulgate "cakāra"; "cakāra" vs vulgate "matimān"
+- **Sarga 1, Verse 209 (line 1414) [Step 3]:** Letter/word difference vs vulgate #208 (96% match): "sakētakōddālakanālikērē" vs vulgate "sakētakōddālakanāḷikērē"; "mahādrikūṭapratimō" vs vulgate "mahābhrakūṭapratimō"
+- **Sarga 1, Verse 210 (line 1425) [Step 3]:** Letter/word difference vs vulgate #209 (98% match): "vyadhayan" vs vulgate "vyathayanmṟr̥gadvijān"; "mr̥gadvijān" vs vulgate "∅"
+- **Sarga 2, Verse 58 (line 484) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 2, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "aniśvasan" vs vulgate "aniḥsvasan"
+- **Sarga 2, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "subahūnyapi" vs vulgate "subahunyapi"
+- **Sarga 2, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "tarusañchannān" vs vulgate "tarusañcannān"
+- **Sarga 2, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "saralān" vs vulgate "saraḷān"; "priyālān" vs vulgate "priyāḷānmucuḷindāṁśca"; "muculindāṁśca" vs vulgate "kuṭajān"
+- **Sarga 2, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "mukulitān" vs vulgate "mukuḷitānapi"; "api" vs vulgate "pādapān"; "pādapān" vs vulgate "vihagākīrṇān"
+- **Sarga 2, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "haṁsakāraṇḍavākīrṇā" vs vulgate "haṁsakāraṇḍavākīrṇānvāpīḥ"; "vāpīḥ" vs vulgate "padmōtmalāyutāḥ"; "padmōtpalāyutāḥ" vs vulgate "ākrīḍān"
+- **Sarga 2, Verse 13 (line 104) [Step 3]:** Letter/word difference vs vulgate #13 (98% match): "vividhair" vs vulgate "vividhairvar̥kaiḥ"; "vr̥kṣaiḥ" vs vulgate "sarvartuphalapuṣpitaiḥ"; "sarvartuphalapuṣpitaiḥ" vs vulgate "udyānāni"
+- **Sarga 2, Verse 14 (line 112) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "lakṣmīvām̐llaṅkāṁ" vs vulgate "lakṣmīvan"; "rāvaṇapālitām" vs vulgate "laṅkāṁ"; "parikhābhiḥ" vs vulgate "rāvaṇapālitām"
+- **Sarga 2, Verse 17 (line 137) [Step 3]:** Letter/word difference vs vulgate #17 (98% match): "pratōlībhiḥ" vs vulgate "pratōḷībhiruccābhirabhisaṁvr̥tām"; "uccābhirabhisaṁvr̥tām" vs vulgate "aṭṭālakaśatākīrṇāṁ"; "aṭṭālakaśatākīrṇāṁ" vs vulgate "patākādhvajamālinīm"
+- **Sarga 2, Verse 19 (line 154) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "pāṇḍurair" vs vulgate "pāṇḍurairbhavanaiḥ"; "bhavanaiḥ" vs vulgate "śubhaiḥ"; "śubhaiḥ" vs vulgate "dadarśa"
+- **Sarga 2, Verse 21 (line 171) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "vapraprākārajaghanāṁ" vs vulgate "papraprākārajaghanāṁ"; "śataghnīśūlakēśāntāṁ" vs vulgate "śataghnīśūlakēśāntāmaṭṭālakavataṁsakām"; "aṭṭālakavataṁsakām" vs vulgate "∅"
+- **Sarga 2, Verse 22 (line 180) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "manasēva" vs vulgate "mansēva"
+- **Sarga 2, Verse 23 (line 188) [Step 3]:** Letter/word difference vs vulgate #23 (99% match): "kailāsaśikharaprakhyāṁ" vs vulgate "kailāsaśikharaprakhyāmālikhsntīmivāmbaram"; "ālikhantīmivāmbaram" vs vulgate "ḍīyamānāmivākāśamucchritairbhavanōttamaiḥ"; "ḍīyamānāmivākāśaṁ" vs vulgate "∅"
+- **Sarga 2, Verse 25 (line 205) [Step 3]:** Letter/word difference vs vulgate #25 (98% match): "daṁṣṭribhir" vs vulgate "daṁṣṭribhirbahubhiḥ"; "bahubhiḥ" vs vulgate "śūraiḥ"; "śūraiḥ" vs vulgate "śūlapaṭṭisapāṇibhiḥ"
+- **Sarga 2, Verse 27 (line 221) [Step 3]:** Letter/word difference vs vulgate #27 (97% match): "nirarthakāḥ" vs vulgate "nirarathakāḥ"; "vai" vs vulgate "va"
+- **Sarga 2, Verse 29 (line 237) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "rākṣasēṣvabhigamyatē" vs vulgate "rakṣasēṣvabhigamyatē"
+- **Sarga 2, Verse 34 (line 278) [Step 3]:** Letter/word difference vs vulgate #34 (97% match): "mahāvīryō" vs vulgate "mahāvīryā"; "parimārgitā" vs vulgate "parimārgatā"
+- **Sarga 2, Verse 36 (line 295) [Step 3]:** Letter/word difference vs vulgate #36 (93% match): "durādharṣāṁ" vs vulgate "durādharśāṁ"; "hanūmāṁścintayāmāsa" vs vulgate "hanumān"; "viniḥśvasya" vs vulgate "cintayāmāsa"
+- **Sarga 2, Verse 37 (line 303) [Step 3]:** Letter/word difference vs vulgate #37 (99% match): "paśyēyaṁ" vs vulgate "paśēyaṁ"
+- **Sarga 2, Verse 39 (line 319) [Step 3]:** Letter/word difference vs vulgate #39 (97% match): "bhūtāścārthō" vs vulgate "bhūtāścārthā"; "viklavaṁ" vs vulgate "viklabaṁ"
+- **Sarga 2, Verse 41 (line 337) [Step 3]:** Letter/word difference vs vulgate #41 (99% match): "vinaśyēt" vs vulgate "vinaśyētkathaṁ"; "kathaṁ" vs vulgate "kāryaṁ"; "kāryaṁ" vs vulgate "vaiklabyam"
+- **Sarga 2, Verse 47 (line 385) [Step 3]:** Letter/word difference vs vulgate #47 (99% match): "sarvaṁ" vs vulgate "srvaṁ"
+- **Sarga 2, Verse 49 (line 401) [Step 3]:** Letter/word difference vs vulgate #49 (98% match): "cāstaṅgatē" vs vulgate "cāstaṁ"; "rātrau" vs vulgate "gatē"; "dēhaṁ" vs vulgate "rātrau"
+- **Sarga 2, Verse 50 (line 409) [Step 3]:** Letter/word difference vs vulgate #50 (96% match): "hanumāṁstūrṇamutpatya" vs vulgate "hanumāṁstūrṇamutplutya"; "suvibhaktamahāpatham" vs vulgate "suvibhaktamahāpathām"
+- **Sarga 2, Verse 52 (line 426) [Step 3]:** Letter/word difference vs vulgate #52 (95% match): "sphāṭikasampūrṇaiḥ" vs vulgate "sphatikasaṅkīrṇaiḥ"
+- **Sarga 2, Verse 53 (line 434) [Step 3]:** Letter/word difference vs vulgate #53 (99% match): "vaidūryamaṇicitraiśca" vs vulgate "vaiḍūryamaṇicitraiśca"
+- **Sarga 2, Verse 54 (line 442) [Step 3]:** Letter/word difference vs vulgate #54 (97% match): "vicitrāṇi" vs vulgate "ca"; "tōraṇāni" vs vulgate "citrāṇi"; "ca" vs vulgate "tōraṇāni"
+- **Sarga 2, Verse 55 (line 450) [Step 3]:** Letter/word difference vs vulgate #55 (98% match): "āsīd" vs vulgate "āsīdviṣṇḍō"; "viṣaṇṇō" vs vulgate "hr̥ṣṭaśca"; "hr̥ṣṭaśca" vs vulgate "vaidēhyā"
+- **Sarga 2, Verse 56 (line 458) [Step 3]:** Letter/word difference vs vulgate #56 (96% match): "pāṇḍurōdviddhavimānamālinīṁ" vs vulgate "pāṇḍurāviddhavimānamālinīṁ"; "yaśasvināṁ" vs vulgate "yaśasvinīṁ"; "kṣapācarair" vs vulgate "kṣapācarairbhimabalaiḥ"
+- **Sarga 2, Verse 58 (line 480) [Step 3]:** Letter/word difference vs vulgate #58 (97% match): "kṣīramr̥ṇālavarṇam" vs vulgate "kṣīramr̥ṇālavarṇa"; "udgacchamānaṁ" vs vulgate "mudgacchamānaṁ"; "kapipravīraḥ" vs vulgate "haripravīraḥ"
+- **Sarga 3, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "lambaśikharē" vs vulgate "lamba"; "lambē" vs vulgate "śikharē"; "lambatōyadasannibhē" vs vulgate "lambē"
+- **Sarga 3, Verse 2 (line 8) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "mahāsattvō" vs vulgate "mahā"; "vivēśa" vs vulgate "sattvaḥ"; "kapikuñjaraḥ" vs vulgate "vivēśa"
+- **Sarga 3, Verse 9 (line 42) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "maṇisphaṭikamuktābhiḥ" vs vulgate "maṇi"; "maṇikuṭṭimabhūṣitaiḥ" vs vulgate "sphaṭika"; "taptahāṭakaniryūhai" vs vulgate "muktābhiḥ"
+- **Sarga 3, Verse 11 (line 50) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "krauñcabarhiṇasaṅghuṣṭē" vs vulgate "kraunca"; "rājahaṁsaniṣēvitaiḥ" vs vulgate "barhiṇa"; "tūryābharaṇanirghōṣaiḥ" vs vulgate "samghuṣṭē"
+- **Sarga 3, Verse 12 (line 54) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "vasvōkasārāpratimāṁ" vs vulgate "vasvōkasārā"; "samīkṣya" vs vulgate "pratimām"; "nagarīṁ" vs vulgate "samīkṣya"
+- **Sarga 3, Verse 13 (line 61) [Step 3]:** Letter/word difference vs vulgate #13 (98% match): "rākṣasādhipatēḥ" vs vulgate "rākṣasa"; "śubhām" vs vulgate "adhipatēḥ"; "anuttamām" vs vulgate "śubhām"
+- **Sarga 3, Verse 14 (line 65) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "nēyam" vs vulgate "na"; "anyēna" vs vulgate "iyam"; "nagarī" vs vulgate "anyēna"
+- **Sarga 3, Verse 16 (line 73) [Step 3]:** Letter/word difference vs vulgate #16 (96% match): "vivasvatas" vs vulgate "vivasvataḥ"; "harēśca" vs vulgate "harēḥ"; "kuśaparvaṇaḥ" vs vulgate "ca"
+- **Sarga 3, Verse 17 (line 77) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "mahābāhō" vs vulgate "mahā"; "rāghavasya" vs vulgate "bāhaḥ"; "parākramam" vs vulgate "rāghavasya"
+- **Sarga 3, Verse 19 (line 88) [Step 3]:** Letter/word difference vs vulgate #19 (93% match): "naṣṭatimirāṁ" vs vulgate "naṣṭa"; "dīpair" vs vulgate "timirām"; "bhāsvaraiś" vs vulgate "dīpaiḥ"
+- **Sarga 3, Verse 20 (line 95) [Step 3]:** Letter/word difference vs vulgate #20 (99% match): "praviśantaṁ" vs vulgate "praviśantim"
+- **Sarga 3, Verse 22 (line 103) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "purastāt" vs vulgate "purastatka"; "kapivaryasya" vs vulgate "pivaryasya"; "mahānādaṁ" vs vulgate "mahānādamabravītpavanātmajam"
+- **Sarga 3, Verse 24 (line 111) [Step 3]:** Letter/word difference vs vulgate #24 (99% match): "rāvaṇabalaiḥ" vs vulgate "rāvaṇabalairabhiguptā"; "abhiguptā" vs vulgate "samantataḥ"; "samantataḥ" vs vulgate "∅"
+- **Sarga 3, Verse 25 (line 118) [Step 3]:** Letter/word difference vs vulgate #25 (99% match): "yanmāṁ" vs vulgate "yanmam"
+- **Sarga 3, Verse 26 (line 122) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "puradvārē'vatiṣṭha" vs vulgate "puradvārē'vatiṣṭhasi"; "sē" vs vulgate "kimartham"; "kimarthaṁ" vs vulgate "cāpi"
+- **Sarga 3, Verse 32 (line 149) [Step 3]:** Letter/word difference vs vulgate #32 (96% match): "mēdhāvī" vs vulgate "mēdhāvi"; "sattvavān" vs vulgate "sattvān"
+- **Sarga 3, Verse 36 (line 165) [Step 3]:** Letter/word difference vs vulgate #36 (95% match): "māmanirjitya" vs vulgate "māmanirjatya"; "durbuddhē" vs vulgate "durbaddhē"; "rākṣasēśvarapālitām" vs vulgate "rākṣasēśvarapālitā"
+- **Sarga 3, Verse 37 (line 169) [Step 3]:** Letter/word difference vs vulgate #37 (96% match): "tatassa" vs vulgate "tataḥ"; "kapiśārdūlaḥ" vs vulgate "sa"; "tāmuvāca" vs vulgate "kapiśārdūlastāmuvāca"
+- **Sarga 3, Verse 39 (line 180) [Step 3]:** Letter/word difference vs vulgate #39 (95% match): "tatassa" vs vulgate "tataḥ"; "kapiśārdūlaḥ" vs vulgate "sa"; "laṅkayā" vs vulgate "kapiśārdulō"
+- **Sarga 3, Verse 40 (line 184) [Step 3]:** Letter/word difference vs vulgate #40 (95% match): "ssaṁvartayāmāsa" vs vulgate "samvartayāmāsa"; "sō'ṅgulīḥ" vs vulgate "sō'ṅguḷīḥ"; "muṣṭinābhijaghānaināṁ" vs vulgate "muṣṭinābhijaghūnainām"
+- **Sarga 3, Verse 41 (line 188) [Step 3]:** Letter/word difference vs vulgate #41 (99% match): "strīcēti" vs vulgate "strī"; "manyamānēna" vs vulgate "cēti"; "nātikrōdhaḥ" vs vulgate "manyamānēna"
+- **Sarga 3, Verse 42 (line 192) [Step 3]:** Letter/word difference vs vulgate #42 (99% match): "prājñaḥ" vs vulgate "prājñastām"; "tāṁ" vs vulgate "dr̥ṣṭvā"; "dr̥ṣṭvā" vs vulgate "vinipātitām"
+- **Sarga 3, Verse 43 (line 199) [Step 3]:** Letter/word difference vs vulgate #43 (98% match): "sā" vs vulgate "gadgadākṣaram"; "gadgadākṣaram" vs vulgate "∅"
+- **Sarga 3, Verse 45 (line 207) [Step 3]:** Letter/word difference vs vulgate #45 (99% match): "sattvavantō" vs vulgate "sttvavantō"
+- **Sarga 3, Verse 46 (line 211) [Step 3]:** Letter/word difference vs vulgate #46 (99% match): "bruvantyā" vs vulgate "bruvantya"
+- **Sarga 3, Verse 47 (line 215) [Step 3]:** Letter/word difference vs vulgate #47 (99% match): "kaścit" vs vulgate "kaścidvikramādvaśamānayēt"; "vikramādvaśamānayēt" vs vulgate "∅"
+- **Sarga 3, Verse 48 (line 219) [Step 3]:** Letter/word difference vs vulgate #48 (94% match): "bhayamāgatam" vs vulgate "bhayāmāgatam"; "mē" vs vulgate "m"; "samayassaumya" vs vulgate "samayaḥ"
+- **Sarga 3, Verse 49 (line 223) [Step 3]:** Letter/word difference vs vulgate #49 (97% match): "ssatyō" vs vulgate "satyō"; "sītānimittaṁ" vs vulgate "sītānimittamm"
+- **Sarga 3, Verse 1-3 (line 16) [Step 5]:** Meaning line exceeds 80-char wrap limit (473 chars)
+- **Sarga 3, Verse 4-7 (line 36) [Step 5]:** Meaning line exceeds 80-char wrap limit (676 chars)
+- **Sarga 3, Verse 8-12 (line 58) [Step 5]:** Meaning line exceeds 80-char wrap limit (739 chars)
+- **Sarga 3, Verse 13-17 (line 81) [Step 5]:** Meaning line exceeds 80-char wrap limit (723 chars)
+- **Sarga 3, Verse 18-19 (line 92) [Step 5]:** Meaning line exceeds 80-char wrap limit (272 chars)
+- **Sarga 3, Verse 20-24 (line 115) [Step 5]:** Meaning line exceeds 80-char wrap limit (546 chars)
+- **Sarga 3, Verse 25-30 (line 142) [Step 5]:** Meaning line exceeds 80-char wrap limit (699 chars)
+- **Sarga 3, Verse 31-37 (line 173) [Step 5]:** Meaning line exceeds 80-char wrap limit (804 chars)
+- **Sarga 3, Verse 38-42 (line 196) [Step 5]:** Meaning line exceeds 80-char wrap limit (509 chars)
+- **Sarga 4, Verse 6 (line 38) [Step 3]:** Letter/word difference vs vulgate #6 (93% match): "gr̥hamēghaiḥ" vs vulgate "gr̥ha"; "purī" vs vulgate "mēdhaiḥ"; "ramyā" vs vulgate "purī"
+- **Sarga 4, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #8 (93% match): "citramālyābharaṇāṁ" vs vulgate "citra"; "kapirājahitaṅkaraḥ" vs vulgate "mālya"; "rāghavārthaṁ" vs vulgate "ābharaṇām"
+- **Sarga 4, Verse 9 (line 66) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "bhavanād" vs vulgate "bhavanādbhavanaṁ"; "bhavanaṁ" vs vulgate "gacchn"; "gacchan" vs vulgate "dadarśa"
+- **Sarga 4, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (98% match): "tristhānasvarabhūṣitam" vs vulgate "tri"; "strīṇāṁ" vs vulgate "sthāna"; "madasamr̥ddhānāṁ" vs vulgate "svara"
+- **Sarga 4, Verse 11 (line 82) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "kāñcīninadaṁ" vs vulgate "kāncī"; "nūpurāṇāṁ" vs vulgate "ninadam"; "ca" vs vulgate "nūpurāṇām"
+- **Sarga 4, Verse 12 (line 86) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "āsphōṭitaninādāṁśca" vs vulgate "āsphōṭita"; "kṣvēlitāṁśca" vs vulgate "ninādāmaḥ"; "tatas" vs vulgate "ca"
+- **Sarga 4, Verse 13 (line 90) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "svādhyāyaniratāṁścaiva" vs vulgate "svādhyāya"; "yātudhānān" vs vulgate "niratāmaḥ"; "dadarśa" vs vulgate "caiva"
+- **Sarga 4, Verse 14 (line 103) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "rājamārgaṁ" vs vulgate "rāja"; "samāvr̥tya" vs vulgate "mārgam"; "sthitaṁ" vs vulgate "samāvr̥tya"
+- **Sarga 4, Verse 15 (line 107) [Step 3]:** Letter/word difference vs vulgate #15 (93% match): "gō'jināmbaravāsasaḥ" vs vulgate "gaḥ"; "darbhamuṣṭipraharaṇān" vs vulgate "ajina"; "agnikuṇḍāyudhāṁs" vs vulgate "ambara"
+- **Sarga 4, Verse 17 (line 115) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "bhugnavaktrāṁśca" vs vulgate "bhugna"; "vikaṭān" vs vulgate "vaktrāmaḥ"; "vāmanāṁs" vs vulgate "ca"
+- **Sarga 4, Verse 24 (line 168) [Step 3]:** Letter/word difference vs vulgate #25 (97% match): "parighābhir" vs vulgate "parikhābhiralamkr̥tam"; "alaṅkr̥tam" vs vulgate "prākāra"; "prākārāvr̥tam" vs vulgate "āvr̥tam"
+- **Sarga 4, Verse 25 (line 180) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "triviṣṭapanibhaṁ" vs vulgate "triviṣṭapa"; "divyaṁ" vs vulgate "nibham"; "divyanādavināditam" vs vulgate "divyam"
+- **Sarga 4, Verse 29 (line 204) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "sa" vs vulgate "sahēmajāmbūnadacakravāḷam"; "hēmajāmbūnada" vs vulgate "mahārha"; "cakravālaṁ" vs vulgate "muktāmaṇibhūṣitāntam"
+- **Sarga 5, Verse 5 (line 49) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 5 (line 50) [Step 2]:** Syllable count is 10 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 5 (line 51) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 5 (line 52) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 27 (line 295) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 27 (line 296) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 27 (line 297) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 27 (line 298) [Step 2]:** Syllable count is 10 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 5, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "madhyaṁ" vs vulgate "madhyaṅgatamaṁśumantaṁ"; "gatam" vs vulgate "jyōtsnāvitānam"; "aṁśumantaṁ" vs vulgate "mahadudvamantam"
+- **Sarga 5, Verse 4 (line 37) [Step 3]:** Letter/word difference vs vulgate #4 (95% match): "rājatapañjurasthaḥ" vs vulgate "rājatapañjarasathaḥ"; "candrō" vs vulgate "ścandrō"; "'pi" vs vulgate "vibabhrāja"
+- **Sarga 5, Verse 7 (line 70) [Step 3]:** Letter/word difference vs vulgate #7 (97% match): "śilātalaṁ" vs vulgate "śīlātalam"; "gajēndraḥ" vs vulgate "gajēndrah"; "tathā" vs vulgate "stathāprakāśō"
+- **Sarga 5, Verse 9 (line 92) [Step 3]:** Letter/word difference vs vulgate #9 (98% match): "tantrīsvanāḥ" vs vulgate "tantrīsvanāh"; "patibhissuvr̥ttāḥ" vs vulgate "patibhiḥ"; "naktañcarāścāpi" vs vulgate "suvr̥ttāḥ"
+- **Sarga 5, Verse 10 (line 104) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "rathāśvabhadrāsana" vs vulgate "tathāśvabhadrāsanasamkulāni"; "saṅkulāni" vs vulgate "vīraḥ"; "vīraśriyā" vs vulgate "śriyā"
+- **Sarga 5, Verse 11 (line 115) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "bhujāṁśca" vs vulgate "bhuāṁśca"; "mattapralāpānadhivikṣipanti" vs vulgate "mattapralāpānadhikam"; "mattāni" vs vulgate "kṣipanti"
+- **Sarga 5, Verse 12 (line 126) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "rūpāṇi" vs vulgate "rūpāaṇi"
+- **Sarga 5, Verse 13 (line 137) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "tathāparāstatra" vs vulgate "stathā"; "puna" vs vulgate "parāstatra"; "ssvapantyaḥ" vs vulgate "punaḥ"
+- **Sarga 5, Verse 14 (line 148) [Step 3]:** Letter/word difference vs vulgate #14 (97% match): "viniśśvasadbhiḥ" vs vulgate "viniḥśvasadbhi"; "hradō" vs vulgate "rhradō"; "niśśvasadbhiḥ" vs vulgate "niḥśvasadbhiḥ"
+- **Sarga 5, Verse 15 (line 159) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "saṁśraddhadhānān" vs vulgate "saṁśraddadhānān"
+- **Sarga 5, Verse 17 (line 181) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "varārhā" vs vulgate "varārhaḥ"; "ssuviśuddhabhāvāḥ" vs vulgate "suviśuddhabhāvā"; "tēṣāṁ" vs vulgate "stēṣām"
+- **Sarga 5, Verse 18 (line 192) [Step 3]:** Letter/word difference vs vulgate #18 (98% match): "jvalantīstrapayōpagūḍhāḥ" vs vulgate "jvalantīstrapayōgūḍhā"; "kāścit" vs vulgate "kāścitpramadōpagūḍhā"; "pramadōpagūḍhāḥ" vs vulgate "yathā"
+- **Sarga 5, Verse 19 (line 203) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "punarharmya" vs vulgate "punarharmyatalōpaviṣṭā"; "talōpaviṣṭāḥ" vs vulgate "statra"; "tatra" vs vulgate "priyāṅkēṣu"
+- **Sarga 5, Verse 22 (line 237) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "vibhūṣaṇānāṁ" vs vulgate "vibhūṣāṇānām"
+- **Sarga 5, Verse 23 (line 248) [Step 3]:** Letter/word difference vs vulgate #23 (99% match): "praphullāmiva" vs vulgate "prapullāmiva"; "sādhujātāṁ" vs vulgate "sādhu"; "dadarśa" vs vulgate "jātām"
+- **Sarga 5, Verse 24 (line 259) [Step 3]:** Letter/word difference vs vulgate #24 (98% match): "vartmani" vs vulgate "vartmāni"; "śśrīmadanupraviṣṭāṁ" vs vulgate "śrīmadanupraviṣṭām"
+- **Sarga 5, Verse 26 (line 283) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "mēgharēkhām" vs vulgate "mēgharēkṣām"
+- **Sarga 6, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (93% match): "rūpyakōpahitaiścitraiḥ" vs vulgate "rūpya"; "tōraṇairhēmabhūṣitaiḥ" vs vulgate "kōpa"; "vicitrābhiśca" vs vulgate "hitaiḥ"
+- **Sarga 6, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "gajāsthitairmahāmātraiḥ" vs vulgate "gaja"; "śūraiśca" vs vulgate "āsthitair"; "vigataśramaiḥ" vs vulgate "mahā"
+- **Sarga 6, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "siṁhavyāghratanutrāṇaiḥ" vs vulgate "simha"; "dāntakāñcanarājataiḥ" vs vulgate "vyāghra"; "ghōṣavadbhirvicitraiśca" vs vulgate "tanu"
+- **Sarga 6, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "bahuratnasamākīrṇaṁ" vs vulgate "bahu"; "parārdhyāsanabhājanam" vs vulgate "ratna"; "mahārathasamāvāsaṁ" vs vulgate "samākīrṇam"
+- **Sarga 6, Verse 8 (line 63) [Step 3]:** Letter/word difference vs vulgate #8 (94% match): "dr̥śyaiśca" vs vulgate "dr̥śyaiḥ"; "paramōdāraiḥ" vs vulgate "ca"; "taistaiśca" vs vulgate "parama"
+- **Sarga 6, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "vinītairantapālaiśca" vs vulgate "vinītair"; "rakṣōbhiśca" vs vulgate "anta"; "surakṣitam" vs vulgate "pālaiḥ"
+- **Sarga 6, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "muditapramadā" vs vulgate "mudita"; "ratnaṁ" vs vulgate "pramadā"; "rākṣasēndranivēśanam" vs vulgate "ratnam"
+- **Sarga 6, Verse 12 (line 97) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "śaṅkhaghōṣavināditam" vs vulgate "śaṅkhaghōṣanināditam"; "nityārcitaṁ" vs vulgate "nitya"; "parvahutaṁ" vs vulgate "arcitam"
+- **Sarga 6, Verse 13 (line 107) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "niḥsvanam" vs vulgate "nihsvanam"; "mahāratnaparicchadam" vs vulgate "mahā"; "∅" vs vulgate "ratna"
+- **Sarga 6, Verse 14 (line 116) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "mahāratnasamākīrṇaṁ" vs vulgate "mahā"; "dadarśa" vs vulgate "jana"; "sa" vs vulgate "samākīrṇam"
+- **Sarga 6, Verse 15 (line 125) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "laṅkābharaṇamityēva" vs vulgate "lankā"; "sō'manyata" vs vulgate "ābharaṇam"; "mahākapiḥ" vs vulgate "iti"
+- **Sarga 6, Verse 16 (line 133) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "hyasantrastaḥ" vs vulgate "hi"; "prāsādāṁśca" vs vulgate "asamtrastaḥ"; "cacāra" vs vulgate "prāsādāmaḥ"
+- **Sarga 6, Verse 17 (line 141) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "mahāvēgaḥ" vs vulgate "mahā"; "prahastasya" vs vulgate "vēgaḥ"; "nivēśanam" vs vulgate "prahastasya"
+- **Sarga 6, Verse 19 (line 157) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "mahōdarasya" vs vulgate "mahā"; "ca" vs vulgate "udarasya"; "tathā" vs vulgate "ca"
+- **Sarga 6, Verse 22 (line 181) [Step 3]:** Letter/word difference vs vulgate #22 (97% match): "raśmikētōśca" vs vulgate "raśmi"; "bhavanaṁ" vs vulgate "kētōḥ"; "sūryaśatrōstathaiva" vs vulgate "ca"
+- **Sarga 6, Verse 23 (line 189) [Step 3]:** Letter/word difference vs vulgate #23 (95% match): "dhūmrākṣasya" vs vulgate "dhūmra"; "ca" vs vulgate "akṣasya"; "sampātēḥ" vs vulgate "ca"
+- **Sarga 6, Verse 25 (line 205) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "yuddhōnmattasya" vs vulgate "yuddha"; "mattasya" vs vulgate "unmattasya"; "dhvajagrīvasya" vs vulgate "mattasya"
+- **Sarga 6, Verse 26 (line 213) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "śōṇitākṣasya" vs vulgate "śōṇita"; "caiva" vs vulgate "akṣasya"; "hi" vs vulgate "caiva"
+- **Sarga 6, Verse 27 (line 221) [Step 3]:** Letter/word difference vs vulgate #27 (96% match): "mahārhēṣu" vs vulgate "mahā"; "bhavanēṣu" vs vulgate "arhēṣu"; "mahāyaśāḥ" vs vulgate "bhavanēṣu"
+- **Sarga 6, Verse 28 (line 229) [Step 3]:** Letter/word difference vs vulgate #28 (95% match): "āsasādātha" vs vulgate "āsasāda"; "lakṣmīvān" vs vulgate "atha"; "rākṣasēndranivēśanam" vs vulgate "lakṣmīvān"
+- **Sarga 6, Verse 29 (line 238) [Step 3]:** Letter/word difference vs vulgate #29 (92% match): "rāvaṇasyōpaśāyinyaḥ" vs vulgate "rāvaṇasya"; "dadarśa" vs vulgate "upaśāyinyō"; "harisattamaḥ" vs vulgate "dadarśa"
+- **Sarga 6, Verse 32 (line 262) [Step 3]:** Letter/word difference vs vulgate #32 (97% match): "rūpasampannān" vs vulgate "rūpa"; "gajān" vs vulgate "sampannān"; "paragajārujān" vs vulgate "gajān"
+- **Sarga 6, Verse 33 (line 271) [Step 3]:** Letter/word difference vs vulgate #33 (94% match): "nihantr̥̄n" vs vulgate "nihantṟṟn"; "parasainyānāṁ" vs vulgate "para"; "gr̥hē" vs vulgate "sainyānām"
+- **Sarga 6, Verse 34 (line 279) [Step 3]:** Letter/word difference vs vulgate #34 (99% match): "mēghastanitanirghōṣān" vs vulgate "mēgha"; "durdharṣān" vs vulgate "stanita"; "samarē" vs vulgate "nirghōṣān"
+- **Sarga 6, Verse 35 (line 288) [Step 3]:** Letter/word difference vs vulgate #35 (95% match): "hēmajālairavicchinnāḥ" vs vulgate "hēma"; "taruṇādityasannibhāḥ" vs vulgate "jālair"; "dadarśa" vs vulgate "aviccinnāḥ"
+- **Sarga 6, Verse 36 (line 297) [Step 3]:** Letter/word difference vs vulgate #36 (97% match): "vividhākārāḥ" vs vulgate "vividha"; "sa" vs vulgate "ākārāḥ"; "kapirmārutātmajaḥ" vs vulgate "sa"
+- **Sarga 6, Verse 39 (line 322) [Step 3]:** Letter/word difference vs vulgate #39 (98% match): "dhvajayaṣṭibhirākīrṇaṁ" vs vulgate "dhvaja"; "dadarśa" vs vulgate "yaṣṭibhir"; "bhavanōttamam" vs vulgate "ākīrṇam"
+- **Sarga 6, Verse 40 (line 330) [Step 3]:** Letter/word difference vs vulgate #40 (94% match): "dhīraniṣṭhitakarmāntaṁ" vs vulgate "dhīra"; "gr̥haṁ" vs vulgate "niṣṭhita"; "bhūtapatēriva" vs vulgate "karma"
+- **Sarga 7, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (98% match): "vēśmajālaṁ" vs vulgate "vēśma"; "balavān" vs vulgate "jālam"; "dadarśa" vs vulgate "balavān"
+- **Sarga 7, Verse 2 (line 14) [Step 3]:** Letter/word difference vs vulgate #2 (93% match): "vividhāśca" vs vulgate "vividhāḥ"; "śālāḥ" vs vulgate "ca"; "pradhānaśaṅkhāyudhacāpaśālāḥ" vs vulgate "śālāḥ"
+- **Sarga 7, Verse 3 (line 23) [Step 3]:** Letter/word difference vs vulgate #3 (92% match): "nānāvasurājitāni" vs vulgate "nānā"; "dēvāsuraiścāpi" vs vulgate "vasu"; "supūjitāni" vs vulgate "rājitāni"
+- **Sarga 7, Verse 4 (line 32) [Step 3]:** Letter/word difference vs vulgate #4 (93% match): "prayatnābhisamāhitāni" vs vulgate "prayatna"; "mayēna" vs vulgate "abhisamāhitāni"; "sākṣād" vs vulgate "mayēna"
+- **Sarga 7, Verse 6 (line 50) [Step 3]:** Letter/word difference vs vulgate #6 (95% match): "mahītalē" vs vulgate "mahī"; "svargam" vs vulgate "talē"; "iva" vs vulgate "svargam"
+- **Sarga 7, Verse 7 (line 59) [Step 3]:** Letter/word difference vs vulgate #7 (98% match): "nārīpravēkairiva" vs vulgate "nārī"; "dīpyamānaṁ" vs vulgate "pravēkair"; "taḍidbhirambhōdavad" vs vulgate "iva"
+- **Sarga 7, Verse 8 (line 68) [Step 3]:** Letter/word difference vs vulgate #8 (97% match): "nagāgraṁ" vs vulgate "naga"; "bahudhātucitraṁ" vs vulgate "agram"; "yathā" vs vulgate "bahu"
+- **Sarga 7, Verse 9 (line 77) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "parvatarājipūrṇā" vs vulgate "parvata"; "śailāḥ" vs vulgate "rāji"; "kr̥tā" vs vulgate "pūrṇā"
+- **Sarga 7, Verse 10 (line 87) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "punaśca" vs vulgate "punaḥ"; "padmāni" vs vulgate "ca"; "sakēsarāṇi" vs vulgate "padmāni"
+- **Sarga 7, Verse 11 (line 96) [Step 3]:** Letter/word difference vs vulgate #11 (94% match): "puṣpāhvayaṁ" vs vulgate "puṣpa"; "nāma" vs vulgate "āhvayam"; "virājamānaṁ" vs vulgate "nāma"
+- **Sarga 7, Verse 12 (line 105) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "kr̥tāśca" vs vulgate "kr̥tāḥ"; "vaidūryamayā" vs vulgate "ca"; "vihaṅgā" vs vulgate "vaidūryamayā"
+- **Sarga 7, Verse 14 (line 123) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "niyujyamānāśca" vs vulgate "niyujyamānāḥ"; "gajāḥ" vs vulgate "ca"; "suhastāḥ" vs vulgate "gajāḥ"
+- **Sarga 7, Verse 15 (line 132) [Step 3]:** Letter/word difference vs vulgate #15 (94% match): "itīva" vs vulgate "iti"; "tad" vs vulgate "iva"; "gr̥ham" vs vulgate "tad"
+- **Sarga 7, Verse 16 (line 141) [Step 3]:** Letter/word difference vs vulgate #16 (99% match): "kapirabhipatya" vs vulgate "kapir"; "pūjitāṁ" vs vulgate "abhipatya"; "caran" vs vulgate "pūjitām"
+- **Sarga 7, Verse 17 (line 151) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "tatastadā" vs vulgate "tataḥ"; "bahuvidhabhāvitātmanaḥ" vs vulgate "tadā"; "kr̥tātmanō" vs vulgate "bahu"
+- **Sarga 8, Verse 2 (line 15) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "tadapramēyāpratikāra" vs vulgate "tadapramēyāpratikārakr̥trimam"; "kr̥trimaṁ" vs vulgate "kr̥tam"; "kr̥taṁ" vs vulgate "svayam"
+- **Sarga 8, Verse 3 (line 27) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "mahārharatnavat" vs vulgate "maharharatnavat"; "niyatāssurēṣvapi" vs vulgate "niyatāḥ"; "na" vs vulgate "surēṣvapi"
+- **Sarga 8, Verse 4 (line 39) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "tapaḥ" vs vulgate "tapahsamādhānaparākramārjitam"; "samādhāna" vs vulgate "manaḥsamādhānavicāracāriṇam"; "parākramārjitaṁ" vs vulgate "anēkasaṁsthānaviṣēṣanirmitam"
+- **Sarga 8, Verse 6 (line 61) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "śaradindunirmalaṁ" vs vulgate "śaradndunirmalam"
+- **Sarga 8, Verse 7 (line 73) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "kuṇḍalaśōbhitānanāḥ" vs vulgate "kuṇḍaśōbhitānanā"; "vivr̥tta" vs vulgate "vivr̥ttavidhvastaviśālalōcanā"; "vidhvasta" vs vulgate "mahājavā"
+- **Sarga 8, Verse 8 (line 84) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "vasantapuṣpōtkara" vs vulgate "vasantapuṣpōtkaracārudarśanam"; "cārudarśanaṁ" vs vulgate "vasantamāsadapi"; "vasantamāsādapi" vs vulgate "kāntadarśanam"
+- **Sarga 9, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (98% match): "tasyālayavariṣṭhasya" vs vulgate "tasya"; "madhyē" vs vulgate "ālaya"; "vipulam" vs vulgate "variṣṭhasya"
+- **Sarga 9, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (98% match): "ardhayōjanavistīrṇam" vs vulgate "ardha"; "āyataṁ" vs vulgate "yōjana"; "yōjanaṁ" vs vulgate "vistīrṇam"
+- **Sarga 9, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "mārgamāṇastu" vs vulgate "mārgamāṇaḥ"; "vaidēhīṁ" vs vulgate "tu"; "sītām" vs vulgate "vaidēhīm"
+- **Sarga 9, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "caturviṣāṇairdviradaiḥ" vs vulgate "catur"; "triviṣāṇaistathaiva" vs vulgate "viṣāṇair"; "ca" vs vulgate "dviradaiḥ"
+- **Sarga 9, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (92% match): "rākṣasībhiśca" vs vulgate "rākṣasībhiḥ"; "patnībhī" vs vulgate "ca"; "rāvaṇasya" vs vulgate "patnībhī"
+- **Sarga 9, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (97% match): "nakramakarākīrṇaṁ" vs vulgate "nakra"; "timiṅgilajhaṣākulam" vs vulgate "makara"; "vāyuvēgasamādhūtaṁ" vs vulgate "ākīrṇam"
+- **Sarga 9, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #9 (92% match): "tādr̥śī" vs vulgate "tādṟśī"; "r̥ddhī" vs vulgate "ṟddhī"; "gr̥hēṣv" vs vulgate "gṟhēṣv"
+- **Sarga 9, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "cānyat" vs vulgate "ca"; "sunirmitam" vs vulgate "anyat"; "bahuniryūha" vs vulgate "sunirmitam"
+- **Sarga 9, Verse 11 (line 88) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "'rthē" vs vulgate "arthē"; "kr̥taṁ" vs vulgate "kṟtam"; "viśvakarmaṇā" vs vulgate "viśva"
+- **Sarga 9, Verse 12 (line 96) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "rākṣasēśvaraḥ" vs vulgate "rākṣasa"; "∅" vs vulgate "īśvaraḥ"
+- **Sarga 9, Verse 13 (line 105) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "mr̥gasamāyuktaiḥ" vs vulgate "mṟga"; "kāryasvarahiraṇmayaiḥ" vs vulgate "samāyuktaiḥ"; "sukr̥tairācitaṁ" vs vulgate "kārya"
+- **Sarga 9, Verse 15 (line 121) [Step 3]:** Letter/word difference vs vulgate #15 (95% match): "jvalanārkapratīkāśaṁ" vs vulgate "jvalana"; "sukr̥taṁ" vs vulgate "arka"; "viśvakarmaṇā" vs vulgate "pratīkāśam"
+- **Sarga 9, Verse 16 (line 130) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "jālavātāyanairyuktaṁ" vs vulgate "jāla"; "kāñcanaiḥ" vs vulgate "vāta"; "sthāṭikairapi" vs vulgate "ayanair"
+- **Sarga 9, Verse 17 (line 138) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "mahāghanaiḥ" vs vulgate "mahādhanaiḥ"; "nistulābhiśca" vs vulgate "vistulābhiśca"; "muktābhiḥ" vs vulgate "muktābhistalēnābhivirājitam"
+- **Sarga 9, Verse 19 (line 146) [Step 3]:** Letter/word difference vs vulgate #19 (97% match): "kūṭāgārairvarākāraiḥ" vs vulgate "kūṭāgārairvarākārairvividhaiḥ"; "vividhaissamalaṅkr̥tam" vs vulgate "samalamkr̥tam"; "mahākapiḥ" vs vulgate "mahā"
+- **Sarga 9, Verse 20 (line 150) [Step 3]:** Letter/word difference vs vulgate #20 (94% match): "pānabhakṣyānnasambhavam" vs vulgate "pāna"; "divyaṁ" vs vulgate "bhakṣya"; "sammūrchitaṁ" vs vulgate "anna"
+- **Sarga 9, Verse 22 (line 171) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "tatastāṁ" vs vulgate "tataḥ"; "prasthitaḥ" vs vulgate "tām"; "śālāṁ" vs vulgate "prasthitaḥ"
+- **Sarga 9, Verse 23 (line 179) [Step 3]:** Letter/word difference vs vulgate #23 (92% match): "maṇisōpānavikr̥tāṁ" vs vulgate "maṇi"; "hēmajālavirājitām" vs vulgate "sōpāna"; "sphāṭikairāvr̥tatalāṁ" vs vulgate "vikṟtām"
+- **Sarga 9, Verse 24 (line 187) [Step 3]:** Letter/word difference vs vulgate #24 (98% match): "muktābhiśca" vs vulgate "muktābhiḥ"; "pravālaiśca" vs vulgate "ca"; "rūpyacāmīkarairapi" vs vulgate "pravālaiḥ"
+- **Sarga 9, Verse 25 (line 195) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "samairr̥jubhiratyuccaiḥ" vs vulgate "namrairr̥jubhiratyuccaiḥ"; "samantāt" vs vulgate "samantātsuvibhūṣitaiḥ"; "suvibhūṣitaiḥ" vs vulgate "stambhaiḥ"
+- **Sarga 9, Verse 28 (line 222) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "agarudhūpēna" vs vulgate "agaru"; "vimalāṁ" vs vulgate "dhūpēna"; "haṁsapāṇḍurām" vs vulgate "vimalām"
+- **Sarga 9, Verse 29 (line 231) [Step 3]:** Letter/word difference vs vulgate #29 (97% match): "manaḥsaṁhlādajananīṁ" vs vulgate "manaḥ"; "varṇasyāpi" vs vulgate "samhlāda"; "prasādinīm" vs vulgate "jananīm"
+- **Sarga 9, Verse 33 (line 265) [Step 3]:** Letter/word difference vs vulgate #33 (96% match): "arcirbhirbhūṣaṇānāṁ" vs vulgate "arcirbhir"; "ca" vs vulgate "bhūṣaṇānām"; "pradīptēty" vs vulgate "ca"
+- **Sarga 9, Verse 34 (line 273) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "'paśyat" vs vulgate "apaśyat"; "kuthāsīnaṁ" vs vulgate "kuthā"; "nānāvarṇāmbarasrajam" vs vulgate "āsīnam"
+- **Sarga 9, Verse 35 (line 282) [Step 3]:** Letter/word difference vs vulgate #35 (94% match): "parivr̥ttē" vs vulgate "parivṟttē"; "'rdharātrē" vs vulgate "ardha"; "tu" vs vulgate "rātrē"
+- **Sarga 9, Verse 36 (line 290) [Step 3]:** Letter/word difference vs vulgate #36 (95% match): "niḥśabdāntarabhūṣaṇam" vs vulgate "nihśabda"; "niḥśabdahaṁsabhramaraṁ" vs vulgate "antara"; "yathā" vs vulgate "bhūṣaṇam"
+- **Sarga 9, Verse 37 (line 298) [Step 3]:** Letter/word difference vs vulgate #37 (95% match): "saṁvr̥tadantāni" vs vulgate "samvṟta"; "mīlitākṣāṇi" vs vulgate "dantāni"; "mārutiḥ" vs vulgate "mīlita"
+- **Sarga 9, Verse 38 (line 307) [Step 3]:** Letter/word difference vs vulgate #38 (94% match): "prabuddhānīva" vs vulgate "prabuddhāni"; "padmāni" vs vulgate "iva"; "tāsāṁ" vs vulgate "padmāni"
+- **Sarga 9, Verse 39 (line 315) [Step 3]:** Letter/word difference vs vulgate #39 (97% match): "mukhapadmāni" vs vulgate "mukha"; "niyataṁ" vs vulgate "padmāni"; "mattaṣaṭpadāḥ" vs vulgate "niyatam"
+- **Sarga 9, Verse 40 (line 323) [Step 3]:** Letter/word difference vs vulgate #40 (93% match): "cāmanyata" vs vulgate "vā"; "śrīmān" vs vulgate "amanyata"; "upapattyā" vs vulgate "śrīmān"
+- **Sarga 9, Verse 41 (line 331) [Step 3]:** Letter/word difference vs vulgate #41 (99% match): "strībhirvirājitā" vs vulgate "strībhir"; "śāradīva" vs vulgate "virājitā"; "prasannā" vs vulgate "śāradī"
+- **Sarga 9, Verse 44 (line 356) [Step 3]:** Letter/word difference vs vulgate #44 (95% match): "śubhārciṣām" vs vulgate "śubha"; "prabhāvarṇaprasādāśca" vs vulgate "arciṣām"; "virējustatra" vs vulgate "prabhā"
+- **Sarga 9, Verse 45 (line 364) [Step 3]:** Letter/word difference vs vulgate #45 (93% match): "vyāvr̥ttagurupīnasrakprakīrṇavarabhūṣaṇāḥ" vs vulgate "vyāvṟtta"; "pānavyāyāmakālēṣu" vs vulgate "guru"; "nidrāpahr̥tacētasaḥ" vs vulgate "pīna"
+- **Sarga 9, Verse 46 (line 373) [Step 3]:** Letter/word difference vs vulgate #46 (96% match): "vyāvr̥ttatilakāḥ" vs vulgate "vyāvṟtta"; "kāścit" vs vulgate "tilakāḥ"; "kāścid" vs vulgate "kāścit"
+- **Sarga 9, Verse 47 (line 382) [Step 3]:** Letter/word difference vs vulgate #47 (93% match): "hāravr̥tāścānyāḥ" vs vulgate "hāra"; "kāścit" vs vulgate "vṟtāḥ"; "prasrastavāsasaḥ" vs vulgate "ca"
+- **Sarga 9, Verse 49 (line 400) [Step 3]:** Letter/word difference vs vulgate #49 (95% match): "candrāṁśukiraṇābhāśca" vs vulgate "candra"; "hārāḥ" vs vulgate "aṁśu"; "kāsāṁ" vs vulgate "kiraṇa"
+- **Sarga 9, Verse 50 (line 408) [Step 3]:** Letter/word difference vs vulgate #50 (95% match): "hēmasūtrāṇi" vs vulgate "hēma"; "cānyāsāṁ" vs vulgate "sūtrāṇi"; "cakravākā" vs vulgate "ca"
+- **Sarga 9, Verse 51 (line 416) [Step 3]:** Letter/word difference vs vulgate #51 (95% match): "hamsakāraṇḍavākīrṇāḥ" vs vulgate "haṁsa"; "cakravākōpaśōbhitāḥ" vs vulgate "kāraṇḍava"; "āpagā" vs vulgate "ākīrṇāḥ"
+- **Sarga 9, Verse 52 (line 424) [Step 3]:** Letter/word difference vs vulgate #52 (95% match): "kiṅkiṇījālasaṅkāśāḥ" vs vulgate "kinkiṇī"; "tā" vs vulgate "jāla"; "hēmavipulāmbujāḥ" vs vulgate "samkāśāḥ"
+- **Sarga 9, Verse 53 (line 433) [Step 3]:** Letter/word difference vs vulgate #53 (95% match): "kāsāṁ" vs vulgate "kāsāñcit"; "cit" vs vulgate "kuca"; "kucāgrēṣu" vs vulgate "agrēṣu"
+- **Sarga 9, Verse 54 (line 441) [Step 3]:** Letter/word difference vs vulgate #54 (97% match): "aṁśukāntāśca" vs vulgate "aṁśu"; "kāsāṁ" vs vulgate "kāntāḥ"; "cin" vs vulgate "ca"
+- **Sarga 9, Verse 55 (line 449) [Step 3]:** Letter/word difference vs vulgate #55 (97% match): "ivōddhūtāḥ" vs vulgate "iva"; "patnīnāṁ" vs vulgate "uddhūtāḥ"; "ruciraprabhāḥ" vs vulgate "patnīnām"
+- **Sarga 9, Verse 56 (line 457) [Step 3]:** Letter/word difference vs vulgate #56 (94% match): "vavalguścātra" vs vulgate "vavalguḥ"; "kāsāṁ" vs vulgate "ca"; "cit" vs vulgate "atra"
+- **Sarga 9, Verse 57 (line 465) [Step 3]:** Letter/word difference vs vulgate #57 (95% match): "śarkarāsavagandhaḥ" vs vulgate "śarkara"; "sa" vs vulgate "āsava"; "prakr̥tyā" vs vulgate "gandhaḥ"
+- **Sarga 9, Verse 58 (line 473) [Step 3]:** Letter/word difference vs vulgate #58 (97% match): "rāvaṇānanaśaṅkāśca" vs vulgate "rāvaṇa"; "kāścid" vs vulgate "ānana"; "rāvaṇayōṣitaḥ" vs vulgate "śankāḥ"
+- **Sarga 9, Verse 59 (line 481) [Step 3]:** Letter/word difference vs vulgate #59 (96% match): "saktamanasaḥ" vs vulgate "sakta"; "rāvaṇē" vs vulgate "manasō"; "tā" vs vulgate "rāvaṇē"
+- **Sarga 9, Verse 60 (line 489) [Step 3]:** Letter/word difference vs vulgate #60 (96% match): "upanidhāyānyāḥ" vs vulgate "upanidhāya"; "pārihārya" vs vulgate "anyāḥ"; "vibhūṣitāḥ" vs vulgate "pārihārya"
+- **Sarga 9, Verse 61 (line 497) [Step 3]:** Letter/word difference vs vulgate #61 (93% match): "cānyasyāḥ" vs vulgate "ca"; "tasyāḥ" vs vulgate "anyasyāḥ"; "kā" vs vulgate "tasyāḥ"
+- **Sarga 9, Verse 64 (line 522) [Step 3]:** Letter/word difference vs vulgate #64 (97% match): "vāyusēvanāt" vs vulgate "vāyu"; "anyōnyamālāgrathitaṁ" vs vulgate "sēvanāt"; "saṁsaktakusumōccayam" vs vulgate "anyōnya"
+- **Sarga 9, Verse 65 (line 531) [Step 3]:** Letter/word difference vs vulgate #65 (96% match): "vyativēṣṭitasuskantham" vs vulgate "vyativēṣṭita"; "anyōnyabhramarākulam" vs vulgate "suskantham"; "āsīd" vs vulgate "anyōnya"
+- **Sarga 9, Verse 66 (line 540) [Step 3]:** Letter/word difference vs vulgate #66 (95% match): "bhūṣaṇāṅgāmbarasrajām" vs vulgate "bhūṣaṇa"; "∅" vs vulgate "anga"; "∅" vs vulgate "ambara"
+- **Sarga 9, Verse 67 (line 549) [Step 3]:** Letter/word difference vs vulgate #67 (97% match): "sukhasaṁviṣṭē" vs vulgate "sukha"; "tāḥ" vs vulgate "samviṣṭē"; "striyō" vs vulgate "tāḥ"
+- **Sarga 9, Verse 68 (line 557) [Step 3]:** Letter/word difference vs vulgate #68 (94% match): "rājarṣipitr̥daityānāṁ" vs vulgate "rāja"; "gandharvāṇāṁ" vs vulgate "ṟṣi"; "ca" vs vulgate "pitṟ"
+- **Sarga 9, Verse 69 (line 565) [Step 3]:** Letter/word difference vs vulgate #69 (97% match): "tāssarvāḥ" vs vulgate "tāḥ"; "rāvaṇēna" vs vulgate "sarvā"; "hr̥tāsstriyaḥ" vs vulgate "rāvaṇēna"
+- **Sarga 9, Verse 72 (line 595) [Step 3]:** Letter/word difference vs vulgate #72 (93% match): "buddhistu" vs vulgate "buddhiḥ"; "harīśvarasya" vs vulgate "tu"; "yadīdr̥śī" vs vulgate "hari"
+- **Sarga 10, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "divyōpamaṁ" vs vulgate "divya"; "mukhyaṁ" vs vulgate "upamam"; "sphāṭikaṁ" vs vulgate "mukhyam"
+- **Sarga 10, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (93% match): "tasyacaikatamē" vs vulgate "tasya"; "dēśē" vs vulgate "ca"; "sōgrya'mālā" vs vulgate "ēkatamē"
+- **Sarga 10, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (98% match): "vālavyajanahastābhiḥ" vs vulgate "vāla"; "vījyamānaṁ" vs vulgate "vyajana"; "samantataḥ" vs vulgate "hastābhir"
+- **Sarga 10, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (94% match): "paramāstaraṇāstīrṇaṁ" vs vulgate "parama"; "āvikājinasaṁvr̥tam" vs vulgate "āstaraṇa"; "dāmabhirvaramālyānāṁ" vs vulgate "āstīrṇam"
+- **Sarga 10, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "jīmūtasaṅkāśaṁ" vs vulgate "jīmūta"; "pradīptōttamakuṇḍalam" vs vulgate "samkāśam"; "lōhitākṣaṁ" vs vulgate "pradīpta"
+- **Sarga 10, Verse 9 (line 69) [Step 3]:** Letter/word difference vs vulgate #9 (98% match): "vr̥tamābharaṇairdivyaiḥ" vs vulgate "vr̥tam"; "surūpaṁ" vs vulgate "ābharaṇair"; "kāmarūpiṇam" vs vulgate "divyaiḥ"
+- **Sarga 10, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "krīḍitvōparataṁ" vs vulgate "krīḍitvā"; "rātrau" vs vulgate "uparatam"; "varābharaṇabhūṣitam" vs vulgate "rātrau"
+- **Sarga 10, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "athārōhaṇamāsādya" vs vulgate "atha"; "vēdikāntaramāśritaḥ" vs vulgate "ārōhaṇam"; "suptaṁ" vs vulgate "āsādya"
+- **Sarga 10, Verse 14 (line 111) [Step 3]:** Letter/word difference vs vulgate #14 (94% match): "rākṣasēndrasya" vs vulgate "rākṣasa"; "svapata" vs vulgate "indrasya"; "śśayanōttamam" vs vulgate "svapataḥ"
+- **Sarga 10, Verse 17 (line 137) [Step 3]:** Letter/word difference vs vulgate #17 (94% match): "samasujātāṁsau" vs vulgate "samasujāta"; "saṅgatau" vs vulgate "aṁsau"; "balasaṁyutau" vs vulgate "samgatau"
+- **Sarga 10, Verse 18 (line 145) [Step 3]:** Letter/word difference vs vulgate #18 (93% match): "parighākārau" vs vulgate "parigha"; "vr̥ttau" vs vulgate "ākārau"; "karikarōpamau" vs vulgate "vrttau"
+- **Sarga 10, Verse 19 (line 153) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "śaśakṣatajakalpēna" vs vulgate "śaśa"; "suśītēna" vs vulgate "kṣataja"; "sugandhinā" vs vulgate "kalpēna"
+- **Sarga 10, Verse 20 (line 161) [Step 3]:** Letter/word difference vs vulgate #20 (96% match): "uttamastrī" vs vulgate "uttama"; "vimr̥ditau" vs vulgate "strī"; "gandhōttamaniṣēvitau" vs vulgate "vimrditau"
+- **Sarga 10, Verse 21 (line 169) [Step 3]:** Letter/word difference vs vulgate #21 (94% match): "kapistasya" vs vulgate "kapiḥ"; "bāhū" vs vulgate "tasya"; "śayanasaṁsthitau" vs vulgate "bāhū"
+- **Sarga 10, Verse 26 (line 211) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "raktacandanadigdhēna" vs vulgate "rakta"; "tathā" vs vulgate "candana"; "hārēṇa" vs vulgate "digdhēna"
+- **Sarga 10, Verse 28 (line 227) [Step 3]:** Letter/word difference vs vulgate #28 (95% match): "māṣarāśipratīkāśaṁ" vs vulgate "māṣa"; "niśśvasantaṁ" vs vulgate "rāśi"; "bhujaṅgavat" vs vulgate "pratīkāśam"
+- **Sarga 10, Verse 29 (line 235) [Step 3]:** Letter/word difference vs vulgate #29 (94% match): "kāñcanairdīpaiḥ" vs vulgate "kāncanair"; "dīpyamānacaturdiśam" vs vulgate "dīpair"; "prakāśīkr̥ta" vs vulgate "dīpyamānaiḥ"
+- **Sarga 10, Verse 30 (line 244) [Step 3]:** Letter/word difference vs vulgate #30 (94% match): "pādamūlagatāścāpi" vs vulgate "pāda"; "dadarśa" vs vulgate "mūla"; "sumahātmanaḥ" vs vulgate "gatāḥ"
+- **Sarga 10, Verse 33 (line 269) [Step 3]:** Letter/word difference vs vulgate #33 (95% match): "vajravaiḍūrya" vs vulgate "vajra"; "garbhāṇi" vs vulgate "vaidūrya"; "śravaṇāntēṣu" vs vulgate "garbhāṇi"
+- **Sarga 10, Verse 34 (line 277) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "candrōpamairvaktraiḥ" vs vulgate "candra"; "śubhairlalitakuṇḍalaiḥ" vs vulgate "upamair"; "virarāja" vs vulgate "vaktraiḥ"
+- **Sarga 10, Verse 35 (line 285) [Step 3]:** Letter/word difference vs vulgate #35 (95% match): "madavyāyāmakhinnāstāḥ" vs vulgate "mada"; "rākṣasēndrasya" vs vulgate "vyāyāma"; "yōṣitaḥ" vs vulgate "khinnāḥ"
+- **Sarga 10, Verse 36 (line 293) [Step 3]:** Letter/word difference vs vulgate #36 (99% match): "kōmalairnr̥ttaśālinī" vs vulgate "kōvalairnr̥ttaśālinī"
+- **Sarga 10, Verse 37 (line 301) [Step 3]:** Letter/word difference vs vulgate #37 (97% match): "kācidvīṇāṁ" vs vulgate "kācid"; "pariṣvajya" vs vulgate "vīṇām"; "prasuptā" vs vulgate "pariṣvajya"
+- **Sarga 10, Verse 38 (line 309) [Step 3]:** Letter/word difference vs vulgate #38 (92% match): "kakṣagatēnaiva" vs vulgate "kakṣa"; "maḍḍukēnāsitēkṣaṇā" vs vulgate "gatēna"; "prasuptā" vs vulgate "ēva"
+- **Sarga 10, Verse 39 (line 317) [Step 3]:** Letter/word difference vs vulgate #39 (92% match): "cārusarvāṅgī" vs vulgate "cāru"; "pīḍya" vs vulgate "sarva"; "śētē" vs vulgate "angī"
+- **Sarga 10, Verse 40 (line 326) [Step 3]:** Letter/word difference vs vulgate #40 (99% match): "kācidvaṁśaṁ" vs vulgate "kācid"; "pariṣvajya" vs vulgate "aṁśam"; "suptā" vs vulgate "pariṣvajya"
+- **Sarga 10, Verse 41 (line 334) [Step 3]:** Letter/word difference vs vulgate #41 (94% match): "vipañcīṁ" vs vulgate "vipañcaiim"; "nidrāvaśamanuprāptā" vs vulgate "nidrā"; "sahakāntēva" vs vulgate "vaśam"
+- **Sarga 10, Verse 42 (line 342) [Step 3]:** Letter/word difference vs vulgate #42 (95% match): "kanakasaṅkāśaiḥ" vs vulgate "kanaka"; "mr̥dupīnairmanōramaiḥ" vs vulgate "samkāśair"; "mr̥daṅgaṁ" vs vulgate "mrdu"
+- **Sarga 10, Verse 44 (line 358) [Step 3]:** Letter/word difference vs vulgate #44 (93% match): "parigr̥hyānyā" vs vulgate "parigrhya"; "tathaivāsakta" vs vulgate "anyā"; "ḍiṇḍimā" vs vulgate "tathaiva"
+- **Sarga 10, Verse 45 (line 366) [Step 3]:** Letter/word difference vs vulgate #45 (95% match): "kācidāḍambaraṁ" vs vulgate "kācid"; "nārī" vs vulgate "āḍambaram"; "bhujasaṁyōgapīḍitam" vs vulgate "nārī"
+- **Sarga 10, Verse 46 (line 374) [Step 3]:** Letter/word difference vs vulgate #46 (94% match): "kalaśīmapavidhyānyā" vs vulgate "kalaśīm"; "prasuptā" vs vulgate "apaviddhya"; "bhāti" vs vulgate "anyā"
+- **Sarga 10, Verse 47 (line 382) [Step 3]:** Letter/word difference vs vulgate #47 (95% match): "suvarṇakalaśōpamau" vs vulgate "suvarṇa"; "upagūhyābalā" vs vulgate "kalaśa"; "suptā" vs vulgate "upamau"
+- **Sarga 10, Verse 49 (line 398) [Step 3]:** Letter/word difference vs vulgate #49 (99% match): "varastriyaḥ" vs vulgate "vara"; "nipīḍya" vs vulgate "striyaḥ"; "ca" vs vulgate "nipīḍya"
+- **Sarga 10, Verse 50 (line 407) [Step 3]:** Letter/word difference vs vulgate #50 (97% match): "tāsāmēkāntavinyastē" vs vulgate "tāsām"; "śayānāṁ" vs vulgate "ēka"; "śayanē" vs vulgate "anta"
+- **Sarga 10, Verse 51 (line 415) [Step 3]:** Letter/word difference vs vulgate #51 (93% match): "muktāmaṇisamāyuktaiḥ" vs vulgate "muktā"; "bhūṣaṇai" vs vulgate "maṇi"; "ssuvibhūṣitām" vs vulgate "samāyuktair"
+- **Sarga 11, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (94% match): "babhūvāvasthitastadā" vs vulgate "babhūva"; "jagāma" vs vulgate "avasthitaḥ"; "cāparāṁ" vs vulgate "tadā"
+- **Sarga 11, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "nāpy" vs vulgate "na"; "alaṅkartuṁ" vs vulgate "api"; "na" vs vulgate "alamkartum"
+- **Sarga 11, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (95% match): "nānyaṁ" vs vulgate "na"; "naram" vs vulgate "anyam"; "upasthātuṁ" vs vulgate "naram"
+- **Sarga 11, Verse 29 (line 236) [Step 3]:** Letter/word difference vs vulgate #28 (96% match): "śayanāny" vs vulgate "śayanāni"; "varāṅganāḥ" vs vulgate "vara"; "∅" vs vulgate "anganāḥ"
+- **Sarga 11, Verse 31 (line 253) [Step 3]:** Letter/word difference vs vulgate #30 (94% match): "ucchvāsavātēna" vs vulgate "uccvāsa"; "vastraṁ" vs vulgate "vātēna"; "mālyaṁ" vs vulgate "vastram"
+- **Sarga 11, Verse 35 (line 288) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "kāñcanavarṇāṅgyaḥ" vs vulgate "kāncana"; "pramadā" vs vulgate "varṇa"; "rākṣasālayē" vs vulgate "angyaḥ"
+- **Sarga 12, Verse 3 (line 23) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 12, Verse 3 (line 24) [Step 2]:** Syllable count is 24 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 12, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (94% match): "vānaraḥ" vs vulgate "vānarō"; "latāgr̥hāṁścitragr̥hān" vs vulgate "latā"; "niśāgr̥hān" vs vulgate "gṟhāmaḥ"
+- **Sarga 12, Verse 4 (line 31) [Step 3]:** Letter/word difference vs vulgate #4 (95% match): "virūparūpā" vs vulgate "virūpa"; "vikr̥tā" vs vulgate "rūpā"; "vivarcasaḥ" vs vulgate "vikr̥tā"
+- **Sarga 12, Verse 5 (line 40) [Step 3]:** Letter/word difference vs vulgate #5 (93% match): "adr̥ṣṭvā" vs vulgate "adṟṣṭvā"; "hy" vs vulgate "hi"; "vihr̥tya" vs vulgate "vihṟtya"
+- **Sarga 12, Verse 8 (line 66) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "janakātmajām" vs vulgate "janaka"; "dhruvaṁ" vs vulgate "ātmajām"; "prāyam" vs vulgate "dhruvam"
+- **Sarga 12, Verse 9 (line 75) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "vr̥ddhaśca" vs vulgate "vṟddhaḥ"; "jāmbavān" vs vulgate "ca"; "aṅgadaśca" vs vulgate "jāmbavān"
+- **Sarga 12, Verse 19 (line 161) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "vividhākārā" vs vulgate "vividha"; "virūpā" vs vulgate "ākārā"; "vikr̥tāstathā" vs vulgate "virūpā"
+- **Sarga 12, Verse 20 (line 169) [Step 3]:** Letter/word difference vs vulgate #20 (96% match): "rūpēṇāpratimā" vs vulgate "rūpēṇa"; "lōkē" vs vulgate "apratimā"; "varā" vs vulgate "lōkē"
+- **Sarga 12, Verse 21 (line 177) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "nāgakanyā" vs vulgate "nāga"; "varārōhāḥ" vs vulgate "kanyā"; "pūrṇacandranibhānanāḥ" vs vulgate "vara"
+- **Sarga 12, Verse 22 (line 185) [Step 3]:** Letter/word difference vs vulgate #22 (97% match): "rākṣasēndrēṇa" vs vulgate "rākṣasa"; "nāgakanyā" vs vulgate "indrēṇa"; "balād" vs vulgate "nāga"
+- **Sarga 12, Verse 24 (line 201) [Step 3]:** Letter/word difference vs vulgate #24 (95% match): "vānarēndrāṇaṁ" vs vulgate "vānara"; "plavanaṁ" vs vulgate "indrāṇam"; "sāgarasya" vs vulgate "plavanam"
+- **Sarga 12, Verse 25 (line 210) [Step 3]:** Letter/word difference vs vulgate #25 (93% match): "mārutātmajaḥ" vs vulgate "māruta"; "cintām" vs vulgate "ātmajaḥ"; "upajagāmātha" vs vulgate "cintām"
+- **Sarga 13, Verse 25 (line 200) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 13, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "hariyūthapaḥ" vs vulgate "hari"; "hanūmān" vs vulgate "yūthapaḥ"; "vēgavān" vs vulgate "hanūmān"
+- **Sarga 13, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "sarvāṅgaśōbhanām" vs vulgate "sarva"; "∅" vs vulgate "anga"; "∅" vs vulgate "śōbhanām"
+- **Sarga 13, Verse 60 (line 484) [Step 3]:** Letter/word difference vs vulgate #60 (97% match): "tēbhyastu" vs vulgate "tēbhyaḥ"; "namaskr̥tvā" vs vulgate "tu"; "sugrīvāya" vs vulgate "namaḥ"
+- **Sarga 13, Verse 61 (line 492) [Step 3]:** Letter/word difference vs vulgate #61 (99% match): "aśōkavanikāṁ" vs vulgate "aśōka"; "śubhām" vs vulgate "vanikām"; "uttaraṁ" vs vulgate "śubhām"
+- **Sarga 13, Verse 62 (line 500) [Step 3]:** Letter/word difference vs vulgate #62 (99% match): "rakṣōbahulā" vs vulgate "rakṣō"; "bhaviṣyati" vs vulgate "bahulā"; "vanākulā" vs vulgate "bhaviṣyati"
+- **Sarga 13, Verse 63 (line 508) [Step 3]:** Letter/word difference vs vulgate #63 (93% match): "rakṣiṇaścātra" vs vulgate "rakṣiṇaḥ"; "vihitā" vs vulgate "ca"; "nūnaṁ" vs vulgate "atra"
+- **Sarga 13, Verse 64 (line 517) [Step 3]:** Letter/word difference vs vulgate #64 (94% match): "'yaṁ" vs vulgate "ayam"; "mayātmā" vs vulgate "mayā"; "ca" vs vulgate "ātmā"
+- **Sarga 13, Verse 65 (line 525) [Step 3]:** Letter/word difference vs vulgate #65 (95% match): "svayambhūrbhagavān" vs vulgate "svayambhūr"; "dēvāścaiva" vs vulgate "bhagavān"; "diśantu" vs vulgate "dēvāḥ"
+- **Sarga 13, Verse 66 (line 533) [Step 3]:** Letter/word difference vs vulgate #66 (97% match): "pāśahastaśca" vs vulgate "pāśa"; "sōmādityai" vs vulgate "hastaḥ"; "tathaiva" vs vulgate "ca"
+- **Sarga 13, Verse 67 (line 541) [Step 3]:** Letter/word difference vs vulgate #67 (98% match): "cānyē" vs vulgate "ca"; "adr̥ṣṭāḥ" vs vulgate "anyē"; "pathi" vs vulgate "adr̥ṣṭāḥ"
+- **Sarga 13, Verse 68 (line 549) [Step 3]:** Letter/word difference vs vulgate #68 (99% match): "pāṇḍuradantam" vs vulgate "pāṇḍura"; "avraṇaṁ" vs vulgate "dantam"; "śucismitaṁ" vs vulgate "avraṇam"
+- **Sarga 13, Verse 69 (line 558) [Step 3]:** Letter/word difference vs vulgate #69 (96% match): "nr̥śaṁsakarmaṇā" vs vulgate "nr̥śaṁsa"; "sudāruṇālāṅkr̥tavēṣadhāriṇā" vs vulgate "karmaṇā"; "balābhibhūtā" vs vulgate "sudāruṇa"
+- **Sarga 14, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "cādhigamya" vs vulgate "ca"; "tām" vs vulgate "adhigamya"; "avaplutō" vs vulgate "tām"
+- **Sarga 14, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (94% match): "saṁhr̥ṣṭasarvāṅgaḥ" vs vulgate "samhr̥ṣṭa"; "prākārasthō" vs vulgate "sarva"; "mahākapiḥ" vs vulgate "angaḥ"
+- **Sarga 14, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "bhavyāṁś" vs vulgate "bhavyāmaḥ"; "campakāṁś" vs vulgate "campakāmaḥ"; "nāgavr̥kṣāṁś" vs vulgate "nāga"
+- **Sarga 14, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "athāmravaṇasañchannāṁ" vs vulgate "atha"; "latāśatasamāvr̥tām" vs vulgate "āmra"; "jyāmukta" vs vulgate "vaṇa"
+- **Sarga 14, Verse 5 (line 38) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "kāñcanaiś" vs vulgate "kāncanaiḥ"; "sarvatōvr̥tām" vs vulgate "sarvatō"; "∅" vs vulgate "vr̥tām"
+- **Sarga 14, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "mr̥gasaṅghaiś" vs vulgate "mr̥ga"; "ca" vs vulgate "samghaiḥ"; "vicitrāṁ" vs vulgate "ca"
+- **Sarga 14, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "nānāvidhair" vs vulgate "nānā"; "vr̥kṣaiḥ" vs vulgate "vidhair"; "puṣpōpagaphalōpagaiḥ" vs vulgate "vr̥kṣaiḥ"
+- **Sarga 14, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "prahr̥ṣṭamanujē" vs vulgate "prahr̥ṣṭa"; "kalē" vs vulgate "manujē"; "mr̥gapakṣisamākulē" vs vulgate "kalē"
+- **Sarga 14, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "varārōhāṁ" vs vulgate "vara"; "rājaputrīm" vs vulgate "ārōhām"; "aninditām" vs vulgate "rāja"
+- **Sarga 14, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "puṣpāvakīrṇaḥ" vs vulgate "puṣpa"; "śuśubhē" vs vulgate "avakīrṇaḥ"; "hanumān" vs vulgate "śuśubhē"
+- **Sarga 14, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "sarvābhidāvantaṁ" vs vulgate "sarva"; "vr̥kṣaṣaṇḍagataṁ" vs vulgate "abhidāvantam"; "kapim" vs vulgate "vr̥kṣa"
+- **Sarga 14, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #13 (98% match): "pr̥thagvidhaiḥ" vs vulgate "pr̥thag"; "rarāja" vs vulgate "vidhaiḥ"; "vasudhā" vs vulgate "rarāja"
+- **Sarga 14, Verse 14 (line 111) [Step 3]:** Letter/word difference vs vulgate #14 (94% match): "taravas" vs vulgate "taravaḥ"; "tarasābhiprakampitāḥ" vs vulgate "tarasā"; "kusumāni" vs vulgate "abhiprakampitāḥ"
+- **Sarga 14, Verse 15 (line 119) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "nirdhūtapatraśikharāḥ" vs vulgate "nirdhūta"; "śīrṇapuṣpaphaladrumāḥ" vs vulgate "patra"; "nikṣiptavastrābharaṇā" vs vulgate "śikharāḥ"
+- **Sarga 14, Verse 16 (line 128) [Step 3]:** Letter/word difference vs vulgate #16 (94% match): "kampitās" vs vulgate "kampitāḥ"; "nagōttamāḥ" vs vulgate "naga"; "puṣpaparṇaphalāny" vs vulgate "uttamāḥ"
+- **Sarga 14, Verse 17 (line 136) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "vihaṅgasaṅghair" vs vulgate "vihamga"; "hīnās" vs vulgate "samghair"; "tē" vs vulgate "hīnāḥ"
+- **Sarga 14, Verse 18 (line 144) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "vidhūtakēśī" vs vulgate "vidhūta"; "yuvatir" vs vulgate "kēśī"; "yathā" vs vulgate "yuvatir"
+- **Sarga 14, Verse 19 (line 152) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "lāṅgūlahastaiś" vs vulgate "lāngūla"; "ca" vs vulgate "hastaiḥ"; "caraṇābhyāṁ" vs vulgate "ca"
+- **Sarga 14, Verse 21 (line 168) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "maṇibhūmīś" vs vulgate "maṇi"; "ca" vs vulgate "bhūmīḥ"; "rājatīś" vs vulgate "ca"
+- **Sarga 14, Verse 22 (line 176) [Step 3]:** Letter/word difference vs vulgate #22 (93% match): "vāpīś" vs vulgate "vāpīḥ"; "vividhākārāḥ" vs vulgate "vividha"; "pūrṇāḥ" vs vulgate "ākārāḥ"
+- **Sarga 14, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #23 (94% match): "muktāpravālasikatā" vs vulgate "muktā"; "sphaṭikāntarakuṭṭimāḥ" vs vulgate "pravāla"; "kāñcanais" vs vulgate "sikatā"
+- **Sarga 14, Verse 24 (line 193) [Step 3]:** Letter/word difference vs vulgate #24 (93% match): "phullapadmōtpalavanāś" vs vulgate "phulla"; "cakravākōpakūjitāḥ" vs vulgate "padma"; "natyūharutasaṅghuṣṭā" vs vulgate "utpala"
+- **Sarga 14, Verse 25 (line 202) [Step 3]:** Letter/word difference vs vulgate #25 (94% match): "drumayuktābhiḥ" vs vulgate "druma"; "saridbhiś" vs vulgate "yuktābhiḥ"; "ca" vs vulgate "saridbhiḥ"
+- **Sarga 14, Verse 26 (line 210) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "latāśatair" vs vulgate "latā"; "avatatāḥ" vs vulgate "śatair"; "santānakasamāvr̥tāḥ" vs vulgate "avatatāḥ"
+- **Sarga 14, Verse 27 (line 219) [Step 3]:** Letter/word difference vs vulgate #27 (95% match): "'mbudharasaṅkāśaṁ" vs vulgate "ambu"; "pravr̥ddhaśikharaṁ" vs vulgate "dhara"; "girim" vs vulgate "samkāśam"
+- **Sarga 14, Verse 30 (line 244) [Step 3]:** Letter/word difference vs vulgate #30 (96% match): "nipatitāgraiś" vs vulgate "nipatita"; "ca" vs vulgate "agraiḥ"; "pādapair" vs vulgate "ca"
+- **Sarga 14, Verse 31 (line 252) [Step 3]:** Letter/word difference vs vulgate #31 (97% match): "āvr̥ttatōyāṁ" vs vulgate "āvṟtta"; "ca" vs vulgate "tōyām"; "dadarśa" vs vulgate "ca"
+- **Sarga 14, Verse 32 (line 260) [Step 3]:** Letter/word difference vs vulgate #32 (95% match): "tasyādūrāt" vs vulgate "tasya"; "sa" vs vulgate "adūrāt"; "padminyō" vs vulgate "sa"
+- **Sarga 14, Verse 33 (line 268) [Step 3]:** Letter/word difference vs vulgate #33 (96% match): "cāpi" vs vulgate "ca"; "pūrṇāṁ" vs vulgate "api"; "śītēna" vs vulgate "pūrṇām"
+- **Sarga 14, Verse 34 (line 276) [Step 3]:** Letter/word difference vs vulgate #34 (98% match): "mr̥gasaṅghaiś" vs vulgate "mr̥ga"; "ca" vs vulgate "samghaiḥ"; "vicitrāṁ" vs vulgate "ca"
+- **Sarga 14, Verse 36 (line 292) [Step 3]:** Letter/word difference vs vulgate #36 (94% match): "sacchatrāḥ" vs vulgate "sac"; "savitardīkāḥ" vs vulgate "catrāḥ"; "sarvē" vs vulgate "savitardīkāḥ"
+- **Sarga 14, Verse 37 (line 300) [Step 3]:** Letter/word difference vs vulgate #37 (99% match): "mahākapiḥ" vs vulgate "mahā"; "vr̥tāṁ" vs vulgate "kapiḥ"; "hēmamayībhistu" vs vulgate "vr̥tām"
+- **Sarga 14, Verse 38 (line 309) [Step 3]:** Letter/word difference vs vulgate #38 (98% match): "'paśyad" vs vulgate "apaśyad"; "bhūmibhāgāṁś" vs vulgate "bhūmi"; "ca" vs vulgate "bhāgāmaḥ"
+- **Sarga 14, Verse 39 (line 317) [Step 3]:** Letter/word difference vs vulgate #39 (96% match): "mahākapiḥ" vs vulgate "mahā"; "amanyata" vs vulgate "kapiḥ"; "tadā" vs vulgate "amanyata"
+- **Sarga 14, Verse 40 (line 325) [Step 3]:** Letter/word difference vs vulgate #40 (99% match): "kāñcanais" vs vulgate "kāncanaiḥ"; "tarugaṇair" vs vulgate "taru"; "mārutēna" vs vulgate "gaṇair"
+- **Sarga 14, Verse 47 (line 381) [Step 3]:** Letter/word difference vs vulgate #47 (97% match): "rāmaśōkābhisantaptā" vs vulgate "rāma"; "sā" vs vulgate "śōka"; "dēvī" vs vulgate "abhisamtaptā"
+- **Sarga 14, Verse 49 (line 397) [Step 3]:** Letter/word difference vs vulgate #49 (96% match): "sandhyākālamanāḥ" vs vulgate "sandhyā"; "śyāmā" vs vulgate "kāla"; "dhruvam" vs vulgate "manāḥ"
+- **Sarga 14, Verse 50 (line 405) [Step 3]:** Letter/word difference vs vulgate #50 (92% match): "tasyāś" vs vulgate "tasyāḥ"; "cāpy" vs vulgate "ca"; "anurūpēyam" vs vulgate "api"
+- **Sarga 14, Verse 51 (line 413) [Step 3]:** Letter/word difference vs vulgate #51 (96% match): "tārādhipanibhānanā" vs vulgate "tārā"; "āgamiṣyati" vs vulgate "adhipa"; "sāvaśyam" vs vulgate "nibha"
+- **Sarga 14, Verse 52 (line 421) [Step 3]:** Letter/word difference vs vulgate #52 (97% match): "manujēndrapatnīm" vs vulgate "manuja"; "avēkṣamāṇaś" vs vulgate "indra"; "ca" vs vulgate "patnīm"
+- **Sarga 15, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "vīkṣamāṇas" vs vulgate "vīkṣamāṇaḥ"; "mārgamāṇaś" vs vulgate "mārgamāṇaḥ"; "avēkṣamāṇaś" vs vulgate "avēkṣamāṇaḥ"
+- **Sarga 15, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "kalatābhiś" vs vulgate "kalatābhiḥ"; "divyagandharasōpētāṁ" vs vulgate "divya"; "sarvataḥ" vs vulgate "gandha"
+- **Sarga 15, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "nandanasaṅkāśāṁ" vs vulgate "nandana"; "mr̥gapakṣibhir" vs vulgate "samkāśām"; "āvr̥tām" vs vulgate "mr̥ga"
+- **Sarga 15, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "sarvartukusumai" vs vulgate "sarva"; "ramyaiḥ" vs vulgate "r̥tu"; "phalavadbhiś" vs vulgate "kusumaiḥ"
+- **Sarga 15, Verse 6 (line 48) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "niṣpatraśākhāṁ" vs vulgate "niṣpatra"; "vihagaiḥ" vs vulgate "śākhām"; "kriyamāṇām" vs vulgate "vihagaiḥ"
+- **Sarga 15, Verse 7 (line 57) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "śataśaś" vs vulgate "śataśaḥ"; "puṣpāvataṁsakaiḥ" vs vulgate "puṣpa"; "āmūlapuṣpanicitair" vs vulgate "avataṁsakaiḥ"
+- **Sarga 15, Verse 8 (line 66) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "puṣpabhārātibhāraiś" vs vulgate "puṣpa"; "ca" vs vulgate "bhāra"; "spr̥śadbhir" vs vulgate "atibhāraiḥ"
+- **Sarga 15, Verse 9 (line 75) [Step 3]:** Letter/word difference vs vulgate #9 (95% match): "saptaparṇāś" vs vulgate "sapta"; "ca" vs vulgate "parṇāḥ"; "campakōddālakās" vs vulgate "ca"
+- **Sarga 15, Verse 10 (line 83) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "vivr̥ddhamūlā" vs vulgate "vivr̥ddha"; "bahavaḥ" vs vulgate "mūlā"; "śōbhantē" vs vulgate "bahavaḥ"
+- **Sarga 15, Verse 11 (line 91) [Step 3]:** Letter/word difference vs vulgate #11 (93% match): "nīlāñjananibhāḥ" vs vulgate "nīla"; "kē" vs vulgate "anjana"; "cit" vs vulgate "nibhāḥ"
+- **Sarga 15, Verse 12 (line 100) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "ivācintyaṁ" vs vulgate "iva"; "divyaṁ" vs vulgate "acintyam"; "ramyaṁ" vs vulgate "divyam"
+- **Sarga 15, Verse 13 (line 109) [Step 3]:** Letter/word difference vs vulgate #13 (98% match): "puṣparatnaśataiś" vs vulgate "puṣpa"; "citraṁ" vs vulgate "ratna"; "pañcamaṁ" vs vulgate "śataiḥ"
+- **Sarga 15, Verse 19 (line 159) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "upavāsakr̥śāṁ" vs vulgate "upavāsa"; "dīnāṁ" vs vulgate "kr̥śām"; "niḥśvasāntīṁ" vs vulgate "dīnām"
+- **Sarga 15, Verse 21 (line 175) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "pītēnaikēna" vs vulgate "pītēna"; "saṁvītāṁ" vs vulgate "ēkēna"; "kliṣṭēnōttamavāsasā" vs vulgate "samvītām"
+- **Sarga 15, Verse 22 (line 184) [Step 3]:** Letter/word difference vs vulgate #22 (96% match): "duḥkhasantaptāṁ" vs vulgate "duhkha"; "parimlānāṁ" vs vulgate "samtaptām"; "tapasvinīm" vs vulgate "parimlānām"
+- **Sarga 15, Verse 23 (line 192) [Step 3]:** Letter/word difference vs vulgate #23 (99% match): "aśrupūrṇamukhīṁ" vs vulgate "aśru"; "dīnāṁ" vs vulgate "pūrṇa"; "kr̥śām" vs vulgate "mukhīm"
+- **Sarga 15, Verse 24 (line 201) [Step 3]:** Letter/word difference vs vulgate #24 (98% match): "rākṣasīgaṇam" vs vulgate "rākṣasī"; "svagaṇēna" vs vulgate "gaṇam"; "mr̥gīṁ" vs vulgate "sva"
+- **Sarga 15, Verse 25 (line 210) [Step 3]:** Letter/word difference vs vulgate #25 (93% match): "nīlanāgābhayā" vs vulgate "nīla"; "vēṇyā" vs vulgate "nāga"; "jaghanaṁ" vs vulgate "ābhayā"
+- **Sarga 15, Verse 26 (line 219) [Step 3]:** Letter/word difference vs vulgate #26 (94% match): "sukhārhāṁ" vs vulgate "sukha"; "duḥkhasantaptāṁ" vs vulgate "arhām"; "vyasanānām" vs vulgate "duhkha"
+- **Sarga 15, Verse 27 (line 227) [Step 3]:** Letter/word difference vs vulgate #27 (96% match): "sītēti" vs vulgate "sītā"; "kāraṇair" vs vulgate "iti"; "upapādibhiḥ" vs vulgate "kāraṇaiḥ"
+- **Sarga 15, Verse 28 (line 235) [Step 3]:** Letter/word difference vs vulgate #28 (96% match): "yathārūpā" vs vulgate "yathā"; "hi" vs vulgate "rūpā"; "dr̥ṣṭā" vs vulgate "hi"
+- **Sarga 15, Verse 30 (line 254) [Step 3]:** Letter/word difference vs vulgate #30 (98% match): "padmapalāśākṣīṁ" vs vulgate "padma"; "manmathasya" vs vulgate "palāśa"; "ratiṁ" vs vulgate "akṣīm"
+- **Sarga 15, Verse 31 (line 263) [Step 3]:** Letter/word difference vs vulgate #31 (97% match): "niḥśvāsabahulāṁ" vs vulgate "niḥśvāsa"; "bhīruṁ" vs vulgate "bahulām"; "bhujagēndravadhūm" vs vulgate "bhīrum"
+- **Sarga 15, Verse 33 (line 282) [Step 3]:** Letter/word difference vs vulgate #33 (97% match): "sandigdhām" vs vulgate "sandighdām"
+- **Sarga 15, Verse 34 (line 291) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "sōpasargāṁ" vs vulgate "sa"; "yathā" vs vulgate "upasargām"; "siddhiṁ" vs vulgate "yathā"
+- **Sarga 15, Verse 35 (line 299) [Step 3]:** Letter/word difference vs vulgate #35 (94% match): "rāmōparōdhavyathitāṁ" vs vulgate "rāma"; "rakṣōharaṇakarśitām" vs vulgate "uparōdha"; "abalāṁ" vs vulgate "vyathitām"
+- **Sarga 15, Verse 37 (line 316) [Step 3]:** Letter/word difference vs vulgate #37 (95% match): "malapaṅkadharāṁ" vs vulgate "mala"; "dīnāṁ" vs vulgate "panka"; "maṇḍanārhām" vs vulgate "dharām"
+- **Sarga 15, Verse 38 (line 325) [Step 3]:** Letter/word difference vs vulgate #38 (99% match): "buddhir" vs vulgate "buddhiḥ"
+- **Sarga 15, Verse 39 (line 334) [Step 3]:** Letter/word difference vs vulgate #39 (96% match): "duḥkhēna" vs vulgate "duhkhēna"; "yathāhīnāṁ" vs vulgate "yathā"; "vācam" vs vulgate "hīnām"
+- **Sarga 15, Verse 40 (line 343) [Step 3]:** Letter/word difference vs vulgate #40 (93% match): "viśālākṣīṁ" vs vulgate "viśāla"; "rājaputrīm" vs vulgate "akṣīm"; "aninditām" vs vulgate "rāja"
+- **Sarga 15, Verse 41 (line 351) [Step 3]:** Letter/word difference vs vulgate #41 (94% match): "cāṅgēṣu" vs vulgate "ca"; "tadā" vs vulgate "angēṣu"; "rāmō" vs vulgate "tadā"
+- **Sarga 15, Verse 43 (line 368) [Step 3]:** Letter/word difference vs vulgate #43 (95% match): "cirayuktatvāt" vs vulgate "cira"; "tathā" vs vulgate "yuktatvāt"; "saṁsthānavanti" vs vulgate "tathā"
+- **Sarga 15, Verse 45 (line 385) [Step 3]:** Letter/word difference vs vulgate #45 (98% match): "kanakapaṭṭābhaṁ" vs vulgate "kanaka"; "srastaṁ" vs vulgate "paṭṭa"; "tad" vs vulgate "ābham"
+- **Sarga 15, Verse 46 (line 394) [Step 3]:** Letter/word difference vs vulgate #46 (95% match): "dharaṇītalē" vs vulgate "dharaṇī"; "anayaivāpaviddhāni" vs vulgate "talē"; "svanavanti" vs vulgate "anayā"
+- **Sarga 15, Verse 47 (line 402) [Step 3]:** Letter/word difference vs vulgate #47 (98% match): "ciragr̥hītatvād" vs vulgate "cira"; "vasanaṁ" vs vulgate "gr̥hītatvād"; "kliṣṭavattaram" vs vulgate "vasanam"
+- **Sarga 15, Verse 48 (line 410) [Step 3]:** Letter/word difference vs vulgate #48 (96% match): "kanakavarṇāṅgī" vs vulgate "kanaka"; "rāmasya" vs vulgate "varṇa"; "mahiṣī" vs vulgate "angī"
+- **Sarga 15, Verse 49 (line 418) [Step 3]:** Letter/word difference vs vulgate #49 (97% match): "rāmaś" vs vulgate "rāmaḥ"; "kāruṇyēnānr̥śaṁsyēna" vs vulgate "kāruṇyēna"; "śōkēna" vs vulgate "ānr̥śaṁsyēna"
+- **Sarga 15, Verse 51 (line 435) [Step 3]:** Letter/word difference vs vulgate #51 (95% match): "aṅgapratyaṅgasauṣṭhavam" vs vulgate "anga"; "rāmasya" vs vulgate "pratyanga"; "ca" vs vulgate "sauṣṭhavam"
+- **Sarga 15, Verse 54 (line 462) [Step 3]:** Letter/word difference vs vulgate #53 (96% match): "ya" vs vulgate "imām"; "imāṁ" vs vulgate "matta"; "mattakāśinīm" vs vulgate "kāśinīm"
+- **Sarga 16, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "haripuṅgavaḥ" vs vulgate "hari"; "guṇābhirāmaṁ" vs vulgate "pumgavaḥ"; "rāmaṁ" vs vulgate "guṇa"
+- **Sarga 16, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "guruvinītasya" vs vulgate "guru"; "lakṣmaṇasya" vs vulgate "vinītasya"; "gurupriyā" vs vulgate "lakṣmaṇasya"
+- **Sarga 16, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "nātyarthaṁ" vs vulgate "na"; "kṣubhyatē" vs vulgate "atyartham"; "dēvī" vs vulgate "kṣubhyatē"
+- **Sarga 16, Verse 6 (line 48) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "navahēmābhāṁ" vs vulgate "nava"; "lōkakāntām" vs vulgate "hēma"; "iva" vs vulgate "ābhām"
+- **Sarga 16, Verse 7 (line 57) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "viśālākṣyā" vs vulgate "viśāla"; "hatō" vs vulgate "akṣyā"; "vālī" vs vulgate "hatō"
+- **Sarga 16, Verse 8 (line 66) [Step 3]:** Letter/word difference vs vulgate #8 (94% match): "virādhaś" vs vulgate "virādhaḥ"; "bhīmavikramaḥ" vs vulgate "bhīma"; "vanē" vs vulgate "vikramaḥ"
+- **Sarga 16, Verse 9 (line 75) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "caturdaśasahasrāṇi" vs vulgate "catur"; "rakṣasāṁ" vs vulgate "daśa"; "bhīmakarmaṇām" vs vulgate "sahasrāṇi"
+- **Sarga 16, Verse 10 (line 83) [Step 3]:** Letter/word difference vs vulgate #10 (93% match): "kharaś" vs vulgate "karaḥ"; "triśirāś" vs vulgate "triśirāḥ"; "dūṣaṇaś" vs vulgate "dūṣaṇaḥ"
+- **Sarga 16, Verse 11 (line 91) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "vālipālitam" vs vulgate "vāli"; "asyā" vs vulgate "pālitam"; "nimittē" vs vulgate "asyā"
+- **Sarga 16, Verse 12 (line 100) [Step 3]:** Letter/word difference vs vulgate #12 (93% match): "sāgaraś" vs vulgate "sāgaraḥ"; "nadanadīpatiḥ" vs vulgate "nada"; "asyā" vs vulgate "nadī"
+- **Sarga 16, Verse 13 (line 108) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "jagac" vs vulgate "jagat"; "cāpi" vs vulgate "ca"; "yuktam" vs vulgate "api"
+- **Sarga 16, Verse 14 (line 117) [Step 3]:** Letter/word difference vs vulgate #14 (97% match): "janakātmajā" vs vulgate "janaka"; "trailōkyarājyaṁ" vs vulgate "ātmajā"; "sakalaṁ" vs vulgate "trailōkya"
+- **Sarga 16, Verse 17 (line 143) [Step 3]:** Letter/word difference vs vulgate #17 (98% match): "vikrāntasyāryaśīlasya" vs vulgate "vikrāntasya"; "saṁyugēṣv" vs vulgate "ārya"; "anivartinaḥ" vs vulgate "śīlasya"
+- **Sarga 16, Verse 18 (line 151) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "viditātmanaḥ" vs vulgate "vidita"; "iyaṁ" vs vulgate "ātmanaḥ"; "sā" vs vulgate "iyam"
+- **Sarga 16, Verse 19 (line 159) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "bhartr̥snēhabalāt" vs vulgate "bhartr̥"; "kr̥tā" vs vulgate "snēha"; "acintayitvā" vs vulgate "balāt"
+- **Sarga 16, Verse 20 (line 168) [Step 3]:** Letter/word difference vs vulgate #20 (95% match): "phalamūlēna" vs vulgate "phala"; "bhartr̥śuśrūṣaṇē" vs vulgate "mūlēna"; "ratā" vs vulgate "bhartr̥"
+- **Sarga 16, Verse 21 (line 177) [Step 3]:** Letter/word difference vs vulgate #21 (95% match): "sēyaṁ" vs vulgate "sā"; "kanakavarṇāṅgī" vs vulgate "iyam"; "nityaṁ" vs vulgate "kanaka"
+- **Sarga 16, Verse 22 (line 185) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "śīlasampannāṁ" vs vulgate "śīla"; "draṣṭum" vs vulgate "sampannām"; "icchati" vs vulgate "draṣṭum"
+- **Sarga 16, Verse 23 (line 194) [Step 3]:** Letter/word difference vs vulgate #23 (97% match): "rājyaparibhraṣṭaḥ" vs vulgate "rājya"; "punaḥ" vs vulgate "paribhraṣṭaḥ"; "prāpyēva" vs vulgate "punaḥ"
+- **Sarga 16, Verse 24 (line 202) [Step 3]:** Letter/word difference vs vulgate #24 (99% match): "kāmabhōgaiḥ" vs vulgate "kāma"; "parityaktā" vs vulgate "bhōgaiḥ"; "hīnā" vs vulgate "parityaktā"
+- **Sarga 16, Verse 25 (line 210) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "naiṣā" vs vulgate "na"; "paśyati" vs vulgate "ēṣā"; "rākṣasyō" vs vulgate "paśyati"
+- **Sarga 16, Verse 26 (line 218) [Step 3]:** Letter/word difference vs vulgate #26 (97% match): "śōbhanārhā" vs vulgate "śōbhana"; "na" vs vulgate "arhā"; "śōbhatē" vs vulgate "na"
+- **Sarga 16, Verse 27 (line 227) [Step 3]:** Letter/word difference vs vulgate #27 (95% match): "dhārayaty" vs vulgate "dhārayati"; "duḥkhēnāvasīdati" vs vulgate "duhkhēna"; "∅" vs vulgate "avasīdati"
+- **Sarga 16, Verse 29 (line 245) [Step 3]:** Letter/word difference vs vulgate #29 (97% match): "kṣitikṣamā" vs vulgate "kṣiti"; "puṣkarasannibhākṣī" vs vulgate "kṣamā"; "yā" vs vulgate "puṣkara"
+- **Sarga 16, Verse 30 (line 254) [Step 3]:** Letter/word difference vs vulgate #30 (97% match): "himahatanalinīva" vs vulgate "hima"; "naṣṭaśōbhā" vs vulgate "hata"; "vyasanaparamparayā" vs vulgate "nalinī"
+- **Sarga 16, Verse 32 (line 272) [Step 3]:** Letter/word difference vs vulgate #32 (95% match): "ity" vs vulgate "iti"; "sītēyam" vs vulgate "sītā"; "ity" vs vulgate "iyam"
+- **Sarga 17, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "hanūmān" vs vulgate "hanumān"; "rākṣasīr" vs vulgate "rākṣasīrghōradarśanāḥ"; "ghōradarśanāḥ" vs vulgate "∅"
+- **Sarga 17, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "lambauṣṭhīṁ" vs vulgate "lambōṣṭhīṁ"; "cibukauṣṭhīṁ" vs vulgate "cubukōṣṭhīṁ"
+- **Sarga 17, Verse 8 (line 63) [Step 3]:** Letter/word difference vs vulgate #8 (97% match): "ca" vs vulgate "vikaṭām"; "vikaṭāṁ" vs vulgate "vāmanāṁ"; "vāmanāṁ" vs vulgate "tathā"
+- **Sarga 17, Verse 9 (line 72) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "kālāyasamahāśūlakūṭamudgaradhāriṇīḥ" vs vulgate "kālāyasamahāśūlakūṭamudgadhāriṇīḥ"
+- **Sarga 17, Verse 10 (line 81) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "varāhamr̥gaśārdūlamahiṣājaśivā" vs vulgate "varāhamr̥gaśārdūlamahiṣājaśivāmukhīḥ"; "mukhāḥ" vs vulgate "gajōṣṭra"; "gajōṣṭrahayapādāś" vs vulgate "hayapādīśca"
+- **Sarga 17, Verse 11 (line 90) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "ēkahastaikapādāś" vs vulgate "ēkahastaikapādāśca"; "ca" vs vulgate "kharakarṇyaśvakarṇikāḥ"; "kharakarṇyaśvakarṇikāḥ" vs vulgate "gōkarṇīrhastikarṇīīśca"
+- **Sarga 17, Verse 13 (line 107) [Step 3]:** Letter/word difference vs vulgate #13 (99% match): "pādacūlikāḥ" vs vulgate "pādacūḷikāḥ"
+- **Sarga 17, Verse 14 (line 116) [Step 3]:** Letter/word difference vs vulgate #14 (97% match): "atimātrāsya" vs vulgate "atimātrasyanētrāśca"; "nētrāś" vs vulgate "dīrghajihvānakhāstathā"; "ca" vs vulgate "ajāmukhīrhastimukhīrgōmukhāḥ"
+- **Sarga 17, Verse 16 (line 133) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "karālā" vs vulgate "karāḷā"; "dhūmrakēśīś" vs vulgate "dhūmrakēśīśca"; "ca" vs vulgate "rākṣasīrvikr̥tānanāḥ"
+- **Sarga 17, Verse 19 (line 159) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "lakṣayām" vs vulgate "lakṣayāmāsa"; "āsa" vs vulgate "lakṣmīvān"; "lakṣmīvān" vs vulgate "hanumān"
+- **Sarga 17, Verse 20 (line 167) [Step 3]:** Letter/word difference vs vulgate #20 (98% match): "nipatitām" vs vulgate "nipatitāmiva"; "iva" vs vulgate "cāritravyapadēśāḍyāṁ"; "cāritrya" vs vulgate "bhartr̥darśanadurgatām"
+- **Sarga 17, Verse 21 (line 176) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "bhūṣaṇair" vs vulgate "bhūṣaṇairuttamōrhīnām"; "uttamair" vs vulgate "bhartr̥vātsalyabhūṣaṇām"; "hīnāṁ" vs vulgate "rākṣasādhipasamruddhām"
+- **Sarga 17, Verse 22 (line 185) [Step 3]:** Letter/word difference vs vulgate #22 (98% match): "gajavadhūm" vs vulgate "gajavadhūmiva"; "iva" vs vulgate "candrarēkhām"; "candralēkhāṁ" vs vulgate "payōdāntē"
+- **Sarga 17, Verse 29 (line 248) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "dahantīm" vs vulgate "dahantīmiva"; "iva" vs vulgate "niḥśvāsairvr̥kṣān"; "niḥśvāsair" vs vulgate "pallavadhāriṇaḥ"
+- **Sarga 17, Verse 30 (line 256) [Step 3]:** Letter/word difference vs vulgate #30 (99% match): "kṣāmāṁ" vs vulgate "kṣamāṁ"; "praharṣam" vs vulgate "praharṣamatulam"; "atulaṁ" vs vulgate "lēbhē"
+- **Sarga 17, Verse 31 (line 264) [Step 3]:** Letter/word difference vs vulgate #31 (97% match): "sō" vs vulgate "sō'śrūṇi"; "'śrūṇi" vs vulgate "tām"; "tāṁ" vs vulgate "dr̥ṣṭvā"
+- **Sarga 17, Verse 32 (line 273) [Step 3]:** Letter/word difference vs vulgate #32 (96% match): "ca" vs vulgate "rāmāya"; "rāmāya" vs vulgate "lakṣmaṇāya"; "lakṣmaṇāya" vs vulgate "ca"
+- **Sarga 18, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "vicinvataś" vs vulgate "vicinvataśca"; "ca" vs vulgate "vaidēhīm"; "vaidēhīṁ" vs vulgate "kiñciccēṣā"
+- **Sarga 18, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (98% match): "brahmaghōṣāṁś" vs vulgate "brahmaghōṣān"; "ca" vs vulgate "sa"
+- **Sarga 18, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (92% match): "maṅgalavāditraiḥ" vs vulgate "maṅgalavāditraśabdaiḥ"; "śabdaiḥ" vs vulgate "śrutimanōharaiḥ"; "śrōtramanōharaiḥ" vs vulgate "prabudhyata"
+- **Sarga 18, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (96% match): "pratāvapān" vs vulgate "pratāpavān"; "vaidēhīm" vs vulgate "vaidēhīmanvacintayāt"; "anvacintayat" vs vulgate "∅"
+- **Sarga 18, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (92% match): "sarvābharaṇair" vs vulgate "sarvābharaṇairyuktō"; "yuktō" vs vulgate "bibhacchriyamanuttamām"; "bibhrac" vs vulgate "tāṁ"
+- **Sarga 18, Verse 8 (line 65) [Step 3]:** Letter/word difference vs vulgate #8 (93% match): "īhāmr̥gaiś" vs vulgate "īhāmr̥gaiśca"; "ca" vs vulgate "vividhairjuṣṭāṁ"; "vividhaiś" vs vulgate "ḍr̥ṣṭimanōharaiḥ"
+- **Sarga 18, Verse 9 (line 74) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "prapatitair" vs vulgate "prapatitairvr̥tām"; "vr̥tām" vs vulgate "aśōkavanakāmēva"; "aśōkavanikām" vs vulgate "prāviśatsantatadrumām"
+- **Sarga 18, Verse 10 (line 83) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "vrajantam" vs vulgate "vrajantamanuvrajat"; "anuvrajat" vs vulgate "mahēndramiva"; "mahēndram" vs vulgate "paulastyamṁ"
+- **Sarga 18, Verse 11 (line 92) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "kāś" vs vulgate "kāścijjagr̥hustatra"; "cij" vs vulgate "yōṣitaḥ"; "jagr̥hus" vs vulgate "vālavyajanahastāśca"
+- **Sarga 18, Verse 14 (line 116) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "chatraṁ" vs vulgate "catraṁ"; "sauvarṇadaṇḍam" vs vulgate "sauvarṇadaṇḍamaparā"; "aparā" vs vulgate "gr̥hītvā"
+- **Sarga 18, Verse 15 (line 124) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "rāvaṇasyōttamastriyaḥ" vs vulgate "rāvanasyōttamāḥ"; "anujagmuḥ" vs vulgate "striyaḥ"; "patiṁ" vs vulgate "anujagmuḥ"
+- **Sarga 18, Verse 16 (line 133) [Step 3]:** Letter/word difference vs vulgate #16 (99% match): "samāgalitakēśāntāḥ" vs vulgate "samāgaḷitakēśāntāḥ"
+- **Sarga 18, Verse 17 (line 137) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "ghūrṇantyō" vs vulgate "ghōrṇantyō"
+- **Sarga 18, Verse 22 (line 173) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "dīpikābhir" vs vulgate "dīpikābhiranēkābhiḥ"; "anēkābhiḥ" vs vulgate "samantādavabhāsitam"; "samantād" vs vulgate "gandhatailāvasiktābhirdriyamāṇābhiragrataḥ"
+- **Sarga 18, Verse 25 (line 199) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "patrapuṣpaghanāvr̥taḥ" vs vulgate "atrapuṣpaghanāvr̥tah"; "samīpam" vs vulgate "samīpamiva"; "upasaṅkrāntaṁ" vs vulgate "saṅkrāntaṁ"
+- **Sarga 18, Verse 26 (line 207) [Step 3]:** Letter/word difference vs vulgate #26 (95% match): "avēkṣamāṇaś" vs vulgate "avēkṣamāṇastu"; "ca" vs vulgate "tatō"; "tatō" vs vulgate "dadarśa"
+- **Sarga 18, Verse 27 (line 215) [Step 3]:** Letter/word difference vs vulgate #27 (97% match): "surūpābhir" vs vulgate "surūpābhirmahāyaśāḥ"; "mahāyaśāḥ" vs vulgate "tasmr̥gadvijasamghaṣṭaṁ"; "tanmr̥gadvijasaṅghuṣṭaṁ" vs vulgate "praviṣṭaḥ"
+- **Sarga 18, Verse 29 (line 231) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "paramanārībhis" vs vulgate "paramanārībhistārābhiriva"; "tārābhir" vs vulgate "candrāmāḥ"; "iva" vs vulgate "taṁ"
+- **Sarga 18, Verse 30 (line 239) [Step 3]:** Letter/word difference vs vulgate #30 (99% match): "rāvaṇō" vs vulgate "rāvaṇō'yam"; "'yaṁ" vs vulgate "mahābāhuriti"; "mahābāhur" vs vulgate "sañcintya"
+- **Sarga 18, Verse 31 (line 247) [Step 3]:** Letter/word difference vs vulgate #31 (99% match): "tathāpy" vs vulgate "tathāpyugratējāḥ"; "ugratējāḥ" vs vulgate "sannirdhūtastasya"; "san" vs vulgate "tējasā"
+- **Sarga 18, Verse 32 (line 256) [Step 3]:** Letter/word difference vs vulgate #32 (99% match): "tām" vs vulgate "tāmasitakēśāntāṁ"; "asitakēśāntāṁ" vs vulgate "suśrōṇīṁ"; "suśrōṇīṁ" vs vulgate "saṁhatastanīm"
+- **Sarga 19, Verse 5 (line 38) [Step 3]:** Letter/word difference vs vulgate #5 (98% match): "asaṁvr̥tāyām" vs vulgate "asaṁvr̥tāyāmāsīnām"; "āsīnāṁ" vs vulgate "dharaṇyām"; "dharaṇyāṁ" vs vulgate "saṁśitavratām"
+- **Sarga 19, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (95% match): "malamaṇḍanadigdhāṅgīṁ" vs vulgate "malamaṇḍanacitrāṅgīm"; "maṇḍanārhām" vs vulgate "maṇḍanārhāmamaṇḍitām"; "amaṇḍitām" vs vulgate "mr̥ṇālī"
+- **Sarga 19, Verse 9 (line 73) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "vēṣṭamānām" vs vulgate "cēṣṭamānāṁ"; "athāviṣṭāṁ" vs vulgate "tathāviṣṭāṁ"; "pannagēndravadhūm" vs vulgate "pannagēndravadhūmiva"
+- **Sarga 19, Verse 10 (line 81) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "vr̥ttaśīlē" vs vulgate "vr̥ttaśīlakulē"; "kulē" vs vulgate "jātāmācāravati"; "jātām" vs vulgate "dhārmikē"
+- **Sarga 19, Verse 11 (line 90) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "kīrtiṁ" vs vulgate "kīrtīm"; "nipatitām" vs vulgate "nipatitāmiva"; "iva" vs vulgate "amnāyānāmayōgēna"
+- **Sarga 19, Verse 14 (line 116) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "padminīm" vs vulgate "padminīmiva"; "iva" vs vulgate "vidhvastāṁ"; "vidhvastāṁ" vs vulgate "hataśūrāṁ"
+- **Sarga 19, Verse 16 (line 134) [Step 3]:** Letter/word difference vs vulgate #16 (99% match): "hastihastaparāmr̥ṣṭām" vs vulgate "hastihastaparāmr̥ṣṭamākulāṁ"; "ākulāṁ" vs vulgate "padminīmiva"; "padminīm" vs vulgate "∅"
+- **Sarga 19, Verse 17 (line 143) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "visrāvitām" vs vulgate "visrāvitāmiva"; "iva" vs vulgate "parayā"; "parayā" vs vulgate "mr̥jayā"
+- **Sarga 19, Verse 19 (line 161) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "gr̥hītām" vs vulgate "gr̥hītāmāḷitāṁ"; "ālitāṁ" vs vulgate "stambhē"; "stambhē" vs vulgate "yūthapēna"
+- **Sarga 20, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "nāganāsōrugūhamānā" vs vulgate "nāganāsōru"; "stanōdaram" vs vulgate "gūhamānā"; "adarśanam" vs vulgate "stanōdaram"
+- **Sarga 20, Verse 5 (line 38) [Step 3]:** Letter/word difference vs vulgate #5 (98% match): "svadharmē" vs vulgate "svadharmō"; "sarvathaiṣa" vs vulgate "sarvathaiva"
+- **Sarga 20, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (94% match): "caitad" vs vulgate "caitadakāmāṁ"; "akāmāṁ" vs vulgate "tu"; "ca" vs vulgate "na"
+- **Sarga 20, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "tattvēna" vs vulgate "tatvaēna"; "śōkalālasā" vs vulgate "śikalālasā"
+- **Sarga 20, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "candanāny" vs vulgate "candanānyagarūṇi"; "agarūṇi" vs vulgate "ca"; "ca" vs vulgate "vividhāni"
+- **Sarga 20, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (95% match): "strīratnam" vs vulgate "strīratnamasi"; "asi" vs vulgate "maivam"; "maivaṁ" vs vulgate "bhūḥ"
+- **Sarga 20, Verse 13 (line 104) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "viśvakr̥t" vs vulgate "viśvasr̥k"; "tv" vs vulgate "tvanyā"; "anyā" vs vulgate "tavāsti"
+- **Sarga 20, Verse 14 (line 113) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "samāsādya" vs vulgate "samāasādya"; "pumān" vs vulgate "pumānativartēta"; "ativartēta" vs vulgate "sākṣādapi"
+- **Sarga 20, Verse 15 (line 121) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "yad" vs vulgate "yadyatpaśyāmi"; "yat" vs vulgate "tē"; "paśyāmi" vs vulgate "gātram"
+- **Sarga 21, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "varārōhā" vs vulgate "varārōha"; "patim" vs vulgate "patimēva"; "ēva" vs vulgate "pativratā"
+- **Sarga 21, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "yuktas" vs vulgate "yuktaṁ"; "tvaṁ" vs vulgate "susiddhimiva"; "siddhim" vs vulgate "pāpakr̥t"
+- **Sarga 21, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (94% match): "rākṣasaṁ" vs vulgate "rāvaṇam"; "vacanam" vs vulgate "vacanambravīt"; "abravīt" vs vulgate "vāhamaupayikī"
+- **Sarga 22, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "paribhūtas" vs vulgate "pariBhūtastathā"; "tathā" vs vulgate "tahā"; "tathā" vs vulgate "∅"
+- **Sarga 22, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "sanniyacchati" vs vulgate "sanniyaccati"; "dravatō" vs vulgate "dravatō'mārgamāsādya"; "mārgam" vs vulgate "hayāniva"
+- **Sarga 22, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "ētasmāt" vs vulgate "ētasmātkāraṇānna"; "kāraṇān" vs vulgate "tvāṁ"; "na" vs vulgate "ghātayāmi"
+- **Sarga 22, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "paruṣāṇi" vs vulgate "paruṣāṇīha"; "hi" vs vulgate "vākyāni"; "vākyāni" vs vulgate "yāni"
+- **Sarga 22, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "ēvam" vs vulgate "ēkamuktvā"; "uktvā" vs vulgate "tu"; "tu" vs vulgate "viadēśīṁ"
+- **Sarga 22, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "dēvagandharvakanyās" vs vulgate "dēvagandharvakanyāstā"; "tā" vs vulgate "viṣēdurvikr̥tēkṣaṇāḥ"; "viṣēdur" vs vulgate "∅"
+- **Sarga 22, Verse 13 (line 105) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "kaś" vs vulgate "kaścidasti"; "cid" vs vulgate "niḥśrēyasē"; "asin" vs vulgate "sthitaḥ"
+- **Sarga 22, Verse 17 (line 139) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "tvam" vs vulgate "tvamikṣvākunātham"; "ikṣvākunāthaṁ" vs vulgate "vai"; "vai" vs vulgate "kṣipanniha"
+- **Sarga 22, Verse 18 (line 147) [Step 3]:** Letter/word difference vs vulgate #18 (96% match): "imē" vs vulgate "ivē"; "krūrē" vs vulgate "krūtē"; "kasmān" vs vulgate "kasmānmāmanārya"
+- **Sarga 22, Verse 19 (line 155) [Step 3]:** Letter/word difference vs vulgate #19 (95% match): "pāpa" vs vulgate "vyavaśīryatē"; "śīryatē" vs vulgate "∅"
+- **Sarga 22, Verse 20 (line 164) [Step 3]:** Letter/word difference vs vulgate #20 (97% match): "asandēśāt" vs vulgate "asandēśāttu"; "tu" vs vulgate "rāmasya"; "rāmasya" vs vulgate "tapasaścāmapālanāt"
+- **Sarga 22, Verse 21 (line 173) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "nāpahartum" vs vulgate "nāpahartumahaṁ"; "ahaṁ" vs vulgate "śakyā"; "śakyā" vs vulgate "tvayā"
+- **Sarga 22, Verse 22 (line 182) [Step 3]:** Letter/word difference vs vulgate #22 (97% match): "dhanadabhrātā" vs vulgate "dhanadabhrātrā"; "apōhya" vs vulgate "apihya"; "kasmād" vs vulgate "kasmāddhi"
+- **Sarga 22, Verse 23 (line 191) [Step 3]:** Letter/word difference vs vulgate #23 (99% match): "vivr̥tya" vs vulgate "vinr̥tya"; "jānakīm" vs vulgate "jānakīmanvavaikṣata"; "anvavaikṣata" vs vulgate "∅"
+- **Sarga 22, Verse 24 (line 199) [Step 3]:** Letter/word difference vs vulgate #24 (99% match): "dīptajihvōgralōcanaḥ" vs vulgate "dīpta"; "∅" vs vulgate "jihvagralōcanaḥ"
+- **Sarga 22, Verse 26 (line 217) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "śrōṇīsūtrēṇa" vs vulgate "śrōṇisūtrēṇa"; "mēkakēna" vs vulgate "mēcakēna"; "bhujaṅgēnēva" vs vulgate "bhujagēnēva"
+- **Sarga 22, Verse 32 (line 264) [Step 3]:** Letter/word difference vs vulgate #32 (99% match): "ity" vs vulgate "ityuktvā"; "uktvā" vs vulgate "maithilīm"; "maithilīṁ" vs vulgate "rājā"
+- **Sarga 22, Verse 34 (line 280) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "hastipadya" vs vulgate "hastipādyaśvapādyau"; "śvapadyau" vs vulgate "ca"; "ca" vs vulgate "gōpādīṁ"
+- **Sarga 22, Verse 35 (line 288) [Step 3]:** Letter/word difference vs vulgate #35 (99% match): "atimātraśirōgrīvām" vs vulgate "atimātraśirōgrīvāmatimātrakucōdarīm"; "atimātrakucōdarīm" vs vulgate "atimātrāsyanētrām"; "atimātrāsyanētrāṁ" vs vulgate "ca"
+- **Sarga 22, Verse 36 (line 297) [Step 3]:** Letter/word difference vs vulgate #36 (99% match): "kṣipraṁ" vs vulgate "kṣpraṁ"
+- **Sarga 23, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "niṣkrāntē" vs vulgate "niṣkrantē"; "rākṣasēndrē" vs vulgate "rākṣasēndra"; "punar" vs vulgate "punarantaḥpuraṁ"
+- **Sarga 23, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "sītām" vs vulgate "sītāmupāgamya"; "upāgamya" vs vulgate "rākṣasyaḥ"; "rākṣasyaḥ" vs vulgate "krōdhamūrcitāḥ"
+- **Sarga 23, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (92% match): "tatas" vs vulgate "tatasvaēkajaṭā"; "tv" vs vulgate "nāma"; "ēkajaṭā" vs vulgate "rākṣasī"
+- **Sarga 23, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (99% match): "ṣaṇṇān" vs vulgate "ṣaṇṇaṁ"
+- **Sarga 23, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "maharṣir" vs vulgate "mahārṣirmānasaḥ"; "mānasaḥ" vs vulgate "sutaḥ"; "sutaḥ" vs vulgate "nāmnā"
+- **Sarga 24, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "sītām" vs vulgate "sītāmupāgamya"; "upāgamya" vs vulgate "rākṣasyō"; "rākṣasyō" vs vulgate "vikr̥tānanāḥ"
+- **Sarga 24, Verse 5 (line 32) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "rāmam" vs vulgate "rāmamicchasi"; "icchasi" vs vulgate "śōbhanē"; "śōbhanē" vs vulgate "rājyādbhrāṣṭamasiddhārthaṁ"
+- **Sarga 24, Verse 39 (line 302) [Step 3]:** Letter/word difference vs vulgate #40 (96% match): "hariṇalōkākṣīn" vs vulgate "hariṇalōlākṣīṁ"; "trāsōtkampapayōdharām" vs vulgate "trāsōtkampipayōdharāṁ"; "daurhr̥dō" vs vulgate "dauhr̥dō"
+- **Sarga 24, Verse 40 (line 310) [Step 3]:** Letter/word difference vs vulgate #41 (98% match): "yakr̥tplīham" vs vulgate "yakr̥tlpīhamathōtpīḍaṁ"; "athōtpīḍaṁ" vs vulgate "hr̥dayaṁ"; "hr̥dayañ" vs vulgate "ca"
+- **Sarga 25, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "tathā" vs vulgate "atha"; "rākṣasīnām" vs vulgate "rākṣasīnāmasaumyānāṁ"; "asaumyānāṁ" vs vulgate "rurōda"
+- **Sarga 25, Verse 5 (line 30) [Step 3]:** Letter/word difference vs vulgate #5 (97% match): "viśantīvāṅgam" vs vulgate "viśantī"; "ātmanaḥ" vs vulgate "vāṅgamātmanaḥ"; "yūthaparibhraṣṭā" vs vulgate "yathā"
+- **Sarga 25, Verse 8 (line 55) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "kadalī" vs vulgate "kadaḷī"
+- **Sarga 25, Verse 9 (line 59) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "vyālīva" vs vulgate "vyāḷīva"
+- **Sarga 25, Verse 10 (line 69) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "vyasr̥jad" vs vulgate "vyasr̥jadaśrūṇi"; "aśrūṇi" vs vulgate "maithilī"; "maithilī" vs vulgate "vilalāpa"
+- **Sarga 25, Verse 11 (line 73) [Step 3]:** Letter/word difference vs vulgate #11 (92% match): "punarhā" vs vulgate "hā"; "lakṣmaṇēti" vs vulgate "punarlakṣmaṇēti"; "bhāvini" vs vulgate "bhāminī"
+- **Sarga 25, Verse 12 (line 83) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "satyaḥ" vs vulgate "satyō'yaṁ"; "ayaṁ" vs vulgate "paṇḍitaiḥ"; "paṇḍitaiḥ" vs vulgate "samudāhr̥taḥ"
+- **Sarga 25, Verse 14 (line 97) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "vinaśiṣyāmy" vs vulgate "vinaśiṣyāmyanāthavat"; "anāthavat" vs vulgate "samudramathyē"; "samudramadhyē" vs vulgate "nauḥ"
+- **Sarga 25, Verse 16 (line 112) [Step 3]:** Letter/word difference vs vulgate #16 (99% match): "padmadalapatrākṣaṁ" vs vulgate "padmadaḷapatrākṣaṁ"
+- **Sarga 25, Verse 17 (line 119) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "tīṣkṇaṁ" vs vulgate "tīkṣṇaṁviṣamivāsvādyadurlabhaṁ"; "viṣam" vs vulgate "mama"; "ivāsvādya" vs vulgate "jīvitam"
+- **Sarga 25, Verse 19 (line 135) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "tyaktum" vs vulgate "tyaktuṁicchāmi"; "icchāmi" vs vulgate "śōkēna"; "śōkēna" vs vulgate "mahatā"
+- **Sarga 25, Verse 16 (line 116) [Step 5]:** Meaning line exceeds 80-char wrap limit (197 chars)
+- **Sarga 25, Verse 17 (line 123) [Step 5]:** Meaning line exceeds 80-char wrap limit (162 chars)
+- **Sarga 25, Verse 20 (line 148) [Step 5]:** Meaning line exceeds 80-char wrap limit (281 chars)
+- **Sarga 26, Verse 22 (line 169) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 26, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (92% match): "prasaktāśrumukhīty" vs vulgate "prasaktāśrumukhī"; "ēvaṁ" vs vulgate "tvēvaṁ"; "bruvantī" vs vulgate "bruvatī"
+- **Sarga 26, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "rāghavasyāpramattasya" vs vulgate "rāghavasya"; "rakṣasā" vs vulgate "pramattasya"; "kāmarūpiṇā" vs vulgate "rakṣasā"
+- **Sarga 26, Verse 4 (line 26) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "rākṣasī" vs vulgate "rākṣasīvaśamāpannā"; "vaśam" vs vulgate "bhartsyamānā"; "āpannā" vs vulgate "sudāruṇam"
+- **Sarga 26, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "jīvitēnārthaḥ" vs vulgate "jīvitē"; "naivārthairna" vs vulgate "nārthō"; "ca" vs vulgate "nai"
+- **Sarga 26, Verse 6 (line 40) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "nūnaṁ" vs vulgate "nūnathavāpyajarāmaram"; "athavāpyajarāmaram" vs vulgate "hr̥dayaṁ"; "hr̥dayaṁ" vs vulgate "mama"
+- **Sarga 26, Verse 9 (line 65) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "visr̥jāmy" vs vulgate "visr̥jāmyaham"; "aham" vs vulgate "na"; "na" vs vulgate "cāpyahaṁ"
+- **Sarga 26, Verse 10 (line 73) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "kāmayēyaṁ" vs vulgate "kāvayēyaṁ"; "vigarhitam" vs vulgate "vigarhatam"
+- **Sarga 26, Verse 12 (line 90) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "chinnā" vs vulgate "cinnā"; "dīptē" vs vulgate "dīptēvāgnau"; "vāgnau" vs vulgate "pradīpitā"
+- **Sarga 26, Verse 17 (line 130) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "gatirōdhī" vs vulgate "gatirōdhō"; "ha" vs vulgate "bhaviṣyati"; "vidyatē" vs vulgate "∅"
+- **Sarga 26, Verse 19 (line 143) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "jānann" vs vulgate "jānannapi"; "api" vs vulgate "sa"; "hi" vs vulgate "tējasvī"
+- **Sarga 26, Verse 20 (line 153) [Step 3]:** Letter/word difference vs vulgate #20 (92% match): "yaḥ" vs vulgate "yō'dhigatvā"; "adhigatvā" vs vulgate "māṁ"; "māṁ" vs vulgate "rāghavāya"
+- **Sarga 26, Verse 21 (line 157) [Step 3]:** Letter/word difference vs vulgate #21 (98% match): "mahat" vs vulgate "mahattēna"; "tēna" vs vulgate "māṁ"; "māṁ" vs vulgate "tathābhyavapadyatā"
+- **Sarga 26, Verse 24 (line 182) [Step 3]:** Letter/word difference vs vulgate #24 (97% match): "nihatanathānāṁ" vs vulgate "nihatanāthānāṁ"; "yathāham" vs vulgate "yathāhamēvaṁ"; "ēvaṁ" vs vulgate "rudatī"
+- **Sarga 26, Verse 25 (line 191) [Step 3]:** Letter/word difference vs vulgate #25 (98% match): "kuryād" vs vulgate "kuryādrāmaḥ"; "rāmaḥ" vs vulgate "salakṣmaṇaḥ"; "salakṣmaṇaḥ" vs vulgate "na"
+- **Sarga 26, Verse 26 (line 195) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "citā" vs vulgate "citādhumākulapathā"; "dhūmākulapathā" vs vulgate "gr̥dhramaṇḍalasaṅkulā"; "gr̥dhramaṇḍalasaṅkulā" vs vulgate "acirēṇa"
+- **Sarga 26, Verse 27 (line 206) [Step 3]:** Letter/word difference vs vulgate #27 (96% match): "prāpsyāmy" vs vulgate "prāpsyāmyēva"; "ēva" vs vulgate "manōratham"; "manōratham" vs vulgate "duṣprasthānō'yamākhyāti"
+- **Sarga 26, Verse 29 (line 220) [Step 3]:** Letter/word difference vs vulgate #29 (96% match): "rākṣasādhipē" vs vulgate "rākṣasādhamē"; "vidhavā" vs vulgate "vidhava"
+- **Sarga 26, Verse 30 (line 224) [Step 3]:** Letter/word difference vs vulgate #30 (96% match): "puṇyōtsavasamr̥ddhā" vs vulgate "puṇyōtsava"; "ca" vs vulgate "samr̥ddhā"; "naṣṭabhartrī" vs vulgate "ca"
+- **Sarga 26, Verse 33 (line 249) [Step 3]:** Letter/word difference vs vulgate #33 (97% match): "raktāntalōcanaḥ" vs vulgate "raktāntālōcanaḥ"; "jānīyād" vs vulgate "jānīyadvartamānāṁ"; "vartamānāṁ" vs vulgate "hi"
+- **Sarga 26, Verse 34 (line 253) [Step 3]:** Letter/word difference vs vulgate #34 (96% match): "nirdiṣṭaḥ" vs vulgate "nirdiṣṭastasya"; "tasya" vs vulgate "kālō'yamāgataḥ"; "kālaḥ" vs vulgate "∅"
+- **Sarga 26, Verse 37 (line 282) [Step 5]:** Meaning line exceeds 80-char wrap limit (133 chars)
+- **Sarga 27, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "sītām" vs vulgate "sītāmupāgamya"; "upāgamya" vs vulgate "rākṣasyō"; "rākṣasyō" vs vulgate "ghōradarśanāḥ"
+- **Sarga 27, Verse 3 (line 17) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "hantēdānīṁ" vs vulgate "adyēdānīṁ"; "māṁsam" vs vulgate "māṁsamētadyathāsukham"; "ētad" vs vulgate "∅"
+- **Sarga 27, Verse 4 (line 27) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "tābhiranāryābhiḥ" vs vulgate "tābhiranāryābhirdr̥ṣṭvā"; "dr̥ṣṭvā" vs vulgate "santarjitāṁ"; "santarjitāṁ" vs vulgate "tadā"
+- **Sarga 27, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "sutām" vs vulgate "sutāmiṣṭāṁ"; "iṣṭāṁ" vs vulgate "sunnaṣāṁ"; "snuṣāṁ" vs vulgate "daśarathasya"
+- **Sarga 27, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "svapnaḥ" vs vulgate "svapnō"; "hi" vs vulgate "hyadya"; "adya" vs vulgate "mayā"
+- **Sarga 27, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (97% match): "ēvam" vs vulgate "ēvamukṭāstrijaṭayā"; "uktāstrijaṭayā" vs vulgate "rākṣasyaḥ"; "rākṣasyaḥ" vs vulgate "krōdhamūrchitāḥ"
+- **Sarga 27, Verse 10 (line 68) [Step 3]:** Letter/word difference vs vulgate #10 (92% match): "vājisahasrēṇa" vs vulgate "haṁsasahrēṇa"; "svayam" vs vulgate "svayamāsthāya"; "āsthāya" vs vulgate "rāghavaḥ"
+- **Sarga 27, Verse 14 (line 96) [Step 3]:** Letter/word difference vs vulgate #14 (98% match): "ākāśasthasya" vs vulgate "hyākāśasthasya"
+- **Sarga 27, Verse 21 (line 146) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "śakyō" vs vulgate "śōkyō"
+- **Sarga 27, Verse 30 (line 201) [Step 3]:** Letter/word difference vs vulgate #29 (98% match): "kālī" vs vulgate "kāḷī"; "dr̥ṣṭaḥ" vs vulgate "dr̥ṣṭah"
+- **Sarga 27, Verse 33 (line 231) [Step 3]:** Letter/word difference vs vulgate #32 (98% match): "śaṅkhadundhubhinirghōṣaiḥ" vs vulgate "śaṅkhadundubhinirghōṣairnr̥ttagītairalaṅkr̥taḥ"; "nr̥ttagītairalaṅkr̥taḥ" vs vulgate "∅"
+- **Sarga 27, Verse 34 (line 235) [Step 3]:** Letter/word difference vs vulgate #33 (98% match): "mēghastanitanissvanam" vs vulgate "mēghastanitanisvanam"; "caturdantaṁ" vs vulgate "caturdhantaṁ"; "divyaṁ" vs vulgate "divyamāstē"
+- **Sarga 27, Verse 44 (line 315) [Step 5]:** Meaning line exceeds 80-char wrap limit (146 chars)
+- **Sarga 28, Verse 16 (line 147) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 28, Verse 16 (line 148) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 28, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "rākṣasī" vs vulgate "rākṣasīmadhyagatā"; "madhyagatā" vs vulgate "ca"; "ca" vs vulgate "bhīru"
+- **Sarga 28, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #3 (95% match): "yatrāham" vs vulgate "yatrāhamēvaṁ"; "ēvaṁ" vs vulgate "paribhartsyamānā"; "paribhartsyamānā" vs vulgate "jīvāmi"
+- **Sarga 28, Verse 4 (line 31) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "sukhād" vs vulgate "sukhādvihīnaṁ"; "vihīnaṁ" vs vulgate "bahuduḥkhapūrṇa"; "bahuduḥkhapūrṇam" vs vulgate "midaṁ"
+- **Sarga 28, Verse 7 (line 60) [Step 3]:** Letter/word difference vs vulgate #7 (98% match): "cirāyābhigamiṣyatō" vs vulgate "cirāyādhigamiṣyatō"; "yathā" vs vulgate "tathā"; "rājāparādhād" vs vulgate "rājāparādhādiva"
+- **Sarga 28, Verse 10 (line 88) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "mām" vs vulgate "māmalpabhāgyāṁ"; "alpabhāgyāṁ" vs vulgate "lulubhē"; "lulubhē" vs vulgate "tadānīm"
+- **Sarga 28, Verse 11 (line 97) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "dīrghavāhaḥ" vs vulgate "dīrghabāhō"
+- **Sarga 28, Verse 12 (line 106) [Step 3]:** Letter/word difference vs vulgate #12 (98% match): "ananyadēvatvam" vs vulgate "ananyadaivatvamiyaṁ"; "iyaṁ" vs vulgate "kṣamā"; "kṣamā" vs vulgate "ca"
+- **Sarga 28, Verse 13 (line 116) [Step 3]:** Letter/word difference vs vulgate #13 (99% match): "mamāyaṁ" vs vulgate "mayāyaṁ"; "tathaikapatnītvam" vs vulgate "tathaikapatnītvamidaṁ"; "idaṁ" vs vulgate "nirartham"
+- **Sarga 28, Verse 14 (line 126) [Step 3]:** Letter/word difference vs vulgate #14 (97% match): "piturnirdēśaṁ" vs vulgate "piturnidēśaṁ"; "vanān" vs vulgate "vanānnivr̥ttaścaritavrataśca"; "nivr̥ttaścaritavrataśca" vs vulgate "strībhistu"
+- **Sarga 28, Verse 15 (line 136) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "tapōvrataṁ" vs vulgate "tapō"; "ca" vs vulgate "vratañca"; "dhig" vs vulgate "dhigjīvitamalpabhāgyām"
+- **Sarga 28, Verse 16 (line 146) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "kṣipram" vs vulgate "kṣipramahaṁ"; "ahaṁ" vs vulgate "tyajēyaṁ"; "tyajēyaṁ" vs vulgate "viṣēṇa"
+- **Sarga 28, Verse 17 (line 156) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "sītā" vs vulgate "dēvī"; "rāmam" vs vulgate "rāmamanusmarantī"; "anusmarantī" vs vulgate "pravēpamānā"
+- **Sarga 28, Verse 18 (line 166) [Step 3]:** Letter/word difference vs vulgate #18 (92% match): "śōkābhitaptā" vs vulgate "sā"; "bahudhā" vs vulgate "śōkataptā"; "vicintya" vs vulgate "bahudhā"
+- **Sarga 28, Verse 19 (line 175) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "mr̥dursarvagātrī" vs vulgate "mr̥dusarvagātrī"
+- **Sarga 28, Verse 20 (line 179) [Step 3]:** Letter/word difference vs vulgate #20 (98% match): "tadā" vs vulgate "tathā"; "siddhāny" vs vulgate "siddhānyupalakṣitāni"; "upalakṣitāni" vs vulgate "∅"
+- **Sarga 29, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (98% match): "tathāgatāṁ" vs vulgate "tathā"; "tāṁ" vs vulgate "gatām"; "vyathitām" vs vulgate "tām"
+- **Sarga 29, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "arālapakṣma" vs vulgate "arāla"; "rājīvr̥taṁ" vs vulgate "pakṣma"; "kr̥ṣṇaviśālaśuklam" vs vulgate "rājī"
+- **Sarga 29, Verse 4 (line 32) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "gajēndrahastapratimaśca" vs vulgate "gaja"; "pīnaḥ" vs vulgate "indra"; "tayōrdvayōḥ" vs vulgate "hasta"
+- **Sarga 29, Verse 5 (line 41) [Step 3]:** Letter/word difference vs vulgate #5 (93% match): "punarhēmasamānavarṇam" vs vulgate "punaḥ"; "īṣadrajōdhvastam" vs vulgate "hēma"; "ivāmalākṣyāḥ" vs vulgate "samāna"
+- **Sarga 29, Verse 6 (line 50) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "ētairnimittairaparaiśca" vs vulgate "ētaiḥ"; "subhrūḥ" vs vulgate "nimittaiḥ"; "sambōdhitā" vs vulgate "aparaiḥ"
+- **Sarga 29, Verse 7 (line 60) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "punarbimbaphalōpamauṣṭhaṁ" vs vulgate "punaḥ"; "svakṣibhrukēśāntam" vs vulgate "bimba"; "arālapakṣma" vs vulgate "phala"
+- **Sarga 29, Verse 8 (line 69) [Step 3]:** Letter/word difference vs vulgate #8 (94% match): "vītaśōkā" vs vulgate "vīta"; "vyapanītatandrī" vs vulgate "śōkā"; "śāntajvarā" vs vulgate "vyapanīta"
+- **Sarga 30, Verse ? (line 166) [Step 1]:** Unrecognized line outside verse/meaning block: "already terrified by the rākṣasīs, will be frighte"
+- **Sarga 30, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "sītāyāstrijaṭāyāśca" vs vulgate "sītāyāḥ"; "rākṣasīnāṁ" vs vulgate "trijaṭāyāḥ"; "tarjanam" vs vulgate "rākṣasīnām"
+- **Sarga 30, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "avēkṣamāṇastāṁ" vs vulgate "avēkṣamāṇaḥ"; "dēvīṁ" vs vulgate "tām"; "dēvatām" vs vulgate "dēvīm"
+- **Sarga 30, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "subahūny" vs vulgate "subahūni"; "sēyam" vs vulgate "sā"; "āsāditā" vs vulgate "iyam"
+- **Sarga 30, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "tāvad" vs vulgate "tāvat"
+- **Sarga 30, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "tasyāpramēyasya" vs vulgate "tasya"; "sarvasattvadayāvataḥ" vs vulgate "apramēyasya"; "samāśvāsayituṁ" vs vulgate "sarva"
+- **Sarga 30, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "āśvāsayāmy" vs vulgate "āśvāsayāmi"; "pūrṇacandranibhānanām" vs vulgate "pūrṇa"; "adr̥ṣṭaduḥkhāṁ" vs vulgate "candra"
+- **Sarga 30, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "hy" vs vulgate "hi"; "śōkōpahatacētanām" vs vulgate "śōka"; "anāśvāsya" vs vulgate "upahata"
+- **Sarga 30, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "tatrēyaṁ" vs vulgate "tatra"; "rājaputrī" vs vulgate "iyam"; "yaśasvinī" vs vulgate "rāja"
+- **Sarga 30, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "pūrṇacandranibhānanaḥ" vs vulgate "pūrṇa"; "samāśvāsayituṁ" vs vulgate "candra"; "nyāyyaḥ" vs vulgate "nibha"
+- **Sarga 30, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "niśācarīṇāṁ" vs vulgate "niśā"; "pratyakṣam" vs vulgate "carīṇām"; "akṣamaṁ" vs vulgate "pratyakṣam"
+- **Sarga 30, Verse 12 (line 94) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "rātriśēṣēṇa" vs vulgate "rātri"; "yadi" vs vulgate "śēṣēṇa"; "nāśvāsyatē" vs vulgate "yadi"
+- **Sarga 30, Verse 13 (line 102) [Step 3]:** Letter/word difference vs vulgate #13 (96% match): "rāmaśca" vs vulgate "rāmaḥ"; "yadi" vs vulgate "ca"; "pr̥cchēn" vs vulgate "yadi"
+- **Sarga 30, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "sītāsandēśarahitaṁ" vs vulgate "sītā"; "mām" vs vulgate "sandēśa"; "itastvarayā" vs vulgate "rahitam"
+- **Sarga 30, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "cēd" vs vulgate "cēt"; "rāmakāraṇāt" vs vulgate "rāma"; "vyartham" vs vulgate "kāraṇāt"
+- **Sarga 30, Verse 16 (line 127) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "tv" vs vulgate "tu"; "śanairāśvāsayiṣyāmi" vs vulgate "śanaiḥ"; "santāpabahulām" vs vulgate "āśvāsayiṣyāmi"
+- **Sarga 30, Verse 17 (line 136) [Step 3]:** Letter/word difference vs vulgate #17 (93% match): "hy" vs vulgate "hi"; "atitanuścaiva" vs vulgate "atitanuḥ"; "vanaraśca" vs vulgate "caiva"
+- **Sarga 30, Verse 18 (line 145) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "dvijātiriva" vs vulgate "dvijātiḥ"; "saṁskr̥tām" vs vulgate "iva"; "rāvaṇaṁ" vs vulgate "saṁskr̥tām"
+- **Sarga 30, Verse 4 (line 33) [Step 5]:** Meaning line exceeds 80-char wrap limit (92 chars)
+- **Sarga 30, Verse 9 (line 74) [Step 5]:** Meaning line exceeds 80-char wrap limit (97 chars)
+- **Sarga 30, Verse 41 (line 337) [Step 5]:** Meaning line exceeds 80-char wrap limit (250 chars)
+- **Sarga 31, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "bahuvidhāṁ" vs vulgate "bahu"; "cintāṁ" vs vulgate "vidhām"; "cintayitvā" vs vulgate "cintām"
+- **Sarga 31, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "rathakuñjaravājinām" vs vulgate "ratha"; "puṇyaśīlō" vs vulgate "kunjara"; "mahākīrtiḥ" vs vulgate "vājinām"
+- **Sarga 31, Verse 3 (line 16) [Step 3]:** Letter/word difference vs vulgate #3 (97% match): "guṇaśrēṣṭhaḥ" vs vulgate "guṇaśrēṣṭhastapasā"; "tapasā" vs vulgate "carṣibhiḥ"; "carṣibhissamaḥ" vs vulgate "samaḥ"
+- **Sarga 31, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (93% match): "ahiṁsāratirakṣudraḥ" vs vulgate "ahiṁsā"; "ghr̥ṇī" vs vulgate "ratiḥ"; "satyaparākramaḥ" vs vulgate "akṣudrō"
+- **Sarga 31, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "pārthivavyañjanairyuktaḥ" vs vulgate "pārthiva"; "pr̥thuśrīḥ" vs vulgate "vyañjanaiḥ"; "pārthivarṣabhaḥ" vs vulgate "yuktaḥ"
+- **Sarga 31, Verse 6 (line 48) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "tārādhipanibhānanaḥ" vs vulgate "tārā"; "rāmō" vs vulgate "adhipa"; "nāma" vs vulgate "nibha"
+- **Sarga 31, Verse 7 (line 56) [Step 3]:** Letter/word difference vs vulgate #7 (98% match): "svajanasyāpi" vs vulgate "sva"; "rakṣitā" vs vulgate "janasya"; "rakṣitā" vs vulgate "api"
+- **Sarga 31, Verse 8 (line 64) [Step 3]:** Letter/word difference vs vulgate #8 (98% match): "satyābhisandhasya" vs vulgate "satya"; "vr̥ddhasya" vs vulgate "abhisandhasya"; "vacanāt" vs vulgate "vr̥ddhasya"
+- **Sarga 31, Verse 9 (line 73) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "mahāraṇyē" vs vulgate "mahāaraṇyē"
+- **Sarga 31, Verse 19 (line 141) [Step 3]:** Letter/word difference vs vulgate #19 (93% match): "tathāpy" vs vulgate "tathā"; "adhastān" vs vulgate "api"; "nirīkṣamāṇā" vs vulgate "adhastān"
+- **Sarga 32, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (98% match): "śśākhāntarē" vs vulgate "śākhā"; "līnaṁ" vs vulgate "antarē"; "dr̥ṣṭvā" vs vulgate "līnam"
+- **Sarga 32, Verse 6 (line 40) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "svapnaḥ" vs vulgate "svapnō'yamiti"; "ayamiti" vs vulgate "bhāminī"; "bhāminī" vs vulgate "∅"
+- **Sarga 32, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "svapnē" vs vulgate "svapnō"; "mayā'yaṁ" vs vulgate "mayā"; "vikr̥taḥ" vs vulgate "ayam"
+- **Sarga 32, Verse 11 (line 92) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "vicintya" vs vulgate "vicintyā"; "tasyānurūpāṁ" vs vulgate "tasyānurūpaṁ"; "tamartham" vs vulgate "tadarthā"
+- **Sarga 32, Verse 12 (line 103) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "tasyādya" vs vulgate "tasya"; "manōbhavēna" vs vulgate "adya"; "sampīḍitā" vs vulgate "manō"
+- **Sarga 32, Verse 13 (line 112) [Step 3]:** Letter/word difference vs vulgate #13 (94% match): "manōrathassyāditi" vs vulgate "manō"; "cintayāmi" vs vulgate "rathaḥ"; "tathāpi" vs vulgate "syāt"
+- **Sarga 32, Verse 12 (line 109) [Step 5]:** Meaning line exceeds 80-char wrap limit (161 chars)
+- **Sarga 33, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "saḥ" vs vulgate "sō'vatīrya"; "avatīrya" vs vulgate "drumāttasmādvidrumapratimānanaḥ"; "drumāttasmāt" vs vulgate "vinītavēṣaḥ"
+- **Sarga 33, Verse 2 (line 8) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "tāmabravīnmahātējā" vs vulgate "tām"; "hanūmānmārutātmajaḥ" vs vulgate "abravīn"; "śirasyañjalimādhāya" vs vulgate "mahātējā"
+- **Sarga 33, Verse 3 (line 18) [Step 3]:** Letter/word difference vs vulgate #3 (94% match): "padmapalāśākṣi" vs vulgate "padma"; "kliṣṭakauśēyavāsini" vs vulgate "palāśa"; "drumasya" vs vulgate "akṣī"
+- **Sarga 33, Verse 4 (line 27) [Step 3]:** Letter/word difference vs vulgate #4 (98% match): "kimarthaṁ" vs vulgate "kim"; "tava" vs vulgate "artham"; "nētrābhyāṁ" vs vulgate "tava"
+- **Sarga 33, Verse 5 (line 35) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "surāṇāmasurāṇāṁ" vs vulgate "surāṇām"; "vā" vs vulgate "asurāṇām"; "nāgagandharvarakṣasām" vs vulgate "ca"
+- **Sarga 33, Verse 6 (line 43) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "varānanē" vs vulgate "vara"; "vasūnāṁ" vs vulgate "ānanē"; "vā" vs vulgate "vasūnām"
+- **Sarga 33, Verse 28 (line 228) [Step 5]:** Meaning line exceeds 80-char wrap limit (91 chars)
+- **Sarga 34, Verse 20 (line 160) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 34, Verse 24 (line 193) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 34, Verse 38 (line 298) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 34, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "sandēśād" vs vulgate "sandēśāt"; "dūtastavāgataḥ" vs vulgate "dūtaḥ"; "vaidēhi" vs vulgate "tava"
+- **Sarga 34, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (97% match): "vēdāṁśca" vs vulgate "vēdān"; "vēda" vs vulgate "ca"; "vēdavidāṁ" vs vulgate "vēda"
+- **Sarga 34, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "lakṣmaṇaśca" vs vulgate "lakṣmaṇaḥ"; "mahātējā" vs vulgate "ca"; "bhartustē" vs vulgate "mahātējā"
+- **Sarga 34, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "narasiṁhayōḥ" vs vulgate "nara"; "prītisaṁhr̥ṣṭasarvāṅgī" vs vulgate "simhayōḥ"; "hanūmāntam" vs vulgate "prīti"
+- **Sarga 34, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #6 (95% match): "gathēyaṁ" vs vulgate "gathā"; "laukikī" vs vulgate "iyam"; "pratibhāti" vs vulgate "laukikī"
+- **Sarga 34, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "prītirutpāditādbhutā" vs vulgate "prītiḥ"; "parasparēṇa" vs vulgate "utpāditā"; "cālāpaṁ" vs vulgate "adbhutā"
+- **Sarga 34, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (97% match): "tasyāstad" vs vulgate "tasyāḥ"; "vacanaṁ" vs vulgate "tat"; "śrutvā" vs vulgate "vacanam"
+- **Sarga 34, Verse 10 (line 77) [Step 3]:** Letter/word difference vs vulgate #10 (92% match): "dhik" vs vulgate "dhig"; "yad" vs vulgate "yat"; "rūpāntaram" vs vulgate "rūpa"
+- **Sarga 34, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (95% match): "śōkakarśitā" vs vulgate "śōka"; "tasyām" vs vulgate "karśitā"; "ēvānavadyāṅgī" vs vulgate "tasyām"
+- **Sarga 34, Verse 31-33 (line 265) [Step 5]:** Meaning line exceeds 80-char wrap limit (191 chars)
+- **Sarga 34, Verse 34-36 (line 286) [Step 5]:** Meaning line exceeds 80-char wrap limit (117 chars)
+- **Sarga 34, Verse 34-36 (line 287) [Step 5]:** Meaning line exceeds 80-char wrap limit (122 chars)
+- **Sarga 34, Verse 37-38 (line 303) [Step 5]:** Meaning line exceeds 80-char wrap limit (97 chars)
+- **Sarga 34, Verse 39-40 (line 319) [Step 5]:** Meaning line exceeds 80-char wrap limit (118 chars)
+- **Sarga 35, Verse ? (line 164) [Step 1]:** Unrecognized line outside verse/meaning block: "He is elevated in six places: his armpits, his abd"
+- **Sarga 35, Verse 89 (line 698) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 35, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "vānararṣabhāt" vs vulgate "vānara"; "uvāca" vs vulgate "r̥ṣabhāt"; "vacanaṁ" vs vulgate "uvāca"
+- **Sarga 35, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (97% match): "uktastu" vs vulgate "uktaḥ"; "vaidēhyā" vs vulgate "tu"; "hanūmān" vs vulgate "vaidēhyā"
+- **Sarga 35, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "kamalapatrākṣi" vs vulgate "kamala"; "saṅkhyānaṁ" vs vulgate "patra"; "lakṣmaṇasya" vs vulgate "akṣi"
+- **Sarga 35, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (97% match): "viśālākṣi" vs vulgate "viśāla"; "vadataḥ" vs vulgate "akṣi"; "śr̥ṇu" vs vulgate "vadataḥ"
+- **Sarga 35, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "kamalapatrākṣaḥ" vs vulgate "kamala"; "sarvabhūtamanōharaḥ" vs vulgate "patra"; "rūpadākṣiṇyasampannaḥ" vs vulgate "akṣaḥ"
+- **Sarga 35, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "tējasādityasaṅkāśaḥ" vs vulgate "tējasā"; "kṣamayā" vs vulgate "āditya"; "pr̥thivīsamaḥ" vs vulgate "samkāśaḥ"
+- **Sarga 35, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (98% match): "arcitaḥ" vs vulgate "arcitō"; "brahmacaryavratē" vs vulgate "brahma"; "sthitaḥ" vs vulgate "carya"
+- **Sarga 35, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #13 (96% match): "rājavidyāvinītaśca" vs vulgate "rāja"; "brāhmaṇānām" vs vulgate "vidyā"; "upāsitā" vs vulgate "vinītaḥ"
+- **Sarga 35, Verse 14 (line 112) [Step 3]:** Letter/word difference vs vulgate #14 (93% match): "yajurvēdavinītaśca" vs vulgate "yajuḥ"; "vēdavidbhiḥ" vs vulgate "vēda"; "supūjitaḥ" vs vulgate "vinītaḥ"
+- **Sarga 35, Verse 15 (line 121) [Step 3]:** Letter/word difference vs vulgate #15 (92% match): "vipulāṁsō" vs vulgate "vipula"; "mahābāhuḥ" vs vulgate "aṁsō"; "kambugrīvaḥ" vs vulgate "mahābāhuḥ"
+- **Sarga 35, Verse 16 (line 130) [Step 3]:** Letter/word difference vs vulgate #16 (96% match): "dundubhisvananirghōṣaḥ" vs vulgate "dundubhi"; "snigdhavarṇaḥ" vs vulgate "svana"; "pratāpavān" vs vulgate "nirghōṣaḥ"
+- **Sarga 35, Verse 18 (line 143) [Step 3]:** Letter/word difference vs vulgate #18 (96% match): "trivalīvāṁstryavanataḥ" vs vulgate "trivalīvāṁstryavanataścaturvyaṅgastriśīrṣavān"; "caturvyaṅgastriśīrṣavān" vs vulgate "catuṣkalaścaturlēkhaścatuṣkiṣkuścatuḥsamaḥ"; "catuṣkalaścaturlēkhaḥ" vs vulgate "∅"
+- **Sarga 35, Verse 20 (line 159) [Step 3]:** Letter/word difference vs vulgate #20 (98% match): "daśapadmō" vs vulgate "daśa"; "daśabr̥hat" vs vulgate "padmō"; "tribhirvyāptō" vs vulgate "daśa"
+- **Sarga 35, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "satyadharmaparaḥ" vs vulgate "satya"; "śrīmān" vs vulgate "dharma"; "saṅgrahānugrahē" vs vulgate "paraḥ"
+- **Sarga 35, Verse 22 (line 174) [Step 3]:** Letter/word difference vs vulgate #22 (97% match): "saumitriraparājitaḥ" vs vulgate "saumitriḥ"; "anurāgēṇa" vs vulgate "aparājitaḥ"; "rūpēṇa" vs vulgate "anurāgēna"
+- **Sarga 35, Verse 26 (line 201) [Step 3]:** Letter/word difference vs vulgate #26 (97% match): "harirājaṁ" vs vulgate "hari"; "taṁ" vs vulgate "rājam"; "sugrīvaṁ" vs vulgate "tam"
+- **Sarga 35, Verse 35 (line 273) [Step 3]:** Letter/word difference vs vulgate #35 (94% match): "tatastvan" vs vulgate "tataḥ"; "nāśajaṁ" vs vulgate "tvan"; "śōkaṁ" vs vulgate "nāśajam"
+- **Sarga 35, Verse 37 (line 289) [Step 3]:** Letter/word difference vs vulgate #37 (96% match): "tatastvadgātraśōbhīni" vs vulgate "tataḥ"; "rakṣasā" vs vulgate "tvat"; "hriyamāṇayā" vs vulgate "gātra"
+- **Sarga 35, Verse 38 (line 297) [Step 3]:** Letter/word difference vs vulgate #38 (99% match): "hariyūthapāḥ" vs vulgate "hari"; "saṁhr̥ṣṭā" vs vulgate "yūthapāḥ"; "darśayām" vs vulgate "samhr̥ṣṭā"
+- **Sarga 35, Verse 43 (line 331) [Step 3]:** Letter/word difference vs vulgate #42 (94% match): "duḥkhārtēna" vs vulgate "duhkha"; "mahātmanā" vs vulgate "ārtēna"; "mayāpi" vs vulgate "mahātmanā"
+- **Sarga 35, Verse 44 (line 338) [Step 3]:** Letter/word difference vs vulgate #43 (97% match): "mahārhāṇi" vs vulgate "mahāarhāṇi"; "muhurmuhuḥ" vs vulgate "muhuḥ"; "rāghavaḥ" vs vulgate "muhuḥ"
+- **Sarga 35, Verse 46 (line 354) [Step 3]:** Letter/word difference vs vulgate #45 (95% match): "tvatkr̥tē" vs vulgate "tvat"; "tam" vs vulgate "kr̥tē"; "anidrā" vs vulgate "tam"
+- **Sarga 35, Verse 47 (line 362) [Step 3]:** Letter/word difference vs vulgate #46 (95% match): "tavādarśanaśōkēna" vs vulgate "tava"; "rāghavaḥ" vs vulgate "adarśana"; "pravicālyatē" vs vulgate "śōkēna"
+- **Sarga 35, Verse 48 (line 370) [Step 3]:** Letter/word difference vs vulgate #47 (99% match): "nadīprasravaṇāni" vs vulgate "nadī"; "ca" vs vulgate "prasravaṇāni"; "caran" vs vulgate "ca"
+- **Sarga 35, Verse 49 (line 378) [Step 3]:** Letter/word difference vs vulgate #48 (99% match): "manujaśārdūlaḥ" vs vulgate "manuja"; "kṣipraṁ" vs vulgate "śārdūlaḥ"; "prāpsyati" vs vulgate "kṣipram"
+- **Sarga 35, Verse 50 (line 386) [Step 3]:** Letter/word difference vs vulgate #49 (97% match): "rāmasugrīvāv" vs vulgate "rāma"; "ubhāv" vs vulgate "sugrīvāv"; "akurutāṁ" vs vulgate "ubhāv"
+- **Sarga 35, Verse 51 (line 394) [Step 3]:** Letter/word difference vs vulgate #50 (99% match): "samupāgamya" vs vulgate "samūpāgamya"
+- **Sarga 35, Verse 52 (line 398) [Step 3]:** Letter/word difference vs vulgate #51 (97% match): "sarvarkṣaharisaṅghānāṁ" vs vulgate "sarva"; "sugrīvam" vs vulgate "r̥ṣka"; "akarōt" vs vulgate "hari"
+- **Sarga 35, Verse 53 (line 408) [Step 3]:** Letter/word difference vs vulgate #52 (95% match): "rāmasugrīvayōraikyaṁ" vs vulgate "rāma"; "dēvy" vs vulgate "sugrīvayōḥ"; "ēvaṁ" vs vulgate "aikyam"
+- **Sarga 35, Verse 54 (line 416) [Step 3]:** Letter/word difference vs vulgate #53 (99% match): "svarājyaṁ" vs vulgate "sva"; "prāpya" vs vulgate "rājyam"; "sugrīvaḥ" vs vulgate "prāpya"
+- **Sarga 35, Verse 55 (line 425) [Step 3]:** Letter/word difference vs vulgate #54 (95% match): "vānarēndrēṇa" vs vulgate "vānara"; "sugrīvēṇa" vs vulgate "indrēṇa"; "mahaujasaḥ" vs vulgate "sugrīvēṇa"
+- **Sarga 35, Verse 57 (line 442) [Step 3]:** Letter/word difference vs vulgate #56 (99% match): "vālisūnurmahābalaḥ" vs vulgate "vāli"; "prasthitaḥ" vs vulgate "sūnuḥ"; "kapiśārdūlaḥ" vs vulgate "mahābalaḥ"
+- **Sarga 35, Verse 59 (line 458) [Step 3]:** Letter/word difference vs vulgate #58 (96% match): "kāryanairāśyāt" vs vulgate "kārya"; "kālasyātikramēṇa" vs vulgate "nairāśyāt"; "ca" vs vulgate "kālasya"
+- **Sarga 35, Verse 60 (line 466) [Step 3]:** Letter/word difference vs vulgate #59 (99% match): "vanadurgāṇi" vs vulgate "vana"; "giriprasravaṇāni" vs vulgate "durgāṇi"; "ca" vs vulgate "giri"
+- **Sarga 35, Verse 63 (line 489) [Step 3]:** Letter/word difference vs vulgate #62 (96% match): "svāmisandēśān" vs vulgate "svāmi"; "nirāśānāṁ" vs vulgate "sandēśān"; "mumūrṣatām" vs vulgate "nirāśānām"
+- **Sarga 35, Verse 64 (line 496) [Step 3]:** Letter/word difference vs vulgate #63 (98% match): "gr̥dhrarājasya" vs vulgate "gr̥dhra"; "sōdaryaḥ" vs vulgate "rājasya"; "sampātirnāma" vs vulgate "sōdaryaḥ"
+- **Sarga 35, Verse 65 (line 505) [Step 3]:** Letter/word difference vs vulgate #64 (95% match): "ētad" vs vulgate "ētat"; "bhavadbhirvānarōttamāḥ" vs vulgate "bhavadbhiḥ"; "∅" vs vulgate "vānara"
+- **Sarga 35, Verse 66 (line 513) [Step 3]:** Letter/word difference vs vulgate #65 (98% match): "aṅgadaḥ" vs vulgate "angadō"; "janasthānē" vs vulgate "jana"; "mahad" vs vulgate "sthānē"
+- **Sarga 35, Verse 67 (line 520) [Step 3]:** Letter/word difference vs vulgate #66 (92% match): "jaṭāyōstu" vs vulgate "jaṭāyōḥ"; "vadhaṁ" vs vulgate "tu"; "śrutvā" vs vulgate "vadham"
+- **Sarga 35, Verse 68 (line 528) [Step 3]:** Letter/word difference vs vulgate #67 (99% match): "tad" vs vulgate "tat"; "prītivardhanam" vs vulgate "prīti"; "aṅgadapramukhāḥ" vs vulgate "vardhanam"
+- **Sarga 35, Verse 69 (line 535) [Step 3]:** Letter/word difference vs vulgate #68 (95% match): "tvaddarśanakr̥tōtsāhā" vs vulgate "tvat"; "hr̥ṣṭāstuṣṭāḥ" vs vulgate "darśana"; "plavaṅgamāḥ" vs vulgate "kr̥ta"
+- **Sarga 35, Verse 82 (line 642) [Step 3]:** Letter/word difference vs vulgate #81 (97% match): "dēvarṣibhirdr̥ṣṭaḥ" vs vulgate "dēva"; "pitā" vs vulgate "r̥ṣibhiḥ"; "mama" vs vulgate "dr̥ṣṭaḥ"
+- **Sarga 35, Verse 83 (line 649) [Step 3]:** Letter/word difference vs vulgate #82 (96% match): "tasyāhaṁ" vs vulgate "tasya"; "hariṇaḥ" vs vulgate "aham"; "kṣētrē" vs vulgate "hariṇaḥ"
+- **Sarga 35, Verse 85 (line 661) [Step 3]:** Letter/word difference vs vulgate #84 (99% match): "śōkakarśitā" vs vulgate "śōka"; "upapannairabhijñānaiḥ" vs vulgate "karśitā"; "dūtaṁ" vs vulgate "upapannaiḥ"
+- **Sarga 35, Verse 86 (line 671) [Step 3]:** Letter/word difference vs vulgate #85 (99% match): "vakrapakṣmābhyāṁ" vs vulgate "vakra"; "mumōcānandajaṁ" vs vulgate "pakṣmābhyām"; "jalam" vs vulgate "mumōca"
+- **Sarga 35, Verse 90 (line 700) [Step 3]:** Letter/word difference vs vulgate #89 (97% match): "śambasādanē" vs vulgate "śamba"; "kapipravīrēṇa" vs vulgate "sādanē"; "maharṣicōdanāt" vs vulgate "kapi"
+- **Sarga 35, Verse 16 (line 135) [Step 5]:** Meaning line exceeds 80-char wrap limit (97 chars)
+- **Sarga 35, Verse 17-18 (line 147) [Step 5]:** Meaning line exceeds 80-char wrap limit (367 chars)
+- **Sarga 35, Verse 17-18 (line 148) [Step 5]:** Meaning line exceeds 80-char wrap limit (500 chars)
+- **Sarga 35, Verse 17-18 (line 149) [Step 5]:** Meaning line exceeds 80-char wrap limit (353 chars)
+- **Sarga 35, Verse 19 (line 156) [Step 5]:** Meaning line exceeds 80-char wrap limit (753 chars)
+- **Sarga 35, Verse 20 (line 163) [Step 5]:** Meaning line exceeds 80-char wrap limit (575 chars)
+- **Sarga 35, Verse 21 (line 171) [Step 5]:** Meaning line exceeds 80-char wrap limit (248 chars)
+- **Sarga 35, Verse 22 (line 178) [Step 5]:** Meaning line exceeds 80-char wrap limit (231 chars)
+- **Sarga 35, Verse 23-24 (line 190) [Step 5]:** Meaning line exceeds 80-char wrap limit (291 chars)
+- **Sarga 35, Verse 25 (line 198) [Step 5]:** Meaning line exceeds 80-char wrap limit (280 chars)
+- **Sarga 35, Verse 26 (line 205) [Step 5]:** Meaning line exceeds 80-char wrap limit (142 chars)
+- **Sarga 35, Verse 27-28 (line 215) [Step 5]:** Meaning line exceeds 80-char wrap limit (191 chars)
+- **Sarga 35, Verse 29 (line 223) [Step 5]:** Meaning line exceeds 80-char wrap limit (92 chars)
+- **Sarga 35, Verse 39 (line 309) [Step 5]:** Meaning line exceeds 80-char wrap limit (148 chars)
+- **Sarga 35, Verse 40 (line 317) [Step 5]:** Meaning line exceeds 80-char wrap limit (245 chars)
+- **Sarga 35, Verse 42-43 (line 335) [Step 5]:** Meaning line exceeds 80-char wrap limit (275 chars)
+- **Sarga 35, Verse 45 (line 351) [Step 5]:** Meaning line exceeds 80-char wrap limit (149 chars)
+- **Sarga 35, Verse 63 (line 493) [Step 5]:** Meaning line exceeds 80-char wrap limit (204 chars)
+- **Sarga 35, Verse 66 (line 517) [Step 5]:** Meaning line exceeds 80-char wrap limit (135 chars)
+- **Sarga 35, Verse 82 (line 646) [Step 5]:** Meaning line exceeds 80-char wrap limit (184 chars)
+- **Sarga 35, Verse 83 (line 654) [Step 5]:** Meaning line exceeds 80-char wrap limit (183 chars)
+- **Sarga 36, Verse 30 (line 238) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 30 (line 239) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 31 (line 247) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 31 (line 248) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "mārutātmajaḥ" vs vulgate "māruta"; "abravīt" vs vulgate "ātmajaḥ"; "praśritaṁ" vs vulgate "abravīt"
+- **Sarga 36, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (92% match): "vānaraḥ" vs vulgate "vānarō"; "rāmanāmāṅkitaṁ" vs vulgate "rāma"; "cēdaṁ" vs vulgate "nāma"
+- **Sarga 36, Verse 3 (line 16) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "kṣīṇaduḥkhaphalā" vs vulgate "kṣīṇa"; "hy" vs vulgate "duhkha"; "asi" vs vulgate "phalā"
+- **Sarga 36, Verse 8 (line 59) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "śatayōjanavistīrṇaḥ" vs vulgate "śata"; "sāgarō" vs vulgate "yōjana"; "makarālayaḥ" vs vulgate "vistīrṇaḥ"
+- **Sarga 36, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (93% match): "vanararṣabha" vs vulgate "vanara"; "yasya" vs vulgate "r̥ṣabha"; "tē" vs vulgate "yasya"
+- **Sarga 36, Verse 10 (line 76) [Step 3]:** Letter/word difference vs vulgate #10 (96% match): "kapiśrēṣṭha" vs vulgate "kapi"; "mayā" vs vulgate "śrēṣṭha"; "samabhibhāṣitum" vs vulgate "mayā"
+- **Sarga 36, Verse 11 (line 84) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "durdharṣaḥ" vs vulgate "durdharṣō"; "hy" vs vulgate "hi"; "matsakāśaṁ" vs vulgate "mat"
+- **Sarga 36, Verse 12 (line 92) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "rāmaḥ" vs vulgate "rāmō"; "dharmātmā" vs vulgate "dharma"; "dharmavatsalaḥ" vs vulgate "ātmā"
+- **Sarga 36, Verse 14 (line 108) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "atha" vs vulgate "athavā"; "vā" vs vulgate "śaktimantau"; "śaktimantau" vs vulgate "tau"
+- **Sarga 36, Verse 15 (line 116) [Step 3]:** Letter/word difference vs vulgate #15 (97% match): "kaccicca" vs vulgate "kaccic"; "vyathatē" vs vulgate "ca"; "rāmaḥ" vs vulgate "vyathatē"
+- **Sarga 36, Verse 17 (line 132) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "trividhōpāyam" vs vulgate "trividha"; "api" vs vulgate "upāyam"; "sēvatē" vs vulgate "api"
+- **Sarga 36, Verse 19 (line 147) [Step 3]:** Letter/word difference vs vulgate #19 (98% match): "kaccid" vs vulgate "kaccit"; "pārthivātmajaḥ" vs vulgate "pārthiva"; "kaccit" vs vulgate "ātmajaḥ"
+- **Sarga 36, Verse 20 (line 155) [Step 3]:** Letter/word difference vs vulgate #20 (97% match): "vigatasnēhaḥ" vs vulgate "vigata"; "vivāsān" vs vulgate "snēhō"; "mayi" vs vulgate "vivāsān"
+- **Sarga 36, Verse 21 (line 163) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "duḥkham" vs vulgate "duhkham"; "kaccid" vs vulgate "kaccit"
+- **Sarga 36, Verse 22 (line 171) [Step 3]:** Letter/word difference vs vulgate #22 (98% match): "kausalyāyāstathā" vs vulgate "kausalyāyāḥ"; "kaccit" vs vulgate "tathā"; "sumitrāyāstathaiva" vs vulgate "kaccit"
+- **Sarga 36, Verse 24 (line 187) [Step 3]:** Letter/word difference vs vulgate #24 (97% match): "kaccid" vs vulgate "kaccit"; "akṣauhiṇīṁ" vs vulgate "akṣāuhiṇīm"; "bhrātr̥vatsalaḥ" vs vulgate "bhrātr̥"
+- **Sarga 36, Verse 25 (line 195) [Step 3]:** Letter/word difference vs vulgate #25 (94% match): "vānarādhipatiḥ" vs vulgate "vānara"; "śrīmān" vs vulgate "adhipatiḥ"; "sugrīvaḥ" vs vulgate "śrīmān"
+- **Sarga 36, Verse 26 (line 203) [Step 3]:** Letter/word difference vs vulgate #26 (95% match): "kaccicca" vs vulgate "kaccic"; "lakṣmaṇaḥ" vs vulgate "ca"; "śūraḥ" vs vulgate "lakṣmaṇaḥ"
+- **Sarga 36, Verse 27 (line 211) [Step 3]:** Letter/word difference vs vulgate #27 (97% match): "kaccid" vs vulgate "kaccit"; "drakṣyāmy" vs vulgate "drakṣyāmi"; "sasuhr̥jjanam" vs vulgate "sasuhr̥j"
+- **Sarga 36, Verse 28 (line 219) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "tad" vs vulgate "tadt"; "dhēmasamānavarṇaṁ" vs vulgate "hēma"; "tasyānanaṁ" vs vulgate "samāna"
+- **Sarga 36, Verse 29 (line 228) [Step 3]:** Letter/word difference vs vulgate #29 (92% match): "dharmāpadēśāt" vs vulgate "dharma"; "tyajataśca" vs vulgate "apadēśāt"; "rājyāṁ" vs vulgate "tyajataḥ"
+- **Sarga 36, Verse 32 (line 255) [Step 3]:** Letter/word difference vs vulgate #32 (97% match): "mārutirbhīmavikramaḥ" vs vulgate "mārutiḥ"; "śirasy" vs vulgate "bhīma"; "añjalim" vs vulgate "vikramaḥ"
+- **Sarga 36, Verse 34 (line 272) [Step 3]:** Letter/word difference vs vulgate #34 (96% match): "śrutvaiva" vs vulgate "śrutvā"; "tu" vs vulgate "ēva"; "vacō" vs vulgate "tu"
+- **Sarga 36, Verse 35 (line 276) [Step 3]:** Letter/word difference vs vulgate #35 (99% match): "bāṇaughaiḥ" vs vulgate "bāṇa"; "akṣōbhyaṁ" vs vulgate "ōghaiḥ"; "varuṇālayam" vs vulgate "akṣōbhyam"
+- **Sarga 36, Verse 36 (line 286) [Step 3]:** Letter/word difference vs vulgate #36 (96% match): "yady" vs vulgate "yadi"; "sahāsurāḥ" vs vulgate "saha"; "sthāsyanti" vs vulgate "asurāḥ"
+- **Sarga 36, Verse 37 (line 294) [Step 3]:** Letter/word difference vs vulgate #37 (93% match): "tavādarśanajēnāryē" vs vulgate "tava"; "śōkēna" vs vulgate "adarśanajēna"; "sa" vs vulgate "āryē"
+- **Sarga 36, Verse 42 (line 336) [Step 3]:** Letter/word difference vs vulgate #42 (93% match): "naiva" vs vulgate "na"; "daṁśān" vs vulgate "ēva"; "na" vs vulgate "daṁśān"
+- **Sarga 36, Verse 43 (line 345) [Step 3]:** Letter/word difference vs vulgate #43 (96% match): "dhyānaparō" vs vulgate "dhyāna"; "rāmaḥ" vs vulgate "parō"; "nityaṁ" vs vulgate "rāmō"
+- **Sarga 36, Verse 44 (line 353) [Step 3]:** Letter/word difference vs vulgate #44 (96% match): "suptaḥ" vs vulgate "suptō"; "narōttamaḥ" vs vulgate "nara"; "sītēti" vs vulgate "uttamaḥ"
+- **Sarga 36, Verse 45 (line 361) [Step 3]:** Letter/word difference vs vulgate #45 (95% match): "yaccānyat" vs vulgate "yac"; "strīmanōharam" vs vulgate "ca"; "bahuśō" vs vulgate "anyat"
+- **Sarga 36, Verse 46 (line 369) [Step 3]:** Letter/word difference vs vulgate #46 (99% match): "sītēty" vs vulgate "sītēti"; "dhr̥tavratō" vs vulgate "dhr̥ta"; "rājasutō" vs vulgate "vratō"
+- **Sarga 36, Verse 4 (line 31) [Step 5]:** Meaning line exceeds 80-char wrap limit (140 chars)
+- **Sarga 36, Verse 17 (line 136) [Step 5]:** Meaning line exceeds 80-char wrap limit (233 chars)
+- **Sarga 37, Verse 29 (line 229) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 37, Verse 64 (line 512) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 37, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "viṣasaṁsr̥ṣṭaṁ" vs vulgate "viṣa"; "tvayā" vs vulgate "saṁsr̥ṣṭam"; "vānarabhāṣitam" vs vulgate "tvayā"
+- **Sarga 37, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (95% match): "rajjvēva" vs vulgate "rajjvā"; "puruṣaṁ" vs vulgate "iva"; "baddhvā" vs vulgate "puruṣam"
+- **Sarga 37, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (96% match): "vidhirnūnam" vs vulgate "vidhiḥ"; "asaṁhāryaḥ" vs vulgate "nūnam"; "prāṇināṁ" vs vulgate "asamhāryaḥ"
+- **Sarga 37, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "śōkasyāsya" vs vulgate "śōkasya"; "kadā" vs vulgate "asya"; "pāraṁ" vs vulgate "kadā"
+- **Sarga 37, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "santvarasvēti" vs vulgate "samtvarasva"; "yāvad" vs vulgate "iti"; "ēva" vs vulgate "yāvat"
+- **Sarga 37, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "māsaḥ" vs vulgate "māsō"
+- **Sarga 37, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "kanyānalā" vs vulgate "kanyā"; "nama" vs vulgate "analā"; "vibhīṣaṇasutā" vs vulgate "nama"
+- **Sarga 37, Verse 14 (line 109) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "āśaṁsēti" vs vulgate "āśaṁsa"; "hariśrēṣṭha" vs vulgate "iti"; "kṣipraṁ" vs vulgate "hari"
+- **Sarga 37, Verse 15 (line 117) [Step 3]:** Letter/word difference vs vulgate #13 (98% match): "vikramaśca" vs vulgate "vikramaḥ"; "prabhāvaśca" vs vulgate "ca"; "santi" vs vulgate "prabhāvaḥ"
+- **Sarga 37, Verse 16 (line 125) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "caturdaśasahasrāṇi" vs vulgate "caturdaśa"; "rākṣasānāṁ" vs vulgate "sahasrāṇi"; "jaghāna" vs vulgate "rākṣasānām"
+- **Sarga 37, Verse 17 (line 133) [Step 3]:** Letter/word difference vs vulgate #15 (92% match): "śakyastulayituṁ" vs vulgate "śakyaḥ"; "vyasanaiḥ" vs vulgate "tulayitum"; "puruṣarṣabhaḥ" vs vulgate "vyasanaiḥ"
+- **Sarga 37, Verse 18 (line 141) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "śarajālāṁśumāñ" vs vulgate "śara"; "śūraḥ" vs vulgate "jāla"; "kapē" vs vulgate "aṁśumān"
+- **Sarga 37, Verse 19 (line 148) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "rāmārthē" vs vulgate "rāma"; "śōkakarśitām" vs vulgate "arthē"; "aśrusampūrṇavadanām" vs vulgate "śōka"
+- **Sarga 37, Verse 20 (line 156) [Step 3]:** Letter/word difference vs vulgate #18 (96% match): "śrutvaiva" vs vulgate "śrutvā"; "tu" vs vulgate "ēva"; "vacō" vs vulgate "tu"
+- **Sarga 37, Verse 21 (line 164) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "atha" vs vulgate "athavā"; "vā" vs vulgate "mōcayiṣyāmi"; "mōcayiṣyāmi" vs vulgate "tām"
+- **Sarga 37, Verse 22 (line 172) [Step 3]:** Letter/word difference vs vulgate #20 (99% match): "pr̥ṣṭhagatāṁ" vs vulgate "pr̥ṣṭha"; "kr̥tvā" vs vulgate "gatām"; "santariṣyāmi" vs vulgate "kr̥tvā"
+- **Sarga 37, Verse 23 (line 180) [Step 3]:** Letter/word difference vs vulgate #21 (95% match): "rāghavāyādya" vs vulgate "rāghavāya"; "maithili" vs vulgate "adya"; "prāpayiṣyāmi" vs vulgate "maithili"
+- **Sarga 37, Verse 24 (line 188) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "drakṣyasy" vs vulgate "drakṣyasi"; "adyaiva" vs vulgate "adya"; "vaidēhi" vs vulgate "ēva"
+- **Sarga 37, Verse 25 (line 196) [Step 3]:** Letter/word difference vs vulgate #23 (95% match): "tvaddarśanakr̥tōtsāham" vs vulgate "tvat"; "āśramasthaṁ" vs vulgate "darśana"; "mahābalam" vs vulgate "kr̥ta"
+- **Sarga 37, Verse 26 (line 204) [Step 3]:** Letter/word difference vs vulgate #24 (95% match): "śaśāṅkēnēva" vs vulgate "śaśa"; "rōhiṇī" vs vulgate "ankēna"; "∅" vs vulgate "iva"
+- **Sarga 37, Verse 27 (line 211) [Step 3]:** Letter/word difference vs vulgate #25 (93% match): "kathayantīva" vs vulgate "kathayanti"; "candrēṇa" vs vulgate "iva"; "sūryēṇēva" vs vulgate "candrēṇa"
+- **Sarga 37, Verse 28 (line 219) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "nayataḥ" vs vulgate "nayatō"; "laṅkānivāsinaḥ" vs vulgate "lankā"; "∅" vs vulgate "nivāsinaḥ"
+- **Sarga 37, Verse 29 (line 227) [Step 3]:** Letter/word difference vs vulgate #27 (93% match): "yathaivāham" vs vulgate "yathā"; "iha" vs vulgate "ēva"; "prāptaḥ" vs vulgate "aham"
+- **Sarga 37, Verse 31 (line 244) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "tad" vs vulgate "tat"; "hariyūthapa" vs vulgate "hari"; "∅" vs vulgate "yūthapa"
+- **Sarga 37, Verse 32 (line 252) [Step 3]:** Letter/word difference vs vulgate #30 (93% match): "vālpaśarīrastvaṁ" vs vulgate "vā"; "mām" vs vulgate "alpa"; "itō" vs vulgate "śarīraḥ"
+- **Sarga 37, Verse 33 (line 260) [Step 3]:** Letter/word difference vs vulgate #31 (99% match): "mārutātmajaḥ" vs vulgate "māruta"; "cintayām" vs vulgate "ātmajaḥ"; "āsa" vs vulgate "cintayāmāsa"
+- **Sarga 37, Verse 34 (line 268) [Step 3]:** Letter/word difference vs vulgate #32 (95% match): "vāsitēkṣaṇā" vs vulgate "vā"; "tasmāt" vs vulgate "asita"; "paśyatu" vs vulgate "īkṣaṇā"
+- **Sarga 37, Verse 36 (line 284) [Step 3]:** Letter/word difference vs vulgate #34 (98% match): "pādapād" vs vulgate "pādapāt"; "plavagarṣabhaḥ" vs vulgate "plavaga"; "tatō" vs vulgate "r̥ṣabhaḥ"
+- **Sarga 37, Verse 37 (line 292) [Step 3]:** Letter/word difference vs vulgate #35 (95% match): "mērumandārasaṅkāśaḥ" vs vulgate "mēru"; "babhau" vs vulgate "mandāra"; "dīptānalaprabhaḥ" vs vulgate "samkāśō"
+- **Sarga 37, Verse 38 (line 300) [Step 3]:** Letter/word difference vs vulgate #36 (99% match): "parvatasaṅkāśaḥ" vs vulgate "parvata"; "tāmravaktrō" vs vulgate "samkāśaḥ"; "mahābalaḥ" vs vulgate "tāmra"
+- **Sarga 37, Verse 39 (line 308) [Step 3]:** Letter/word difference vs vulgate #37 (96% match): "saparvatavanōddēśāṁ" vs vulgate "saparvata"; "sāṭṭaprākāratōraṇām" vs vulgate "vana"; "laṅkām" vs vulgate "uddēśām"
+- **Sarga 37, Verse 40 (line 317) [Step 3]:** Letter/word difference vs vulgate #38 (99% match): "tad" vs vulgate "tat"; "sahalakṣmaṇam" vs vulgate "saha"; "∅" vs vulgate "lakṣmaṇam"
+- **Sarga 37, Verse 41 (line 325) [Step 3]:** Letter/word difference vs vulgate #39 (94% match): "dr̥ṣṭvācalasaṅkāśam" vs vulgate "dr̥ṣṭvā"; "uvāca" vs vulgate "acala"; "janakātmajā" vs vulgate "samkāśam"
+- **Sarga 37, Verse 43 (line 341) [Step 3]:** Letter/word difference vs vulgate #41 (95% match): "prākr̥taḥ" vs vulgate "prākr̥tō"; "cēmāṁ" vs vulgate "ca"; "bhūmim" vs vulgate "imām"
+- **Sarga 37, Verse 44 (line 349) [Step 3]:** Letter/word difference vs vulgate #42 (94% match): "cāpi" vs vulgate "ca"; "tē" vs vulgate "api"; "mama" vs vulgate "tē"
+- **Sarga 37, Verse 46 (line 365) [Step 3]:** Letter/word difference vs vulgate #44 (96% match): "upary" vs vulgate "upari"; "pr̥ṣṭhād" vs vulgate "pr̥ṣṭhāt"; "bhayād" vs vulgate "bhayāt"
+- **Sarga 37, Verse 47 (line 373) [Step 3]:** Letter/word difference vs vulgate #45 (96% match): "cāhaṁ" vs vulgate "ca"; "timinakrajhaṣākulē" vs vulgate "aham"; "bhayēyam" vs vulgate "timi"
+- **Sarga 37, Verse 48 (line 382) [Step 3]:** Letter/word difference vs vulgate #46 (98% match): "śatruvināśana" vs vulgate "śatru"; "kalatravati" vs vulgate "vināśana"; "sandēhaḥ" vs vulgate "kalatravati"
+- **Sarga 37, Verse 49 (line 391) [Step 3]:** Letter/word difference vs vulgate #47 (99% match): "bhīmavikramāḥ" vs vulgate "bhīma"; "anugacchēyurādiṣṭā" vs vulgate "vikramāḥ"; "rāvaṇēna" vs vulgate "anugacchēyuḥ"
+- **Sarga 37, Verse 50 (line 399) [Step 3]:** Letter/word difference vs vulgate #48 (96% match): "taistvaṁ" vs vulgate "taiḥ"; "parivr̥taḥ" vs vulgate "tvam"; "śūraiḥ" vs vulgate "parivr̥taḥ"
+- **Sarga 37, Verse 51 (line 407) [Step 3]:** Letter/word difference vs vulgate #49 (99% match): "rākṣasāstvaṁ" vs vulgate "rākṣasāḥ"; "nirāyudhaḥ" vs vulgate "tvam"; "kathaṁ" vs vulgate "nirāyudhaḥ"
+- **Sarga 37, Verse 52 (line 415) [Step 3]:** Letter/word difference vs vulgate #50 (96% match): "tatastaiḥ" vs vulgate "tataḥ"; "krūrakarmabhiḥ" vs vulgate "taiḥ"; "prapatēyaṁ" vs vulgate "krūra"
+- **Sarga 37, Verse 55 (line 439) [Step 3]:** Letter/word difference vs vulgate #53 (93% match): "harēyustvaddhastād" vs vulgate "harēyuḥ"; "viśasēyurathāpi" vs vulgate "tvadt"; "vā" vs vulgate "hastāt"
+- **Sarga 37, Verse 56 (line 447) [Step 3]:** Letter/word difference vs vulgate #54 (98% match): "vāpi" vs vulgate "vā"; "vipadyēyaṁ" vs vulgate "api"; "rakṣōbhirabhitarjitā" vs vulgate "vipadyēyam"
+- **Sarga 37, Verse 57 (line 455) [Step 3]:** Letter/word difference vs vulgate #55 (98% match): "paryāptaḥ" vs vulgate "paryāptō"; "sarvarākṣasān" vs vulgate "sarva"; "rāghavasya" vs vulgate "rākṣasān"
+- **Sarga 37, Verse 58 (line 463) [Step 3]:** Letter/word difference vs vulgate #56 (94% match): "atha" vs vulgate "athavā"; "vādāya" vs vulgate "ādāya"; "nābhijānīyuḥ" vs vulgate "na"
+- **Sarga 37, Verse 59 (line 471) [Step 3]:** Letter/word difference vs vulgate #57 (95% match): "ārambhastu" vs vulgate "ārambhaḥ"; "madarthaḥ" vs vulgate "tu"; "ayaṁ" vs vulgate "mat"
+- **Sarga 37, Verse 60 (line 479) [Step 3]:** Letter/word difference vs vulgate #58 (96% match): "bhrātr̥̄ṇāṁ" vs vulgate "bhrātr̥r̥ṇām"; "mahābāhaḥ" vs vulgate "mahābāhō"; "rājakulasya" vs vulgate "rāja"
+- **Sarga 37, Verse 61 (line 487) [Step 3]:** Letter/word difference vs vulgate #59 (98% match): "madarthē" vs vulgate "mat"; "tu" vs vulgate "arthē"; "śōkasantāpakarśitau" vs vulgate "tu"
+- **Sarga 37, Verse 63 (line 503) [Step 3]:** Letter/word difference vs vulgate #61 (99% match): "yad" vs vulgate "yat"; "gātrasaṁsparśaṁ" vs vulgate "gātra"; "rāvaṇasya" vs vulgate "saṁsparśam"
+- **Sarga 37, Verse 65 (line 519) [Step 3]:** Letter/word difference vs vulgate #63 (96% match): "dr̥ṣṭāśca" vs vulgate "dr̥ṣṭāḥ"; "mayā" vs vulgate "ca"; "parākramā" vs vulgate "mayā"
+- **Sarga 37, Verse 66 (line 528) [Step 3]:** Letter/word difference vs vulgate #64 (95% match): "citrakārmukaṁ" vs vulgate "citra"; "mahābalaṁ" vs vulgate "kārmukam"; "vāsavatulyavikramam" vs vulgate "mahābalam"
+- **Sarga 37, Verse 67 (line 537) [Step 3]:** Letter/word difference vs vulgate #65 (97% match): "ājimardanaṁ" vs vulgate "āji"; "diśāgajaṁ" vs vulgate "mardanam"; "mattam" vs vulgate "diśā"
+- **Sarga 37, Verse 68 (line 546) [Step 3]:** Letter/word difference vs vulgate #66 (98% match): "hariśrēṣṭha" vs vulgate "hari"; "salakṣmaṇaṁ" vs vulgate "śrēṣṭha"; "patiṁ" vs vulgate "salakṣmaṇam"
+- **Sarga 37, Verse 9 (line 73) [Step 5]:** Meaning line exceeds 80-char wrap limit (91 chars)
+- **Sarga 37, Verse 18 (line 145) [Step 5]:** Meaning line exceeds 80-char wrap limit (141 chars)
+- **Sarga 37, Verse 26 (line 208) [Step 5]:** Meaning line exceeds 80-char wrap limit (132 chars)
+- **Sarga 38, Verse 15 (line 120) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 38, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "kapiśārdūlaḥ" vs vulgate "kapi"; "tēna" vs vulgate "śārdūlaḥ"; "vākyēna" vs vulgate "tēna"
+- **Sarga 38, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "yacca" vs vulgate "yac"; "bravīṣi" vs vulgate "ca"; "vinayānvitē" vs vulgate "bravīṣi"
+- **Sarga 38, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "patnyāstasya" vs vulgate "patnyāḥ"; "mahātmanaḥ" vs vulgate "tasya"; "kā" vs vulgate "mahātmanaḥ"
+- **Sarga 38, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "cāgrataḥ" vs vulgate "ca"; "∅" vs vulgate "agrataḥ"
+- **Sarga 38, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "kāraṇairbahubhirdēvi" vs vulgate "kāraṇaiḥ"; "rāma" vs vulgate "bahubhiḥ"; "priyacikīrṣayā" vs vulgate "dēvi"
+- **Sarga 38, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "adyaiva" vs vulgate "adya"; "raghubandhunā" vs vulgate "ēva"; "gurusnēhēna" vs vulgate "raghu"
+- **Sarga 38, Verse 10 (line 77) [Step 3]:** Letter/word difference vs vulgate #10 (96% match): "nōtsahasē" vs vulgate "na"; "yātuṁ" vs vulgate "utsahasē"; "mayā" vs vulgate "yātum"
+- **Sarga 38, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (95% match): "surasutōpamā" vs vulgate "sura"; "uvāca" vs vulgate "suta"; "vacanaṁ" vs vulgate "upamā"
+- **Sarga 38, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "brūyāstvaṁ" vs vulgate "brūyāḥ"; "tu" vs vulgate "tvam"; "mama" vs vulgate "tu"
+- **Sarga 38, Verse 13 (line 101) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "tāpasāśramavāsinyāḥ" vs vulgate "tāpasa"; "prājyamūlaphalōdakē" vs vulgate "āśrama"; "tasmin" vs vulgate "vāsinyāḥ"
+- **Sarga 38, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "māṁsasamāyuktaḥ" vs vulgate "māṁsa"; "vāyasaḥ" vs vulgate "samāyuktō"; "paryatuṇḍayat" vs vulgate "vāyasaḥ"
+- **Sarga 38, Verse 16 (line 126) [Step 3]:** Letter/word difference vs vulgate #16 (92% match): "tatraiva" vs vulgate "tatra"; "parilīyatē" vs vulgate "ēva"; "na" vs vulgate "parilīyatē"
+- **Sarga 38, Verse 17 (line 134) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "hy" vs vulgate "hi"
+- **Sarga 38, Verse 18 (line 142) [Step 3]:** Letter/word difference vs vulgate #18 (97% match): "cāhaṁ" vs vulgate "ca"; "kruddhā" vs vulgate "aham"; "saṁlajjitā" vs vulgate "kruddhā"
+- **Sarga 38, Verse 19 (line 150) [Step 3]:** Letter/word difference vs vulgate #19 (98% match): "punarutsaṅgam" vs vulgate "punaḥ"; "āviśam" vs vulgate "utsangam"; "krudhyantī" vs vulgate "āviśam"
+- **Sarga 38, Verse 20 (line 158) [Step 3]:** Letter/word difference vs vulgate #20 (99% match): "bāṣpapūrṇamukhī" vs vulgate "bāṣpa"; "mandaṁ" vs vulgate "pūrṇa"; "cakṣuṣī" vs vulgate "mukhī"
+- **Sarga 38, Verse 21 (line 166) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "pariśramāt" vs vulgate "pariśramātprasuptā"; "prasuptā" vs vulgate "ca"; "ca" vs vulgate "rāghavāṅkē"
+- **Sarga 38, Verse 38 (line 290) [Step 3]:** Letter/word difference vs vulgate #39 (96% match): "matkr̥tē" vs vulgate "mat"; "kākamātrē" vs vulgate "kr̥tē"; "api" vs vulgate "kāka"
+- **Sarga 38, Verse 39 (line 298) [Step 3]:** Letter/word difference vs vulgate #40 (96% match): "mahōtsāhaṁ" vs vulgate "mahāutsāham"; "nararṣabha" vs vulgate "nara"; "tvayā" vs vulgate "r̥ṣabha"
+- **Sarga 38, Verse 40 (line 307) [Step 3]:** Letter/word difference vs vulgate #41 (97% match): "mahōtsāhaṁ" vs vulgate "mahāutsāham"
+- **Sarga 38, Verse 41 (line 311) [Step 3]:** Letter/word difference vs vulgate #42 (95% match): "apārapāram" vs vulgate "apāra"; "akṣōbhyaṁ" vs vulgate "pāram"; "gāmbhīryāt" vs vulgate "akṣōbhyam"
+- **Sarga 38, Verse 42 (line 321) [Step 3]:** Letter/word difference vs vulgate #43 (99% match): "kimartham" vs vulgate "kim"; "astraṁ" vs vulgate "artham"; "rakṣaḥsu" vs vulgate "astram"
+- **Sarga 38, Verse 43 (line 329) [Step 3]:** Letter/word difference vs vulgate #44 (93% match): "nāpi" vs vulgate "na"; "gandharvā" vs vulgate "api"; "nāsurā" vs vulgate "gandharvā"
+- **Sarga 38, Verse 44 (line 337) [Step 3]:** Letter/word difference vs vulgate #45 (96% match): "kaścid" vs vulgate "kaścit"; "yady" vs vulgate "yadi"; "kimarthaṁ" vs vulgate "kim"
+- **Sarga 38, Verse 45 (line 345) [Step 3]:** Letter/word difference vs vulgate #46 (97% match): "bhrāturādēśam" vs vulgate "bhrātuḥ"; "ādāya" vs vulgate "ādēśam"; "lakṣmaṇō" vs vulgate "ādāya"
+- **Sarga 38, Verse 46 (line 353) [Step 3]:** Letter/word difference vs vulgate #47 (99% match): "puruṣavyāghrau" vs vulgate "puruṣa"; "vāyvindrasamatējasau" vs vulgate "vyāghrau"; "surāṇām" vs vulgate "vāyv"
+- **Sarga 38, Verse 47 (line 361) [Step 3]:** Letter/word difference vs vulgate #48 (96% match): "mamaiva" vs vulgate "mama"; "duṣkr̥taṁ" vs vulgate "ēva"; "kiṁ" vs vulgate "duṣkr̥tam"
+- **Sarga 38, Verse 48 (line 369) [Step 3]:** Letter/word difference vs vulgate #49 (99% match): "sāśru" vs vulgate "sāśubhāṣitam"; "bhāṣitam" vs vulgate "athābravīnmahātējā"; "athābravīnmahātējāḥ" vs vulgate "hanumān"
+- **Sarga 38, Verse 49 (line 373) [Step 3]:** Letter/word difference vs vulgate #50 (99% match): "mē" vs vulgate "tē"
+- **Sarga 38, Verse 50 (line 377) [Step 3]:** Letter/word difference vs vulgate #51 (96% match): "kathañcidbhavatī" vs vulgate "katham"; "dr̥ṣṭā" vs vulgate "cidbhavatī"; "na" vs vulgate "dr̥ṣṭā"
+- **Sarga 38, Verse 52 (line 385) [Step 3]:** Letter/word difference vs vulgate #53 (98% match): "hattvā" vs vulgate "hatvā"; "krūraṁ" vs vulgate "krūtam"
+- **Sarga 38, Verse 53 (line 389) [Step 3]:** Letter/word difference vs vulgate #54 (97% match): "harayaḥ" vs vulgate "harayō'pi"; "api" vs vulgate "samāgatāḥ"; "samāgatāḥ" vs vulgate "∅"
+- **Sarga 38, Verse 54 (line 393) [Step 3]:** Letter/word difference vs vulgate #55 (96% match): "tasmiṁśca" vs vulgate "tasmiṁstu"
+- **Sarga 38, Verse 55 (line 398) [Step 3]:** Letter/word difference vs vulgate #56 (95% match): "lōkabhartāraṁ" vs vulgate "lōka"; "suṣuvē" vs vulgate "bhartāram"; "yaṁ" vs vulgate "suṣuvē"
+- **Sarga 38, Verse 66 (line 499) [Step 3]:** Letter/word difference vs vulgate #68 (96% match): "rāvaṇēnōparuddhāṁ" vs vulgate "rāvaṇēna"; "māṁ" vs vulgate "uparuddhām"; "nikr̥tyā" vs vulgate "mām"
+- **Sarga 38, Verse 67 (line 507) [Step 3]:** Letter/word difference vs vulgate #69 (97% match): "vastragataṁ" vs vulgate "vastra"; "muktvā" vs vulgate "gatam"; "divyaṁ" vs vulgate "muktvā"
+- **Sarga 38, Verse 68 (line 515) [Step 3]:** Letter/word difference vs vulgate #70 (96% match): "vīraḥ" vs vulgate "vīrō"; "maṇiratnam" vs vulgate "maṇi"; "anuttamam" vs vulgate "ratnam"
+- **Sarga 38, Verse 69 (line 523) [Step 3]:** Letter/word difference vs vulgate #71 (98% match): "maṇiratnaṁ" vs vulgate "maṇi"; "kapivaraḥ" vs vulgate "ratnam"; "pratigr̥hyābhivādya" vs vulgate "kapi"
+- **Sarga 38, Verse 71 (line 539) [Step 3]:** Letter/word difference vs vulgate #73 (97% match): "maṇivaram" vs vulgate "maṇi"; "upagr̥hya" vs vulgate "varam"; "taṁ" vs vulgate "upagr̥hya"
+- **Sarga 38, Verse 34 (line 259) [Step 5]:** Meaning line exceeds 80-char wrap limit (225 chars)
+- **Sarga 39, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "athābravīt" vs vulgate "atha"; "abhijñānam" vs vulgate "abravīt"; "abhijñātam" vs vulgate "abhijñānam"
+- **Sarga 39, Verse 3 (line 18) [Step 3]:** Letter/word difference vs vulgate #3 (97% match): "bhūyas" vs vulgate "bhūyaḥ"; "harisattama" vs vulgate "hari"; "asmin" vs vulgate "sattama"
+- **Sarga 39, Verse 8 (line 50) [Step 3]:** Letter/word difference vs vulgate #8 (93% match): "sahāmātyaṁ" vs vulgate "saha"; "vr̥ddhān" vs vulgate "amātyam"; "sarvāṁśca" vs vulgate "vr̥ddhān"
+- **Sarga 39, Verse 9 (line 58) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "mahābāhur" vs vulgate "mahābāhuḥ"; "asmād" vs vulgate "asmāt"; "duḥkhāmbusaṁrōdhāt" vs vulgate "duhkha"
+- **Sarga 39, Verse 11 (line 73) [Step 3]:** Letter/word difference vs vulgate #11 (95% match): "utsāhayuktāś" vs vulgate "utsāha"; "ca" vs vulgate "yuktāḥ"; "vācaḥ" vs vulgate "ca"
+- **Sarga 39, Verse 12 (line 80) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "matsandēśayutā" vs vulgate "mat"; "vācas" vs vulgate "sandēśa"; "tvattaḥ" vs vulgate "yutā"
+- **Sarga 39, Verse 13 (line 87) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "sītāyās" vs vulgate "sītāyāḥ"; "tad" vs vulgate "tat"; "mārutātmajaḥ" vs vulgate "māruta"
+- **Sarga 39, Verse 14 (line 94) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "haryr̥kṣapravarair" vs vulgate "hari"; "vr̥taḥ" vs vulgate "r̥kṣa"; "yas" vs vulgate "pravaraiḥ"
+- **Sarga 39, Verse 16 (line 109) [Step 3]:** Letter/word difference vs vulgate #16 (96% match): "apy" vs vulgate "api"; "śaktas" vs vulgate "śaktaḥ"; "tavahētōr" vs vulgate "tava"
+- **Sarga 39, Verse 18 (line 123) [Step 3]:** Letter/word difference vs vulgate #18 (95% match): "tad" vs vulgate "tat"; "mēnē'tha" vs vulgate "mēnē"; "vacanaṁ" vs vulgate "atha"
+- **Sarga 39, Verse 19 (line 130) [Step 3]:** Letter/word difference vs vulgate #19 (95% match): "tatas" vs vulgate "tataḥ"; "snēhānvitaṁ" vs vulgate "snēha"; "vākyaṁ" vs vulgate "anvitam"
+- **Sarga 39, Verse 20 (line 138) [Step 3]:** Letter/word difference vs vulgate #20 (97% match): "vasaikāham" vs vulgate "vasa"; "arindama" vs vulgate "ēka"; "kasmiṁś" vs vulgate "aham"
+- **Sarga 39, Verse 21 (line 145) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "cēd" vs vulgate "cēt"; "alpabhāgyāyāḥ" vs vulgate "alpa"; "sāmnidhyāt" vs vulgate "bhāgyāyāḥ"
+- **Sarga 39, Verse 22 (line 152) [Step 3]:** Letter/word difference vs vulgate #22 (96% match): "hariśārdūla" vs vulgate "hari"; "punarāgamanāya" vs vulgate "śārdūla"; "tu" vs vulgate "punaḥ"
+- **Sarga 39, Verse 23 (line 159) [Step 3]:** Letter/word difference vs vulgate #23 (94% match): "tavādarśanajaḥ" vs vulgate "tava"; "śōkō" vs vulgate "adarśanajaḥ"; "bhūyō" vs vulgate "śōkō"
+- **Sarga 39, Verse 25 (line 174) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "mahōdadhim" vs vulgate "mahāudadhim"; "haryr̥kṣasainyāni" vs vulgate "hari"; "tau" vs vulgate "r̥kṣa"
+- **Sarga 39, Verse 26 (line 181) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "sāgarasyēha" vs vulgate "sāgarasya"; "laṅghanē" vs vulgate "iha"; "śaktiḥ" vs vulgate "langhanē"
+- **Sarga 39, Verse 27 (line 188) [Step 3]:** Letter/word difference vs vulgate #27 (99% match): "tad" vs vulgate "tat"; "kāryaniryōgē" vs vulgate "kārya"; "vīraivaṁ" vs vulgate "niryōgē"
+- **Sarga 39, Verse 28 (line 196) [Step 3]:** Letter/word difference vs vulgate #28 (96% match): "ēvaikaḥ" vs vulgate "ēva"; "kāryasya" vs vulgate "ēkaḥ"; "parisādhanē" vs vulgate "kāryasya"
+- **Sarga 39, Verse 29 (line 203) [Step 3]:** Letter/word difference vs vulgate #29 (96% match): "samagrair" vs vulgate "samagraiḥ"; "svapuraṁ" vs vulgate "sva"; "yāyāt" vs vulgate "puram"
+- **Sarga 39, Verse 30 (line 211) [Step 3]:** Letter/word difference vs vulgate #30 (93% match): "balais" vs vulgate "śaraistu"; "tu" vs vulgate "samkulām"; "saṅkulāṁ" vs vulgate "kr̥tvā"
+- **Sarga 39, Verse 31 (line 218) [Step 3]:** Letter/word difference vs vulgate #31 (97% match): "tad" vs vulgate "tat"; "bhavēd" vs vulgate "bhavēt"
+- **Sarga 39, Verse 32 (line 225) [Step 3]:** Letter/word difference vs vulgate #32 (96% match): "tad" vs vulgate "tat"; "arthōpahitaṁ" vs vulgate "artha"; "vākyaṁ" vs vulgate "upahitam"
+- **Sarga 39, Verse 33 (line 232) [Step 3]:** Letter/word difference vs vulgate #33 (95% match): "haryr̥kṣasainyānām" vs vulgate "hari"; "īśvaraḥ" vs vulgate "r̥kṣa"; "plavatāṁ" vs vulgate "sainyānām"
+- **Sarga 39, Verse 34 (line 240) [Step 3]:** Letter/word difference vs vulgate #34 (99% match): "vānarasahasrāṇāṁ" vs vulgate "vānara"; "kōṭībhir" vs vulgate "sahasrāṇām"; "abhisaṁvr̥taḥ" vs vulgate "kōṭībhiḥ"
+- **Sarga 39, Verse 36 (line 254) [Step 3]:** Letter/word difference vs vulgate #36 (95% match): "nōpari" vs vulgate "na"; "nādhastān" vs vulgate "upari"; "tiryak" vs vulgate "adhastān"
+- **Sarga 39, Verse 37 (line 262) [Step 3]:** Letter/word difference vs vulgate #37 (92% match): "tair" vs vulgate "taiḥ"; "mahōtsahaiḥ" vs vulgate "mahāutsahaiḥ"; "sasāgaradharādharā" vs vulgate "sasāgara"
+- **Sarga 39, Verse 38 (line 269) [Step 3]:** Letter/word difference vs vulgate #38 (94% match): "madviśiṣṭāś" vs vulgate "mat"; "ca" vs vulgate "viśiṣṭāḥ"; "tulyāś" vs vulgate "ca"
+- **Sarga 39, Verse 39 (line 277) [Step 3]:** Letter/word difference vs vulgate #39 (95% match): "tāvad" vs vulgate "tāvat"; "punas" vs vulgate "punaḥ"; "hītarē" vs vulgate "hi"
+- **Sarga 39, Verse 40 (line 284) [Step 3]:** Letter/word difference vs vulgate #40 (96% match): "tad" vs vulgate "tat"; "ēkōtpātēna" vs vulgate "ēka"; "tē" vs vulgate "utpātēna"
+- **Sarga 39, Verse 41 (line 291) [Step 3]:** Letter/word difference vs vulgate #41 (98% match): "pr̥ṣṭhagatau" vs vulgate "pr̥ṣṭha"; "tau" vs vulgate "gatau"; "ca" vs vulgate "tau"
+- **Sarga 39, Verse 42 (line 298) [Step 3]:** Letter/word difference vs vulgate #42 (99% match): "naravarau" vs vulgate "nara"; "sahitau" vs vulgate "varau"; "rāmalakṣmaṇau" vs vulgate "sahitau"
+- **Sarga 39, Verse 43 (line 305) [Step 3]:** Letter/word difference vs vulgate #43 (99% match): "raghunandanaḥ" vs vulgate "raghu"; "tvām" vs vulgate "nandanaḥ"; "ādāya" vs vulgate "tvām"
+- **Sarga 39, Verse 44 (line 312) [Step 3]:** Letter/word difference vs vulgate #44 (95% match): "tad" vs vulgate "tat"; "kālakāṅkṣiṇī" vs vulgate "kāla"; "nacirād" vs vulgate "kānkṣiṇī"
+- **Sarga 39, Verse 46 (line 327) [Step 3]:** Letter/word difference vs vulgate #46 (99% match): "drakṣyasē'cirāt" vs vulgate "drakṣyasē"; "∅" vs vulgate "acirāt"
+- **Sarga 39, Verse 47 (line 334) [Step 3]:** Letter/word difference vs vulgate #47 (97% match): "mārutātmajaḥ" vs vulgate "māruta"; "gamanāya" vs vulgate "ātmajaḥ"; "matiṁ" vs vulgate "gamanāya"
+- **Sarga 39, Verse 48 (line 341) [Step 3]:** Letter/word difference vs vulgate #48 (99% match): "kr̥tātmānaṁ" vs vulgate "kr̥ta"; "kṣipraṁ" vs vulgate "ātmānam"; "drakṣyasi" vs vulgate "kṣipram"
+- **Sarga 39, Verse 49 (line 348) [Step 3]:** Letter/word difference vs vulgate #49 (96% match): "nakhadaṁṣṭrāyudhān" vs vulgate "nakha"; "vīrān" vs vulgate "damṣṭra"; "siṁhaśārdūlavikramān" vs vulgate "āyudhān"
+- **Sarga 39, Verse 50 (line 356) [Step 3]:** Letter/word difference vs vulgate #50 (96% match): "śailāmbudanikāśānāṁ" vs vulgate "śaila"; "laṅkāmalayasānuṣu" vs vulgate "ambuda"; "nardatāṁ" vs vulgate "nikāśānām"
+- **Sarga 39, Verse 51 (line 364) [Step 3]:** Letter/word difference vs vulgate #51 (95% match): "manmathēṣuṇā" vs vulgate "manmatha"; "na" vs vulgate "iṣuṇā"; "śarma" vs vulgate "na"
+- **Sarga 39, Verse 52 (line 371) [Step 3]:** Letter/word difference vs vulgate #52 (96% match): "manasō'priyam" vs vulgate "manasō"; "śacīva" vs vulgate "apriyam"; "pathyā" vs vulgate "śacī"
+- **Sarga 39, Verse 53 (line 378) [Step 3]:** Letter/word difference vs vulgate #53 (96% match): "rāmād" vs vulgate "rāmāt"; "kō'nyō'sti" vs vulgate "kō"; "kaś" vs vulgate "anyō"
+- **Sarga 39, Verse 54 (line 385) [Step 3]:** Letter/word difference vs vulgate #54 (94% match): "nāsmiṁś" vs vulgate "na"; "ciraṁ" vs vulgate "asmin"; "vatsyasi" vs vulgate "ciram"
+- **Sarga 40, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "vāyusūnōrmahātmanaḥ" vs vulgate "vāyu"; "uvācātmahitaṁ" vs vulgate "sūnōḥ"; "vākyaṁ" vs vulgate "mahātmanaḥ"
+- **Sarga 40, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (98% match): "priyavaktāraṁ" vs vulgate "priya"; "samprahr̥ṣyāmi" vs vulgate "vaktāram"; "vānara" vs vulgate "samprahr̥ṣyāmi"
+- **Sarga 40, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "puruṣavyāghraṁ" vs vulgate "puruṣa"; "gātraiḥ" vs vulgate "vyāghram"; "śōkābhikarśitaiḥ" vs vulgate "gātraiḥ"
+- **Sarga 40, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "harigaṇōttama" vs vulgate "hari"; "kṣiptām" vs vulgate "gaṇa"; "īṣikāṁ" vs vulgate "uttama"
+- **Sarga 40, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (97% match): "manaḥśilāyāstikalaḥ" vs vulgate "manaḥ"; "gaṇḍapārśvē" vs vulgate "śilāyāḥ"; "nivēśitaḥ" vs vulgate "tikalō"
+- **Sarga 40, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (95% match): "mahēndravaruṇōpama" vs vulgate "mahāindra"; "∅" vs vulgate "varuṇa"; "∅" vs vulgate "upama"
+- **Sarga 40, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "cūḍāmaṇirdivyaḥ" vs vulgate "cūḍā"; "mayā" vs vulgate "maṇiḥ"; "suparirakṣitaḥ" vs vulgate "divyō"
+- **Sarga 40, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (95% match): "duḥkhāni" vs vulgate "duhkhāni"; "vācaśca" vs vulgate "vācaḥ"; "hr̥dayacchidaḥ" vs vulgate "ca"
+- **Sarga 40, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "śatrusūdana" vs vulgate "śatru"; "māsād" vs vulgate "sūdana"; "ūrdhvaṁ" vs vulgate "māsāt"
+- **Sarga 40, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "rākṣasarājaḥ" vs vulgate "rākṣasa"; "ayaṁ" vs vulgate "rājō"; "dr̥ṣṭiśca" vs vulgate "ayam"
+- **Sarga 40, Verse 12 (line 96) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "sāśrubhāṣitam" vs vulgate "sa"; "athābravīn" vs vulgate "aśru"; "mahātējā" vs vulgate "bhāṣitam"
+- **Sarga 40, Verse 15 (line 120) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "puruṣavyāghrau" vs vulgate "puruṣa"; "rājaputrāv" vs vulgate "vyāghrau"; "aninditau" vs vulgate "rāja"
+- **Sarga 40, Verse 16 (line 128) [Step 3]:** Letter/word difference vs vulgate #16 (98% match): "viśālākṣi" vs vulgate "viśāla"; "svāṁ" vs vulgate "akṣi"; "purīṁ" vs vulgate "svām"
+- **Sarga 40, Verse 17 (line 136) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "vijānīyād" vs vulgate "vijānīyāt"; "prītisañjananaṁ" vs vulgate "prīti"; "tasya" vs vulgate "samjananam"
+- **Sarga 40, Verse 18 (line 144) [Step 3]:** Letter/word difference vs vulgate #18 (93% match): "sābravīd" vs vulgate "sā"; "dattam" vs vulgate "abravīt"; "ēvēha" vs vulgate "dattam"
+- **Sarga 40, Verse 20 (line 163) [Step 3]:** Letter/word difference vs vulgate #20 (95% match): "gamanāyōpacakramē" vs vulgate "gamanāya"; "tam" vs vulgate "upacakramē"; "utpātakr̥tōtsāham" vs vulgate "tam"
+- **Sarga 40, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "janakātmajā" vs vulgate "janaka"; "aśrupūrṇamukhī" vs vulgate "ātmajā"; "dīnā" vs vulgate "aśru"
+- **Sarga 40, Verse 22 (line 177) [Step 3]:** Letter/word difference vs vulgate #22 (98% match): "siṁhasaṅkāśau" vs vulgate "simha"; "bhrātarau" vs vulgate "samkāśau"; "rāmalakṣmaṇau" vs vulgate "bhrātarau"
+- **Sarga 40, Verse 23 (line 185) [Step 3]:** Letter/word difference vs vulgate #23 (95% match): "asmād" vs vulgate "asmāt"; "duḥkhāmbusaṁrōdhāt" vs vulgate "duhkha"; "tat" vs vulgate "ambu"
+- **Sarga 40, Verse 24 (line 193) [Step 3]:** Letter/word difference vs vulgate #24 (96% match): "śōkavēgaṁ" vs vulgate "śōka"; "rakṣōbhirēbhiḥ" vs vulgate "vēgam"; "paribhartsanaṁ" vs vulgate "rakṣōbhiḥ"
+- **Sarga 40, Verse 25 (line 202) [Step 3]:** Letter/word difference vs vulgate #25 (95% match): "rājaputryā" vs vulgate "rāja"; "prativēditārthaḥ" vs vulgate "putryā"; "kapiḥ" vs vulgate "prativēdita"
+- **Sarga 41, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "pūjitastayā" vs vulgate "pūjitaḥ"; "tasmād" vs vulgate "tayā"; "dēśād" vs vulgate "tasmāt"
+- **Sarga 41, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (95% match): "alpaśēṣam" vs vulgate "alpa"; "idaṁ" vs vulgate "śēṣam"; "kāryaṁ" vs vulgate "idam"
+- **Sarga 41, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (94% match): "rakṣaḥsu" vs vulgate "rakṣahsu"; "arthōpacitēṣu" vs vulgate "artha"; "vartatē" vs vulgate "upacitēṣu"
+- **Sarga 41, Verse 5 (line 40) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "bahūny" vs vulgate "bahūni"; "pūrvakāryavirōdhēna" vs vulgate "pūrva"; "sa" vs vulgate "kārya"
+- **Sarga 41, Verse 7 (line 56) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "ihaiva" vs vulgate "iha"; "tāvat" vs vulgate "ēva"; "kr̥taniścayō" vs vulgate "tāvat"
+- **Sarga 41, Verse 8 (line 66) [Step 3]:** Letter/word difference vs vulgate #8 (98% match): "sukhāgataṁ" vs vulgate "sukha"; "prasahya" vs vulgate "āgatam"; "yuddhaṁ" vs vulgate "prasahya"
+- **Sarga 41, Verse 9 (line 75) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "tatassamāsādya" vs vulgate "tataḥ"; "raṇē" vs vulgate "samāsādya"; "daśānanaṁ" vs vulgate "raṇē"
+- **Sarga 41, Verse 10 (line 81) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "nandanōpamam" vs vulgate "nandana"; "uttamam" vs vulgate "upamam"; "vanaṁ" vs vulgate "uttamam"
+- **Sarga 41, Verse 11 (line 92) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "ivānalaḥ" vs vulgate "iva"; "asmin" vs vulgate "analaḥ"; "bhagnē" vs vulgate "asmin"
+- **Sarga 41, Verse 12 (line 100) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "sāśvamahārathadvipaṁ" vs vulgate "sāśva"; "balaṁ" vs vulgate "mahāratha"; "samānēṣv" vs vulgate "dvipam"
+- **Sarga 41, Verse 13 (line 109) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "caṇḍavikramaiḥ" vs vulgate "caṇḍa"; "samētya" vs vulgate "vikramaiḥ"; "rakṣōbhirasaṅgavikramaḥ" vs vulgate "samētya"
+- **Sarga 41, Verse 14 (line 118) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "kruddhaḥ" vs vulgate "kruddhō"; "mārutirbhīmavikramaḥ" vs vulgate "mārutiḥ"; "ūruvēgēna" vs vulgate "bhīma"
+- **Sarga 41, Verse 15 (line 126) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "tatastad" vs vulgate "tataḥ"; "dhanumān" vs vulgate "tadt"; "vīraḥ" vs vulgate "hanumān"
+- **Sarga 41, Verse 17 (line 143) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "ssalilāśayaiḥ" vs vulgate "salilāśayaiḥ"; "kisalayaiḥ" vs vulgate "kilasayaiḥ"; "klāntadruma" vs vulgate "klāntadrumalatāyitam"
+- **Sarga 41, Verse 18 (line 147) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "rējuḥ" vs vulgate "rējurvihvalā"; "vihvalā" vs vulgate "iva"; "iva" vs vulgate "tā"
+- **Sarga 41, Verse 19 (line 152) [Step 3]:** Letter/word difference vs vulgate #19 (92% match): "latāgr̥haiścitragr̥haiśca" vs vulgate "latā"; "nāśitaiḥ" vs vulgate "gr̥haiḥ"; "mahōragairvyālamr̥gaiśca" vs vulgate "citra"
+- **Sarga 42, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "pakṣininādēna" vs vulgate "pakṣi"; "vr̥kṣabhaṅgasvanēna" vs vulgate "ninādēna"; "ca" vs vulgate "vr̥kṣa"
+- **Sarga 42, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "vidrutāśca" vs vulgate "vidrutāḥ"; "bhayatrastā" vs vulgate "ca"; "vinēdurmr̥gapakṣuṇaḥ" vs vulgate "bhaya"
+- **Sarga 42, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "vikr̥tānanāḥ" vs vulgate "vikr̥ta"; "tad" vs vulgate "ānanāḥ"; "vanaṁ" vs vulgate "tat"
+- **Sarga 42, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "sumahad" vs vulgate "sumahat"; "bhayāvaham" vs vulgate "bhaya"; "∅" vs vulgate "āvaham"
+- **Sarga 42, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "tatastaṁ" vs vulgate "tataḥ"; "girisaṅkāśam" vs vulgate "tam"; "atikāyaṁ" vs vulgate "giri"
+- **Sarga 42, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #6 (92% match): "kaḥ" vs vulgate "kō"; "vāyaṁ" vs vulgate "vā"; "kinnimittam" vs vulgate "ayam"
+- **Sarga 42, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "viśālākṣi" vs vulgate "viśāla"; "mā" vs vulgate "akṣi"; "bhūt" vs vulgate "mā"
+- **Sarga 42, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "athābravīt" vs vulgate "atha"; "tadā" vs vulgate "abravīt"; "sādhvī" vs vulgate "tadā"
+- **Sarga 42, Verse 9 (line 69) [Step 3]:** Letter/word difference vs vulgate #9 (93% match): "ēvāsya" vs vulgate "ēva"; "jānīta" vs vulgate "asya"; "yaḥ" vs vulgate "jānīta"
+- **Sarga 42, Verse 10 (line 77) [Step 3]:** Letter/word difference vs vulgate #10 (96% match): "apy" vs vulgate "api"; "bhītāsmi" vs vulgate "bhītā"; "nainaṁ" vs vulgate "asmi"
+- **Sarga 42, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "kāścid" vs vulgate "kāścit"; "kāścid" vs vulgate "kāścit"
+- **Sarga 42, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "vikr̥tānanāḥ" vs vulgate "vikr̥ta"; "virūpaṁ" vs vulgate "ānanāḥ"; "vānaraṁ" vs vulgate "virūpam"
+- **Sarga 42, Verse 13 (line 101) [Step 3]:** Letter/word difference vs vulgate #13 (99% match): "aśōkavanikā" vs vulgate "aśōka"; "madhyē" vs vulgate "vanikā"; "rājan" vs vulgate "madhyē"
+- **Sarga 42, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "hariṇalōcaṇā" vs vulgate "hariṇa"; "asmābhirbahudhā" vs vulgate "lōcaṇā"; "pr̥ṣṭā" vs vulgate "asmābhiḥ"
+- **Sarga 42, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #15 (95% match): "bhavēd" vs vulgate "bhavēt"; "dūtaḥ" vs vulgate "dūtō"; "vāpi" vs vulgate "vā"
+- **Sarga 42, Verse 16 (line 126) [Step 3]:** Letter/word difference vs vulgate #16 (98% match): "tvadbhūtarūpēṇa" vs vulgate "tvat"; "yat" vs vulgate "bhūta"; "tat" vs vulgate "rūpēṇa"
+- **Sarga 42, Verse 17 (line 134) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "kaścid" vs vulgate "kaścit"; "uddēśaḥ" vs vulgate "uddēśō"; "yastēna" vs vulgate "yaḥ"
+- **Sarga 42, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "cārupallavapatrāḍhyaṁ" vs vulgate "cāru"; "yaṁ" vs vulgate "pallava"; "sītā" vs vulgate "patra"
+- **Sarga 42, Verse 20 (line 159) [Step 3]:** Letter/word difference vs vulgate #20 (94% match): "tasyōgrarūpasyōgraṁ" vs vulgate "tasya"; "tvaṁ" vs vulgate "ugra"; "daṇḍam" vs vulgate "rūpasya"
+- **Sarga 42, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "manaḥparigr̥hītāṁ" vs vulgate "manaḥ"; "tāṁ" vs vulgate "parigr̥hītām"; "tava" vs vulgate "tām"
+- **Sarga 42, Verse 24 (line 188) [Step 3]:** Letter/word difference vs vulgate #24 (97% match): "nigrahārthaṁ" vs vulgate "nigraha"; "hanūmataḥ" vs vulgate "artham"; "∅" vs vulgate "hanūmataḥ"
+- **Sarga 42, Verse 25 (line 197) [Step 3]:** Letter/word difference vs vulgate #25 (99% match): "aśītisāhasraṁ" vs vulgate "aśīti"; "kiṅkarāṇāṁ" vs vulgate "sāhasram"; "tarasvinām" vs vulgate "kimkarāṇām"
+- **Sarga 42, Verse 27 (line 214) [Step 3]:** Letter/word difference vs vulgate #27 (99% match): "abhipēturmahāvēgāḥ" vs vulgate "abhipētuḥ"; "pataṅgā" vs vulgate "mahāvēgāḥ"; "iva" vs vulgate "patangā"
+- **Sarga 42, Verse 28 (line 222) [Step 3]:** Letter/word difference vs vulgate #28 (94% match): "gadābhirvicitrābhiḥ" vs vulgate "gadābhiḥ"; "parighaiḥ" vs vulgate "vicitrābhiḥ"; "kāñcanāṅgadaiḥ" vs vulgate "parighaiḥ"
+- **Sarga 42, Verse 29 (line 230) [Step 3]:** Letter/word difference vs vulgate #29 (97% match): "paṭṭiśaiśśūlaiḥ" vs vulgate "paṭṭisaiḥ"; "prāsatōmaraśaktibhiḥ" vs vulgate "śūlaiḥ"; "parivārya" vs vulgate "prāsatōmaraśaktibhiḥ"
+- **Sarga 42, Verse 32 (line 253) [Step 3]:** Letter/word difference vs vulgate #32 (95% match): "tasyāsphōṭitaśabdēna" vs vulgate "tasyasphōṭitaśabdēna"; "gaganāt" vs vulgate "gaganāduccaiścēdamaghōyat"; "uccaiścēdamaghōṣayat" vs vulgate "∅"
+- **Sarga 42, Verse 34 (line 269) [Step 3]:** Letter/word difference vs vulgate #34 (98% match): "dāsaḥ" vs vulgate "dāsō'ham"; "ahaṁ" vs vulgate "kōsalēndrasya"; "kōsalēndrasya" vs vulgate "rāmasyākliṣṭakarmaṇaḥ"
+- **Sarga 42, Verse 37 (line 292) [Step 3]:** Letter/word difference vs vulgate #37 (96% match): "sannādaśabdēna" vs vulgate "sannāda"; "tē" vs vulgate "śabdēna"; "abhavan" vs vulgate "tē"
+- **Sarga 42, Verse 38 (line 300) [Step 3]:** Letter/word difference vs vulgate #38 (94% match): "svāmisandēśaniḥśaṅkāḥ" vs vulgate "svāmi"; "tatastē" vs vulgate "sandēśa"; "rākṣasāḥ" vs vulgate "nihśankāḥ"
+- **Sarga 42, Verse 39 (line 308) [Step 3]:** Letter/word difference vs vulgate #39 (97% match): "āsasādāyasaṁ" vs vulgate "āsasāda"; "bhīmaṁ" vs vulgate "āyasam"; "parighaṁ" vs vulgate "bhīmam"
+- **Sarga 42, Verse 40 (line 316) [Step 3]:** Letter/word difference vs vulgate #40 (99% match): "rajanīcarān" vs vulgate "rajanī"; "sa" vs vulgate "carān"; "pannagam" vs vulgate "sa"
+- **Sarga 43, Verse 2 (line 14) [Step 3]:** Letter/word difference vs vulgate #2 (98% match): "apy" vs vulgate "api"; "vidhvaṁsayāmy" vs vulgate "vidhvaṁsayāmi"
+- **Sarga 43, Verse 3 (line 18) [Step 3]:** Letter/word difference vs vulgate #3 (95% match): "caityaprāsādam" vs vulgate "caitya"; "āplutya" vs vulgate "prāsādam"; "mēruśr̥ṅgam" vs vulgate "āplutya"
+- **Sarga 43, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "caityaprāsādam" vs vulgate "caitya"; "unnatam" vs vulgate "prāsādam"; "hanūmān" vs vulgate "unnatam"
+- **Sarga 43, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "mahākāyaḥ" vs vulgate "mahākāyō"; "mārutātmajaḥ" vs vulgate "māruta"; "dhr̥ṣṭam" vs vulgate "ātmajaḥ"
+- **Sarga 43, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (93% match): "rāmaḥ" vs vulgate "rāmō"; "lakṣmaṇaśca" vs vulgate "lakṣmaṇaḥ"; "mahābalaḥ" vs vulgate "ca"
+- **Sarga 43, Verse 9 (line 69) [Step 3]:** Letter/word difference vs vulgate #9 (93% match): "dāsaḥ" vs vulgate "dāsō"; "kōsalēndrasya" vs vulgate "kōsala"; "rāmasyākliṣṭakarmaṇaḥ" vs vulgate "indrasya"
+- **Sarga 43, Verse 10 (line 77) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "rāvaṇasahasraṁ" vs vulgate "rāvaṇa"; "mē" vs vulgate "sahasram"; "yuddhē" vs vulgate "mē"
+- **Sarga 43, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "samr̥ddhārthō" vs vulgate "samr̥ddha"; "gamiṣyāmi" vs vulgate "arthō"; "miṣatāṁ" vs vulgate "gamiṣyāmi"
+- **Sarga 43, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "haripuṅgavaḥ" vs vulgate "hari"; "nanāda" vs vulgate "pumgavaḥ"; "bhīmanirhrādaḥ" vs vulgate "nanāda"
+- **Sarga 43, Verse 14 (line 105) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "mahākṣayā" vs vulgate "mahāksayā"
+- **Sarga 43, Verse 15 (line 114) [Step 3]:** Letter/word difference vs vulgate #15 (94% match): "ājaghnurvānaraśrēṣṭhaṁ" vs vulgate "ajaghnarvānaraśrēṣṭhaṁ"; "bāṇaiścādityasannibhaiḥ" vs vulgate "śaraiścādityasannibhaiḥ"
+- **Sarga 43, Verse 16 (line 124) [Step 3]:** Letter/word difference vs vulgate #16 (98% match): "hariśrēṣṭhaṁ" vs vulgate "hari"; "sa" vs vulgate "śrēṣṭham"; "babhau" vs vulgate "sa"
+- **Sarga 43, Verse 17 (line 132) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "mahāṁstasya" vs vulgate "mahān"; "stambhaṁ" vs vulgate "tasya"; "hēmapariṣkr̥tam" vs vulgate "stambham"
+- **Sarga 43, Verse 18 (line 137) [Step 3]:** Letter/word difference vs vulgate #18 (97% match): "tatastaṁ" vs vulgate "tataḥ"; "bhrāmayām" vs vulgate "tam"; "āsa" vs vulgate "bhrāmayāmāsa"
+- **Sarga 43, Verse 21 (line 160) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "vānarēndrāṇāṁ" vs vulgate "vānara"; "sugrīvavaśavartinām" vs vulgate "indrāṇām"; "aṭanti" vs vulgate "sugrīva"
+- **Sarga 43, Verse 24 (line 183) [Step 3]:** Letter/word difference vs vulgate #24 (93% match): "haribhiḥ" vs vulgate "haribhirvar̥tō"; "vr̥tō" vs vulgate "dantanakhāyudhaiḥ"; "dantanakhāyudhaiḥ" vs vulgate "śataiḥ"
+- **Sarga 44, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "rākṣasēndrēṇa" vs vulgate "rākṣasa"; "prahastasya" vs vulgate "indrēṇa"; "sutō" vs vulgate "prahastasya"
+- **Sarga 44, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "raktamālyāmbaradharaḥ" vs vulgate "rakta"; "sragvī" vs vulgate "mālya"; "rucirakuṇḍalaḥ" vs vulgate "ambara"
+- **Sarga 44, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "śakradhanuḥ" vs vulgate "śakra"; "prakhyaṁ" vs vulgate "dhanuḥ"; "mahad" vs vulgate "prakhyam"
+- **Sarga 44, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "visphāraghōṣēṇa" vs vulgate "visphāra"; "dhanuṣō" vs vulgate "ghōṣēṇa"; "mahatā" vs vulgate "dhanuṣō"
+- **Sarga 44, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (99% match): "kharayuktēna" vs vulgate "khara"; "tam" vs vulgate "yuktēna"; "āgatam" vs vulgate "tam"
+- **Sarga 44, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "ardhacandrēṇa" vs vulgate "ardha"; "vadanē" vs vulgate "candrēṇa"; "śirasy" vs vulgate "vadanē"
+- **Sarga 44, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (96% match): "bāṇābhihataḥ" vs vulgate "bāṇa"; "rākṣasasya" vs vulgate "abhihatō"; "mahākapiḥ" vs vulgate "rākṣasasya"
+- **Sarga 44, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "balavad" vs vulgate "balavat"; "śarairdaśabhiḥ" vs vulgate "śaraiḥ"; "kruddhaḥ" vs vulgate "daśabhiḥ"
+- **Sarga 44, Verse 12 (line 94) [Step 3]:** Letter/word difference vs vulgate #12 (98% match): "tad" vs vulgate "tat"; "hanūmāṁścaṇḍavikramaḥ" vs vulgate "hanūmān"; "sālaṁ" vs vulgate "caṇḍa"
+- **Sarga 44, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (92% match): "caturbhircicchēda" vs vulgate "caturbhiḥ"; "vānaraṁ" vs vulgate "cicchēda"; "pañcabhirbhujē" vs vulgate "vānaram"
+- **Sarga 44, Verse 18 (line 142) [Step 3]:** Letter/word difference vs vulgate #18 (96% match): "hatastarasā" vs vulgate "hataḥ"; "tēna" vs vulgate "tarasā"; "jambumālī" vs vulgate "tēna"
+- **Sarga 44, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "jambumāliṁ" vs vulgate "jambu"; "ca" vs vulgate "mālim"; "nihataṁ" vs vulgate "ca"
+- **Sarga 44, Verse 20 (line 159) [Step 3]:** Letter/word difference vs vulgate #20 (97% match): "rōṣasaṁvartitatāmralōcanaḥ" vs vulgate "rōṣa"; "prahastaputrē" vs vulgate "samvartita"; "nihatē" vs vulgate "tāmra"
+- **Sarga 45, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (93% match): "tatastē" vs vulgate "tataḥ"; "rākṣasēndrēṇa" vs vulgate "tē"; "cōditā" vs vulgate "rākṣasa"
+- **Sarga 45, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "mahābalaparīvārā" vs vulgate "mahābala"; "dhanuṣmantō" vs vulgate "parīvārā"; "mahābalāḥ" vs vulgate "dhanuṣmantō"
+- **Sarga 45, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "hēmajālaparikṣiptaiḥ" vs vulgate "hēma"; "dhvajavadbhiḥ" vs vulgate "jāla"; "patākibhiḥ" vs vulgate "parikṣiptaiḥ"
+- **Sarga 45, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (96% match): "taptakāñcanacitrāṇi" vs vulgate "tapta"; "cāpāny" vs vulgate "kāncana"; "amitavikramāḥ" vs vulgate "citrāṇi"
+- **Sarga 45, Verse 5 (line 38) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "jananyastāstatastēṣāṁ" vs vulgate "jananyaḥ"; "viditvā" vs vulgate "tāḥ"; "kiṅkarān" vs vulgate "tataḥ"
+- **Sarga 45, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (99% match): "parasparasaṅgharṣāḥ" vs vulgate "paraspara"; "taptakāñcanabhūṣaṇāḥ" vs vulgate "samgharṣāḥ"; "abhipēturhanūmantaṁ" vs vulgate "tapta"
+- **Sarga 45, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "bāṇavr̥ṣṭiṁ" vs vulgate "bāṇa"; "tē" vs vulgate "vr̥ṣṭim"; "rathagarjitaniḥsvanāḥ" vs vulgate "tē"
+- **Sarga 45, Verse 8 (line 64) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "avakīrṇastatastābhiḥ" vs vulgate "avakīrṇaḥ"; "hanūmāñ" vs vulgate "tataḥ"; "śaravr̥ṣṭibhiḥ" vs vulgate "tābhiḥ"
+- **Sarga 45, Verse 9 (line 72) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "vañcayām" vs vulgate "vancayāmāsa"; "āsa" vs vulgate "tēṣām"; "tēṣām" vs vulgate "āśu"
+- **Sarga 45, Verse 10 (line 80) [Step 3]:** Letter/word difference vs vulgate #10 (98% match): "dhanuṣmadbhiryathā" vs vulgate "dhanuṣmadbhiḥ"; "mēghaiḥ" vs vulgate "yathā"; "mārutaḥ" vs vulgate "mēghaiḥ"
+- **Sarga 45, Verse 11 (line 89) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "trāsayaṁstāṁ" vs vulgate "trāsayan"; "mahācamūm" vs vulgate "tām"; "cakāra" vs vulgate "mahācamūm"
+- **Sarga 45, Verse 12 (line 97) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "talēnābhihanat" vs vulgate "talēna"; "kāṁścit" vs vulgate "abhihanat"; "pādaiḥ" vs vulgate "kāṁścit"
+- **Sarga 45, Verse 13 (line 105) [Step 3]:** Letter/word difference vs vulgate #13 (96% match): "pramamāthōrasā" vs vulgate "pramamātha"; "kāṁścid" vs vulgate "urasā"; "ūrubhyām" vs vulgate "kāṁścit"
+- **Sarga 45, Verse 14 (line 113) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "tatastēṣv" vs vulgate "tataḥ"; "avapannēṣu" vs vulgate "tēṣv"; "bhūmau" vs vulgate "avapannēṣu"
+- **Sarga 45, Verse 15 (line 121) [Step 3]:** Letter/word difference vs vulgate #15 (93% match): "vinēdurvisvaraṁ" vs vulgate "vinēduḥ"; "nāgā" vs vulgate "visvaram"; "nipēturbhuvi" vs vulgate "nāgā"
+- **Sarga 45, Verse 17 (line 138) [Step 3]:** Letter/word difference vs vulgate #17 (93% match): "mahābalaścaṇḍaparākramaḥ" vs vulgate "mahābalaḥ"; "kapiḥ" vs vulgate "caṇḍa"; "yuyutsuranyaiḥ" vs vulgate "parākramaḥ"
+- **Sarga 46, Verse 2 (line 13) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 46, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "mantrisutān" vs vulgate "mantri"; "buddhvā" vs vulgate "sutān"; "vānarēṇa" vs vulgate "buddhvā"
+- **Sarga 46, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (94% match): "virūpākṣayūpākṣau" vs vulgate "virūpa"; "durdharaṁ" vs vulgate "akṣa"; "caiva" vs vulgate "yūpa"
+- **Sarga 46, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (97% match): "daśagrīvaḥ" vs vulgate "daśagrīvō"; "nayaviśāradān" vs vulgate "naya"; "hanūmadgrahaṇē" vs vulgate "viśāradān"
+- **Sarga 46, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "sēnāgragāḥ" vs vulgate "sēnā"; "sarvē" vs vulgate "agragāḥ"; "mahābalaparigrahāḥ" vs vulgate "sarvē"
+- **Sarga 46, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "taiśca" vs vulgate "taiḥ"; "khalu" vs vulgate "ca"; "bhāvyaṁ" vs vulgate "khalu"
+- **Sarga 46, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (98% match): "hyahaṁ" vs vulgate "hi"; "taṁ" vs vulgate "aham"; "kapiṁ" vs vulgate "tam"
+- **Sarga 46, Verse 8 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (95% match): "bhavēd" vs vulgate "bhavēt"; "asmadarthaṁ" vs vulgate "asmat"; "tapōbalāt" vs vulgate "artham"
+- **Sarga 46, Verse 9 (line 67) [Step 3]:** Letter/word difference vs vulgate #8 (97% match): "tairavaśyaṁ" vs vulgate "taiḥ"; "vidhātavyaṁ" vs vulgate "avaśyam"; "vyalīkaṁ" vs vulgate "vidhātavyam"
+- **Sarga 46, Verse 11 (line 80) [Step 3]:** Letter/word difference vs vulgate #9 (92% match): "tad" vs vulgate "tat"; "nātra" vs vulgate "na"; "sandēhaḥ" vs vulgate "atra"
+- **Sarga 46, Verse 12 (line 84) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "vipulavikramāḥ" vs vulgate "vipula"; "vālī" vs vulgate "vikramāḥ"; "ca" vs vulgate "vālī"
+- **Sarga 46, Verse 13 (line 88) [Step 3]:** Letter/word difference vs vulgate #11 (93% match): "sēnāpatiścaiva" vs vulgate "sēnā"; "yē" vs vulgate "patiḥ"; "cānyē" vs vulgate "caiva"
+- **Sarga 46, Verse 14 (line 92) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "matirna" vs vulgate "matiḥ"; "balōtsāhaḥ" vs vulgate "na"; "na" vs vulgate "bala"
+- **Sarga 46, Verse 15 (line 96) [Step 3]:** Letter/word difference vs vulgate #13 (92% match): "mahad" vs vulgate "mahat"; "lōkāstrayaḥ" vs vulgate "lōkāḥ"; "sēndrāḥ" vs vulgate "trayaḥ"
+- **Sarga 47, Verse 9 (line 79) [Step 2]:** Syllable count is 24 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 9 (line 80) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 15 (line 134) [Step 2]:** Syllable count is 24 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 15 (line 135) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 35 (line 314) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 35 (line 315) [Step 2]:** Syllable count is 24 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 47, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (92% match): "sēnāpatīn" vs vulgate "sēnā"; "pañca" vs vulgate "patīn"; "sa" vs vulgate "panca"
+- **Sarga 47, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (93% match): "dr̥ṣṭyarpaṇasampracōditaḥ" vs vulgate "dr̥ṣṭi"; "pratāpavān" vs vulgate "arpaṇa"; "kāñcanacitrakārmukaḥ" vs vulgate "sampracōditaḥ"
+- **Sarga 47, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "mahad" vs vulgate "mahat"; "bāladivākaraprabhaṁ" vs vulgate "bāla"; "prataptajāmbūnadajālasantatam" vs vulgate "divā"
+- **Sarga 47, Verse 4 (line 31) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "tatastapaḥsaṅgrahasañcayārjitaṁ" vs vulgate "tataḥ"; "prataptajāmbūnadajālaśōbhitam" vs vulgate "tapaḥ"; "patākinaṁ" vs vulgate "samgraha"
+- **Sarga 47, Verse 5 (line 41) [Step 3]:** Letter/word difference vs vulgate #5 (94% match): "surāsurādhr̥ṣyam" vs vulgate "sura"; "asaṅgacāriṇaṁ" vs vulgate "asura"; "raviprabhaṁ" vs vulgate "adhr̥ṣyam"
+- **Sarga 47, Verse 6 (line 51) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "pratipūrṇavastunā" vs vulgate "pratipūrṇa"; "sahēmadāmnā" vs vulgate "vastunā"; "śaśisūryavarvasā" vs vulgate "sahēma"
+- **Sarga 47, Verse 8 (line 69) [Step 3]:** Letter/word difference vs vulgate #8 (93% match): "harīkṣaṇaḥ" vs vulgate "hari"; "yugāntakālāgnim" vs vulgate "īkṣaṇō"; "iva" vs vulgate "yuga"
+- **Sarga 47, Verse 9 (line 78) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "kapērmahātmanaḥ" vs vulgate "kapēḥ"; "parākramaṁ" vs vulgate "mahātmanaḥ"; "cāriṣu" vs vulgate "parākramam"
+- **Sarga 47, Verse 10 (line 88) [Step 3]:** Letter/word difference vs vulgate #10 (98% match): "jātamanyuḥ" vs vulgate "jāta"; "prasamīkṣya" vs vulgate "manyuḥ"; "vikramaṁ" vs vulgate "prasamīkṣya"
+- **Sarga 47, Verse 11 (line 97) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "jitaśramaṁ" vs vulgate "jita"; "śatruparājayōrjitam" vs vulgate "śramam"; "avaikṣatākṣaḥ" vs vulgate "śatru"
+- **Sarga 47, Verse 12 (line 106) [Step 3]:** Letter/word difference vs vulgate #12 (93% match): "hēmaniṣkāṅgadacārukuṇḍalaḥ" vs vulgate "hēma"; "samāsasādāśu" vs vulgate "niṣka"; "parākramaḥ" vs vulgate "angada"
+- **Sarga 47, Verse 13 (line 115) [Step 3]:** Letter/word difference vs vulgate #13 (96% match): "bhūmirna" vs vulgate "bhūmiḥ"; "tatāpa" vs vulgate "na"; "bhānumān" vs vulgate "tatāpa"
+- **Sarga 47, Verse 14 (line 124) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "suvarṇapuṅkhān" vs vulgate "suvarṇa"; "saviṣān" vs vulgate "punkhān"; "ivōragān" vs vulgate "saviṣān"
+- **Sarga 47, Verse 15 (line 133) [Step 3]:** Letter/word difference vs vulgate #15 (93% match): "śarairmūrdhni" vs vulgate "śaraiḥ"; "samaṁ" vs vulgate "mūrdhni"; "nipātitaiḥ" vs vulgate "samam"
+- **Sarga 47, Verse 16 (line 142) [Step 3]:** Letter/word difference vs vulgate #16 (93% match): "piṅgādhipamantrisattamaḥ" vs vulgate "pinga"; "samīkṣya" vs vulgate "adhipa"; "taṁ" vs vulgate "mantri"
+- **Sarga 47, Verse 17 (line 151) [Step 3]:** Letter/word difference vs vulgate #17 (94% match): "mandarāgrastha" vs vulgate "mandara"; "ivāṁśumālī" vs vulgate "agrastha"; "vivr̥ddhakōpō" vs vulgate "iva"
+- **Sarga 47, Verse 19 (line 169) [Step 3]:** Letter/word difference vs vulgate #19 (98% match): "kapistaṁ" vs vulgate "kapiḥ"; "raṇacaṇḍavikramaṁ" vs vulgate "tam"; "vivr̥ddhatējōbalavīryasāyakam" vs vulgate "raṇa"
+- **Sarga 47, Verse 20 (line 178) [Step 3]:** Letter/word difference vs vulgate #20 (93% match): "bālabhāvād" vs vulgate "bāla"; "yudhi" vs vulgate "bhāvāt"; "vīryadarpitaḥ" vs vulgate "yudhi"
+- **Sarga 47, Verse 21 (line 187) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "ghananādaniḥsvanaḥ" vs vulgate "ghana"; "samutpapātāśu" vs vulgate "nāda"; "nabhaḥ" vs vulgate "nihsvanaḥ"
+- **Sarga 47, Verse 22 (line 196) [Step 3]:** Letter/word difference vs vulgate #22 (98% match): "samabhidravad" vs vulgate "samabhidravat"; "rathaśrēṣṭhatamaḥ" vs vulgate "ratha"; "kirañ" vs vulgate "śrēṣṭhatamaḥ"
+- **Sarga 47, Verse 23 (line 205) [Step 3]:** Letter/word difference vs vulgate #23 (96% match): "śarāṁstasya" vs vulgate "śarān"; "vimōkṣayan" vs vulgate "tasya"; "kapiḥ" vs vulgate "vimōkṣayan"
+- **Sarga 47, Verse 24 (line 214) [Step 3]:** Letter/word difference vs vulgate #24 (93% match): "āttabāṇāsanam" vs vulgate "ātta"; "āhavōnmukhaṁ" vs vulgate "bāṇa"; "kham" vs vulgate "āsanam"
+- **Sarga 47, Verse 25 (line 223) [Step 3]:** Letter/word difference vs vulgate #25 (96% match): "śarairbhinnabhujāntaraḥ" vs vulgate "śaraiḥ"; "kapiḥ" vs vulgate "bhinna"; "kumāravaryēṇa" vs vulgate "bhuja"
+- **Sarga 47, Verse 26 (line 232) [Step 3]:** Letter/word difference vs vulgate #26 (94% match): "abālavad" vs vulgate "abālavat"; "bāladivākaraprabhaḥ" vs vulgate "bāla"; "karōty" vs vulgate "divā"
+- **Sarga 47, Verse 28 (line 250) [Step 3]:** Letter/word difference vs vulgate #28 (95% match): "parākramōtsāhavivr̥ddhamānasaḥ" vs vulgate "parākrama"; "samīkṣatē" vs vulgate "utsāha"; "māṁ" vs vulgate "vivr̥ddha"
+- **Sarga 47, Verse 29 (line 259) [Step 3]:** Letter/word difference vs vulgate #29 (92% match): "nābhibhavēd" vs vulgate "na"; "upēkṣitaḥ" vs vulgate "abhibhavēt"; "parākramō" vs vulgate "upēkṣitaḥ"
+- **Sarga 47, Verse 30 (line 268) [Step 3]:** Letter/word difference vs vulgate #30 (99% match): "svakarmayōgaṁ" vs vulgate "sva"; "ca" vs vulgate "karma"; "vidhāya" vs vulgate "yōgam"
+- **Sarga 47, Verse 31 (line 277) [Step 3]:** Letter/word difference vs vulgate #31 (99% match): "aṣṭahayān" vs vulgate "aṣṭa"; "mahājavān" vs vulgate "hayān"; "samāhitān" vs vulgate "mahājavān"
+- **Sarga 47, Verse 32 (line 286) [Step 3]:** Letter/word difference vs vulgate #32 (95% match): "tatastalēnābhihatō" vs vulgate "tataḥ"; "mahārathaḥ" vs vulgate "talēna"; "sa" vs vulgate "abhihatō"
+- **Sarga 47, Verse 33 (line 295) [Step 3]:** Letter/word difference vs vulgate #33 (97% match): "khaḍgadharaḥ" vs vulgate "khaḍga"; "kham" vs vulgate "dharaḥ"; "utpatat" vs vulgate "kham"
+- **Sarga 47, Verse 34 (line 304) [Step 3]:** Letter/word difference vs vulgate #34 (97% match): "kapistaṁ" vs vulgate "kapiḥ"; "vicarantam" vs vulgate "tam"; "ambarē" vs vulgate "vicarantam"
+- **Sarga 47, Verse 35 (line 313) [Step 3]:** Letter/word difference vs vulgate #35 (92% match): "mahōragaṁ" vs vulgate "mahāuragam"; "ivāṇḍajēśvaraḥ" vs vulgate "iva"; "mumōca" vs vulgate "aṇḍaja"
+- **Sarga 47, Verse 36 (line 322) [Step 3]:** Letter/word difference vs vulgate #36 (97% match): "bhagnabāhūrukaṭīśirō" vs vulgate "bhagna"; "dharaḥ" vs vulgate "bāhu"; "kṣarann" vs vulgate "ūru"
+- **Sarga 47, Verse 37 (line 332) [Step 3]:** Letter/word difference vs vulgate #37 (93% match): "mahākapirbhūmitalē" vs vulgate "mahākapiḥ"; "nipīḍya" vs vulgate "bhūmi"; "taṁ" vs vulgate "talē"
+- **Sarga 47, Verse 38 (line 343) [Step 3]:** Letter/word difference vs vulgate #38 (93% match): "vajrasutōpamaprabhaṁ" vs vulgate "vajra"; "kumāram" vs vulgate "suta"; "akṣaṁ" vs vulgate "upama"
+- **Sarga 48, Verse 1 (line 5) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 1 (line 6) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 5 (line 42) [Step 2]:** Syllable count is 26 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 5 (line 43) [Step 2]:** Syllable count is 26 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 9 (line 77) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 9 (line 78) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 26 (line 220) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 26 (line 221) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 33 (line 277) [Step 2]:** Syllable count is 26 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 33 (line 278) [Step 2]:** Syllable count is 24 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 39 (line 328) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 39 (line 329) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 41 (line 345) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 41 (line 346) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 47 (line 393) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 47 (line 394) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 49 (line 411) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 49 (line 412) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 50 (line 420) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 50 (line 421) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 57 (line 478) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 57 (line 479) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (95% match): "tvam" vs vulgate "tvamastravicchastravidām"; "astravicchastrabhr̥tāṁ" vs vulgate "variṣṭhaḥ"; "variṣṭhaḥ" vs vulgate "surāsurāṇāmapi"
+- **Sarga 48, Verse 7 (line 59) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "iṅkarāḥ" vs vulgate "kimkarāḥ"
+- **Sarga 48, Verse 10 (line 85) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "balāvamardastvayi" vs vulgate "balāvamardasvayi"
+- **Sarga 48, Verse 11 (line 94) [Step 3]:** Letter/word difference vs vulgate #11 (95% match): "vīra" vs vulgate "vīrasēnā"; "sēnā" vs vulgate "gaṇaśōcya"; "gaṇaśōcyavanti" vs vulgate "(pya)"
+- **Sarga 48, Verse 12 (line 104) [Step 3]:** Letter/word difference vs vulgate #12 (97% match): "tamēva" vs vulgate "tamēvamartham"; "marthaṁ" vs vulgate "prasamīkṣya"; "prasamīkṣya" vs vulgate "samyak"
+- **Sarga 48, Verse 13 (line 115) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "khalv" vs vulgate "khalviyam"; "iyaṁ" vs vulgate "matiḥ"; "matiḥ" vs vulgate "śrēṣṭhā"
+- **Sarga 48, Verse 14 (line 122) [Step 3]:** Letter/word difference vs vulgate #14 (92% match): "nānāśastraiśca" vs vulgate "nānāśastrēṣu"; "vaiśāradyam" vs vulgate "vaiśāradyamarindam"; "arindama" vs vulgate "avaśyamēva"
+- **Sarga 48, Verse 15 (line 130) [Step 3]:** Letter/word difference vs vulgate #15 (98% match): "pitustad" vs vulgate "pitustadvacanam"; "vacanaṁ" vs vulgate "niśamya"; "niśamya" vs vulgate "pradakṣiṇam"
+- **Sarga 48, Verse 16 (line 138) [Step 3]:** Letter/word difference vs vulgate #16 (94% match): "tatastaiḥ" vs vulgate "tatasaiḥ"; "svagaṇairiṣṭaiḥ" vs vulgate "svagaṇairiṣṭairindrajit"; "indrajit" vs vulgate "pratipūjitaḥ"
+- **Sarga 48, Verse 17 (line 146) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "padmapalāśākṣaḥ" vs vulgate "padmapalāśākṣō"
+- **Sarga 48, Verse 18 (line 153) [Step 3]:** Letter/word difference vs vulgate #18 (98% match): "pakṣi" vs vulgate "pakṣirājōpamatulyavēgai"; "rājōpamatulyavēgaiḥ" vs vulgate "rvyāḷaiścaturbhiḥ"; "vyālaiścaturbhiḥ" vs vulgate "sitatīkṣṇadamṣṭraiḥ"
+- **Sarga 48, Verse 19 (line 162) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "śastrajñaḥ" vs vulgate "śastrajñō'stravidām"; "astravidāṁ" vs vulgate "varaḥ"; "varaḥ" vs vulgate "rathēnābhiyayau"
+- **Sarga 48, Verse 20 (line 171) [Step 3]:** Letter/word difference vs vulgate #20 (93% match): "harivīraḥ" vs vulgate "harivīrō'sau"; "asau" vs vulgate "samprahṟ^ṣṭatarō'bhavat"; "samprahr̥ṣṭataraḥ" vs vulgate "∅"
+- **Sarga 48, Verse 21 (line 179) [Step 3]:** Letter/word difference vs vulgate #21 (97% match): "sumahaccāpam" vs vulgate "sumahāccāpamādāya"; "ādāya" vs vulgate "śitaśalyāṁśca"; "śitaśalyāṁśca" vs vulgate "sāyakān"
+- **Sarga 48, Verse 22 (line 187) [Step 3]:** Letter/word difference vs vulgate #22 (97% match): "bāṇapāṇau" vs vulgate "cāpapāṇau"; "mr̥gāśca" vs vulgate "rmr̥gāśca"
+- **Sarga 48, Verse 24 (line 203) [Step 3]:** Letter/word difference vs vulgate #24 (94% match): "āyantaṁ" vs vulgate "āyāntam"; "dr̥ṣṭvā" vs vulgate "dṟ^ṣṭvā"; "tūrṇam" vs vulgate "tūrṇamandrijitam"
+- **Sarga 48, Verse 25 (line 211) [Step 3]:** Letter/word difference vs vulgate #25 (96% match): "indrajit" vs vulgate "indrajittu"; "tu" vs vulgate "ratham"; "rathaṁ" vs vulgate "divyamāsthitaścitrakārmukaḥ"
+- **Sarga 48, Verse 27 (line 228) [Step 3]:** Letter/word difference vs vulgate #27 (98% match): "mahārathasyā" vs vulgate "mahārathasya"; "vyahanat" vs vulgate "vyahanatpravr̥ddha"; "pravr̥ddhaḥ" vs vulgate "ścacāra"
+- **Sarga 48, Verse 28 (line 237) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "śarān" vs vulgate "śrānāyatatīkṣṇaśalyān"; "āyatatīkṣṇaśalyān" vs vulgate "supatriṇaḥ"; "supatriṇaḥ" vs vulgate "kāñcanacitrapuṅkhān"
+- **Sarga 48, Verse 29 (line 244) [Step 3]:** Letter/word difference vs vulgate #29 (98% match): "sa" vs vulgate "tataḥ"; "tasya" vs vulgate "sa"; "tat" vs vulgate "tatsyandananiḥsvanam"
+- **Sarga 48, Verse 30 (line 253) [Step 3]:** Letter/word difference vs vulgate #30 (94% match): "śarāṇām" vs vulgate "śarāṇāmantarēṣvāśu"; "antarēṣv" vs vulgate "vyavartata"; "āśu" vs vulgate "mahākapiḥ"
+- **Sarga 48, Verse 33 (line 276) [Step 3]:** Letter/word difference vs vulgate #33 (94% match): "hanūmatō" vs vulgate "hanumatō"; "rākṣasaḥ" vs vulgate "rākṣasō'ntram"; "antaraṁ" vs vulgate "na"
+- **Sarga 48, Verse 34 (line 285) [Step 3]:** Letter/word difference vs vulgate #34 (98% match): "śarēṣu" vs vulgate "śarēṣvamōghēṣu"; "mōghēṣu" vs vulgate "ca"; "ca" vs vulgate "sampatatsu"
+- **Sarga 48, Verse 35 (line 294) [Step 3]:** Letter/word difference vs vulgate #35 (99% match): "cakāra" vs vulgate "ścakāra"; "nigacchēd" vs vulgate "nigacchēditi"; "iti" vs vulgate "nigrahārtham"
+- **Sarga 48, Verse 37 (line 311) [Step 3]:** Letter/word difference vs vulgate #37 (96% match): "avadhyaḥ" vs vulgate "avadhyō'yamiti"; "ayam" vs vulgate "jñātvā"; "iti" vs vulgate "tamastrēṇāstratattvavit"
+- **Sarga 48, Verse 38 (line 319) [Step 3]:** Letter/word difference vs vulgate #38 (96% match): "baddhastataḥ" vs vulgate "baddhastatō'strēṇa"; "astrēṇa" vs vulgate "rākṣasēna"; "rākṣasēna" vs vulgate "sa"
+- **Sarga 48, Verse 39 (line 327) [Step 3]:** Letter/word difference vs vulgate #39 (94% match): "tataḥ" vs vulgate "tatō'tha"; "atha" vs vulgate "buddhvā"; "buddhvā" vs vulgate "sa"
+- **Sarga 48, Verse 40 (line 336) [Step 3]:** Letter/word difference vs vulgate #40 (94% match): "tataḥ" vs vulgate "tatah"; "svāyambhuvairmantraiḥ" vs vulgate "svāyambhuvairmanrairbrahmastramabhimantritam"; "brahmāstram" vs vulgate "hanumāṁścintayāmāsa"
+- **Sarga 48, Verse 42 (line 351) [Step 3]:** Letter/word difference vs vulgate #42 (97% match): "vīryam" vs vulgate "vīryamastrasya"; "astrasya" vs vulgate "kapirvicārya"; "kapirvicārya" vs vulgate "pitāmahānugrahamātmanaśca"
+- **Sarga 48, Verse 43 (line 360) [Step 3]:** Letter/word difference vs vulgate #43 (99% match): "pitāmahamahēndrābhyāṁ" vs vulgate "pitāmaham"; "rakṣitasyānilēna" vs vulgate "hēndrābhyām"; "ca" vs vulgate "rakṣitasyānilēna"
+- **Sarga 48, Verse 44 (line 368) [Step 3]:** Letter/word difference vs vulgate #44 (98% match): "rakṣōbhiḥ" vs vulgate "rakṣōbhirmahanmē"; "mahan" vs vulgate "guṇadarśanam"; "mē" vs vulgate "rākṣasēndrēṇa"
+- **Sarga 48, Verse 45 (line 377) [Step 3]:** Letter/word difference vs vulgate #45 (99% match): "samīkṣya" vs vulgate "samīkṣyakārī"; "karī" vs vulgate "vinivr̥ttacēṣṭaḥ"; "vinivr̥ttacēṣṭaḥ" vs vulgate "paraiḥ"
+- **Sarga 48, Verse 47 (line 392) [Step 3]:** Letter/word difference vs vulgate #47 (94% match): "rōcayām" vs vulgate "rōcayāmāsa"; "āsa" vs vulgate "paraiśca"; "paraiśca" vs vulgate "bandhanam"
+- **Sarga 48, Verse 48 (line 401) [Step 3]:** Letter/word difference vs vulgate #48 (98% match): "vimuktaḥ" vs vulgate "vimuktō'strēṇa"; "astrēṇa" vs vulgate "vīryavān"; "vīryavān" vs vulgate "astrabandhaḥ"
+- **Sarga 48, Verse 49 (line 410) [Step 3]:** Letter/word difference vs vulgate #49 (95% match): "athēndrajit" vs vulgate "athēndrajittu"; "taṁ" vs vulgate "drumacīrabaddham"; "drumacīrabandhaṁ" vs vulgate "vicārya"
+- **Sarga 48, Verse 50 (line 419) [Step 3]:** Letter/word difference vs vulgate #50 (97% match): "mahat" vs vulgate "mahatkarma"; "karma" vs vulgate "kr̥tam"; "kr̥taṁ" vs vulgate "nirarthakam"
+- **Sarga 48, Verse 51 (line 428) [Step 3]:** Letter/word difference vs vulgate #51 (96% match): "muktaḥ" vs vulgate "muktō"; "nātmānam" vs vulgate "nātmānamavabudhyata"; "avabudhyatē" vs vulgate "kr̥ṣyamāṇastu"
+- **Sarga 48, Verse 52 (line 436) [Step 3]:** Letter/word difference vs vulgate #52 (98% match): "samīpaṁ" vs vulgate "samīpē"
+- **Sarga 48, Verse 57 (line 477) [Step 3]:** Letter/word difference vs vulgate #57 (96% match): "atītya" vs vulgate "attitya"; "rakṣaḥ" vs vulgate "rakṣōdhipapādamūlē"; "adhipapādamūlē" vs vulgate "dadarśa"
+- **Sarga 48, Verse 60 (line 502) [Step 3]:** Letter/word difference vs vulgate #60 (97% match): "daśānanastaṁ" vs vulgate "rdaśānanastam"; "kapim" vs vulgate "kapimanvavēkṣya"; "anvavēkṣya" vs vulgate "athōpaviṣṭān"
+- **Sarga 48, Verse 61 (line 511) [Step 3]:** Letter/word difference vs vulgate #61 (95% match): "kapiśca" vs vulgate "kapirvipr̥ṣṭaḥ"; "pr̥ṣṭaḥ" vs vulgate "kāryārthamarthasya"; "kāryārtham" vs vulgate "ca"
+- **Sarga 48, Verse 11 (line 101) [Step 5]:** Meaning line exceeds 80-char wrap limit (119 chars)
+- **Sarga 48, Verse 13 (line 119) [Step 5]:** Meaning line exceeds 80-char wrap limit (132 chars)
+- **Sarga 48, Verse 15 (line 134) [Step 5]:** Meaning line exceeds 80-char wrap limit (129 chars)
+- **Sarga 48, Verse 17 (line 150) [Step 5]:** Meaning line exceeds 80-char wrap limit (135 chars)
+- **Sarga 48, Verse 22 (line 191) [Step 5]:** Meaning line exceeds 80-char wrap limit (163 chars)
+- **Sarga 48, Verse 28 (line 241) [Step 5]:** Meaning line exceeds 80-char wrap limit (229 chars)
+- **Sarga 48, Verse 31 (line 265) [Step 5]:** Meaning line exceeds 80-char wrap limit (178 chars)
+- **Sarga 48, Verse 41 (line 348) [Step 5]:** Meaning line exceeds 80-char wrap limit (241 chars)
+- **Sarga 48, Verse 45 (line 381) [Step 5]:** Meaning line exceeds 80-char wrap limit (214 chars)
+- **Sarga 49, Verse 6 (line 44) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 49, Verse 14 (line 109) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 49, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "bhīmavikramaḥ" vs vulgate "bhīma"; "hanumān" vs vulgate "vikramaḥ"; "rōṣatāmrākṣaḥ" vs vulgate "hanumān"
+- **Sarga 49, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (94% match): "bhājamānaṁ" vs vulgate "bhrājamānam"; "mahārhēṇa" vs vulgate "mahāarhēṇa"; "muktājālāvr̥tēnātha" vs vulgate "muktā"
+- **Sarga 49, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (94% match): "vajrasaṁyōgasaṁyuktaiḥ" vs vulgate "vajra"; "mahārhamaṇivigrahaiḥ" vs vulgate "samyōga"; "haimairābharaṇaiścitraiḥ" vs vulgate "samyuktaiḥ"
+- **Sarga 49, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (98% match): "mahārhakṣaumasaṁvītaṁ" vs vulgate "mahāarha"; "raktacandanarūṣitam" vs vulgate "kṣauma"; "svanuliptaṁ" vs vulgate "samvītam"
+- **Sarga 49, Verse 5 (line 35) [Step 3]:** Letter/word difference vs vulgate #5 (93% match): "vipulairdarśanīyaiśca" vs vulgate "vipulaiḥ"; "rakṣākṣairbhīmadarśanaiḥ" vs vulgate "darśanīyaiḥ"; "dīptatīkṣṇamahādaṁṣṭraiḥ" vs vulgate "ca"
+- **Sarga 49, Verse 6 (line 43) [Step 3]:** Letter/word difference vs vulgate #6 (94% match): "śirōbhirdaśabhirvīraṁ" vs vulgate "śirōbhiḥ"; "bhrājamānaṁ" vs vulgate "daśabhiḥ"; "mahaujasaṁ" vs vulgate "vīram"
+- **Sarga 49, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "ratnasaṁyōgasaṁskr̥tē" vs vulgate "ratna"; "uttamāstaraṇāstīrṇē" vs vulgate "samyōga"; "upaviṣṭaṁ" vs vulgate "saṁskr̥tē"
+- **Sarga 49, Verse 10 (line 76) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "alaṅkr̥tābhiratyarthaṁ" vs vulgate "alamkr̥tābhiḥ"; "pramadābhiḥ" vs vulgate "atyartham"; "samantataḥ" vs vulgate "pramadābhiḥ"
+- **Sarga 49, Verse 11 (line 84) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "mantribhirmantratattvajñaiḥ" vs vulgate "mantribhiḥ"; "nikumbhēna" vs vulgate "mantra"; "ca" vs vulgate "tattvajñaiḥ"
+- **Sarga 49, Verse 12 (line 92) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "upōpaviṣṭaṁ" vs vulgate "upa"; "rakṣōbhiḥ" vs vulgate "upaviṣṭam"; "caturbhirbaladarpitaiḥ" vs vulgate "rakṣōbhiḥ"
+- **Sarga 49, Verse 13 (line 99) [Step 3]:** Letter/word difference vs vulgate #13 (93% match): "mantribhirmantratattvajñaiḥ" vs vulgate "mantribhiḥ"; "anyaiśca" vs vulgate "mantra"; "śubhabuddhibhiḥ" vs vulgate "tattvajñaiḥ"
+- **Sarga 49, Verse 14 (line 108) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "apaśyad" vs vulgate "apaśyat"; "rākṣasapatiṁ" vs vulgate "rākṣasa"; "hanūmān" vs vulgate "patim"
+- **Sarga 49, Verse 15 (line 116) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "sampīḍyamānaḥ" vs vulgate "sampīḍyamānō"; "rakṣōbhirbhīmavikramaiḥ" vs vulgate "rakṣōbhiḥ"; "vismayaṁ" vs vulgate "bhīma"
+- **Sarga 49, Verse 16 (line 125) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "rākṣasēśvaram" vs vulgate "rākṣasa"; "manasā" vs vulgate "īśvaram"; "cintayām" vs vulgate "manasā"
+- **Sarga 49, Verse 19 (line 149) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "krūrair" vs vulgate "krūrairnr̥śam"; "nr̥śaṁsaiśca" vs vulgate "saiśca"; "karmabhir" vs vulgate "karmabhirlōkakutsitaiḥ"
+- **Sarga 49, Verse 20 (line 157) [Step 3]:** Letter/word difference vs vulgate #20 (99% match): "hy" vs vulgate "hyutsahtē"; "utsahatē" vs vulgate "kruddhaḥ"; "kruddhaḥ" vs vulgate "kartumēkārṇavam"
+- **Sarga 49, Verse 3 (line 25) [Step 5]:** Meaning line exceeds 80-char wrap limit (156 chars)
+- **Sarga 49, Verse 4 (line 32) [Step 5]:** Meaning line exceeds 80-char wrap limit (205 chars)
+- **Sarga 49, Verse 12 (line 96) [Step 5]:** Meaning line exceeds 80-char wrap limit (133 chars)
+- **Sarga 49, Verse 19 (line 154) [Step 5]:** Meaning line exceeds 80-char wrap limit (168 chars)
+- **Sarga 49, Verse 20 (line 162) [Step 5]:** Meaning line exceeds 80-char wrap limit (218 chars)
+- **Sarga 50, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "piṅgākṣaṁ" vs vulgate "pinga"; "purataḥ" vs vulgate "akṣam"; "sthitam" vs vulgate "purataḥ"
+- **Sarga 50, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (97% match): "kālayuktam" vs vulgate "kāla"; "uvācēdaṁ" vs vulgate "yuktam"; "vacō" vs vulgate "uvāca"
+- **Sarga 50, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "vāsya" vs vulgate "vā"; "kāraṇam" vs vulgate "asya"; "vanabhaṅgē" vs vulgate "kāraṇam"
+- **Sarga 50, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #8 (98% match): "rāvaṇālayam" vs vulgate "rāvaṇa"; "tattvam" vs vulgate "ālayam"; "ākhyāhi" vs vulgate "tattvam"
+- **Sarga 50, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "vāpi" vs vulgate "vā"; "dūtō" vs vulgate "api"; "vijayakāṅkṣiṇā" vs vulgate "dūtō"
+- **Sarga 50, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (94% match): "kathayasvādya" vs vulgate "kathayasva"; "tatō" vs vulgate "adya"; "vānara" vs vulgate "tatō"
+- **Sarga 50, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "atha" vs vulgate "athavā"; "vā" vs vulgate "yan"; "yannimittastē" vs vulgate "nimittaḥ"
+- **Sarga 50, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #13 (95% match): "nāsmi" vs vulgate "na"; "śakrasya" vs vulgate "asmi"; "yamasya" vs vulgate "śakrasya"
+- **Sarga 50, Verse 15 (line 119) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "rākṣasarājasya" vs vulgate "rākṣasa"; "darśanārthē" vs vulgate "rājasya"; "vināśitam" vs vulgate "darśana"
+- **Sarga 50, Verse 18 (line 143) [Step 3]:** Letter/word difference vs vulgate #18 (94% match): "rākṣasaistv" vs vulgate "rākṣasaiḥ"; "atipīḍitaḥ" vs vulgate "tu"; "kēnacidrājakāryēṇa" vs vulgate "atipīḍitaḥ"
+- **Sarga 50, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #19 (97% match): "dūtaḥ" vs vulgate "dūtō'hamiti"; "aham" vs vulgate "vijñēyō"; "iti" vs vulgate "rāghavasyāmitaujasaḥ"
+- **Sarga 51, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "harisattamaḥ" vs vulgate "hāri"; "vākyam" vs vulgate "sattamaḥ"; "arthavad" vs vulgate "vākyam"
+- **Sarga 51, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (93% match): "dharmārthōpahitaṁ" vs vulgate "dharma"; "vākyam" vs vulgate "artha"; "iha" vs vulgate "upahitam"
+- **Sarga 51, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (93% match): "rathakuñjaravājimān" vs vulgate "ratha"; "pitēva" vs vulgate "kunjara"; "bandhurlōkasya" vs vulgate "vājimān"
+- **Sarga 51, Verse 5 (line 38) [Step 3]:** Letter/word difference vs vulgate #5 (98% match): "jyēṣṭhastasya" vs vulgate "jyēṣṭhaḥ"; "mahābāhuḥ" vs vulgate "tasya"; "putraḥ" vs vulgate "mahābāhuḥ"
+- **Sarga 51, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "cāpi" vs vulgate "ca"; "bhāryayā" vs vulgate "api"; "rāmō" vs vulgate "bhāryayā"
+- **Sarga 51, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "rājñaḥ" vs vulgate "rājñō"
+- **Sarga 51, Verse 8 (line 63) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "mārgamāṇastāṁ" vs vulgate "mārgamāṇaḥ"; "dēvīṁ" vs vulgate "tām"; "rājaputraḥ" vs vulgate "dēvīm"
+- **Sarga 51, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "sugrīvasyāpi" vs vulgate "sugrīvasya"; "rāmēṇa" vs vulgate "api"; "harirājyaṁ" vs vulgate "rāmēṇa"
+- **Sarga 51, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "tatastēna" vs vulgate "tataḥ"; "mr̥dhē" vs vulgate "tēna"; "hatvā" vs vulgate "mr̥dhē"
+- **Sarga 51, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "nihatassaṅkhyē" vs vulgate "nihataḥ"; "śarēṇaikēna" vs vulgate "saṅkhyē"; "vānaraḥ" vs vulgate "śarēṇaikēna"
+- **Sarga 51, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "sītāmārgaṇē" vs vulgate "sītā"; "vyagraḥ" vs vulgate "mārgaṇē"; "sugrīvaḥ" vs vulgate "vyagraḥ"
+- **Sarga 51, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #13 (93% match): "adhaścōpari" vs vulgate "adhaḥ"; "cāmbarē" vs vulgate "ca"; "∅" vs vulgate "upari"
+- **Sarga 51, Verse 14 (line 111) [Step 3]:** Letter/word difference vs vulgate #14 (94% match): "kē" vs vulgate "kēcit"; "cit" vs vulgate "kēcit"; "kē" vs vulgate "tatra"
+- **Sarga 51, Verse 15 (line 119) [Step 3]:** Letter/word difference vs vulgate #15 (97% match): "mārutasyaurasaḥ" vs vulgate "mārutasya"; "sutaḥ" vs vulgate "aurasaḥ"; "sītāyāstu" vs vulgate "sutaḥ"
+- **Sarga 51, Verse 16 (line 123) [Step 3]:** Letter/word difference vs vulgate #16 (95% match): "laṅghayitvaiva" vs vulgate "langhayitvā"; "tāṁ" vs vulgate "ēva"; "didr̥kṣurihāgataḥ" vs vulgate "tām"
+- **Sarga 51, Verse 17 (line 133) [Step 3]:** Letter/word difference vs vulgate #17 (94% match): "tad" vs vulgate "tat"; "dr̥ṣṭadharmārthaḥ" vs vulgate "dr̥ṣṭa"; "tapaḥ" vs vulgate "dharma"
+- **Sarga 51, Verse 18 (line 142) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "dharmaviruddhēṣu" vs vulgate "dharma"; "bahv" vs vulgate "viruddhēṣu"; "apāyēṣu" vs vulgate "bahv"
+- **Sarga 51, Verse 19 (line 150) [Step 3]:** Letter/word difference vs vulgate #19 (94% match): "kaśca" vs vulgate "kaḥ"; "lakṣmaṇamuktānāṁ" vs vulgate "ca"; "rāmakōpānuvartinām" vs vulgate "lakṣmaṇa"
+- **Sarga 51, Verse 20 (line 158) [Step 3]:** Letter/word difference vs vulgate #20 (97% match): "cāpi" vs vulgate "ca"; "triṣu" vs vulgate "api"; "lōkēṣu" vs vulgate "triṣu"
+- **Sarga 51, Verse 21 (line 166) [Step 3]:** Letter/word difference vs vulgate #21 (98% match): "trikālahitaṁ" vs vulgate "trikāla"; "vākyaṁ" vs vulgate "hitam"; "dharmyam" vs vulgate "vākyam"
+- **Sarga 51, Verse 22 (line 175) [Step 3]:** Letter/word difference vs vulgate #22 (93% match): "hīyaṁ" vs vulgate "hi"; "mayā" vs vulgate "iyam"; "dēvī" vs vulgate "mayā"
+- **Sarga 51, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #23 (94% match): "lakṣitēyaṁ" vs vulgate "lakṣitā"; "mayā" vs vulgate "iyam"; "sītā" vs vulgate "mayā"
+- **Sarga 51, Verse 24 (line 192) [Step 3]:** Letter/word difference vs vulgate #24 (95% match): "nēyaṁ" vs vulgate "na"; "jarayituṁ" vs vulgate "iyam"; "śakyā" vs vulgate "jarayitum"
+- **Sarga 51, Verse 25 (line 201) [Step 3]:** Letter/word difference vs vulgate #25 (97% match): "tapaḥsantāpalabdhastē" vs vulgate "tapaḥ"; "yaḥ" vs vulgate "samtāpa"; "ayaṁ" vs vulgate "labdhaḥ"
+- **Sarga 51, Verse 26 (line 210) [Step 3]:** Letter/word difference vs vulgate #26 (93% match): "tapōbhiryāṁ" vs vulgate "tapōbhiḥ"; "bhavān" vs vulgate "yām"; "samanupaśyati" vs vulgate "bhavān"
+- **Sarga 51, Verse 44 (line 359) [Step 3]:** Letter/word difference vs vulgate #44 (99% match): "gandharva" vs vulgate "gandharvavidyādharanāgayakṣāḥ"; "vidyādhara" vs vulgate "rāmasya"; "nāgayakṣāḥ" vs vulgate "lōkatrayanāyakasya"
+- **Sarga 51, Verse 45 (line 370) [Step 3]:** Letter/word difference vs vulgate #45 (96% match): "brahmā" vs vulgate "brahma"; "svayambhū" vs vulgate "svayamubhūśca"; "ścaturānanō" vs vulgate "turānanō"
+- **Sarga 51, Verse 46 (line 381) [Step 3]:** Letter/word difference vs vulgate #46 (94% match): "sauṣṭhavōpētamadīnavādinaḥ" vs vulgate "sauṣṭhava"; "kapērniśamyāpratimaḥ" vs vulgate "upētam"; "apriyaṁ" vs vulgate "adīna"
+- **Sarga 52, Verse 15 (line 110) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 52, Verse 15 (line 111) [Step 2]:** Syllable count is 23 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 52, Verse 19 (line 146) [Step 2]:** Syllable count is 27 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 52, Verse 19 (line 147) [Step 2]:** Syllable count is 22 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 52, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "tad" vs vulgate "tat"; "ājñāpayad" vs vulgate "ājñāpayat"; "krōdhamūrchitaḥ" vs vulgate "krōdha"
+- **Sarga 52, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "nānumēnē" vs vulgate "na"; "vibhīṣaṇaḥ" vs vulgate "anumēnē"; "∅" vs vulgate "vibhīṣaṇaḥ"
+- **Sarga 52, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "rakṣaḥ" vs vulgate "rakṣō"; "tacca" vs vulgate "tac"; "kāryam" vs vulgate "ca"
+- **Sarga 52, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "niścitārthastataḥ" vs vulgate "niścita"; "sāmnāpūjya" vs vulgate "arthaḥ"; "śatrujidagrajam" vs vulgate "tataḥ"
+- **Sarga 52, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (94% match): "rājadharmaviruddhaṁ" vs vulgate "rājan"; "ca" vs vulgate "dharma"; "lōkavr̥ttēśca" vs vulgate "viruddham"
+- **Sarga 52, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (98% match): "dharmajñaśca" vs vulgate "dharmajñśca"; "kr̥tajñaśca" vs vulgate "kr̥tajñśca"
+- **Sarga 52, Verse 8 (line 59) [Step 3]:** Letter/word difference vs vulgate #8 (99% match): "śśāstravipaścittvaṁ" vs vulgate "śāstravipaścittvam"
+- **Sarga 52, Verse 12 (line 75) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "bahurōṣayuktaṁ" vs vulgate "bahudōṣayukta"; "anāryajuṣṭaṁ" vs vulgate "manāryajuṣṭam"
+- **Sarga 52, Verse 13 (line 81) [Step 3]:** Letter/word difference vs vulgate #13 (99% match): "dūtānavadhyā" vs vulgate "dūtānavadhyān"; "ssamayēṣu" vs vulgate "samayēṣu"
+- **Sarga 52, Verse 14 (line 87) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "śatrurayaṁ" vs vulgate "śatruḥ"; "pravr̥ddhaḥ" vs vulgate "ayam"; "kr̥taṁ" vs vulgate "pravr̥ddhaḥ"
+- **Sarga 52, Verse 15 (line 109) [Step 3]:** Letter/word difference vs vulgate #15 (95% match): "kaśābhighātaḥ" vs vulgate "kaśa"; "mauṇḍyaṁ" vs vulgate "abhighātō"; "tathā" vs vulgate "mauṇḍyam"
+- **Sarga 52, Verse 16 (line 118) [Step 3]:** Letter/word difference vs vulgate #16 (94% match): "dharmārthavinītabuddhiḥ" vs vulgate "dharma"; "parāvarapratyayaniścitārthaḥ" vs vulgate "artha"; "bhavadvidhaḥ" vs vulgate "vinīta"
+- **Sarga 52, Verse 17 (line 127) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "dharmavādē" vs vulgate "dharma"; "na" vs vulgate "vādē"; "ca" vs vulgate "na"
+- **Sarga 52, Verse 21 (line 160) [Step 3]:** Letter/word difference vs vulgate #20 (94% match): "sādhurvā" vs vulgate "sādhuḥ"; "yadi" vs vulgate "vā"; "vāsādhuḥ" vs vulgate "yadi"
+- **Sarga 52, Verse 23 (line 177) [Step 3]:** Letter/word difference vs vulgate #22 (95% match): "nāsya" vs vulgate "na"; "vadhē" vs vulgate "asya"; "yatnaḥ" vs vulgate "vadhē"
+- **Sarga 52, Verse 24 (line 186) [Step 3]:** Letter/word difference vs vulgate #23 (96% match): "yastau" vs vulgate "yaḥ"; "nararājaputrau" vs vulgate "tau"; "yuddhāya" vs vulgate "nara"
+- **Sarga 52, Verse 25 (line 195) [Step 3]:** Letter/word difference vs vulgate #24 (94% match): "parākramōtsāhamanasvināṁ" vs vulgate "parākrama"; "ca" vs vulgate "utsāha"; "surāsurāṇām" vs vulgate "manasvinām"
+- **Sarga 52, Verse 26 (line 204) [Step 3]:** Letter/word difference vs vulgate #25 (94% match): "hitāśca" vs vulgate "hitāḥ"; "śūrāśca" vs vulgate "ca"; "samāhitāśca" vs vulgate "śūrāḥ"
+- **Sarga 52, Verse 27 (line 213) [Step 3]:** Letter/word difference vs vulgate #26 (97% match): "tad" vs vulgate "tat"; "ēkadēśēna" vs vulgate "ēka"; "balasya" vs vulgate "dēśēna"
+- **Sarga 52, Verse 28 (line 222) [Step 3]:** Letter/word difference vs vulgate #27 (99% match): "vibhīṣaṇa" vs vulgate "vibhīṣaṇasyōttamavākyamiṣṭam"; "syōttamavākya" vs vulgate "jagrāha"; "miṣṭam" vs vulgate "buddhyā"
+- **Sarga 53, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "tad" vs vulgate "tat"; "dēśakālahitaṁ" vs vulgate "dēśa"; "vākyaṁ" vs vulgate "kāla"
+- **Sarga 53, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "dūtavadhyā" vs vulgate "dūta"; "vigarhitā" vs vulgate "vadhyā"; "avaśyaṁ" vs vulgate "vigarhitā"
+- **Sarga 53, Verse 3 (line 21) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "tad" vs vulgate "tat"
+- **Sarga 53, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "paśyantv" vs vulgate "paśyantu"; "aṅgavairūpyakarśitam" vs vulgate "anga"; "samitrā" vs vulgate "vairūpya"
+- **Sarga 53, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "ājñāpayad" vs vulgate "ājñāpayat"; "rākṣasēndraḥ" vs vulgate "rākṣasa"; "puraṁ" vs vulgate "indraḥ"
+- **Sarga 53, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (99% match): "tad" vs vulgate "tat"; "kōpakarkaśāḥ" vs vulgate "kōpa"; "vēṣṭantē" vs vulgate "karkaśāḥ"
+- **Sarga 53, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #7 (97% match): "hutāśanaḥ" vs vulgate "huta"; "∅" vs vulgate "aśanaḥ"
+- **Sarga 53, Verse 14 (line 91) [Step 3]:** Letter/word difference vs vulgate #14 (96% match): "prītyarthaṁ" vs vulgate "prīti"; "viṣahiṣyē" vs vulgate "artham"; "aham" vs vulgate "viṣahiṣyē"
+- **Sarga 53, Verse 16 (line 105) [Step 3]:** Letter/word difference vs vulgate #16 (96% match): "bandhaiśca" vs vulgate "bandhaiḥ"; "mē" vs vulgate "ca"; "bhūyaḥ" vs vulgate "mē"
+- **Sarga 53, Verse 17 (line 113) [Step 3]:** Letter/word difference vs vulgate #17 (96% match): "tatastē" vs vulgate "tataḥ"; "saṁvr̥tākāraṁ" vs vulgate "tē"; "sattvavantaṁ" vs vulgate "samvr̥ta"
+- **Sarga 53, Verse 18 (line 121) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "śaṅkhabhērīninādaistaiḥ" vs vulgate "śankha"; "ghōṣayantaḥ" vs vulgate "bhērī"; "svakarmabhiḥ" vs vulgate "ninādaiḥ"
+- **Sarga 53, Verse 19 (line 129) [Step 3]:** Letter/word difference vs vulgate #19 (97% match): "rakṣōbhiḥ" vs vulgate "rakṣōbhiryayau"; "yayau" vs vulgate "sukhamarindamaḥ"; "sukhamarindamaḥ" vs vulgate "hanumān"
+- **Sarga 53, Verse 20 (line 138) [Step 3]:** Letter/word difference vs vulgate #20 (94% match): "athāpaśyad" vs vulgate "atha"; "vimānāni" vs vulgate "apaśyat"; "vicitrāṇi" vs vulgate "vimānāni"
+- **Sarga 53, Verse 35 (line 256) [Step 3]:** Letter/word difference vs vulgate #35 (97% match): "pradīptaḥ" vs vulgate "pradīptō"; "agnirayaṁ" vs vulgate "agniḥ"; "kasmān" vs vulgate "ayam"
+- **Sarga 54, Verse 45 (line 404) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 54, Verse 45 (line 405) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 54, Verse 45 (line 406) [Step 2]:** Syllable count is 11 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 54, Verse 45 (line 407) [Step 2]:** Syllable count is 10 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 54, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "vīkṣamāṇastatō" vs vulgate "vīkṣamāṇaḥ"; "laṅkāṁ" vs vulgate "tatō"; "kapiḥ" vs vulgate "lankām"
+- **Sarga 54, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (98% match): "kinnu" vs vulgate "kim"; "khalvavaśiṣṭaṁ" vs vulgate "nu"; "mē" vs vulgate "khalv"
+- **Sarga 54, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (98% match): "bhavētsukhapariśramam" vs vulgate "bhavēt"; "alpayatnēna" vs vulgate "sukha"; "kāryē'smin" vs vulgate "pariśramam"
+- **Sarga 54, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "hyayaṁ" vs vulgate "hi"; "mama" vs vulgate "ayam"; "lāṅgūlē" vs vulgate "mama"
+- **Sarga 54, Verse 6 (line 47) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "pradīptalāṅgūlaḥ" vs vulgate "pradīpta"; "savidyudiva" vs vulgate "lāngūlaḥ"; "tōyadaḥ" vs vulgate "savidyut"
+- **Sarga 54, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (95% match): "hanumānagniṁ" vs vulgate "hanumān"; "kālānalaśikhōpamam" vs vulgate "agnim"; "∅" vs vulgate "kāla"
+- **Sarga 54, Verse 10 (line 80) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "vajradaṁṣṭrasya" vs vulgate "vajradaṁṣṭra"; "ca" vs vulgate "sya"; "tathā" vs vulgate "ca"
+- **Sarga 54, Verse 14 (line 112) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "karālasya" vs vulgate "karāḷasya"
+- **Sarga 54, Verse 19 (line 152) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "sarvamaṅgalaśōbhitē" vs vulgate "sarvamaṅgaḷaśōbhitē"
+- **Sarga 54, Verse 21 (line 168) [Step 3]:** Letter/word difference vs vulgate #21 (93% match): "kālāgniriva" vs vulgate "kāla"; "jajvāla" vs vulgate "agniḥ"; "prāvardhata" vs vulgate "iva"
+- **Sarga 54, Verse 22 (line 176) [Step 3]:** Letter/word difference vs vulgate #22 (96% match): "pradīpta" vs vulgate "pradīptam"; "magniṁ" vs vulgate "agnim"; "vēśmasvacārayat" vs vulgate "vēśmasu"
+- **Sarga 54, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #23 (99% match): "kāñcanajālāni" vs vulgate "kāncana"; "muktāmaṇimayāni" vs vulgate "jālāni"; "ca" vs vulgate "muktā"
+- **Sarga 54, Verse 28 (line 226) [Step 3]:** Letter/word difference vs vulgate #27 (98% match): "vajravidruma" vs vulgate "vajra"; "vaiḍūrya" vs vulgate "vidruma"; "muktārajata" vs vulgate "vaidūrya"
+- **Sarga 54, Verse 32 (line 259) [Step 3]:** Letter/word difference vs vulgate #31 (99% match): "samutthitō" vs vulgate "smutthitō"
+- **Sarga 54, Verse 33 (line 270) [Step 3]:** Letter/word difference vs vulgate #32 (97% match): "yugānta" vs vulgate "yugāntakālānalatulyavēgaḥ"; "kālānalatulyavēgaḥ" vs vulgate "samārutō'gnirvavr̥dhē"; "samārutōgnirvavr̥dhē" vs vulgate "divaspr̥k"
+- **Sarga 54, Verse 34 (line 281) [Step 3]:** Letter/word difference vs vulgate #33 (97% match): "ādityakōṭī" vs vulgate "ādityakōṭīsadr̥śaḥ"; "sadr̥śa" vs vulgate "sutējā"; "ssutējāḥ" vs vulgate "laṅkām"
+- **Sarga 54, Verse 35 (line 292) [Step 3]:** Letter/word difference vs vulgate #34 (99% match): "kiṁśukapuṣpacūḍaḥ" vs vulgate "kiṁśukapuṣpacūḍāḥ"
+- **Sarga 54, Verse 37 (line 315) [Step 3]:** Letter/word difference vs vulgate #36 (97% match): "ssarvapitāmahasya" vs vulgate "sarvapitāmahasya"; "prakōpaḥ" vs vulgate "pratāpaḥ"
+- **Sarga 54, Verse 41 (line 359) [Step 3]:** Letter/word difference vs vulgate #40 (97% match): "ghōratarassubhīmaḥ" vs vulgate "ghōraravaḥ"; "∅" vs vulgate "subhīmaḥ"
+- **Sarga 54, Verse 42 (line 370) [Step 3]:** Letter/word difference vs vulgate #41 (99% match): "śāpōpahatēva" vs vulgate "śāpōpahatēa"
+- **Sarga 54, Verse 43 (line 381) [Step 3]:** Letter/word difference vs vulgate #42 (98% match): "sambhrama" vs vulgate "sambhrāmatrastaviṣaṇṇarākṣasāṁ"; "trasta" vs vulgate "samujjvalajjvālahutāśanāṅkitām"; "viṣaṇṇarākṣasāṁ" vs vulgate "dadarśa"
+- **Sarga 54, Verse 46 (line 414) [Step 3]:** Letter/word difference vs vulgate #45 (99% match): "bahupādapaṁ" vs vulgate "bahūpādapam"
+- **Sarga 54, Verse 47 (line 425) [Step 3]:** Letter/word difference vs vulgate #46 (97% match): "vānaravīramukhyaṁ" vs vulgate "vānavīramukhyam"; "pratuṣṭuvurdēvagaṇāśca" vs vulgate "pratuṣṭavurdēvagaṇāśca"
+- **Sarga 54, Verse 49 (line 443) [Step 3]:** Letter/word difference vs vulgate #48 (97% match): "ssagandharvāḥ" vs vulgate "sagandharvāḥ"; "paramarṣayaḥ" vs vulgate "paramarṣyaḥ"; "pradagdhāṁ" vs vulgate "pradgdhām"
+- **Sarga 55, Verse 2 (line 10) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "trastarakṣō" vs vulgate "trasta"; "gaṇāṁ" vs vulgate "rakṣō"; "purīm" vs vulgate "gaṇām"
+- **Sarga 55, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #2 (94% match): "tasyābhūt" vs vulgate "tasya"; "sumahāṁs" vs vulgate "abhūt"; "trāsaḥ" vs vulgate "sumahān"
+- **Sarga 55, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "dhanyās" vs vulgate "dhanyāḥ"; "puruṣaśrēṣṭha" vs vulgate "puruṣa"; "yē" vs vulgate "śrēṣṭha"
+- **Sarga 55, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "kuryāt" vs vulgate "kuryātkaḥ"; "kaḥ" vs vulgate "kruddhō"; "kruddhō" vs vulgate "hanyādgurūnapi"
+- **Sarga 55, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #6 (99% match): "ssamutpatitaṁ" vs vulgate "samutpatitam"
+- **Sarga 55, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "sudurbuddhiṁ" vs vulgate "sudurbhaddhim"; "sītāṁ" vs vulgate "sītāmagnidam"; "agnidaṁ" vs vulgate "svāmighātakam"
+- **Sarga 55, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "tv" vs vulgate "tu"; "āryāpi" vs vulgate "āryā"; "jānakī" vs vulgate "api"
+- **Sarga 55, Verse 10 (line 78) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "yad" vs vulgate "yat"; "ārambhas" vs vulgate "ārambhaḥ"
+- **Sarga 55, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "īṣatkāryam" vs vulgate "īṣat"; "idaṁ" vs vulgate "kāryam"; "kāryaṁ" vs vulgate "idam"
+- **Sarga 55, Verse 12 (line 94) [Step 3]:** Letter/word difference vs vulgate #11 (98% match): "hy" vs vulgate "hi"; "kaś" vs vulgate "kaścit"; "cid" vs vulgate "uddēśaḥ"
+- **Sarga 55, Verse 13 (line 102) [Step 3]:** Letter/word difference vs vulgate #12 (95% match): "tad" vs vulgate "tat"; "prajñāviparyayāt" vs vulgate "prajñā"; "ihaiva" vs vulgate "viparyayāt"
+- **Sarga 55, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "nipatāmy" vs vulgate "nipatāmi"; "āhōsvid" vs vulgate "āhōsvit"; "vaḍavāmukhē" vs vulgate "vaḍavā"
+- **Sarga 55, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "harīśvaraḥ" vs vulgate "hari"; "tau" vs vulgate "īśvaraḥ"; "vā" vs vulgate "tau"
+- **Sarga 55, Verse 16 (line 127) [Step 3]:** Letter/word difference vs vulgate #15 (96% match): "tad" vs vulgate "tat"; "ēvēdaṁ" vs vulgate "ēva"; "rōṣadōṣāt" vs vulgate "idam"
+- **Sarga 55, Verse 17 (line 135) [Step 3]:** Letter/word difference vs vulgate #16 (96% match): "īśvarēṇāpi" vs vulgate "īśvarēṇa"; "yad" vs vulgate "api"; "rāgān" vs vulgate "yat"
+- **Sarga 55, Verse 18 (line 143) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "tayōr" vs vulgate "tayōḥ"; "sabandhur" vs vulgate "sabandhuḥ"
+- **Sarga 55, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #18 (98% match): "ētad" vs vulgate "ētat"; "bhrātr̥vatsalaḥ" vs vulgate "bhrātr̥"; "dharmātmā" vs vulgate "vatsalaḥ"
+- **Sarga 55, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #20 (94% match): "tad" vs vulgate "tat"; "bhāgyarahitō" vs vulgate "bhāgya"; "luptadharmārthasaṅgrahaḥ" vs vulgate "rahitō"
+- **Sarga 55, Verse 22 (line 176) [Step 3]:** Letter/word difference vs vulgate #21 (95% match): "cintayatas" vs vulgate "cintayataḥ"; "nimittāny" vs vulgate "nimittāni"; "apy" vs vulgate "api"
+- **Sarga 55, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #22 (93% match): "atha" vs vulgate "athavā"; "vā" vs vulgate "cāru"; "cārusarvāṅgī" vs vulgate "sarva"
+- **Sarga 55, Verse 24 (line 192) [Step 3]:** Letter/word difference vs vulgate #23 (95% match): "dharmān" vs vulgate "dharmāt"; "manas" vs vulgate "manaḥ"; "amitatējasaḥ" vs vulgate "amita"
+- **Sarga 55, Verse 25 (line 200) [Step 3]:** Letter/word difference vs vulgate #24 (95% match): "rāmaprabhāvēna" vs vulgate "rāma"; "vaidēhyāḥ" vs vulgate "prabhāvēna"; "sukr̥tēna" vs vulgate "vaidēhyāḥ"
+- **Sarga 55, Verse 26 (line 209) [Step 3]:** Letter/word difference vs vulgate #25 (96% match): "bharatādīnāṁ" vs vulgate "bharata"; "bhrātr̥̄ṇāṁ" vs vulgate "ādīnām"; "dēvatā" vs vulgate "bhrātr̥r̥ṇām"
+- **Sarga 55, Verse 27 (line 217) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "yad" vs vulgate "yat"; "dahanakarmāyaṁ" vs vulgate "dahana"; "sarvatra" vs vulgate "karmā"
+- **Sarga 55, Verse 28 (line 225) [Step 3]:** Letter/word difference vs vulgate #27 (99% match): "hanumān" vs vulgate "hanumānvismitastadā"; "vismitastadā" vs vulgate "hiraṇyanābhasya"; "hiraṇyanābhasya" vs vulgate "girērjalamadhyē"
+- **Sarga 55, Verse 29 (line 233) [Step 3]:** Letter/word difference vs vulgate #28 (99% match): "satyavākyēna" vs vulgate "satya"; "ananyatvāc" vs vulgate "vākyēna"; "ca" vs vulgate "ananyatvāc"
+- **Sarga 55, Verse 30 (line 242) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "cintayaṁs" vs vulgate "cintayan"; "dharmaparigraham" vs vulgate "dharma"; "śuśrāva" vs vulgate "parigraham"
+- **Sarga 55, Verse 31 (line 250) [Step 3]:** Letter/word difference vs vulgate #30 (99% match): "visr̥jatābhīkṣṇaṁ" vs vulgate "visr̥jatā"; "bhīmaṁ" vs vulgate "abhīkṣṇam"; "rākṣasasadmani" vs vulgate "bhīmam"
+- **Sarga 55, Verse 35 (line 284) [Step 3]:** Letter/word difference vs vulgate #33 (94% match): "nimittaiś" vs vulgate "nimittaiḥ"; "dr̥ṣṭārthaiḥ" vs vulgate "dr̥ṣṭa"; "kāraṇaiś" vs vulgate "arthaiḥ"
+- **Sarga 55, Verse 36 (line 292) [Step 3]:** Letter/word difference vs vulgate #34 (95% match): "prāptamanōrathārthas" vs vulgate "prāpta"; "tām" vs vulgate "manō"; "akṣatāṁ" vs vulgate "ratha"
+- **Sarga 56, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (93% match): "tatas" vs vulgate "tataḥ"; "śiṁśapāmūlē" vs vulgate "śiṁśapā"; "jānakīṁ" vs vulgate "mūlē"
+- **Sarga 56, Verse 2 (line 13) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "tatas" vs vulgate "tataḥ"; "bhartr̥snēhānvitaṁ" vs vulgate "bhartr̥"; "vākyaṁ" vs vulgate "snēha"
+- **Sarga 57, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #2 (97% match): "lōhitāṅgamahāgraham" vs vulgate "lōhita"; "airāvatamahādvīpaṁ" vs vulgate "anga"; "svātīhaṁsavilōḍitam" vs vulgate "mahāgraham"
+- **Sarga 57, Verse 5 (line 42) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "grasamāna" vs vulgate "grāsamāna"; "ivākāśaṁ" vs vulgate "iva"; "tārādhipam" vs vulgate "ākāśam"
+- **Sarga 57, Verse 6 (line 50) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "mārutasyālayaṁ" vs vulgate "mārutasya"; "śrīmān" vs vulgate "ālayam"; "kapir" vs vulgate "śrīmān"
+- **Sarga 57, Verse 7 (line 59) [Step 3]:** Letter/word difference vs vulgate #7 (93% match): "pāṇḍurāruṇavarṇāni" vs vulgate "pāṇḍura"; "nīlamāñjiṣṭhakāni" vs vulgate "aruṇa"; "ca" vs vulgate "varṇāni"
+- **Sarga 57, Verse 8 (line 67) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "abhrajālāni" vs vulgate "abhra"; "niṣkramaṁś" vs vulgate "jālāni"; "ca" vs vulgate "niṣkraman"
+- **Sarga 57, Verse 9 (line 75) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "vividhābhra" vs vulgate "vividhābhrāghanāsannagōcarō"; "ghanāpanna" vs vulgate "dhavaḷāmbaraḥ"; "gōcarō" vs vulgate "dr̥śyādr̥śyatanurvīrastadā"
+- **Sarga 57, Verse 42 (line 347) [Step 3]:** Letter/word difference vs vulgate #42 (97% match): "kē" vs vulgate "kēcit"; "cid" vs vulgate "ucchrita"; "ucchritalāṅgūlāḥ" vs vulgate "lāngūlāḥ"
+- **Sarga 57, Verse 43 (line 355) [Step 3]:** Letter/word difference vs vulgate #43 (97% match): "vāraṇōpamam" vs vulgate "vāraṇa"; "āplutya" vs vulgate "upamam"; "giriśr̥ṅgēbhyaḥ" vs vulgate "āplutya"
+- **Sarga 57, Verse 44 (line 363) [Step 3]:** Letter/word difference vs vulgate #44 (97% match): "uktavākyaṁ" vs vulgate "ukta"; "hanūmantam" vs vulgate "vākyam"; "aṅgadas" vs vulgate "hanūmantam"
+- **Sarga 57, Verse 45 (line 371) [Step 3]:** Letter/word difference vs vulgate #45 (97% match): "kaś" vs vulgate "kaścit"; "cit" vs vulgate "samō"; "samō" vs vulgate "vānara"
+- **Sarga 57, Verse 51 (line 418) [Step 3]:** Letter/word difference vs vulgate #49 (94% match): "cāpi" vs vulgate "ca"; "laṅkāyāḥ" vs vulgate "api"; "sītāyā" vs vulgate "lankāyāḥ"
+- **Sarga 57, Verse 52 (line 426) [Step 3]:** Letter/word difference vs vulgate #50 (93% match): "tatrāṅgadaḥ" vs vulgate "tatra"; "śrīmān" vs vulgate "angadaḥ"; "vānarair" vs vulgate "śrīmān"
+- **Sarga 57, Verse 53 (line 434) [Step 3]:** Letter/word difference vs vulgate #51 (94% match): "tathāṅgadēnāṅgadabaddhabāhunā" vs vulgate "tathā"; "mudā" vs vulgate "angadēna"; "tadādhyāsitam" vs vulgate "angada"
+- **Sarga 58, Verse 163 (line 1312) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 58, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "tatas" vs vulgate "tataḥ"; "mahēndrasya" vs vulgate "mahāindrasya"; "hanumatpramukhāḥ" vs vulgate "hanumat"
+- **Sarga 58, Verse 7 (line 54) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "niyuktas" vs vulgate "niyuktaḥ"; "tatas" vs vulgate "tataḥ"; "samprahr̥ṣṭatanūruhaḥ" vs vulgate "samprahr̥ṣṭa"
+- **Sarga 58, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "mahēndrāgrāt" vs vulgate "mahāindra"; "kham" vs vulgate "agrāt"; "āplutaḥ" vs vulgate "kham"
+- **Sarga 58, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #8 (96% match): "gacchataś" vs vulgate "gacchataḥ"; "vighnarūpam" vs vulgate "vighna"; "ivābhavat" vs vulgate "rūpam"
+- **Sarga 58, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "buddhir" vs vulgate "buddhiḥ"; "'yaṁ" vs vulgate "ayam"; "mayēti" vs vulgate "mayā"
+- **Sarga 58, Verse 12 (line 94) [Step 3]:** Letter/word difference vs vulgate #11 (97% match): "sūryasaṅkāśaṁ" vs vulgate "sūrya"; "vyaśīryata" vs vulgate "samkāśam"; "sahasradhā" vs vulgate "vyaśīryata"
+- **Sarga 58, Verse 13 (line 102) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "putrēti" vs vulgate "putra"; "madhurāṁ" vs vulgate "iti"; "bāṇīṁ" vs vulgate "madhurām"
+- **Sarga 58, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #18 (96% match): "girēr" vs vulgate "girēḥ"; "cāham" vs vulgate "ca"; "anujñātō" vs vulgate "aham"
+- **Sarga 58, Verse 20 (line 160) [Step 3]:** Letter/word difference vs vulgate #19 (99% match): "śśailō" vs vulgate "śailō"
+- **Sarga 58, Verse 21 (line 168) [Step 3]:** Letter/word difference vs vulgate #20 (96% match): "'haṁ" vs vulgate "aham"; "vēgēnābhyagamaṁ" vs vulgate "vēgēna"; "pathi" vs vulgate "abhyagamam"
+- **Sarga 58, Verse 22 (line 176) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "paśyāmy" vs vulgate "paśyāmi"; "nāgamātaram" vs vulgate "nāga"; "samudramadhyē" vs vulgate "mātaram"
+- **Sarga 58, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #22 (95% match): "pradiṣṭas" vs vulgate "pradiṣṭaḥ"; "amārair" vs vulgate "amāraiḥ"; "harisattamam" vs vulgate "hari"
+- **Sarga 58, Verse 24 (line 192) [Step 3]:** Letter/word difference vs vulgate #23 (97% match): "vivarṇavadanō" vs vulgate "vivarṇa"; "bhūtvā" vs vulgate "vadanō"; "vākyaṁ" vs vulgate "bhūtvā"
+- **Sarga 58, Verse 26 (line 208) [Step 3]:** Letter/word difference vs vulgate #25 (99% match): "'haṁ" vs vulgate "aham"; "rāmaśāsanāt" vs vulgate "rāma"; "∅" vs vulgate "śāsanāt"
+- **Sarga 58, Verse 27 (line 216) [Step 3]:** Letter/word difference vs vulgate #26 (98% match): "viṣayavāsini" vs vulgate "viṣaya"; "atha" vs vulgate "vāsini"; "vā" vs vulgate "athavā"
+- **Sarga 58, Verse 29 (line 232) [Step 3]:** Letter/word difference vs vulgate #28 (96% match): "nātivartēta" vs vulgate "na"; "kaś" vs vulgate "ativartēta"; "cid" vs vulgate "kaścit"
+- **Sarga 58, Verse 30 (line 240) [Step 3]:** Letter/word difference vs vulgate #29 (94% match): "'rdhaguṇavistārō" vs vulgate "ardha"; "babhūvāhaṁ" vs vulgate "guṇa"; "kṣaṇēna" vs vulgate "vistārō"
+- **Sarga 58, Verse 31 (line 248) [Step 3]:** Letter/word difference vs vulgate #30 (93% match): "tad" vs vulgate "tat"; "tv" vs vulgate "tu"; "hy" vs vulgate "hi"
+- **Sarga 58, Verse 32 (line 255) [Step 3]:** Letter/word difference vs vulgate #31 (96% match): "abhipatyāśu" vs vulgate "abhipatya"; "tad" vs vulgate "āśu"; "vaktraṁ" vs vulgate "tat"
+- **Sarga 58, Verse 34 (line 270) [Step 3]:** Letter/word difference vs vulgate #33 (96% match): "prītāsmi" vs vulgate "prītā"; "tava" vs vulgate "asmi"; "vānara" vs vulgate "tava"
+- **Sarga 58, Verse 35 (line 278) [Step 3]:** Letter/word difference vs vulgate #34 (96% match): "'ntarikṣaṁ" vs vulgate "antarikṣam"; "'haṁ" vs vulgate "aham"; "chāyā" vs vulgate "cāyā"
+- **Sarga 58, Verse 36 (line 286) [Step 3]:** Letter/word difference vs vulgate #35 (96% match): "'haṁ" vs vulgate "aham"; "vigatavēgas" vs vulgate "vigata"; "tu" vs vulgate "vēgaḥ"
+- **Sarga 58, Verse 37 (line 295) [Step 3]:** Letter/word difference vs vulgate #36 (99% match): "buddhir" vs vulgate "buddhiḥ"
+- **Sarga 58, Verse 38 (line 303) [Step 3]:** Letter/word difference vs vulgate #37 (99% match): "'drākṣam" vs vulgate "adrākṣam"
+- **Sarga 58, Verse 39 (line 311) [Step 3]:** Letter/word difference vs vulgate #38 (99% match): "'haṁ" vs vulgate "aham"
+- **Sarga 58, Verse 40 (line 319) [Step 3]:** Letter/word difference vs vulgate #39 (95% match): "kvāsi" vs vulgate "kva"; "gantā" vs vulgate "asi"; "mahākāya" vs vulgate "gantā"
+- **Sarga 58, Verse 41 (line 327) [Step 3]:** Letter/word difference vs vulgate #40 (97% match): "ity" vs vulgate "iti"; "pramāṇād" vs vulgate "pramāṇāt"
+- **Sarga 58, Verse 42 (line 335) [Step 3]:** Letter/word difference vs vulgate #41 (96% match): "tasyāś" vs vulgate "tasyāḥ"; "cāsyaṁ" vs vulgate "ca"; "mahad" vs vulgate "āsyam"
+- **Sarga 58, Verse 43 (line 343) [Step 3]:** Letter/word difference vs vulgate #42 (95% match): "'haṁ" vs vulgate "aham"; "nimiṣāntarāt" vs vulgate "nimiṣa"; "tasyā" vs vulgate "antarāt"
+- **Sarga 58, Verse 44 (line 351) [Step 3]:** Letter/word difference vs vulgate #43 (97% match): "visr̥ṣṭabhujā" vs vulgate "visr̥ṣṭa"; "bhīmā" vs vulgate "bhujā"; "papāta" vs vulgate "bhīmā"
+- **Sarga 58, Verse 53 (line 425) [Step 3]:** Letter/word difference vs vulgate #52 (99% match): "apaśyaṁs" vs vulgate "apaśyan"; "śōkasāgaram" vs vulgate "śōka"; "āsādya" vs vulgate "sāgaram"
+- **Sarga 58, Verse 54 (line 433) [Step 3]:** Letter/word difference vs vulgate #53 (97% match): "gr̥hōpavanam" vs vulgate "gr̥ha"; "uttamam" vs vulgate "upavanam"; "∅" vs vulgate "uttamam"
+- **Sarga 58, Verse 56 (line 449) [Step 3]:** Letter/word difference vs vulgate #55 (97% match): "adūrē" vs vulgate "adūrāt"; "śiṁśapāvr̥kṣāt" vs vulgate "śiṁśapā"; "paśyāmi" vs vulgate "vr̥kṣāt"
+- **Sarga 58, Verse 57 (line 456) [Step 3]:** Letter/word difference vs vulgate #56 (95% match): "kamalapatrākṣīm" vs vulgate "kamala"; "upavāsakr̥śānanām" vs vulgate "patra"; "tadēkavāsa" vs vulgate "akṣīm"
+- **Sarga 58, Verse 58 (line 464) [Step 3]:** Letter/word difference vs vulgate #57 (98% match): "rākṣasībhir" vs vulgate "rākṣasībhiḥ"; "krūrābhir" vs vulgate "krūrābhiḥ"
+- **Sarga 58, Verse 59 (line 468) [Step 3]:** Letter/word difference vs vulgate #58 (96% match): "māṁsaśōṇitabhakṣyābhir" vs vulgate "māṁsa"; "vyāghrībhir" vs vulgate "śōṇita"; "hariṇīṁ" vs vulgate "bhakṣyābhiḥ"
+- **Sarga 58, Verse 61 (line 486) [Step 3]:** Letter/word difference vs vulgate #60 (98% match): "rāvaṇā" vs vulgate "rāvaṇādvinivr̥ttārthā"; "dvinivr̥ttārthā" vs vulgate "martavyakr̥taniścayā"; "martavyakr̥tānniścayā" vs vulgate "kathañcinmr̥gaśābākṣī"
+- **Sarga 58, Verse 63 (line 502) [Step 3]:** Letter/word difference vs vulgate #62 (99% match): "halahalāśabdaṁ" vs vulgate "halahalā"; "kāñcīnūpuramiśritam" vs vulgate "śabdam"; "śr̥ṇōmy" vs vulgate "kāncī"
+- **Sarga 58, Verse 64 (line 510) [Step 3]:** Letter/word difference vs vulgate #63 (95% match): "'haṁ" vs vulgate "aham"; "paramōdvignaḥ" vs vulgate "parama"; "svarūpaṁ" vs vulgate "udvignaḥ"
+- **Sarga 58, Verse 65 (line 518) [Step 3]:** Letter/word difference vs vulgate #64 (96% match): "rāvaṇadārāś" vs vulgate "rāvaṇa"; "ca" vs vulgate "dārāḥ"; "rāvaṇaś" vs vulgate "ca"
+- **Sarga 58, Verse 66 (line 526) [Step 3]:** Letter/word difference vs vulgate #65 (93% match): "dr̥ṣṭvātha" vs vulgate "dr̥ṣṭvā"; "varārōhā" vs vulgate "atha"; "sītā" vs vulgate "varāarōhā"
+- **Sarga 58, Verse 67 (line 534) [Step 3]:** Letter/word difference vs vulgate #66 (98% match): "vīkṣamāṇāṁ" vs vulgate "vīkṣamāṇāmitastataḥ"; "tatastataḥ" vs vulgate "trāṇam"; "trāṇaṁ" vs vulgate "kiñcidapaśyantīm"
+- **Sarga 58, Verse 68 (line 543) [Step 3]:** Letter/word difference vs vulgate #67 (99% match): "paramaduḥkhitām" vs vulgate "parama"; "avākśirāḥ" vs vulgate "duhkhitām"; "prapatitō" vs vulgate "avāk"
+- **Sarga 58, Verse 69 (line 551) [Step 3]:** Letter/word difference vs vulgate #68 (93% match): "nābhinandasi" vs vulgate "na"; "garvitē" vs vulgate "abhinandasi"; "dvimāsānantaraṁ" vs vulgate "garvitē"
+- **Sarga 58, Verse 70 (line 559) [Step 3]:** Letter/word difference vs vulgate #69 (95% match): "ētac" vs vulgate "ētat"; "chrutvā" vs vulgate "śrutvā"; "vacas" vs vulgate "vacaḥ"
+- **Sarga 58, Verse 71 (line 567) [Step 3]:** Letter/word difference vs vulgate #70 (97% match): "rākṣasādhama" vs vulgate "rākṣasa"; "rāmasya" vs vulgate "adhama"; "bhāryām" vs vulgate "rāmasya"
+- **Sarga 58, Verse 72 (line 576) [Step 3]:** Letter/word difference vs vulgate #71 (95% match): "kiṁsvid" vs vulgate "kiṁsvit"; "tavānārya" vs vulgate "tava"; "yō" vs vulgate "anārya"
+- **Sarga 58, Verse 77 (line 619) [Step 3]:** Letter/word difference vs vulgate #76 (93% match): "mandōdarī" vs vulgate "manda"; "nāma" vs vulgate "udarī"; "tayā" vs vulgate "nāma"
+- **Sarga 58, Verse 88 (line 708) [Step 3]:** Letter/word difference vs vulgate #87 (99% match): "rāghavādrākṣasīgaṇam" vs vulgate "rāghavādrakṣasīgaṇam"; "vaidēhīṁ" vs vulgate "vaidēhīmētaddhi"; "ētaddhi" vs vulgate "mama"
+- **Sarga 58, Verse 89 (line 712) [Step 3]:** Letter/word difference vs vulgate #88 (99% match): "ssvapnō" vs vulgate "svapnō"
+- **Sarga 58, Verse 96 (line 770) [Step 3]:** Letter/word difference vs vulgate #94 (95% match): "prītis" vs vulgate "prītiḥ"; "tasyās" vs vulgate "tasyāḥ"; "tad" vs vulgate "tat"
+- **Sarga 58, Verse 97 (line 778) [Step 3]:** Letter/word difference vs vulgate #95 (96% match): "bhartus" vs vulgate "bhartuḥ"; "bhīmavikramaḥ" vs vulgate "bhīma"; "sugrīvō" vs vulgate "vikramaḥ"
+- **Sarga 58, Verse 98 (line 786) [Step 3]:** Letter/word difference vs vulgate #96 (94% match): "ihāgatam" vs vulgate "iha"; "bhartrāhaṁ" vs vulgate "āgatam"; "prahitas" vs vulgate "bhartrā"
+- **Sarga 58, Verse 100 (line 803) [Step 3]:** Letter/word difference vs vulgate #98 (96% match): "tad" vs vulgate "tat"; "tvayājñaptaṁ" vs vulgate "tvayā"; "dēvi" vs vulgate "ājñaptam"
+- **Sarga 58, Verse 101 (line 811) [Step 3]:** Letter/word difference vs vulgate #99 (95% match): "ētac" vs vulgate "ētat"; "chrutvā" vs vulgate "śrutvā"; "janakanandinī" vs vulgate "janaka"
+- **Sarga 58, Verse 103 (line 827) [Step 3]:** Letter/word difference vs vulgate #101 (97% match): "gr̥hyatāmayamuttamaḥ" vs vulgate "gr̥hyatāmayamttamaḥ"; "mahābāhuḥ" vs vulgate "mahābāhū"
+- **Sarga 58, Verse 105 (line 843) [Step 3]:** Letter/word difference vs vulgate #103 (94% match): "tatas" vs vulgate "tataḥ"; "praṇamyāhaṁ" vs vulgate "praṇamya"; "rājaputryai" vs vulgate "aham"
+- **Sarga 58, Verse 106 (line 851) [Step 3]:** Letter/word difference vs vulgate #104 (95% match): "punar" vs vulgate "punaḥ"; "ēvāha" vs vulgate "ēva"; "niścitya" vs vulgate "āha"
+- **Sarga 58, Verse 107 (line 859) [Step 3]:** Letter/word difference vs vulgate #105 (97% match): "śrutvaiva" vs vulgate "śrutvā"; "nacirāt" vs vulgate "ēva"; "tāv" vs vulgate "nacirāt"
+- **Sarga 58, Verse 108 (line 867) [Step 3]:** Letter/word difference vs vulgate #106 (95% match): "yady" vs vulgate "yadi"; "bhavēd" vs vulgate "bhavēt"; "ētad" vs vulgate "ētat"
+- **Sarga 58, Verse 109 (line 875) [Step 3]:** Letter/word difference vs vulgate #107 (96% match): "tac" vs vulgate "tat"; "chrutvā" vs vulgate "śrutvā"; "kāryaśēṣam" vs vulgate "kārya"
+- **Sarga 58, Verse 110 (line 883) [Step 3]:** Letter/word difference vs vulgate #108 (97% match): "'vardhata" vs vulgate "avardhata"; "kāyas" vs vulgate "kāyaḥ"; "parvatasannibhaḥ" vs vulgate "parvata"
+- **Sarga 58, Verse 111 (line 891) [Step 3]:** Letter/word difference vs vulgate #109 (98% match): "tad" vs vulgate "tat"; "vanaṣaṇḍaṁ" vs vulgate "vana"; "tu" vs vulgate "ṣaṇḍam"
+- **Sarga 58, Verse 112 (line 899) [Step 3]:** Letter/word difference vs vulgate #110 (97% match): "tatas" vs vulgate "tataḥ"; "rāvaṇāyācacakṣirē" vs vulgate "rāvaṇāya"; "∅" vs vulgate "ācacakṣirē"
+- **Sarga 58, Verse 113 (line 907) [Step 3]:** Letter/word difference vs vulgate #111 (99% match): "hy" vs vulgate "hi"
+- **Sarga 58, Verse 114 (line 915) [Step 3]:** Letter/word difference vs vulgate #112 (95% match): "durbuddhēs" vs vulgate "durbuddhēḥ"; "rājēndra" vs vulgate "rāja"; "tava" vs vulgate "indra"
+- **Sarga 58, Verse 115 (line 923) [Step 3]:** Letter/word difference vs vulgate #113 (93% match): "tac" vs vulgate "tat"; "chrutvā" vs vulgate "śrutvā"; "rākṣasēndrēṇa" vs vulgate "rākṣasa"
+- **Sarga 58, Verse 116 (line 931) [Step 3]:** Letter/word difference vs vulgate #114 (97% match): "aśītisāhasraṁ" vs vulgate "aśīti"; "śūlamudgarapāṇinām" vs vulgate "sāhasram"; "mayā" vs vulgate "śūla"
+- **Sarga 58, Verse 117 (line 939) [Step 3]:** Letter/word difference vs vulgate #115 (99% match): "hataśēṣā" vs vulgate "hata"; "yē" vs vulgate "śēṣā"; "tē" vs vulgate "yē"
+- **Sarga 58, Verse 123 (line 988) [Step 3]:** Letter/word difference vs vulgate #121 (99% match): "mantriputrān" vs vulgate "mantri"; "hatāñ" vs vulgate "putrān"; "śrutvā" vs vulgate "hatān"
+- **Sarga 58, Verse 126 (line 1013) [Step 3]:** Letter/word difference vs vulgate #124 (96% match): "pādayōś" vs vulgate "pādayōḥ"; "carmāsinaṁ" vs vulgate "carma"; "śataguṇaṁ" vs vulgate "asinam"
+- **Sarga 58, Verse 132 (line 1060) [Step 3]:** Letter/word difference vs vulgate #130 (96% match): "sambhāṣitaś" vs vulgate "sambhāṣitaḥ"; "cāhaṁ" vs vulgate "ca"; "rāvaṇēna" vs vulgate "aham"
+- **Sarga 58, Verse 133 (line 1068) [Step 3]:** Letter/word difference vs vulgate #131 (96% match): "pr̥ṣṭaś" vs vulgate "pr̥ṣṭaḥ"; "laṅkāgamanaṁ" vs vulgate "lankā"; "rākṣasānāṁ" vs vulgate "gamanam"
+- **Sarga 58, Verse 134 (line 1076) [Step 3]:** Letter/word difference vs vulgate #132 (93% match): "asyāhaṁ" vs vulgate "asya"; "darśanākāṅkṣī" vs vulgate "aham"; "prāptas" vs vulgate "darśana"
+- **Sarga 58, Verse 135 (line 1084) [Step 3]:** Letter/word difference vs vulgate #133 (97% match): "rāmadūtaṁ" vs vulgate "rāma"; "ca" vs vulgate "dūtam"; "māṁ" vs vulgate "ca"
+- **Sarga 58, Verse 137 (line 1099) [Step 3]:** Letter/word difference vs vulgate #134 (95% match): "pathyam" vs vulgate "pathyamuvāca"; "ivāśanam" vs vulgate "ca"
+- **Sarga 58, Verse 139 (line 1116) [Step 3]:** Letter/word difference vs vulgate #136 (99% match): "sāhāyyahētōr" vs vulgate "sāhāyya"; "mē" vs vulgate "hētōḥ"; "samayaṁ" vs vulgate "mē"
+- **Sarga 58, Verse 140 (line 1124) [Step 3]:** Letter/word difference vs vulgate #137 (99% match): "sāhāyyahētōrmē" vs vulgate "sāhayyahētōrmē"
+- **Sarga 58, Verse 141 (line 1132) [Step 3]:** Letter/word difference vs vulgate #138 (99% match): "hr̥tarājyēna" vs vulgate "hr̥ta"; "sugrīvēṇa" vs vulgate "rājyēna"; "saha" vs vulgate "sugrīvēṇa"
+- **Sarga 58, Verse 143 (line 1149) [Step 3]:** Letter/word difference vs vulgate #140 (96% match): "sarvātmanā" vs vulgate "sarva"; "tv" vs vulgate "ātmanā"; "iha" vs vulgate "tu"
+- **Sarga 58, Verse 147 (line 1181) [Step 3]:** Letter/word difference vs vulgate #144 (96% match): "'ham" vs vulgate "aham"; "raudrakarmaṇā" vs vulgate "raudra"; "matprabhāvamavijñāya" vs vulgate "karmaṇā"
+- **Sarga 58, Verse 148 (line 1189) [Step 3]:** Letter/word difference vs vulgate #145 (99% match): "rākṣasarājō" vs vulgate "rākṣasa"; "'sau" vs vulgate "rājō"; "yācitō" vs vulgate "asau"
+- **Sarga 58, Verse 149 (line 1197) [Step 3]:** Letter/word difference vs vulgate #146 (99% match): "mārgassaṁsēvyatē" vs vulgate "mārgaḥ"; "tvayā" vs vulgate "saṁsēvyatē"; "∅" vs vulgate "tvayā"
+- **Sarga 58, Verse 150 (line 1205) [Step 3]:** Letter/word difference vs vulgate #147 (99% match): "dūtavadhyā" vs vulgate "dūta"; "na" vs vulgate "vadhyā"; "dr̥ṣṭā" vs vulgate "na"
+- **Sarga 58, Verse 152 (line 1222) [Step 3]:** Letter/word difference vs vulgate #149 (96% match): "vibhīṣaṇēnaivam" vs vulgate "vibhīṣaṇēna"; "uktō" vs vulgate "ēvam"; "rāvaṇaḥ" vs vulgate "uktō"
+- **Sarga 58, Verse 153 (line 1230) [Step 3]:** Letter/word difference vs vulgate #150 (95% match): "tatas" vs vulgate "tataḥ"; "tasya" vs vulgate "stasya"; "śaṇavalkaiś" vs vulgate "śaṇa"
+- **Sarga 58, Verse 154 (line 1238) [Step 3]:** Letter/word difference vs vulgate #151 (96% match): "siddhasannāhās" vs vulgate "siddha"; "tatas" vs vulgate "samnāhāḥ"; "tē" vs vulgate "tataḥ"
+- **Sarga 59, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (97% match): "ētad" vs vulgate "ētat"; "mārutātmajaḥ" vs vulgate "māruta"; "bhūyaḥ" vs vulgate "ātmajaḥ"
+- **Sarga 59, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (93% match): "rāghavōdyōgaḥ" vs vulgate "rāghava"; "sugrīvasya" vs vulgate "udyōgaḥ"; "ca" vs vulgate "sugrīvasya"
+- **Sarga 59, Verse 8 (line 64) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "ssahitō" vs vulgate "sahitō"; "vīraiḥ" vs vulgate "vīrairbalavadbhiḥ"; "balavadbhiḥ" vs vulgate "kr̥tātmabhiḥ"
+- **Sarga 59, Verse 9 (line 73) [Step 3]:** Letter/word difference vs vulgate #9 (97% match): "sapurassaram" vs vulgate "sapuraḥsaram"; "sahaputtraṁ" vs vulgate "sahaputram"
+- **Sarga 59, Verse 10 (line 81) [Step 3]:** Letter/word difference vs vulgate #10 (96% match): "brāhmamaindraṁ" vs vulgate "brahmamaindram"; "śakrajitō'strāṇi" vs vulgate "śakrajōtō'"; "durnirīkṣāṇi" vs vulgate "straṇi"
+- **Sarga 59, Verse 11 (line 89) [Step 3]:** Letter/word difference vs vulgate #11 (92% match): "vadhiṣyāmi" vs vulgate "vidhaṣyāmi"; "rākṣasān" vs vulgate "rāvaṇam"
+- **Sarga 59, Verse 17 (line 138) [Step 3]:** Letter/word difference vs vulgate #17 (97% match): "mahābhāgau" vs vulgate "mahābhāgāvētau"; "ētau" vs vulgate "plavagasattamau"; "plavagasattamau" vs vulgate "ētayōḥ"
+- **Sarga 59, Verse 18 (line 146) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "pitāmahavarōtsēkāt" vs vulgate "pitāmahavarōtsēkātparamam"; "paramaṁ" vs vulgate "darpamāsthitau"; "darpamāsthitau" vs vulgate "amr̥taprāśanāvētau"
+- **Sarga 59, Verse 21 (line 170) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "ētāvēva" vs vulgate "ētāvēna"
+- **Sarga 59, Verse 22 (line 178) [Step 3]:** Letter/word difference vs vulgate #22 (99% match): "viśrāvitaṁ" vs vulgate "viśrāvita"
+- **Sarga 59, Verse 25 (line 202) [Step 3]:** Letter/word difference vs vulgate #25 (96% match): "aśōkavanikāmadhyē" vs vulgate "aśōka"; "rāvaṇasya" vs vulgate "vanikā"; "durātmanaḥ" vs vulgate "madhyē"
+- **Sarga 59, Verse 26 (line 210) [Step 3]:** Letter/word difference vs vulgate #26 (97% match): "śōkasantāpakarśitā" vs vulgate "śōka"; "mēghalēkhāparivr̥tā" vs vulgate "samtāpa"; "candralēkhēva" vs vulgate "karśitā"
+- **Sarga 59, Verse 28 (line 226) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "sarvātmanā" vs vulgate "sarva"; "śubhā" vs vulgate "ātmanā"; "ananyacittā" vs vulgate "śubhā"
+- **Sarga 61, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "vanaukasaḥ" vs vulgate "vana"; "aṅgadapramukhā" vs vulgate "ōkasaḥ"; "vīrā" vs vulgate "angada"
+- **Sarga 61, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (93% match): "prītimantas" vs vulgate "prītimantaḥ"; "vāyuputrapuraḥsarāḥ" vs vulgate "vāyu"; "mahēndrāgraṁ" vs vulgate "putra"
+- **Sarga 61, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (97% match): "mērumandarasaṅkāśā" vs vulgate "mēru"; "mattā" vs vulgate "mandara"; "iva" vs vulgate "samkāśā"
+- **Sarga 61, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (99% match): "bhūtais" vs vulgate "bhūtaiḥ"
+- **Sarga 61, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (93% match): "cārthanirvr̥ttiṁ" vs vulgate "ca"; "bhartuś" vs vulgate "artha"; "ca" vs vulgate "nirvr̥ttim"
+- **Sarga 61, Verse 7 (line 55) [Step 3]:** Letter/word difference vs vulgate #7 (93% match): "tatas" vs vulgate "tataḥ"; "kānanaukṣakaḥ" vs vulgate "kānana"; "nandanōpamam" vs vulgate "ōksakaḥ"
+- **Sarga 61, Verse 8 (line 63) [Step 3]:** Letter/word difference vs vulgate #8 (98% match): "madhuvanaṁ" vs vulgate "madhu"; "nāma" vs vulgate "vanam"; "sugrīvasyābhirakṣitam" vs vulgate "nāma"
+- **Sarga 61, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #9 (99% match): "yad" vs vulgate "yat"; "dadhimukhaḥ" vs vulgate "dadhi"; "kapiḥ" vs vulgate "mukhaḥ"
+- **Sarga 61, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (93% match): "tad" vs vulgate "tat"; "paramōtkaṭāḥ" vs vulgate "parama"; "vānarā" vs vulgate "utkaṭāḥ"
+- **Sarga 61, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "tatas" vs vulgate "tataḥ"; "madhuvanaṁ" vs vulgate "madhu"; "mahat" vs vulgate "vanam"
+- **Sarga 61, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "kumāras" vs vulgate "kumāraḥ"; "jāmbavatpramukhān" vs vulgate "jāmbavat"; "kapīn" vs vulgate "pramukhān"
+- **Sarga 61, Verse 15 (line 119) [Step 3]:** Letter/word difference vs vulgate #13 (92% match): "tataś" vs vulgate "tataḥ"; "cānumatāḥ" vs vulgate "ca"; "sarvē" vs vulgate "anumatāḥ"
+- **Sarga 61, Verse 16 (line 127) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "kē" vs vulgate "kēcit"; "cit" vs vulgate "praṇamanti"; "praṇamanti" vs vulgate "kēcin"
+- **Sarga 61, Verse 17 (line 135) [Step 3]:** Letter/word difference vs vulgate #15 (92% match): "kēcidupāśrayantē" vs vulgate "kēcit"; "parasparaṁ" vs vulgate "upāśrayantē"; "kēcidupākramantē" vs vulgate "parasparam"
+- **Sarga 61, Verse 19 (line 156) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "gāyantamanyaḥ" vs vulgate "gāyantam"; "prahasannupaiti" vs vulgate "anyaḥ"; "hasantamanyaḥ" vs vulgate "prahasann"
+- **Sarga 61, Verse 20 (line 167) [Step 3]:** Letter/word difference vs vulgate #18 (92% match): "tatkapisainyamāsīt" vs vulgate "tat"; "madhuprasānōtkaṭa" vs vulgate "kapi"; "sattvacēṣṭam" vs vulgate "sainyam"
+- **Sarga 61, Verse 21 (line 178) [Step 3]:** Letter/word difference vs vulgate #19 (96% match): "tatparibhakṣyamāṇam" vs vulgate "tat"; "drumāṁśca" vs vulgate "paribhakṣyamāṇam"; "vidhvaṁsitapatrapuṣpān" vs vulgate "drumān"
+- **Sarga 61, Verse 23 (line 200) [Step 3]:** Letter/word difference vs vulgate #21 (96% match): "asakta" vs vulgate "asaktam"; "manyāṁśca" vs vulgate "anyān"; "talairjaghāna" vs vulgate "ca"
+- **Sarga 61, Verse 25 (line 223) [Step 3]:** Letter/word difference vs vulgate #23 (93% match): "nakhaistudantō" vs vulgate "nakhaiḥ"; "daśanairdaśantaḥ" vs vulgate "tudantō"; "talaiśca" vs vulgate "daśanaiḥ"
+- **Sarga 62, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "hariśrēṣṭhō" vs vulgate "hari"; "hanūmān" vs vulgate "śrēṣṭhō"; "vānararṣabhaḥ" vs vulgate "hanūmān"
+- **Sarga 62, Verse 7 (line 49) [Step 3]:** Letter/word difference vs vulgate #7 (99% match): "ssarvē" vs vulgate "sarvē"
+- **Sarga 62, Verse 10 (line 75) [Step 3]:** Letter/word difference vs vulgate #10 (95% match): "kē" vs vulgate "kēcit"; "cit" vs vulgate "pītvā"; "pītvāpavidhyanti" vs vulgate "apavidhyanti"
+- **Sarga 62, Verse 11 (line 84) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "vr̥kṣamūlēṣu" vs vulgate "vr̥kṣa"; "śākhāṁ" vs vulgate "mūlēṣu"; "gr̥hya" vs vulgate "śākhām"
+- **Sarga 62, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (94% match): "unmattabhūtāḥ" vs vulgate "unmatta"; "plavagā" vs vulgate "bhūtāḥ"; "madhumattāś" vs vulgate "plavagā"
+- **Sarga 62, Verse 14 (line 109) [Step 3]:** Letter/word difference vs vulgate #14 (99% match): "kēciddhasantyanyē" vs vulgate "kēcirdhasantyanyē"
+- **Sarga 62, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #15 (94% match): "'py" vs vulgate "api"; "madhupālāḥ" vs vulgate "madhu"; "syuḥ" vs vulgate "pālāḥ"
+- **Sarga 62, Verse 16 (line 126) [Step 3]:** Letter/word difference vs vulgate #16 (95% match): "jānubhiś" vs vulgate "jānubhiḥ"; "prakr̥ṣṭāś" vs vulgate "prakr̥ṣṭāḥ"; "dēvamārgaṁ" vs vulgate "dēva"
+- **Sarga 62, Verse 17 (line 134) [Step 3]:** Letter/word difference vs vulgate #17 (99% match): "dattavarair" vs vulgate "datta"; "hataṁ" vs vulgate "varaiḥ"; "madhuvanaṁ" vs vulgate "hatam"
+- **Sarga 62, Verse 18 (line 142) [Step 3]:** Letter/word difference vs vulgate #18 (99% match): "dadhimukhaḥ" vs vulgate "dadhi"; "kruddhō" vs vulgate "mukhaḥ"; "vanapas" vs vulgate "kruddhō"
+- **Sarga 62, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #19 (95% match): "ētāgacchata" vs vulgate "iha"; "gacchāmō" vs vulgate "āgacchata"; "vānarān" vs vulgate "gacchāmō"
+- **Sarga 62, Verse 20 (line 159) [Step 3]:** Letter/word difference vs vulgate #20 (95% match): "dadhimukhasyēdaṁ" vs vulgate "dadhi"; "vacanaṁ" vs vulgate "mukhasya"; "vānararṣabhāḥ" vs vulgate "idam"
+- **Sarga 62, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #21 (99% match): "caiṣāṁ" vs vulgate "ca"; "dadhimukhaḥ" vs vulgate "ēṣām"; "pragr̥hya" vs vulgate "dadhi"
+- **Sarga 62, Verse 23 (line 183) [Step 3]:** Letter/word difference vs vulgate #23 (97% match): "svāmivacanaṁ" vs vulgate "svāmi"; "vīrā" vs vulgate "vacanam"; "hr̥dayēṣv" vs vulgate "vīrā"
+- **Sarga 62, Verse 24 (line 191) [Step 3]:** Letter/word difference vs vulgate #24 (96% match): "vr̥kṣasthāṁś" vs vulgate "vr̥kṣasthān"; "talasthāṁś" vs vulgate "talasthān"; "baladarpitān" vs vulgate "bala"
+- **Sarga 62, Verse 25 (line 200) [Step 3]:** Letter/word difference vs vulgate #25 (99% match): "dadhimukhaṁ" vs vulgate "dadhi"; "kruddhaṁ" vs vulgate "mukham"; "vānarapuṅgavāḥ" vs vulgate "kruddham"
+- **Sarga 62, Verse 26 (line 208) [Step 3]:** Letter/word difference vs vulgate #26 (99% match): "'ṅgadaḥ" vs vulgate "angadaḥ"
+- **Sarga 62, Verse 28 (line 225) [Step 3]:** Letter/word difference vs vulgate #28 (96% match): "bhagnabāhur" vs vulgate "bhagna"; "vimukhō" vs vulgate "bāhuḥ"; "vihvalaḥ" vs vulgate "vimukhō"
+- **Sarga 62, Verse 29 (line 233) [Step 3]:** Letter/word difference vs vulgate #29 (99% match): "saṅkr̥ddhō" vs vulgate "samkruddhō"
+- **Sarga 62, Verse 32 (line 258) [Step 3]:** Letter/word difference vs vulgate #32 (98% match): "caivāṅgadē" vs vulgate "caiva"; "dōṣaṁ" vs vulgate "angadē"; "śrāvayiṣyāmi" vs vulgate "dōṣam"
+- **Sarga 62, Verse 33 (line 266) [Step 3]:** Letter/word difference vs vulgate #33 (97% match): "madhuvanaṁ" vs vulgate "madhu"; "hy" vs vulgate "vanam"; "ētat" vs vulgate "hi"
+- **Sarga 62, Verse 34 (line 275) [Step 3]:** Letter/word difference vs vulgate #34 (99% match): "madhulubdhān" vs vulgate "madhu"; "gatāyuṣaḥ" vs vulgate "lubdhān"; "ghātayiṣyati" vs vulgate "gata"
+- **Sarga 62, Verse 35 (line 283) [Step 3]:** Letter/word difference vs vulgate #35 (97% match): "hy" vs vulgate "hi"; "nr̥pājñā" vs vulgate "nr̥pa"; "paribhāvinaḥ" vs vulgate "ājñā"
+- **Sarga 62, Verse 36 (line 291) [Step 3]:** Letter/word difference vs vulgate #36 (97% match): "dadhimukhō" vs vulgate "dadhi"; "vanapālān" vs vulgate "mukhō"; "mahābalaḥ" vs vulgate "vana"
+- **Sarga 62, Verse 37 (line 299) [Step 3]:** Letter/word difference vs vulgate #37 (94% match): "nimēṣāntaramātrēṇa" vs vulgate "nimēṣa"; "sa" vs vulgate "antara"; "hi" vs vulgate "mātrēṇa"
+- **Sarga 62, Verse 39 (line 315) [Step 3]:** Letter/word difference vs vulgate #39 (95% match): "sarvais" vs vulgate "sarvaiḥ"; "harir" vs vulgate "hariḥ"; "dadhimukhaḥ" vs vulgate "dadhi"
+- **Sarga 62, Verse 40 (line 323) [Step 3]:** Letter/word difference vs vulgate #40 (98% match): "dīnavadanō" vs vulgate "dīna"; "bhūtvā" vs vulgate "vadanō"; "kr̥tvā" vs vulgate "bhūtvā"
+- **Sarga 63, Verse 19 (line 154) [Step 1]:** Half-verse ends with "ṁ" before danda (should normally be "m")
+- **Sarga 63, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (93% match): "vānararṣabhaḥ" vs vulgate "vānara"; "dr̥ṣṭvaivōdvignahr̥dayō" vs vulgate "r̥ṣabhaḥ"; "vākyam" vs vulgate "dr̥ṣṭvā"
+- **Sarga 63, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (94% match): "uttiṣṭhōttiṣṭha" vs vulgate "uttiṣṭha"; "kasmāt" vs vulgate "uttiṣṭha"; "tvaṁ" vs vulgate "kasmāt"
+- **Sarga 63, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #3 (92% match): "samaśvāsitas" vs vulgate "tu"; "tēna" vs vulgate "viśvāsitaḥ"; "sugrīvēṇa" vs vulgate "tēna"
+- **Sarga 63, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #4 (96% match): "naivarkṣarajasā" vs vulgate "na"; "rājan" vs vulgate "ēva"; "na" vs vulgate "r̥kṣa"
+- **Sarga 63, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "pradharṣitāś" vs vulgate "pradharṣitāḥ"; "caiva" vs vulgate "ca"; "vāritā" vs vulgate "ēva"
+- **Sarga 63, Verse 8 (line 62) [Step 3]:** Letter/word difference vs vulgate #6 (95% match): "atrāpavidhyanti" vs vulgate "atra"; "bhakṣayanti" vs vulgate "apavidhyanti"; "tathāparē" vs vulgate "bhakṣayanti"
+- **Sarga 63, Verse 9 (line 71) [Step 3]:** Letter/word difference vs vulgate #7 (98% match): "saṁrabdhatarās" vs vulgate "samrabdhatarāḥ"; "kruddhair" vs vulgate "kruddhaiḥ"; "vānarapuṅgavaiḥ" vs vulgate "vānara"
+- **Sarga 63, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "pāṇibhir" vs vulgate "pāṇibhiḥ"; "kē" vs vulgate "kēcit"; "cit" vs vulgate "kēcij"
+- **Sarga 63, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "śūrās" vs vulgate "śūrāḥ"; "madhuvanaṁ" vs vulgate "madhu"; "caiva" vs vulgate "vanam"
+- **Sarga 63, Verse 13 (line 103) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "vānararṣabham" vs vulgate "vānara"; "apr̥cchat" vs vulgate "r̥ṣabham"; "taṁ" vs vulgate "apr̥cchat"
+- **Sarga 63, Verse 14 (line 111) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "cārtham" vs vulgate "ca"; "abhinirdiśya" vs vulgate "artham"; "duḥkhitō" vs vulgate "abhinirdiśya"
+- **Sarga 63, Verse 15 (line 119) [Step 3]:** Letter/word difference vs vulgate #13 (96% match): "uktas" vs vulgate "uktaḥ"; "pratyuvācēdaṁ" vs vulgate "pratyuvāca"; "vākyaṁ" vs vulgate "idam"
+- **Sarga 63, Verse 16 (line 127) [Step 3]:** Letter/word difference vs vulgate #14 (98% match): "dadhimukhaḥ" vs vulgate "dadhi"; "kapiḥ" vs vulgate "mukhaḥ"; "aṅgadapramukhair" vs vulgate "kapiḥ"
+- **Sarga 63, Verse 17 (line 135) [Step 3]:** Letter/word difference vs vulgate #15 (99% match): "dakṣiṇāmāśāṁ" vs vulgate "dakṣiṇāmāśāmāgatairharipuṅgavaiḥ"; "āgatairharipuṅgavaiḥ" vs vulgate "na"; "naiṣām" vs vulgate "ēṣām"
+- **Sarga 63, Verse 20 (line 161) [Step 3]:** Letter/word difference vs vulgate #18 (95% match): "hy" vs vulgate "hi"; "'sya" vs vulgate "asya"; "kāryasiddhir" vs vulgate "kārya"
+- **Sarga 63, Verse 32 (line 268) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "hanumatpradhānān" vs vulgate "hanumat"; "śākhāmr̥gāṁs" vs vulgate "pradhānān"; "tān" vs vulgate "śākhā"
+- **Sarga 63, Verse 33 (line 277) [Step 3]:** Letter/word difference vs vulgate #29 (98% match): "ssaṁhr̥ṣṭaiḥ" vs vulgate "samhr̥ṣṭaiḥ"; "bāhvōrāsannāṁ" vs vulgate "bāhvōōrāsannām"; "sō'" vs vulgate "sō'timātram"
+- **Sarga 64, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (96% match): "sugrīvēṇaivam" vs vulgate "sugrīvēṇa"; "uktas" vs vulgate "ēvam"; "tu" vs vulgate "uktaḥ"
+- **Sarga 64, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "śūrair" vs vulgate "śūraiḥ"; "ēvōtpapāta" vs vulgate "ēva"; "ha" vs vulgate "utpapāta"
+- **Sarga 64, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #3 (98% match): "madhuvanaṁ" vs vulgate "madhu"; "dadarśa" vs vulgate "vanam"; "hariyūthapān" vs vulgate "dadarśa"
+- **Sarga 64, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #4 (95% match): "upāgamad" vs vulgate "upāgamat"; "karapuṭāñjalim" vs vulgate "kara"; "uvāca" vs vulgate "puṭa"
+- **Sarga 64, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #5 (95% match): "yad" vs vulgate "yat"; "ēbhir" vs vulgate "ēbhiḥ"; "ajñānād" vs vulgate "ajñānāt"
+- **Sarga 64, Verse 16 (line 134) [Step 3]:** Letter/word difference vs vulgate #13 (99% match): "hariyūthapāḥ" vs vulgate "hari"; "tathāsmi" vs vulgate "yūthapāḥ"; "kartā" vs vulgate "tathā"
+- **Sarga 64, Verse 17 (line 142) [Step 3]:** Letter/word difference vs vulgate #14 (95% match): "nājñāpayitum" vs vulgate "na"; "īśō" vs vulgate "ājñāpayitum"; "'haṁ" vs vulgate "īśō"
+- **Sarga 64, Verse 18 (line 151) [Step 3]:** Letter/word difference vs vulgate #15 (94% match): "bruvataś" vs vulgate "bruvataḥ"; "cāṅgadaś" vs vulgate "ca"; "caivaṁ" vs vulgate "angadaḥ"
+- **Sarga 64, Verse 19 (line 159) [Step 3]:** Letter/word difference vs vulgate #16 (97% match): "vānararṣabha" vs vulgate "vānara"; "aiśvaryamadamattō" vs vulgate "r̥ṣabha"; "hi" vs vulgate "aiśvarya"
+- **Sarga 64, Verse 21 (line 175) [Step 3]:** Letter/word difference vs vulgate #18 (97% match): "prāptās" vs vulgate "prāptāḥ"; "kr̥takṣaṇāḥ" vs vulgate "kr̥ta"; "sa" vs vulgate "kṣaṇāḥ"
+- **Sarga 64, Verse 22 (line 183) [Step 3]:** Letter/word difference vs vulgate #19 (95% match): "hy" vs vulgate "hi"; "anuktair" vs vulgate "anuktaiḥ"; "haribhir" vs vulgate "haribhiḥ"
+- **Sarga 64, Verse 23 (line 191) [Step 3]:** Letter/word difference vs vulgate #20 (99% match): "ity" vs vulgate "iti"; "mahītalāt" vs vulgate "mahī"; "∅" vs vulgate "talāt"
+- **Sarga 64, Verse 24 (line 199) [Step 3]:** Letter/word difference vs vulgate #21 (94% match): "hariyūthapāḥ" vs vulgate "hari"; "kr̥tvākāśaṁ" vs vulgate "yūthapāḥ"; "nirākāśaṁ" vs vulgate "kr̥tvā"
+- **Sarga 64, Verse 25 (line 207) [Step 3]:** Letter/word difference vs vulgate #22 (94% match): "'mbaraṁ" vs vulgate "ambaram"; "sahasōtpatya" vs vulgate "sahasā"; "vēgavantaḥ" vs vulgate "utpatya"
+- **Sarga 64, Verse 29 (line 237) [Step 3]:** Letter/word difference vs vulgate #25 (99% match): "matsakāśam" vs vulgate "mat"; "āgacchēt" vs vulgate "sakāśam"; "kr̥tyē" vs vulgate "āgacchēt"
+- **Sarga 64, Verse 30 (line 246) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "yady" vs vulgate "yadi"; "apy" vs vulgate "api"; "akr̥takr̥tyānām" vs vulgate "akr̥ta"
+- **Sarga 64, Verse 31 (line 254) [Step 3]:** Letter/word difference vs vulgate #27 (95% match): "pitr̥paitāmahaṁ" vs vulgate "pitr̥"; "caitat" vs vulgate "paitāmaham"; "pūrvakair" vs vulgate "ca"
+- **Sarga 64, Verse 32 (line 263) [Step 3]:** Letter/word difference vs vulgate #28 (97% match): "cānyēna" vs vulgate "ca"; "hanūmatā" vs vulgate "anyēna"; "∅" vs vulgate "hanūmatā"
+- **Sarga 65, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (99% match): "yuvarājaṁ" vs vulgate "yuva"; "puraskr̥tya" vs vulgate "rājam"; "sugrīvam" vs vulgate "puraḥ"
+- **Sarga 65, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (92% match): "rāvaṇāntaḥpurē" vs vulgate "rāvaṇa"; "rōdhaṁ" vs vulgate "antaḥ"; "rākṣasībhiś" vs vulgate "purē"
+- **Sarga 65, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (95% match): "ētad" vs vulgate "ētat"; "rāmas" vs vulgate "rāmaḥ"; "tūttaram" vs vulgate "tu"
+- **Sarga 65, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (97% match): "rāmasannidhau" vs vulgate "rāma"; "cōdayanti" vs vulgate "samnidhau"; "hanūmantaṁ" vs vulgate "cōdayanti"
+- **Sarga 65, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "rāvaṇāntaḥpurē" vs vulgate "rāvaṇa"; "satī" vs vulgate "antaḥ"; "∅" vs vulgate "purē"
+- **Sarga 65, Verse 12 (line 95) [Step 3]:** Letter/word difference vs vulgate #11 (99% match): "manōratham" vs vulgate "manō"; "dr̥ṣṭā" vs vulgate "ratham"; "mē" vs vulgate "dr̥ṣṭā"
+- **Sarga 65, Verse 14 (line 114) [Step 3]:** Letter/word difference vs vulgate #13 (97% match): "rāvaṇāntaḥpurē" vs vulgate "rāvaṇa"; "ruddhvā" vs vulgate "antaḥ"; "rākṣasībhiḥ" vs vulgate "purē"
+- **Sarga 65, Verse 16 (line 134) [Step 3]:** Letter/word difference vs vulgate #15 (98% match): "kathaṁ" vs vulgate "kathañcit"; "cit" vs vulgate "kākutstha"; "kākutstha" vs vulgate "tvan"
+- **Sarga 65, Verse 18 (line 153) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "rāmasugrīvasakhyaṁ" vs vulgate "rāma"; "ca" vs vulgate "sugrīva"; "śrutvā" vs vulgate "sakhyam"
+- **Sarga 65, Verse 19 (line 162) [Step 3]:** Letter/word difference vs vulgate #18 (97% match): "janakanandinī" vs vulgate "janaka"; "ugrēṇa" vs vulgate "nandinī"; "tapasā" vs vulgate "ugrēṇa"
+- **Sarga 65, Verse 20 (line 170) [Step 3]:** Letter/word difference vs vulgate #19 (98% match): "yathāvr̥ttaṁ" vs vulgate "yathā"; "tavāntikē" vs vulgate "vr̥ttam"; "citrakūṭē" vs vulgate "tava"
+- **Sarga 65, Verse 21 (line 178) [Step 3]:** Letter/word difference vs vulgate #20 (95% match): "vijñāpyaś" vs vulgate "vijñāpyaḥ"; "vāyusuta" vs vulgate "vāyu"; "tvayā" vs vulgate "suta"
+- **Sarga 65, Verse 22 (line 186) [Step 3]:** Letter/word difference vs vulgate #21 (94% match): "ayañcāsmai" vs vulgate "ayam"; "pradātavyaṁ" vs vulgate "ca"; "yatnāt" vs vulgate "asmai"
+- **Sarga 66, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "daśarathātmajaḥ" vs vulgate "daśaratha"; "taṁ" vs vulgate "ātmajaḥ"; "maṇiṁ" vs vulgate "tam"
+- **Sarga 66, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (96% match): "snēhād" vs vulgate "snēhāt"; "mamāpi" vs vulgate "mama"; "hr̥dayaṁ" vs vulgate "api"
+- **Sarga 66, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (96% match): "maṇiśrēṣṭhaṁ" vs vulgate "maṇi"; "tathā" vs vulgate "śrēṣṭham"; "tātasya" vs vulgate "tathā"
+- **Sarga 66, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (94% match): "adyāsya" vs vulgate "asya"; "darśanēnāhaṁ" vs vulgate "darśanēna"; "prāptāṁ" vs vulgate "aham"
+- **Sarga 66, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (97% match): "parāsum" vs vulgate "pipāsum"; "vākyavāriṇā" vs vulgate "vākya"; "∅" vs vulgate "vāriṇā"
+- **Sarga 66, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (96% match): "itas" vs vulgate "itaḥ"; "duḥkhataraṁ" vs vulgate "duhkhataram"; "yad" vs vulgate "yat"
+- **Sarga 66, Verse 10 (line 76) [Step 3]:** Letter/word difference vs vulgate #10 (97% match): "asitēkṣaṇām" vs vulgate "asita"; "∅" vs vulgate "īkṣaṇām"
+- **Sarga 66, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (99% match): "bhayāvahānāṁ" vs vulgate "bhaya"; "ghōrāṇāṁ" vs vulgate "āvahānām"; "madhyē" vs vulgate "ghōrāṇām"
+- **Sarga 66, Verse 13 (line 101) [Step 3]:** Letter/word difference vs vulgate #13 (94% match): "śāradas" vs vulgate "śāradaḥ"; "timirōnmukhō" vs vulgate "timira"; "nūnaṁ" vs vulgate "unmukhō"
+- **Sarga 66, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (97% match): "hanumaṁs" vs vulgate "hanuman"; "bhēṣajēnāturō" vs vulgate "bhēṣajēna"; "yathā" vs vulgate "āturō"
+- **Sarga 67, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (99% match): "uktas" vs vulgate "uktaḥ"
+- **Sarga 67, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (96% match): "idam" vs vulgate "ēvam"; "puruṣarṣabha" vs vulgate "puruṣa"; "pūrvavr̥ttam" vs vulgate "r̥ṣabha"
+- **Sarga 67, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (95% match): "sukhasuptā" vs vulgate "sukha"; "tvayā" vs vulgate "suptā"; "sārdhaṁ" vs vulgate "tvayā"
+- **Sarga 67, Verse 4 (line 28) [Step 3]:** Letter/word difference vs vulgate #4 (94% match): "suptas" vs vulgate "suptaḥ"; "dēvyaṅkē" vs vulgate "dēvi"; "bharatāgraja" vs vulgate "ankē"
+- **Sarga 67, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (93% match): "tataḥ" vs vulgate "punaḥ"; "punar" vs vulgate "punarupāgamya"; "upāgamya" vs vulgate "virarāda"
+- **Sarga 67, Verse 6 (line 44) [Step 3]:** Letter/word difference vs vulgate #6 (99% match): "tēnaiva" vs vulgate "tēna"; "satataṁ" vs vulgate "ēva"; "bādhyamānayā" vs vulgate "satatam"
+- **Sarga 67, Verse 7 (line 52) [Step 3]:** Letter/word difference vs vulgate #7 (96% match): "stanāntarē" vs vulgate "stana"; "āśīviṣa" vs vulgate "antarē"; "iva" vs vulgate "āśī"
+- **Sarga 67, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "nakhāgraiḥ" vs vulgate "nakha"; "kēna" vs vulgate "agraiḥ"; "tē" vs vulgate "kēna"
+- **Sarga 67, Verse 9 (line 68) [Step 3]:** Letter/word difference vs vulgate #9 (95% match): "sarudhirais" vs vulgate "sarudhiraiḥ"; "tīkṣṇair" vs vulgate "tīkṣṇaiḥ"; "ēvābhimukhaṁ" vs vulgate "ēva"
+- **Sarga 67, Verse 10 (line 76) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "dharāntaracaraḥ" vs vulgate "dharā"; "śīghraṁ" vs vulgate "antara"; "pavanasya" vs vulgate "caraḥ"
+- **Sarga 67, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "tatas" vs vulgate "tataḥ"; "kōpasaṁvartitēkṣaṇaḥ" vs vulgate "kōpa"; "vāyasē" vs vulgate "samvartita"
+- **Sarga 67, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (94% match): "sarvair" vs vulgate "sarvaiḥ"; "trīm̐l" vs vulgate "trīn"; "nādhigacchati" vs vulgate "na"
+- **Sarga 68, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (95% match): "athāham" vs vulgate "atha"; "uttaraṁ" vs vulgate "aham"; "dēvyā" vs vulgate "uttaram"
+- **Sarga 68, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (95% match): "bahuvidhaṁ" vs vulgate "bahu"; "vācyō" vs vulgate "vidham"; "rāmō" vs vulgate "vācyō"
+- **Sarga 68, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (99% match): "vasaikāham" vs vulgate "vasa"; "arindama" vs vulgate "ēkā"; "kasmiṁś" vs vulgate "aham"
+- **Sarga 68, Verse 4 (line 29) [Step 3]:** Letter/word difference vs vulgate #4 (95% match): "cāpy" vs vulgate "ca"; "alpabhāgyāyāḥ" vs vulgate "api"; "sāmnidhyāt" vs vulgate "alpa"
+- **Sarga 68, Verse 5 (line 37) [Step 3]:** Letter/word difference vs vulgate #5 (96% match): "punarāgamanāya" vs vulgate "punaḥ"; "vai" vs vulgate "āgamanāya"; "prāṇānām" vs vulgate "vai"
+- **Sarga 68, Verse 6 (line 45) [Step 3]:** Letter/word difference vs vulgate #6 (93% match): "tavādarśanajaḥ" vs vulgate "tava"; "śōkō" vs vulgate "adarśanajaḥ"; "bhūyō" vs vulgate "śōkō"
+- **Sarga 68, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (95% match): "mahōdadhim" vs vulgate "mahāudadhim"; "haryr̥kṣasainyāni" vs vulgate "hari"; "tau" vs vulgate "r̥kṣa"
+- **Sarga 68, Verse 9 (line 69) [Step 3]:** Letter/word difference vs vulgate #9 (94% match): "sāgarasyāsya" vs vulgate "sāgarasya"; "laṅghanē" vs vulgate "asya"; "śaktiḥ" vs vulgate "langhanē"
+- **Sarga 68, Verse 10 (line 77) [Step 3]:** Letter/word difference vs vulgate #10 (99% match): "tad" vs vulgate "tat"; "kāryaniyōgē" vs vulgate "kārya"; "vīraivaṁ" vs vulgate "niyōgē"
+- **Sarga 68, Verse 11 (line 85) [Step 3]:** Letter/word difference vs vulgate #11 (96% match): "ēvaikaḥ" vs vulgate "ēva"; "kāryasya" vs vulgate "ēkaḥ"; "parisādhanē" vs vulgate "kāryasya"
+- **Sarga 68, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (96% match): "samagrair" vs vulgate "samagraiḥ"; "syād" vs vulgate "syāt"; "yaśaskaram" vs vulgate "yaśaḥ"
+- **Sarga 68, Verse 13 (line 101) [Step 3]:** Letter/word difference vs vulgate #13 (92% match): "yathāhaṁ" vs vulgate "yathā"; "tasya" vs vulgate "aham"; "vīrasya" vs vulgate "tasya"
+- **Sarga 68, Verse 14 (line 110) [Step 3]:** Letter/word difference vs vulgate #14 (94% match): "balais" vs vulgate "balaiḥ"; "parabalārdanaḥ" vs vulgate "para"; "māṁ" vs vulgate "bala"
+- **Sarga 68, Verse 15 (line 118) [Step 3]:** Letter/word difference vs vulgate #15 (97% match): "tad" vs vulgate "tat"; "bhavaty" vs vulgate "bhavati"; "āhavaśūrasya" vs vulgate "āhava"
+- **Sarga 68, Verse 16 (line 126) [Step 3]:** Letter/word difference vs vulgate #16 (94% match): "tad" vs vulgate "tat"; "arthōpahitaṁ" vs vulgate "artha"; "vākyaṁ" vs vulgate "upahitam"
+- **Sarga 68, Verse 17 (line 134) [Step 3]:** Letter/word difference vs vulgate #17 (95% match): "haryr̥kṣasainyānām" vs vulgate "hari"; "īśvaraḥ" vs vulgate "r̥kṣa"; "plavatāṁ" vs vulgate "sainyānām"
+- **Sarga 68, Verse 19 (line 151) [Step 3]:** Letter/word difference vs vulgate #19 (95% match): "nōpari" vs vulgate "na"; "nādhastān" vs vulgate "upari"; "tiryak" vs vulgate "adhastān"
+- **Sarga 68, Verse 20 (line 159) [Step 3]:** Letter/word difference vs vulgate #20 (93% match): "tair" vs vulgate "taiḥ"; "mahābhāgair" vs vulgate "mahābhāgaiḥ"; "vānarair" vs vulgate "vānaraiḥ"
+- **Sarga 68, Verse 21 (line 167) [Step 3]:** Letter/word difference vs vulgate #21 (94% match): "madviśiṣṭāś" vs vulgate "mat"; "ca" vs vulgate "viśiṣṭāḥ"; "tulyāś" vs vulgate "ca"
+- **Sarga 68, Verse 22 (line 175) [Step 3]:** Letter/word difference vs vulgate #22 (95% match): "tāvad" vs vulgate "tāvat"; "punas" vs vulgate "punaḥ"; "hītarē" vs vulgate "hi"
+- **Sarga 68, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #23 (95% match): "tad" vs vulgate "tat"; "manyur" vs vulgate "manyuḥ"; "ēkōtpātēna" vs vulgate "ēka"
+- **Sarga 68, Verse 24 (line 192) [Step 3]:** Letter/word difference vs vulgate #24 (98% match): "pr̥ṣṭhagatau" vs vulgate "pr̥ṣṭha"; "tau" vs vulgate "gatau"; "ca" vs vulgate "tau"
+- **Sarga 68, Verse 26 (line 208) [Step 3]:** Letter/word difference vs vulgate #26 (96% match): "nakhadaṁṣṭrāyudhān" vs vulgate "nakha"; "vīrān" vs vulgate "damṣṭra"; "siṁhaśārdūlavikramān" vs vulgate "āyudhān"
+- **Sarga 68, Verse 27 (line 217) [Step 3]:** Letter/word difference vs vulgate #27 (94% match): "śailāmbudan" vs vulgate "śaila"; "nikāśānāṁ" vs vulgate "ambudan"; "laṅkāmalayasānuṣu" vs vulgate "nikāśānām"
+- **Sarga 68, Verse 29 (line 234) [Step 3]:** Letter/word difference vs vulgate #29 (94% match): "vāgbhir" vs vulgate "vāgbhiḥ"; "adīnabhāṣiṇī" vs vulgate "adīna"; "śivābhir" vs vulgate "bhāṣiṇī"
+
+## ℹ️ Metrical / Collation Notes (Epic Ārṣa Syllable Variants & Pāṭhas)
+
+- **Sarga 1, Verse 4 (line 32) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 7 (line 49) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 10 (line 76) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 14 (line 108) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 33 (line 237) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 38 (line 271) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 54 (line 380) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 61 (line 424) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 64 (line 436) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 66 (line 453) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 68 (line 469) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 79 (line 538) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 80 (line 541) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 96 (line 643) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 167 (line 1118) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse 207 (line 1389) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 1, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 209, vulgate: 203)
+- **Sarga 1, Verse 9 (line 63) [Step 3]:** Letter/word difference vs vulgate #9 (90% match): "kurvan" vs vulgate "kr̥tvā"; "pavanāyātmayōnayē" vs vulgate "pavanāyātmayōōnayō"; "diśam" vs vulgate "diśm"
+- **Sarga 1, Verse 43 (line 298) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 44 (line 313) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 53 (line 363) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 54 (line 378) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 55 (line 382) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 56 (line 392) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 57 (line 396) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 58 (line 400) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 59 (line 404) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 60 (line 408) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 61 (line 422) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 62 (line 426) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 63 (line 430) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 64 (line 434) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 65 (line 447) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 66 (line 451) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 67 (line 455) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 71 (line 479) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 86 (line 574) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 87 (line 587) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 88 (line 591) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 89 (line 595) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 90 (line 599) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 91 (line 612) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 92 (line 616) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 93 (line 620) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 94 (line 624) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 95 (line 637) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 96 (line 641) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 97 (line 645) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 98 (line 649) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 99 (line 653) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 100 (line 657) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 101 (line 675) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 102 (line 679) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 103 (line 683) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 104 (line 695) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 105 (line 699) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 106 (line 703) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 107 (line 714) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 108 (line 718) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 109 (line 722) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 110 (line 734) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 114 (line 761) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 115 (line 765) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 134 (line 901) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 135 (line 905) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 136 (line 917) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 137 (line 921) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 138 (line 925) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 139 (line 929) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 141 (line 937) [Step 3]:** Letter/word difference vs vulgate #142 (88% match): "hi" vs vulgate "hitāyaiva"; "dautyēna" vs vulgate "yāti"; "yāti" vs vulgate "dāśarathērhariḥ"
+- **Sarga 1, Verse 151 (line 1015) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 152 (line 1019) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 159 (line 1062) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 160 (line 1076) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 161 (line 1079) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 165 (line 1101) [Step 3]:** Letter/word difference vs vulgate #166 (83% match): "vaktram" vs vulgate "vktraṁśītīyōjanōcchritam"; "aśītiṁ" vs vulgate "hanumānacalaprakhyō"; "yōjanāyatam" vs vulgate "navatīyōjanōcchritaḥ"
+- **Sarga 1, Verse 166 (line 1112) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 167 (line 1116) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 168 (line 1126) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 174 (line 1169) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 181 (line 1231) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 184 (line 1248) [Step 3]:** Letter/word difference vs vulgate #184 (88% match): "chāyām" vs vulgate "chāyāmasya"; "asya" vs vulgate "samākṣipat"; "samakṣipat" vs vulgate "chāyāyāṁ"
+- **Sarga 1, Verse 187 (line 1267) [Step 3]:** Letter/word difference vs vulgate #187 (86% match): "taddhr̥ṣṭvā" vs vulgate "chāytaddhr̥ṣṭvā"; "kapirājñā" vs vulgate "kapirājēna"; "yadākhyātaṁ" vs vulgate "kathitaṁ"
+- **Sarga 1, Verse 188 (line 1271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 189 (line 1285) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 194 (line 1317) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 195 (line 1320) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 196 (line 1333) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 198 (line 1350) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 199 (line 1354) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 207 (line 1386) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 1, Verse 208 (line 1403) [Step 3]:** Letter/word difference vs vulgate #207 (73% match): "sa" vs vulgate "trīn"; "cārunānāvidharūpadhārī" vs vulgate "kramāniva"; "paraṁ" vs vulgate "vikramya"
+- **Sarga 1, Verse 25-26 (line 192) [Step 4]:** Semantic anchor check: Meaning mentions "Vidyādharas", which is not directly visible in Shloka 25-26 (verify epithet/word in shloka)
+- **Sarga 1, Verse 44 (line 316) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 44 (verify epithet/word in shloka)
+- **Sarga 1, Verse 75-77 (line 525) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 75-77 (verify epithet/word in shloka)
+- **Sarga 1, Verse 78-82 (line 552) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 78-82 (verify epithet/word in shloka)
+- **Sarga 1, Verse 83-86 (line 578) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 83-86 (verify epithet/word in shloka)
+- **Sarga 1, Verse 95-100 (line 661) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 95-100 (verify epithet/word in shloka)
+- **Sarga 1, Verse 95-100 (line 661) [Step 4]:** Semantic anchor check: Meaning mentions "Mithilā", which is not directly visible in Shloka 95-100 (verify epithet/word in shloka)
+- **Sarga 1, Verse 104-106 (line 707) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 104-106 (verify epithet/word in shloka)
+- **Sarga 1, Verse 107-109 (line 726) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 107-109 (verify epithet/word in shloka)
+- **Sarga 1, Verse 107-109 (line 726) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 107-109 (verify epithet/word in shloka)
+- **Sarga 1, Verse 110-113 (line 751) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 110-113 (verify epithet/word in shloka)
+- **Sarga 1, Verse 130-132 (line 888) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 130-132 (verify epithet/word in shloka)
+- **Sarga 1, Verse 130-132 (line 888) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 130-132 (verify epithet/word in shloka)
+- **Sarga 1, Verse 133-135 (line 909) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 133-135 (verify epithet/word in shloka)
+- **Sarga 1, Verse 133-135 (line 909) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 133-135 (verify epithet/word in shloka)
+- **Sarga 1, Verse 133-135 (line 909) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 133-135 (verify epithet/word in shloka)
+- **Sarga 1, Verse 136-143 (line 949) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 136-143 (verify epithet/word in shloka)
+- **Sarga 1, Verse 136-143 (line 949) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 136-143 (verify epithet/word in shloka)
+- **Sarga 1, Verse 136-143 (line 949) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 136-143 (verify epithet/word in shloka)
+- **Sarga 1, Verse 136-143 (line 949) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 136-143 (verify epithet/word in shloka)
+- **Sarga 1, Verse 136-143 (line 949) [Step 4]:** Semantic anchor check: Meaning mentions "Maināka", which is not directly visible in Shloka 136-143 (verify epithet/word in shloka)
+- **Sarga 1, Verse 157-159 (line 1067) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 157-159 (verify epithet/word in shloka)
+- **Sarga 1, Verse 168-169 (line 1134) [Step 4]:** Semantic anchor check: Meaning mentions "Dakṣa", which is not directly visible in Shloka 168-169 (verify epithet/word in shloka)
+- **Sarga 1, Verse 185-188 (line 1275) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 185-188 (verify epithet/word in shloka)
+- **Sarga 1, Verse 189-190 (line 1293) [Step 4]:** Semantic anchor check: Meaning mentions "Siṁhikā", which is not directly visible in Shloka 189-190 (verify epithet/word in shloka)
+- **Sarga 1, Verse 198-200 (line 1362) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 198-200 (verify epithet/word in shloka)
+- **Sarga 2, Verse 18 (line 145) [Step 3]:** Letter/word difference vs vulgate #18 (90% match): "kāñcanair" vs vulgate "kāñcanairdivyairlatāpaṅkivicitritaiḥ"; "divyair" vs vulgate "dadarśa"; "latāpaṅktivicitritaiḥ" vs vulgate "hanumān"
+- **Sarga 2, Verse 48 (line 393) [Step 3]:** Letter/word difference vs vulgate #48 (91% match): "tadā" vs vulgate "tatō"; "vīrā" vs vulgate "vīrō"; "darśanōtsukaḥ" vs vulgate "draśanōtusakaḥ"
+- **Sarga 2, Verse 30 (line 250) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 30 (verify epithet/word in shloka)
+- **Sarga 2, Verse 30 (line 250) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 30 (verify epithet/word in shloka)
+- **Sarga 3, Verse 19 (line 90) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 3, Verse 23 (line 108) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 3, Verse 31 (line 147) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 3, Verse 3 (line 12) [Step 3]:** Letter/word difference vs vulgate #3 (90% match): "śāradāmbudharaprakhyair" vs vulgate "śārada"; "bhavanair" vs vulgate "ambu"; "upaśōbhitām" vs vulgate "dhara"
+- **Sarga 3, Verse 5 (line 23) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 3, Verse 6 (line 28) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 3, Verse 7 (line 32) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 3, Verse 8 (line 39) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 3, Verse 10 (line 46) [Step 3]:** Letter/word difference vs vulgate #10 (91% match): "vaidūryatalasōpānaiḥ" vs vulgate "vaidūrya"; "sphāṭikāntarapāṁsubhiḥ" vs vulgate "tala"; "cārusañjavanōpētaiḥ" vs vulgate "sōpānaiḥ"
+- **Sarga 3, Verse 15 (line 69) [Step 3]:** Letter/word difference vs vulgate #15 (88% match): "kumudāṅgadayōrvāpi" vs vulgate "kumuda"; "suṣēṇasya" vs vulgate "angadayōḥ"; "mahākapēḥ" vs vulgate "vā"
+- **Sarga 3, Verse 18 (line 84) [Step 3]:** Letter/word difference vs vulgate #18 (92% match): "ratnavasanōpētāṁ" vs vulgate "ratna"; "kōṣṭhāgārāvataṁsakām" vs vulgate "vasana"; "yantrāgārastanīm" vs vulgate "upētām"
+- **Sarga 3, Verse 50 (line 227) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 3, Verse 51 (line 232) [Step 3]:** Letter/word difference vs vulgate #51 (73% match): "praviśya" vs vulgate "vidhatsva"; "śāpōpahatāṁ" vs vulgate "sarvakāryāṇ"; "harīśvaraḥ" vs vulgate "yāni"
+- **Sarga 3, Verse 1-3 (line 16) [Step 4]:** Semantic anchor check: Meaning mentions "Trikūṭa", which is not directly visible in Shloka 1-3 (verify epithet/word in shloka)
+- **Sarga 3, Verse 4-7 (line 36) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 4-7 (verify epithet/word in shloka)
+- **Sarga 3, Verse 4-7 (line 36) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 4-7 (verify epithet/word in shloka)
+- **Sarga 3, Verse 4-7 (line 36) [Step 4]:** Semantic anchor check: Meaning mentions "Amarāvatī", which is not directly visible in Shloka 4-7 (verify epithet/word in shloka)
+- **Sarga 3, Verse 13-17 (line 81) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 13-17 (verify epithet/word in shloka)
+- **Sarga 3, Verse 13-17 (line 81) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 13-17 (verify epithet/word in shloka)
+- **Sarga 3, Verse 13-17 (line 81) [Step 4]:** Semantic anchor check: Meaning mentions "Sūrya", which is not directly visible in Shloka 13-17 (verify epithet/word in shloka)
+- **Sarga 3, Verse 13-17 (line 81) [Step 4]:** Semantic anchor check: Meaning mentions "Jāmbavān", which is not directly visible in Shloka 13-17 (verify epithet/word in shloka)
+- **Sarga 3, Verse 13-17 (line 81) [Step 4]:** Semantic anchor check: Meaning mentions "Lakshmaṇa", which is not directly visible in Shloka 13-17 (verify epithet/word in shloka)
+- **Sarga 4, Verse 2 (line 10) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 4, Verse 18 (line 133) [Step 2]:** Non-pathyā even-pāda cadence (--~ at syl 13–15)
+- **Sarga 4, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (85% match): "nirjitya" vs vulgate "nirjatya"; "śrēṣṭhāṁ" vs vulgate "laṇkā"; "laṅkāṁ" vs vulgate "śrēṣṭhām"
+- **Sarga 4, Verse 2 (line 9) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 3 (line 20) [Step 3]:** Letter/word difference vs vulgate #3 (91% match): "cakrē'tha" vs vulgate "cakrēṇā'tha"; "pādaṁ" vs vulgate "padam"; "ca" vs vulgate "śatrūṇām"
+- **Sarga 4, Verse 5 (line 34) [Step 3]:** Letter/word difference vs vulgate #5 (87% match): "hasitōtkr̥ṣṭaninadaiḥ" vs vulgate "hasita"; "tūryaghōṣapurassaraiḥ" vs vulgate "udghuṣṭa"; "vajrāṅkuśanikāśaiśca" vs vulgate "ninadaiḥ"
+- **Sarga 4, Verse 7 (line 42) [Step 3]:** Letter/word difference vs vulgate #7 (91% match): "sitābhrasadr̥śaiś" vs vulgate "sita"; "citraiḥ" vs vulgate "abhra"; "padmasvastika" vs vulgate "sadr̥śaiḥ"
+- **Sarga 4, Verse 16 (line 111) [Step 3]:** Letter/word difference vs vulgate #16 (81% match): "kūṭamudgarapāṇīṁśca" vs vulgate "kūṭa"; "daṇḍāyudhadharān" vs vulgate "mudgara"; "api" vs vulgate "pāṇīmaḥ"
+- **Sarga 4, Verse 18 (line 131) [Step 3]:** Letter/word difference vs vulgate #18 (92% match): "parighōttamahastāṁśca" vs vulgate "parigha"; "vicitrakavacōjjvalān" vs vulgate "uttama"; "nātisthūlān" vs vulgate "hastāmaḥ"
+- **Sarga 4, Verse 19 (line 135) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 20 (line 140) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 21 (line 144) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 26 (line 184) [Step 3]:** Letter/word difference vs vulgate #27 (84% match): "rathair" vs vulgate "rathaiḥ"; "yānair" vs vulgate "yānaiḥ"; "vimānaiśca" vs vulgate "vimānaiḥ"
+- **Sarga 4, Verse 27 (line 188) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 28 (line 201) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 4, Verse 10-13 (line 94) [Step 4]:** Semantic anchor check: Meaning mentions "Apsarās", which is not directly visible in Shloka 10-13 (verify epithet/word in shloka)
+- **Sarga 5, Verse 5 (line 48) [Step 3]:** Letter/word difference vs vulgate #5 (89% match): "sthitaḥ" vs vulgate "sthitah"; "kakudmān" vs vulgate "kakudmāniva"; "iva" vs vulgate "tīkṣṇaśr̥ṅgō"
+- **Sarga 5, Verse 21 (line 226) [Step 3]:** Letter/word difference vs vulgate #21 (90% match): "tataḥ" vs vulgate "tatah"; "prasamīkṣya" vs vulgate "sumanōbhirāmāḥ"; "rāmāḥ" vs vulgate "gr̥hēṣu"
+- **Sarga 6, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 44, vulgate: 43)
+- **Sarga 6, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (88% match): "vicaran" vs vulgate "viṣaṇṇaḥ"; "kāmarūpadhr̥k" vs vulgate "kāma"; "vicacāra" vs vulgate "rūpadhr̥t"
+- **Sarga 6, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (88% match): "āsasādātha" vs vulgate "āsasāda"; "lakṣmīvān" vs vulgate "atha"; "rākṣasēndranivēśanam" vs vulgate "lakṣmīvān"
+- **Sarga 6, Verse 11 (line 88) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 20 (line 165) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 21 (line 173) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 30 (line 246) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 31 (line 254) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 37 (line 305) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 38 (line 315) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 41 (line 338) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 42 (line 348) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 43 (line 357) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 6, Verse 44 (line 365) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 7, Verse 5 (line 41) [Step 3]:** Letter/word difference vs vulgate #5 (91% match): "dadarśōcchritamēgharūpaṁ" vs vulgate "dadarśa"; "manōharaṁ" vs vulgate "uccrita"; "kāñcanacārurūpam" vs vulgate "mēgha"
+- **Sarga 8, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 8, vulgate: 7)
+- **Sarga 8, Verse 5 (line 50) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 9, Verse 32 (line 258) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 9, Verse 47 (line 384) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 9, Verse 52 (line 426) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 9, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (91% match): "lakṣmīḥ" vs vulgate "lakṣmīr"; "cēndrē" vs vulgate "ca"; "harivāhanē" vs vulgate "indrē"
+- **Sarga 9, Verse 14 (line 113) [Step 3]:** Letter/word difference vs vulgate #14 (90% match): "mērumandarasaṅkāśaiḥ" vs vulgate "mēru"; "ullikhadbhirivāmbaram" vs vulgate "mandara"; "kūṭāgāraiḥ" vs vulgate "samkāśair"
+- **Sarga 9, Verse 21 (line 162) [Step 3]:** Letter/word difference vs vulgate #21 (90% match): "gandhastaṁ" vs vulgate "gandhaḥ"; "mahāsattvaṁ" vs vulgate "tam"; "bandhurbandhum" vs vulgate "mahā"
+- **Sarga 9, Verse 26 (line 204) [Step 3]:** Letter/word difference vs vulgate #26 (91% match): "kuthayāstrīṇaṁ" vs vulgate "kuthaya"; "pr̥thivīlakṣaṇāṅkayā" vs vulgate "āstrīṇam"; "pr̥thivīm" vs vulgate "pṟthivī"
+- **Sarga 9, Verse 27 (line 213) [Step 3]:** Letter/word difference vs vulgate #27 (90% match): "mattavihagaiḥ" vs vulgate "matta"; "divyagandhādhivāsitām" vs vulgate "vihagair"; "parārdhyāstaraṇōpētāṁ" vs vulgate "divya"
+- **Sarga 9, Verse 30 (line 240) [Step 3]:** Letter/word difference vs vulgate #30 (91% match): "indriyāṇīndriyārthaistu" vs vulgate "indriyāṇi"; "pañca" vs vulgate "indriya"; "pañcabhiruttamaiḥ" vs vulgate "arthaiḥ"
+- **Sarga 9, Verse 31 (line 248) [Step 3]:** Letter/word difference vs vulgate #31 (92% match): "'yaṁ" vs vulgate "ayam"; "dēvalōkō" vs vulgate "dēva"; "'yam" vs vulgate "lōkō"
+- **Sarga 9, Verse 32 (line 257) [Step 3]:** Letter/word difference vs vulgate #32 (87% match): "ivāpaśyat" vs vulgate "iva"; "pradīpāṁstatra" vs vulgate "apaśyat"; "kāñcanān" vs vulgate "pradīpāmaḥ"
+- **Sarga 9, Verse 42 (line 339) [Step 3]:** Letter/word difference vs vulgate #42 (90% match): "parivr̥taḥ" vs vulgate "parivṟtaḥ"; "rākṣasādhipaḥ" vs vulgate "rākṣasa"; "yathā" vs vulgate "adhipaḥ"
+- **Sarga 9, Verse 43 (line 347) [Step 3]:** Letter/word difference vs vulgate #43 (89% match): "yāścyavantē" vs vulgate "yāḥ"; "'mbarāt" vs vulgate "cyavantē"; "tārāḥ" vs vulgate "ambarāt"
+- **Sarga 9, Verse 48 (line 391) [Step 3]:** Letter/word difference vs vulgate #48 (87% match): "sukuṇḍaladharāścānyā" vs vulgate "sukuṇḍala"; "vicchinnamr̥ditasrajaḥ" vs vulgate "dharāḥ"; "gajēndramr̥ditāḥ" vs vulgate "ca"
+- **Sarga 9, Verse 62 (line 505) [Step 3]:** Letter/word difference vs vulgate #62 (91% match): "ūrupārśvakaṭīpr̥ṣṭham" vs vulgate "ūru"; "anyōnyasya" vs vulgate "pārśva"; "samāśritāḥ" vs vulgate "kaṭī"
+- **Sarga 9, Verse 63 (line 513) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 9, Verse 70 (line 573) [Step 3]:** Letter/word difference vs vulgate #70 (88% match): "kāścit" vs vulgate "kācit"; "vīryōpapannēna" vs vulgate "vīrya"; "guṇēna" vs vulgate "upapannēna"
+- **Sarga 9, Verse 71 (line 584) [Step 3]:** Letter/word difference vs vulgate #71 (91% match): "cākulīnā" vs vulgate "ca"; "na" vs vulgate "akulīnā"; "ca" vs vulgate "na"
+- **Sarga 9, Verse 73 (line 606) [Step 3]:** Letter/word difference vs vulgate #73 (91% match): "punaśca" vs vulgate "punaḥ"; "sō'cintayā" vs vulgate "ca"; "dārtarūpaḥ" vs vulgate "sō"
+- **Sarga 10, Verse 15 (line 121) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 10, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (86% match): "dāntakāñcanacitrāṅgaiḥ" vs vulgate "dāntakāñcanicitrāṅgērvaiśca"; "vaiḍūryaiśca" vs vulgate "varāsanaiḥ"; "varāsanaiḥ" vs vulgate "mahārhastaraṇōpētairupapannam"
+- **Sarga 10, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (91% match): "lōhitēnānuliptāṅgaṁ" vs vulgate "lōhitēna"; "candanēna" vs vulgate "anulipta"; "sugandhinā" vs vulgate "angam"
+- **Sarga 10, Verse 11 (line 86) [Step 3]:** Letter/word difference vs vulgate #11 (91% match): "pītvāpyuparataṁ" vs vulgate "pītvā"; "cāpi" vs vulgate "api"; "dadarśa" vs vulgate "uparatam"
+- **Sarga 10, Verse 12 (line 94) [Step 3]:** Letter/word difference vs vulgate #12 (89% match): "niśśvasantaṁ" vs vulgate "nihśvasantam"; "vānararṣabhaḥ" vs vulgate "vānara"; "āsādya" vs vulgate "uttamaḥ"
+- **Sarga 10, Verse 15 (line 120) [Step 3]:** Letter/word difference vs vulgate #15 (90% match): "kāñcanāṅgadasannaddhau" vs vulgate "kāncana"; "ca" vs vulgate "angada"; "dadarśa" vs vulgate "naddhau"
+- **Sarga 10, Verse 16 (line 128) [Step 3]:** Letter/word difference vs vulgate #16 (86% match): "airāvataviṣāṇāgraiḥ" vs vulgate "airāvata"; "āpīḍanakr̥tavraṇau" vs vulgate "viṣāṇa"; "vajrōllikhitapīnāṁsau" vs vulgate "agrair"
+- **Sarga 10, Verse 22 (line 177) [Step 3]:** Letter/word difference vs vulgate #22 (91% match): "rākṣasēśvaraḥ" vs vulgate "rākṣasa"; "śuśubhē'calasaṅkāśaḥ" vs vulgate "adhipaḥ"; "śr̥ṅgābhyāmiva" vs vulgate "śuśubhē"
+- **Sarga 10, Verse 23 (line 186) [Step 3]:** Letter/word difference vs vulgate #23 (91% match): "cūtapunnāga" vs vulgate "cūta"; "surabhiḥ" vs vulgate "pumnāga"; "vakulōttamasaṁyutaḥ" vs vulgate "surabhir"
+- **Sarga 10, Verse 24 (line 195) [Step 3]:** Letter/word difference vs vulgate #24 (91% match): "rākṣasasiṁhasya" vs vulgate "rākṣasa"; "niścakrāma" vs vulgate "simhasya"; "mahāmukhāt" vs vulgate "niścakrāma"
+- **Sarga 10, Verse 25 (line 203) [Step 3]:** Letter/word difference vs vulgate #25 (85% match): "muktāmaṇivicitrēṇa" vs vulgate "muktā"; "kāñcanēna" vs vulgate "maṇi"; "virājitam" vs vulgate "vicitrēṇa"
+- **Sarga 10, Verse 27 (line 219) [Step 3]:** Letter/word difference vs vulgate #27 (90% match): "pāṇḍarēṇāpaviddhēna" vs vulgate "pāṇḍurēṇa"; "kṣaumēṇa" vs vulgate "apaviddhēna"; "kṣatajēkṣaṇam" vs vulgate "kṣaumēṇa"
+- **Sarga 10, Verse 31 (line 252) [Step 3]:** Letter/word difference vs vulgate #31 (92% match): "śaśiprakāśavadanāḥ" vs vulgate "śaśi"; "cārukuṇḍalabhūṣitāḥ" vs vulgate "prakāśa"; "amlānamālyābharaṇā" vs vulgate "vadanā"
+- **Sarga 10, Verse 32 (line 260) [Step 3]:** Letter/word difference vs vulgate #32 (89% match): "nr̥ttavāditrakuśalāḥ" vs vulgate "nr̥tta"; "rākṣasēndrabhujāṅkagāḥ" vs vulgate "vāditra"; "varābharaṇadhāriṇyaḥ" vs vulgate "kuśalā"
+- **Sarga 10, Verse 43 (line 350) [Step 3]:** Letter/word difference vs vulgate #43 (86% match): "bhujapārśvāntarasthēna" vs vulgate "bhuja"; "kakṣagēṇa" vs vulgate "pārśva"; "kr̥śōdarī" vs vulgate "antarasthēna"
+- **Sarga 10, Verse 48 (line 390) [Step 3]:** Letter/word difference vs vulgate #48 (91% match): "kamalapatrākṣī" vs vulgate "kamala"; "pūrṇēndusadr̥śānanā" vs vulgate "patra"; "anyāmāliṅgya" vs vulgate "akṣī"
+- **Sarga 10, Verse 52 (line 423) [Step 3]:** Letter/word difference vs vulgate #52 (89% match): "kanakavarṇāṅgīṁ" vs vulgate "kanaka"; "iṣṭāmantaḥ" vs vulgate "varṇa"; "purēśvarīm" vs vulgate "ābhām"
+- **Sarga 10, Verse 53 (line 431) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 10, Verse 54 (line 441) [Step 3]:** Letter/word difference vs vulgate #54 (73% match): "āsphōṭayāmāsa" vs vulgate "harṣēṇa"; "cucumba" vs vulgate "mahatā"; "pucchaṁ" vs vulgate "yuktō"
+- **Sarga 10, Verse 28 (line 231) [Step 4]:** Semantic anchor check: Meaning mentions "Gaṅgā", which is not directly visible in Shloka 28 (verify epithet/word in shloka)
+- **Sarga 10, Verse 52 (line 427) [Step 4]:** Semantic anchor check: Meaning mentions "Mandodarī", which is not directly visible in Shloka 52 (verify epithet/word in shloka)
+- **Sarga 11, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 48, vulgate: 47)
+- **Sarga 11, Verse 4 (line 30) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 5 (line 34) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 6 (line 43) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 7 (line 52) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 8 (line 61) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 9 (line 67) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 10 (line 73) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 11 (line 81) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 12 (line 89) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 13 (line 97) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 14 (line 105) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 15 (line 113) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 16 (line 121) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 17 (line 130) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 18 (line 140) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 19 (line 149) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 20 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 21 (line 168) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 22 (line 172) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 23 (line 182) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 24 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 25 (line 200) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 26 (line 209) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 27 (line 218) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 30 (line 244) [Step 3]:** Letter/word difference vs vulgate #29 (92% match): "kā" vs vulgate "kācic"; "cic" vs vulgate "ca"; "ca" vs vulgate "vastram"
+- **Sarga 11, Verse 33 (line 269) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 34 (line 278) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 36 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 37 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 38 (line 315) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 39 (line 323) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 40 (line 331) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 41 (line 339) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 42 (line 347) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 43 (line 355) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 44 (line 363) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 45 (line 371) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 46 (line 379) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 47 (line 387) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 11, Verse 48 (line 395) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 10 (line 83) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 11 (line 92) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 12 (line 100) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 13 (line 108) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 14 (line 117) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 15 (line 125) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 16 (line 133) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 17 (line 142) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 12, Verse 18 (line 152) [Step 3]:** Letter/word difference vs vulgate #18 (90% match): "prākarāntararathyāśca" vs vulgate "prākara"; "vēdikaścaityasaṁśrayāḥ" vs vulgate "antara"; "śvabhrāśca" vs vulgate "rathyāḥ"
+- **Sarga 12, Verse 23 (line 193) [Step 3]:** Letter/word difference vs vulgate #23 (91% match): "'paśyaṁstāṁ" vs vulgate "apaśyamaḥ"; "mahābāhuḥ" vs vulgate "tām"; "paśyaṁścānyā" vs vulgate "mahā"
+- **Sarga 13, Verse 50 (line 403) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 13, Verse 4 (line 28) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 5 (line 38) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 6 (line 46) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 7 (line 54) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 8 (line 62) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 9 (line 71) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 10 (line 79) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 11 (line 87) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 12 (line 95) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 13 (line 103) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 14 (line 111) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 15 (line 119) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 16 (line 127) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 17 (line 135) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 18 (line 143) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 19 (line 151) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 20 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 21 (line 167) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 22 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 23 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 24 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 25 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 26 (line 207) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 27 (line 215) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 28 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 29 (line 231) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 30 (line 239) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 31 (line 247) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 32 (line 255) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 33 (line 263) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 34 (line 271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 35 (line 279) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 36 (line 288) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 37 (line 296) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 38 (line 304) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 39 (line 312) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 40 (line 320) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 41 (line 329) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 42 (line 337) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 43 (line 345) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 44 (line 353) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 45 (line 361) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 46 (line 369) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 47 (line 377) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 48 (line 386) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 49 (line 394) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 50 (line 402) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 51 (line 410) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 52 (line 418) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 53 (line 426) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 54 (line 434) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 55 (line 442) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 56 (line 450) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 57 (line 458) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 58 (line 467) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 59 (line 475) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 13, Verse 14 (line 115) [Step 4]:** Semantic anchor check: Meaning mentions "Ayodhyā", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 13, Verse 30 (line 243) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 30 (verify epithet/word in shloka)
+- **Sarga 13, Verse 64 (line 521) [Step 4]:** Semantic anchor check: Meaning mentions "Rāma's", which is not directly visible in Shloka 64 (verify epithet/word in shloka)
+- **Sarga 14, Verse 4 (line 31) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 14, Verse 12 (line 97) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 14, Verse 35 (line 284) [Step 3]:** Letter/word difference vs vulgate #35 (89% match): "kr̥trimaiś" vs vulgate "kr̥̄trimaiḥ"; "cāpi" vs vulgate "ca"; "sarvataḥ" vs vulgate "api"
+- **Sarga 14, Verse 41 (line 333) [Step 3]:** Letter/word difference vs vulgate #41 (91% match): "supuṣpitāgrāṁ" vs vulgate "sa"; "rucirāṁ" vs vulgate "puṣpita"; "taruṇāṅkurapallavām" vs vulgate "agrām"
+- **Sarga 14, Verse 42 (line 341) [Step 3]:** Letter/word difference vs vulgate #42 (89% match): "darśanalālasām" vs vulgate "darśana"; "itaś" vs vulgate "lālasām"; "cētaś" vs vulgate "itaḥ"
+- **Sarga 14, Verse 43 (line 349) [Step 3]:** Letter/word difference vs vulgate #43 (91% match): "aśōkavanikā" vs vulgate "aśōka"; "cēyaṁ" vs vulgate "vanikā"; "dr̥ḍhaṁ" vs vulgate "ca"
+- **Sarga 14, Verse 46 (line 373) [Step 3]:** Letter/word difference vs vulgate #46 (91% match): "atha" vs vulgate "athavā"; "vā" vs vulgate "mr̥ga"; "mr̥gaśāvākṣī" vs vulgate "śāva"
+- **Sarga 14, Verse 19 (line 156) [Step 4]:** Semantic anchor check: Meaning mentions "Aśoka", which is not directly visible in Shloka 19 (verify epithet/word in shloka)
+- **Sarga 14, Verse 19 (line 156) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 19 (verify epithet/word in shloka)
+- **Sarga 15, Verse 9 (line 76) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 15, Verse 25 (line 212) [Step 2]:** Non-pathyā even-pāda cadence (~~~ at syl 13–15)
+- **Sarga 15, Verse 54 (line 463) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 15, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 55, vulgate: 54)
+- **Sarga 15, Verse 4 (line 30) [Step 3]:** Letter/word difference vs vulgate #4 (90% match): "kāñcanōtpalapadmābhir" vs vulgate "kāncana"; "vāpībhir" vs vulgate "utpala"; "upaśōbhitām" vs vulgate "padmābhiḥ"
+- **Sarga 15, Verse 14 (line 117) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 15 (line 127) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 16 (line 135) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 17 (line 144) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 18 (line 152) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 36 (line 308) [Step 3]:** Letter/word difference vs vulgate #36 (92% match): "bāṣpāmbupratipūrṇēna" vs vulgate "bāṣpa"; "kr̥ṣṇavaktrākṣipakṣmaṇā" vs vulgate "ambu"; "vadanēnāprasannēna" vs vulgate "pratipūrṇēna"
+- **Sarga 15, Verse 44 (line 377) [Step 3]:** Letter/word difference vs vulgate #44 (88% match): "yāny" vs vulgate "yāni"; "tāny" vs vulgate "tāni"; "nōpalakṣayē" vs vulgate "na"
+- **Sarga 15, Verse 50 (line 426) [Step 3]:** Letter/word difference vs vulgate #50 (91% match): "pranaṣṭēti" vs vulgate "pranaṣṭā"; "kāruṇyād" vs vulgate "iti"; "āśritēty" vs vulgate "kāruṇyād"
+- **Sarga 15, Verse 52 (line 444) [Step 3]:** Letter/word difference vs vulgate #52 (92% match): "manas" vs vulgate "manaḥ"; "tasmiṁs" vs vulgate "tasmimaḥ"; "cāsyāṁ" vs vulgate "ca"
+- **Sarga 15, Verse 53 (line 453) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 15, Verse 38 (line 329) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 38 (verify epithet/word in shloka)
+- **Sarga 16, Verse 5 (line 39) [Step 3]:** Letter/word difference vs vulgate #5 (91% match): "tulyaśīlavayōvr̥ttāṁ" vs vulgate "tulya"; "tulyābhijanalakṣaṇām" vs vulgate "śīla"; "rāghavō" vs vulgate "vayō"
+- **Sarga 16, Verse 15 (line 126) [Step 3]:** Letter/word difference vs vulgate #15 (85% match): "dharmaśīlasya" vs vulgate "dharma"; "maithilasya" vs vulgate "śīlasya"; "mahātmanaḥ" vs vulgate "janakasya"
+- **Sarga 16, Verse 28 (line 236) [Step 3]:** Letter/word difference vs vulgate #28 (84% match): "asitakēśāntāṁ" vs vulgate "asita"; "śatapatranibhēkṣaṇām" vs vulgate "kēśa"; "sukhārhāṁ" vs vulgate "antām"
+- **Sarga 16, Verse 31 (line 263) [Step 3]:** Letter/word difference vs vulgate #31 (92% match): "puṣpāvanatāgraśākhāḥ" vs vulgate "puṣpa"; "śōkaṁ" vs vulgate "avanata"; "dr̥ḍhaṁ" vs vulgate "agra"
+- **Sarga 16, Verse 6 (line 52) [Step 4]:** Semantic anchor check: Meaning mentions "Lakṣmī", which is not directly visible in Shloka 6 (verify epithet/word in shloka)
+- **Sarga 16, Verse 8 (line 70) [Step 4]:** Semantic anchor check: Meaning mentions "Rāma's", which is not directly visible in Shloka 8 (verify epithet/word in shloka)
+- **Sarga 16, Verse 15 (line 130) [Step 4]:** Semantic anchor check: Meaning mentions "Mithilā", which is not directly visible in Shloka 15 (verify epithet/word in shloka)
+- **Sarga 17, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 32, vulgate: 31)
+- **Sarga 17, Verse 1 (line 4) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 2 (line 12) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 12 (line 98) [Step 3]:** Letter/word difference vs vulgate #12 (87% match): "anāsā" vs vulgate "atināsāśca"; "atināsāś" vs vulgate "tiryaṅnāsā"; "ca" vs vulgate "anāsikāḥ"
+- **Sarga 17, Verse 23 (line 194) [Step 3]:** Letter/word difference vs vulgate #23 (89% match): "kliṣṭarūpām" vs vulgate "kliṣṭarūpāmasaṁsparśādayuktāmiva"; "asaṁsparśād" vs vulgate "vallakīm"; "ayuktām" vs vulgate "sa"
+- **Sarga 17, Verse 25 (line 213) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 26 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 27 (line 231) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 28 (line 240) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 17, Verse 17 (line 146) [Step 4]:** Semantic anchor check: Meaning mentions "Kapīśreṣṭha", which is not directly visible in Shloka 17 (verify epithet/word in shloka)
+- **Sarga 18, Verse 12 (line 100) [Step 3]:** Letter/word difference vs vulgate #12 (90% match): "kāñcanair" vs vulgate "kāñcanairapi"; "api" vs vulgate "bhr̥ṅgārairjahruḥ"; "bhr̥ṅgārair" vs vulgate "salilamagrataḥ"
+- **Sarga 18, Verse 13 (line 108) [Step 3]:** Letter/word difference vs vulgate #13 (86% match): "kā" vs vulgate "kācidratnamayīṁ"; "cid" vs vulgate "sthālīṁ"; "ratnamayīṁ" vs vulgate "pūrṇāṁ"
+- **Sarga 18, Verse 31 (line 251) [Step 4]:** Semantic anchor check: Meaning mentions "Rāvaṇa's", which is not directly visible in Shloka 31 (verify epithet/word in shloka)
+- **Sarga 19, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 23, vulgate: 22)
+- **Sarga 19, Verse 2 (line 13) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 19, Verse 3 (line 21) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 19, Verse 1 (line 8) [Step 4]:** Semantic anchor check: Meaning mentions "Vaidehī", which is not directly visible in Shloka 1 (verify epithet/word in shloka)
+- **Sarga 20, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #10 (88% match): "mahārhāṇi" vs vulgate "mahārhaṇi"; "yānāni" vs vulgate "śayanānyāsanāni"; "śayanāni" vs vulgate "ca"
+- **Sarga 20, Verse 16 (line 129) [Step 3]:** Letter/word difference vs vulgate #16 (81% match): "bhāryā" vs vulgate "bhāyā"; "mōham" vs vulgate "mōhamēnam"; "ēnaṁ" vs vulgate "visarjaya"
+- **Sarga 20, Verse 17 (line 137) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 18 (line 145) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 19 (line 153) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 20 (line 161) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 21 (line 169) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 22 (line 177) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 23 (line 185) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 24 (line 193) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 25 (line 201) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 26 (line 210) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 27 (line 219) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 28 (line 228) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 29 (line 237) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 30 (line 245) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 31 (line 253) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 32 (line 261) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 33 (line 269) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 34 (line 278) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 35 (line 286) [Step 3]:** Letter/word difference vs vulgate #35 (76% match): "piba" vs vulgate "na"; "vihara" vs vulgate "dhanēna"; "ramasva" vs vulgate "mayā"
+- **Sarga 20, Verse 36 (line 295) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 20, Verse 26 (line 214) [Step 4]:** Semantic anchor check: Meaning mentions "Rāma's", which is not directly visible in Shloka 26 (verify epithet/word in shloka)
+- **Sarga 20, Verse 29 (line 241) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 29 (verify epithet/word in shloka)
+- **Sarga 21, Verse 14 (line 118) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 21, Verse 27 (line 229) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 21, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (91% match): "tad" vs vulgate "tadvacanam"; "vacanaṁ" vs vulgate "śrutvā"; "śrutvā" vs vulgate "sītā"
+- **Sarga 21, Verse 7 (line 54) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 8 (line 65) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 9 (line 74) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 10 (line 83) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 11 (line 91) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 12 (line 99) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 13 (line 107) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 14 (line 116) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 15 (line 124) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 16 (line 132) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 17 (line 140) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 18 (line 149) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 19 (line 158) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 20 (line 167) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 21 (line 176) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 22 (line 184) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 23 (line 192) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 24 (line 201) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 25 (line 209) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 26 (line 218) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 27 (line 227) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 28 (line 236) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 29 (line 245) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 30 (line 254) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 31 (line 262) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 32 (line 271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 33 (line 280) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 21, Verse 34 (line 289) [Step 3]:** Letter/word difference vs vulgate #34 (74% match): "giriṁ" vs vulgate "tōyamalpamivādityaḥ"; "kubērasya" vs vulgate "prānānādāsyatē"; "gatō" vs vulgate "śaraiḥ"
+- **Sarga 21, Verse 9 (line 78) [Step 4]:** Semantic anchor check: Meaning mentions "Laṅkā", which is not directly visible in Shloka 9 (verify epithet/word in shloka)
+- **Sarga 22, Verse 29 (line 244) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 22, Verse 30 (line 249) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 22, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (91% match): "sītāyā" vs vulgate "sītāya"; "rākṣasādhipaḥ" vs vulgate "rākṣasēśvaraḥ"; "priyadarśanām" vs vulgate "priyadarśanam"
+- **Sarga 22, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #9 (84% match): "dvābhyām" vs vulgate "ūrdhvaṁ"; "ūrdhvaṁ" vs vulgate "dvābhyāṁ"; "mām" vs vulgate "māmaniccatīm"
+- **Sarga 22, Verse 11 (line 87) [Step 3]:** Letter/word difference vs vulgate #11 (90% match): "ōṣṭhaprakārair" vs vulgate "auṣṭhaprakārairaparā"; "aparā" vs vulgate "vaktranētraistathāparāḥ"; "nētravaktrais" vs vulgate "sītāmāśvāsayāmāsustarjitāṁ"
+- **Sarga 22, Verse 37 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 38 (line 317) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 39 (line 325) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 40 (line 333) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 41 (line 337) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 42 (line 341) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 43 (line 346) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 44 (line 359) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 45 (line 363) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 22, Verse 46 (line 373) [Step 3]:** Letter/word difference vs vulgate #46 (72% match): "sa" vs vulgate "parivārya"; "maithilīṁ" vs vulgate "daśagrīvaṁ"; "dharmaparām" vs vulgate "viviśustaṁ"
+- **Sarga 23, Verse 6 (line 46) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 23, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 20, vulgate: 21)
+- **Sarga 23, Verse 8 (line 60) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 9 (line 70) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 10 (line 78) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 11 (line 87) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 12 (line 95) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 13 (line 99) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 14 (line 109) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 16 (line 125) [Step 3]:** Letter/word difference vs vulgate #17 (92% match): "sarvasamr̥ddhasyā" vs vulgate "sarvasamr̥ddhasya"; "kimarthaṁ" vs vulgate "kimadya"; "nēcchasē" vs vulgate "nēccha'dhamē"
+- **Sarga 23, Verse 17 (line 133) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 18 (line 143) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 19 (line 151) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 23, Verse 20 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 47, vulgate: 48)
+- **Sarga 24, Verse 7 (line 50) [Step 3]:** Letter/word difference vs vulgate #7 (91% match): "yad" vs vulgate "yadidam"; "idaṁ" vs vulgate "lōkavidviṣṭamudāharatha"; "lōkavidviṣṭam" vs vulgate "saṅgatāḥ"
+- **Sarga 24, Verse 12 (line 83) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 13 (line 88) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 14 (line 92) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 15 (line 106) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 16 (line 114) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 17 (line 123) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 18 (line 131) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 19 (line 139) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 20 (line 148) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 21 (line 156) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 22 (line 164) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 23 (line 172) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 24 (line 180) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 25 (line 188) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 26 (line 196) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 27 (line 205) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 28 (line 213) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 29 (line 221) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 30 (line 229) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 31 (line 237) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 32 (line 245) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 33 (line 253) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 34 (line 261) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 35 (line 269) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 36 (line 277) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 37 (line 285) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 38 (line 294) [Step 3]:** Letter/word difference vs vulgate #39 (86% match): "tataś" vs vulgate "tataścaṇḍōdarī"; "caṇḍōdarī" vs vulgate "nāma"; "nāma" vs vulgate "rākṣasī"
+- **Sarga 24, Verse 41 (line 318) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 42 (line 324) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 43 (line 332) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 44 (line 340) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 45 (line 350) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 46 (line 356) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 24, Verse 10-14 (line 96) [Step 4]:** Semantic anchor check: Meaning mentions "Bhīma", which is not directly visible in Shloka 10-14 (verify epithet/word in shloka)
+- **Sarga 25, Verse 12 (line 84) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 25, Verse 13 (line 87) [Step 3]:** Letter/word difference vs vulgate #13 (92% match): "yatrāham" vs vulgate "yadāhamēvaṁ"; "ābhiḥ" vs vulgate "krūrābhī"; "krūrābhī" vs vulgate "rākṣasībhirihārditā"
+- **Sarga 25, Verse 18 (line 126) [Step 3]:** Letter/word difference vs vulgate #18 (90% match): "mayā" vs vulgate "mahāpāpaṁ"; "pāpaṁ" vs vulgate "mayā"; "purā" vs vulgate "janmāntarē"
+- **Sarga 26, Verse 20 (line 154) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 20 (line 155) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 27 (line 208) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 34 (line 255) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 48 (line 366) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 26, Verse 13 (line 99) [Step 3]:** Letter/word difference vs vulgate #13 (87% match): "kr̥tajñaśca" vs vulgate "kr̥tajñśaśca"; "sānukrōśaśca" vs vulgate "rāghavaḥ"; "rāghavaḥ" vs vulgate "sadvr̥ttō"
+- **Sarga 26, Verse 14 (line 108) [Step 3]:** Letter/word difference vs vulgate #14 (87% match): "janasthānē" vs vulgate "sahasrāṇi"; "sahasrāṇi" vs vulgate "janasthānē"
+- **Sarga 26, Verse 28 (line 210) [Step 3]:** Letter/word difference vs vulgate #28 (91% match): "yādr̥śāni" vs vulgate "yādr̥śānīha"; "tu" vs vulgate "dr̥śantē"; "dr̥śyantē" vs vulgate "laṅkāyāmaśubhāni"
+- **Sarga 26, Verse 35 (line 263) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 36 (line 267) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 37 (line 278) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 38 (line 285) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 39 (line 293) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 40 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 41 (line 309) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 42 (line 317) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 43 (line 321) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 44 (line 331) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 45 (line 340) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 46 (line 349) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 47 (line 353) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 48 (line 364) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 49 (line 373) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 50 (line 377) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 51 (line 388) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 26, Verse 25-26 (line 199) [Step 4]:** Semantic anchor check: Meaning mentions "Rākṣasas'", which is not directly visible in Shloka 25-26 (verify epithet/word in shloka)
+- **Sarga 27, Verse 6 (line 45) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 27, Verse 8 (line 61) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 27, Verse 26 (line 187) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 27, Verse 27 (line 191) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 27, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 54, vulgate: 51)
+- **Sarga 27, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (92% match): "ity" vs vulgate "ityuktāh"; "uktāḥ" vs vulgate "sītayā"; "sītayā" vs vulgate "ghōraṁ"
+- **Sarga 27, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (92% match): "svapnē" vs vulgate "svapnō'yaṁ"; "ayaṁ" vs vulgate "kīdr̥śō"; "kīdr̥śō" vs vulgate "niśi"
+- **Sarga 27, Verse 11 (line 79) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 12 (line 89) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 13 (line 92) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 16 (line 104) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 17 (line 122) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 18 (line 126) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 19 (line 137) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 20 (line 141) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 22 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 23 (line 162) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 24 (line 171) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 25 (line 181) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 26 (line 185) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 27 (line 189) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 28 (line 193) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 29 (line 197) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 31 (line 218) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 32 (line 228) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 35 (line 239) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 36 (line 242) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 37 (line 255) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 38 (line 264) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 39 (line 268) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 40 (line 278) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 41 (line 286) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 42 (line 294) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 43 (line 303) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 44 (line 311) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 45 (line 318) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 46 (line 327) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 47 (line 336) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 48 (line 344) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 49 (line 353) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 50 (line 361) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 51 (line 370) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 52 (line 374) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 27, Verse 53 (line 384) [Step 3]:** Letter/word difference vs vulgate #51 (71% match): "pakṣī" vs vulgate "vēpamānaḥ"; "ca" vs vulgate "sūcayati"; "śākhā" vs vulgate "rāghavaṁ"
+- **Sarga 27, Verse 54 (line 395) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 28, Verse 5 (line 41) [Step 3]:** Letter/word difference vs vulgate #5 (92% match): "naivāsti" vs vulgate "vaivāsti"; "nūnaṁ" vs vulgate "dōṣō"; "dōṣam" vs vulgate "nūnamatra"
+- **Sarga 28, Verse 14 (line 130) [Step 4]:** Semantic anchor check: Meaning mentions "Ayodhyā", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 29, Verse 3 (line 22) [Step 3]:** Letter/word difference vs vulgate #3 (91% match): "bhujaśca" vs vulgate "bhujaḥ"; "cārvañcitapīnavr̥ttaḥ" vs vulgate "ca"; "parārdhya" vs vulgate "cārv"
+- **Sarga 30, Verse 27 (line 219) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 30, Verse 31 (line 251) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 30, Verse 34 (line 275) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 30, Verse 5 (line 36) [Step 3]:** Letter/word difference vs vulgate #5 (92% match): "viśēṣaśca" vs vulgate "viśēṣaḥ"; "purī" vs vulgate "ca"; "cēyam" vs vulgate "purī"
+- **Sarga 30, Verse 19 (line 153) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 20 (line 161) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 21 (line 169) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 22 (line 177) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 23 (line 185) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 24 (line 193) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 25 (line 201) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 26 (line 209) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 27 (line 217) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 28 (line 225) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 29 (line 234) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 30 (line 242) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 31 (line 250) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 32 (line 258) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 33 (line 266) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 34 (line 274) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 35 (line 282) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 36 (line 290) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 37 (line 298) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 38 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 39 (line 316) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 40 (line 325) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 41 (line 333) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 42 (line 340) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 43 (line 348) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 44 (line 356) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 30, Verse 15 (line 122) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 15 (verify epithet/word in shloka)
+- **Sarga 31, Verse 10 (line 77) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 11 (line 82) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 12 (line 86) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 13 (line 90) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 14 (line 94) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 15 (line 111) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 16 (line 119) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 17 (line 127) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 31, Verse 18 (line 135) [Step 3]:** Letter/word difference vs vulgate #18 (73% match): "niśamya" vs vulgate "unnamya"; "sītā" vs vulgate "vadanam"; "vacanaṁ" vs vulgate "bhīruḥ"
+- **Sarga 31, Verse 4 (line 34) [Step 4]:** Semantic anchor check: Meaning mentions "Ikṣvāku", which is not directly visible in Shloka 4 (verify epithet/word in shloka)
+- **Sarga 31, Verse 18-19 (line 145) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 18-19 (verify epithet/word in shloka)
+- **Sarga 31, Verse 18-19 (line 145) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 18-19 (verify epithet/word in shloka)
+- **Sarga 32, Verse 6 (line 42) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 32, Verse 2 (line 8) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 32, Verse 3 (line 20) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 32, Verse 4 (line 28) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 32, Verse 5 (line 32) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 32, Verse 7 (line 48) [Step 3]:** Letter/word difference vs vulgate #7 (90% match): "pr̥thu" vs vulgate "pr̥thubhugnavaktraṁ"; "bhugnavaktraṁ" vs vulgate "śākhāmr̥gēndrasya"; "śākhāmr̥gēndrasya" vs vulgate "yathōktakāram"
+- **Sarga 32, Verse 8 (line 59) [Step 3]:** Letter/word difference vs vulgate #8 (89% match): "samīkṣyaiva" vs vulgate "samīkṣya"; "bhr̥śaṁ" vs vulgate "ēva"; "visañjñā" vs vulgate "bhr̥śam"
+- **Sarga 32, Verse 10 (line 81) [Step 3]:** Letter/word difference vs vulgate #10 (91% match): "svapnaḥ" vs vulgate "svapnō"; "nāyaṁ" vs vulgate "na"; "nahi" vs vulgate "ayam"
+- **Sarga 32, Verse 14 (line 123) [Step 3]:** Letter/word difference vs vulgate #14 (88% match): "namaḥ" vs vulgate "namō"; "vācaspatayē" vs vulgate "vācaḥ"; "savajriṇē" vs vulgate "patayē"
+- **Sarga 32, Verse 7 (line 54) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 7 (verify epithet/word in shloka)
+- **Sarga 32, Verse 11 (line 98) [Step 4]:** Semantic anchor check: Meaning mentions "Rāma'", which is not directly visible in Shloka 11 (verify epithet/word in shloka)
+- **Sarga 32, Verse 14 (line 127) [Step 4]:** Semantic anchor check: Meaning mentions "Bṛhaspati", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 33, Verse 1 (line 5) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 33, Verse 27 (line 218) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 33, Verse 7 (line 51) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 8 (line 61) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 9 (line 69) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 10 (line 78) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 11 (line 86) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 12 (line 94) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 13 (line 102) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 14 (line 110) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 15 (line 118) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 16 (line 126) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 17 (line 134) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 18 (line 142) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 19 (line 151) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 20 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 21 (line 167) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 22 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 23 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 24 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 25 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 26 (line 207) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 27 (line 216) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 28 (line 224) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 29 (line 232) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 30 (line 240) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 31 (line 249) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 33, Verse 18 (line 146) [Step 4]:** Semantic anchor check: Meaning mentions "Ikṣvākus", which is not directly visible in Shloka 18 (verify epithet/word in shloka)
+- **Sarga 34, Verse 4 (line 30) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 4 (line 31) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 21 (line 168) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 21 (line 169) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 22 (line 177) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 23 (line 184) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 24 (line 192) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 28 (line 225) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 30 (line 241) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 35 (line 278) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse 40 (line 314) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 34, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 40, vulgate: 41)
+- **Sarga 34, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (92% match): "tasyāstad" vs vulgate "tasyāḥ"; "vacanaṁ" vs vulgate "tat"; "śrutvā" vs vulgate "vacanam"
+- **Sarga 34, Verse 12 (line 93) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 13 (line 101) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 14 (line 109) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 15 (line 117) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 16 (line 125) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 17 (line 133) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 18 (line 141) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 19 (line 149) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 20 (line 158) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 21 (line 167) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 22 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 23 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 24 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 25 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 26 (line 208) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 27 (line 216) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 28 (line 224) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 29 (line 232) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 30 (line 240) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 31 (line 251) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 32 (line 255) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 33 (line 259) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 34 (line 273) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 35 (line 277) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 36 (line 281) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 37 (line 293) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 38 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 39 (line 309) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 40 (line 313) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 34, Verse 29 (line 236) [Step 4]:** Semantic anchor check: Meaning mentions "Bṛhaspati", which is not directly visible in Shloka 29 (verify epithet/word in shloka)
+- **Sarga 34, Verse 30 (line 245) [Step 4]:** Semantic anchor check: Meaning mentions "Rāma's", which is not directly visible in Shloka 30 (verify epithet/word in shloka)
+- **Sarga 35, Verse 12 (line 94) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 19 (line 154) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 36 (line 283) [Step 2]:** Non-pathyā even-pāda cadence (--~ at syl 13–15)
+- **Sarga 35, Verse 66 (line 514) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 67 (line 521) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse 87 (line 681) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 35, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 90, vulgate: 89)
+- **Sarga 35, Verse 17 (line 139) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 19 (line 152) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 23 (line 181) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 24 (line 185) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 25 (line 193) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 27 (line 208) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 28 (line 211) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 29 (line 218) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 30 (line 228) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 31 (line 236) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 32 (line 246) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 33 (line 254) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 34 (line 265) [Step 3]:** Letter/word difference vs vulgate #34 (91% match): "tatassa" vs vulgate "tam"; "svāntayāmāsa" vs vulgate "tataḥ"; "sugrīvaṁ" vs vulgate "sāntvayāmāsa"
+- **Sarga 35, Verse 36 (line 281) [Step 3]:** Letter/word difference vs vulgate #36 (90% match): "vānarēndrastu" vs vulgate "vānara"; "lakṣmaṇēnēritaṁ" vs vulgate "indraḥ"; "vacaḥ" vs vulgate "tu"
+- **Sarga 35, Verse 39 (line 305) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 40 (line 312) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 41 (line 320) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 42 (line 328) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 45 (line 347) [Step 3]:** Letter/word difference vs vulgate #44 (91% match): "tavādarśanād" vs vulgate "tava"; "āryē" vs vulgate "adarśanāt"; "rāghavaḥ" vs vulgate "āryē"
+- **Sarga 35, Verse 61 (line 474) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 62 (line 478) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 70 (line 543) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 71 (line 546) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 72 (line 556) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 73 (line 565) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 74 (line 573) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 75 (line 582) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 76 (line 591) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 77 (line 601) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 78 (line 611) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 79 (line 614) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 80 (line 624) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 81 (line 634) [Step 3]:** Letter/word difference vs vulgate #80 (91% match): "mālyavān" vs vulgate "kaurajō"; "gōkarṇaṁ" vs vulgate "gō"; "parvataṁ" vs vulgate "karṇam"
+- **Sarga 35, Verse 84 (line 657) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 35, Verse 87 (line 679) [Step 3]:** Letter/word difference vs vulgate #86 (90% match): "taccānanaṁ" vs vulgate "tac"; "tasyāḥ" vs vulgate "ca"; "tāmraśuklāyatēkṣaṇam" vs vulgate "ānanam"
+- **Sarga 35, Verse 88 (line 688) [Step 3]:** Letter/word difference vs vulgate #87 (91% match): "nānyathēti" vs vulgate "na"; "sā" vs vulgate "anyathā"; "athōvāca" vs vulgate "iti"
+- **Sarga 35, Verse 14 (line 116) [Step 4]:** Semantic anchor check: Meaning mentions "R̥gveda", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 35, Verse 14 (line 116) [Step 4]:** Semantic anchor check: Meaning mentions "Sāmaveda", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 35, Verse 19 (line 156) [Step 4]:** Semantic anchor check: Meaning mentions "Jānakī", which is not directly visible in Shloka 19 (verify epithet/word in shloka)
+- **Sarga 35, Verse 39 (line 309) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 39 (verify epithet/word in shloka)
+- **Sarga 35, Verse 40 (line 317) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 40 (verify epithet/word in shloka)
+- **Sarga 35, Verse 51-52 (line 402) [Step 4]:** Semantic anchor check: Meaning mentions "Ṛkṣas", which is not directly visible in Shloka 51-52 (verify epithet/word in shloka)
+- **Sarga 35, Verse 64 (line 500) [Step 4]:** Semantic anchor check: Meaning mentions "Jaṭāyu", which is not directly visible in Shloka 64 (verify epithet/word in shloka)
+- **Sarga 35, Verse 66 (line 517) [Step 4]:** Semantic anchor check: Meaning mentions "Jaṭāyu", which is not directly visible in Shloka 66 (verify epithet/word in shloka)
+- **Sarga 35, Verse 74 (line 578) [Step 4]:** Semantic anchor check: Meaning mentions "Daśaratha's", which is not directly visible in Shloka 74 (verify epithet/word in shloka)
+- **Sarga 35, Verse 81 (line 638) [Step 4]:** Semantic anchor check: Meaning mentions "Malyavān", which is not directly visible in Shloka 81 (verify epithet/word in shloka)
+- **Sarga 35, Verse 83 (line 654) [Step 4]:** Semantic anchor check: Meaning mentions "Vāyudeva", which is not directly visible in Shloka 83 (verify epithet/word in shloka)
+- **Sarga 35, Verse 83 (line 654) [Step 4]:** Semantic anchor check: Meaning mentions "Añjanādevī", which is not directly visible in Shloka 83 (verify epithet/word in shloka)
+- **Sarga 36, Verse 2 (line 13) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 5 (line 37) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 37 (line 296) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 42 (line 338) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 44 (line 354) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 36, Verse 4 (line 26) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 36, Verse 5 (line 35) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 36, Verse 7 (line 51) [Step 3]:** Letter/word difference vs vulgate #7 (90% match): "vikrāntastvaṁ" vs vulgate "vikrāntaḥ"; "samarthastvaṁ" vs vulgate "tvam"; "prājñastvaṁ" vs vulgate "samarthaḥ"
+- **Sarga 36, Verse 13 (line 100) [Step 3]:** Letter/word difference vs vulgate #13 (91% match): "sāgaramēkhalām" vs vulgate "sāgara"; "mahīṁ" vs vulgate "mēkhalām"; "dahati" vs vulgate "mahīm"
+- **Sarga 36, Verse 18 (line 139) [Step 3]:** Letter/word difference vs vulgate #18 (89% match): "mitraiścāpy" vs vulgate "mitraiḥ"; "abhigamyatē" vs vulgate "ca"; "kaccit" vs vulgate "api"
+- **Sarga 36, Verse 23 (line 179) [Step 3]:** Letter/word difference vs vulgate #23 (91% match): "mannimittēna" vs vulgate "man"; "mānārhaḥ" vs vulgate "nimittēna"; "kaccicchōkēna" vs vulgate "māna"
+- **Sarga 36, Verse 30 (line 237) [Step 3]:** Letter/word difference vs vulgate #30 (91% match): "cāsya" vs vulgate "ca"; "mātā" vs vulgate "asya"; "na" vs vulgate "mātā"
+- **Sarga 36, Verse 31 (line 246) [Step 3]:** Letter/word difference vs vulgate #31 (90% match): "itīva" vs vulgate "iti"; "dēvī" vs vulgate "iva"; "vacanaṁ" vs vulgate "dēvī"
+- **Sarga 36, Verse 33 (line 263) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 36, Verse 38 (line 302) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 36, Verse 47 (line 378) [Step 3]:** Letter/word difference vs vulgate #47 (91% match): "rāmasaṅkīrtanavītaśōkā" vs vulgate "rāma"; "rāmasya" vs vulgate "samkīrtana"; "śōkēna" vs vulgate "vīta"
+- **Sarga 36, Verse 34-35 (line 280) [Step 4]:** Semantic anchor check: Meaning mentions "Ṛkṣas", which is not directly visible in Shloka 34-35 (verify epithet/word in shloka)
+- **Sarga 37, Verse 5 (line 38) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 28 (line 220) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 43 (line 342) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse 59 (line 472) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 37, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 68, vulgate: 66)
+- **Sarga 37, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (90% match): "sītā" vs vulgate "sā"; "tad" vs vulgate "sītā"; "vacanaṁ" vs vulgate "tat"
+- **Sarga 37, Verse 12 (line 93) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 37, Verse 13 (line 101) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 37, Verse 30 (line 235) [Step 3]:** Letter/word difference vs vulgate #28 (92% match): "hariśrēṣṭhāc" vs vulgate "hari"; "chrutvā" vs vulgate "śrēṣṭhāt"; "vacanam" vs vulgate "śrutvā"
+- **Sarga 37, Verse 42 (line 333) [Step 3]:** Letter/word difference vs vulgate #40 (88% match): "vāyōriva" vs vulgate "vāyōḥ"; "gatiṁ" vs vulgate "iva"; "cāpi" vs vulgate "gatim"
+- **Sarga 37, Verse 62 (line 495) [Step 3]:** Letter/word difference vs vulgate #60 (92% match): "bharturbhaktiṁ" vs vulgate "bhartuḥ"; "puraskr̥tya" vs vulgate "bhaktim"; "rāmād" vs vulgate "puraḥ"
+- **Sarga 37, Verse 11 (line 89) [Step 4]:** Semantic anchor check: Meaning mentions "Analā", which is not directly visible in Shloka 11 (verify epithet/word in shloka)
+- **Sarga 37, Verse 60 (line 483) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 60 (verify epithet/word in shloka)
+- **Sarga 37, Verse 61 (line 491) [Step 4]:** Semantic anchor check: Meaning mentions "Ṛkṣas", which is not directly visible in Shloka 61 (verify epithet/word in shloka)
+- **Sarga 38, Verse 21 (line 167) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 25 (line 185) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 30 (line 224) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 30 (line 225) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 31 (line 234) [Step 2]:** Syllable count is 18 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 32 (line 238) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 35 (line 265) [Step 2]:** Non-pathyā even-pāda cadence (--~ at syl 13–15)
+- **Sarga 38, Verse 38 (line 291) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse 53 (line 391) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 38, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 71, vulgate: 73)
+- **Sarga 38, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (92% match): "duṣpravēśatvād" vs vulgate "duṣpravēśatvāt"; "mahōdadhēḥ" vs vulgate "mahāudadhēḥ"; "sāmarthyād" vs vulgate "sāmarthyāt"
+- **Sarga 38, Verse 14 (line 110) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 22 (line 170) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 23 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 24 (line 179) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 25 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 26 (line 187) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 27 (line 202) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 28 (line 206) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 29 (line 215) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 30 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 31 (line 232) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 32 (line 236) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 33 (line 245) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 34 (line 253) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 35 (line 262) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 36 (line 272) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 56 (line 418) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 57 (line 428) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 58 (line 437) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 59 (line 445) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 60 (line 453) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 61 (line 461) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 62 (line 469) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 63 (line 473) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 64 (line 478) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 38, Verse 65 (line 489) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 39, Verse 51 (line 366) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 39, Verse 4 (line 25) [Step 3]:** Letter/word difference vs vulgate #4 (76% match): "kāryaniryōgē" vs vulgate "kārya"; "pramāṇaṁ" vs vulgate "niryōgē"; "harisattama" vs vulgate "pramāṇam"
+- **Sarga 39, Verse 5 (line 32) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 39, Verse 6 (line 41) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 39, Verse 7 (line 48) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 39, Verse 15 (line 102) [Step 3]:** Letter/word difference vs vulgate #15 (90% match): "nāmarēṣv" vs vulgate "na"; "asurēṣu" vs vulgate "amarēṣv"; "vā" vs vulgate "asurēṣu"
+- **Sarga 39, Verse 24 (line 166) [Step 3]:** Letter/word difference vs vulgate #24 (90% match): "sandēhas" vs vulgate "sandēhaḥ"; "tiṣṭhatīva" vs vulgate "tiṣṭhati"; "mamāgrataḥ" vs vulgate "iva"
+- **Sarga 39, Verse 45 (line 319) [Step 3]:** Letter/word difference vs vulgate #45 (90% match): "rākṣasēndrē" vs vulgate "rākṣasa"; "ca" vs vulgate "indrē"; "saputrāmātyabāndhavē" vs vulgate "ca"
+- **Sarga 39, Verse 16 (line 113) [Step 4]:** Semantic anchor check: Meaning mentions "Vivasvān", which is not directly visible in Shloka 16 (verify epithet/word in shloka)
+- **Sarga 40, Verse 11 (line 88) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 40, Verse 13 (line 104) [Step 3]:** Letter/word difference vs vulgate #13 (92% match): "tvacchōkavimukhō" vs vulgate "tvat"; "rāmaḥ" vs vulgate "śōka"; "dēvi" vs vulgate "vimukhō"
+- **Sarga 40, Verse 14 (line 112) [Step 3]:** Letter/word difference vs vulgate #14 (83% match): "dr̥ṣṭā" vs vulgate "kathañcit"; "kathaṁ" vs vulgate "bhavatī"; "cid" vs vulgate "dr̥ṣṭā"
+- **Sarga 41, Verse 2 (line 14) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 41, Verse 6 (line 50) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 41, Verse 4 (line 31) [Step 3]:** Letter/word difference vs vulgate #4 (90% match): "cāsya" vs vulgate "ca"; "kāryasya" vs vulgate "asya"; "parākramād" vs vulgate "kāryasya"
+- **Sarga 41, Verse 6 (line 48) [Step 3]:** Letter/word difference vs vulgate #6 (92% match): "hy" vs vulgate "hi"; "svalpasyāpīha" vs vulgate "svalpasya"; "karmaṇaḥ" vs vulgate "api"
+- **Sarga 41, Verse 16 (line 135) [Step 3]:** Letter/word difference vs vulgate #16 (90% match): "tad" vs vulgate "tat"; "mathitairvr̥kṣaiḥ" vs vulgate "mathitaiḥ"; "bhinnaiśca" vs vulgate "vr̥kṣaiḥ"
+- **Sarga 41, Verse 21 (line 171) [Step 3]:** Letter/word difference vs vulgate #21 (89% match): "kr̥tvārthapatērmahākapiḥ" vs vulgate "kr̥tvā"; "mahad" vs vulgate "jagatīpatērmahā"; "vyalīkaṁ" vs vulgate "nmahat"
+- **Sarga 41, Verse 7 (line 60) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 7 (verify epithet/word in shloka)
+- **Sarga 41, Verse 13 (line 113) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 13 (verify epithet/word in shloka)
+- **Sarga 41, Verse 20-21 (line 175) [Step 4]:** Semantic anchor check: Meaning mentions "Aśoka", which is not directly visible in Shloka 20-21 (verify epithet/word in shloka)
+- **Sarga 42, Verse 6 (line 46) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 6 (line 47) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 9 (line 70) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 10 (line 78) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 34 (line 270) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse 37 (line 293) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 42, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 44, vulgate: 43)
+- **Sarga 42, Verse 18 (line 142) [Step 3]:** Letter/word difference vs vulgate #18 (88% match): "jānakīrakṣaṇārthaṁ" vs vulgate "jānakī"; "vā" vs vulgate "rakṣaṇa"; "śramād" vs vulgate "artham"
+- **Sarga 42, Verse 22 (line 176) [Step 3]:** Letter/word difference vs vulgate #22 (91% match): "rākṣasēśvaraḥ" vs vulgate "rākṣasa"; "hutāgiriva" vs vulgate "īśvaraḥ"; "jajvāla" vs vulgate "huta"
+- **Sarga 42, Verse 23 (line 184) [Step 3]:** Letter/word difference vs vulgate #23 (71% match): "prāpatannāsrabindavaḥ" vs vulgate "prāpatannasrabindavaḥ"; "dīpābhyāṁ" vs vulgate "jajvāla"; "sārciṣaḥ" vs vulgate "kōpasaṁvartitēkṣaṇaḥ"
+- **Sarga 42, Verse 26 (line 205) [Step 3]:** Letter/word difference vs vulgate #26 (91% match): "mahōdarā" vs vulgate "mahāudarā"; "ghōrarūpā" vs vulgate "ghōra"; "mahābalāḥ" vs vulgate "rūpā"
+- **Sarga 42, Verse 41 (line 324) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 42, Verse 42 (line 333) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 42, Verse 43 (line 341) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 42, Verse 44 (line 349) [Step 3]:** Letter/word difference vs vulgate #43 (73% match): "sa" vs vulgate "nihatān"; "rākṣasānāṁ" vs vulgate "kimkarān"; "nihataṁ" vs vulgate "sarvān"
+- **Sarga 42, Verse 37 (line 296) [Step 4]:** Semantic anchor check: Meaning mentions "Kiṅkaras", which is not directly visible in Shloka 37 (verify epithet/word in shloka)
+- **Sarga 42, Verse 40 (line 320) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 40 (verify epithet/word in shloka)
+- **Sarga 43, Verse 4 (line 30) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 43, Verse 5 (line 39) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 43, Verse 9 (line 70) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 43, Verse 15 (line 116) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 43, Verse 19 (line 149) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 43, Verse 7 (line 53) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 43, Verse 19 (line 147) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 43, Verse 20 (line 157) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 43, Verse 25 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 43, Verse 12 (line 97) [Step 4]:** Semantic anchor check: Meaning mentions "Plavaṅgamas", which is not directly visible in Shloka 12 (verify epithet/word in shloka)
+- **Sarga 44, Verse 10 (line 80) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 44, Verse 16 (line 127) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 44, Verse 8 (line 61) [Step 3]:** Letter/word difference vs vulgate #8 (90% match): "tacchuśubhē" vs vulgate "tat"; "tāmraṁ" vs vulgate "śuśubhē"; "śarēṇābhihataṁ" vs vulgate "tāmram"
+- **Sarga 44, Verse 16 (line 126) [Step 3]:** Letter/word difference vs vulgate #16 (92% match): "ativēgaḥ" vs vulgate "ativēgō"; "balōtkaṭaḥ" vs vulgate "bala"; "parighaṁ" vs vulgate "utkaṭaḥ"
+- **Sarga 44, Verse 17 (line 134) [Step 3]:** Letter/word difference vs vulgate #17 (88% match): "nāsti" vs vulgate "na"; "na" vs vulgate "asti"; "bāhū" vs vulgate "na"
+- **Sarga 44, Verse 8 (line 65) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 8 (verify epithet/word in shloka)
+- **Sarga 44, Verse 17 (line 138) [Step 4]:** Semantic anchor check: Meaning mentions "Jambumālī", which is not directly visible in Shloka 17 (verify epithet/word in shloka)
+- **Sarga 45, Verse 4 (line 31) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 45, Verse 7 (line 57) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 45, Verse 9 (line 74) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 46, Verse 7 (line 51) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 46, Verse 30 (line 224) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 46, Verse 39 (line 299) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 46, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 41, vulgate: 39)
+- **Sarga 46, Verse 7 (line 50) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 10 (line 76) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 16 (line 100) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 17 (line 119) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 18 (line 127) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 19 (line 135) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 20 (line 143) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 21 (line 151) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 22 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 23 (line 167) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 24 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 25 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 26 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 27 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 28 (line 207) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 29 (line 215) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 30 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 31 (line 231) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 32 (line 239) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 33 (line 247) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 34 (line 255) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 35 (line 263) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 36 (line 271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 37 (line 280) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 38 (line 289) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 39 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 40 (line 306) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 46, Verse 41 (line 315) [Step 3]:** Letter/word difference vs vulgate #39 (72% match): "tataḥ" vs vulgate "hataiḥ"; "kapistān" vs vulgate "ca"; "dhvajinīpatīn" vs vulgate "rākṣasaiḥ"
+- **Sarga 46, Verse 31 (line 235) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 31 (verify epithet/word in shloka)
+- **Sarga 47, Verse 18 (line 160) [Step 3]:** Letter/word difference vs vulgate #18 (90% match): "bāṇāsanaśakrakārmukaḥ" vs vulgate "bāṇa"; "śarapravarṣō" vs vulgate "āsana"; "yudhi" vs vulgate "śakra"
+- **Sarga 47, Verse 27 (line 241) [Step 3]:** Letter/word difference vs vulgate #27 (91% match): "mahāṁśca" vs vulgate "mahān"; "vīryataḥ" vs vulgate "ca"; "samāhitaścātisahaśca" vs vulgate "vīryataḥ"
+- **Sarga 47, Verse 20 (line 182) [Step 4]:** Semantic anchor check: Meaning mentions "Akṣa's", which is not directly visible in Shloka 20 (verify epithet/word in shloka)
+- **Sarga 47, Verse 31 (line 281) [Step 4]:** Semantic anchor check: Meaning mentions "Akṣa's", which is not directly visible in Shloka 31 (verify epithet/word in shloka)
+- **Sarga 47, Verse 35 (line 317) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 35 (verify epithet/word in shloka)
+- **Sarga 47, Verse 37 (line 337) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 37 (verify epithet/word in shloka)
+- **Sarga 48, Verse 8 (line 69) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 17 (line 148) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 19 (line 163) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 19 (line 164) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 20 (line 173) [Step 2]:** Syllable count is 18 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 36 (line 304) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 37 (line 312) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 38 (line 320) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 48 (line 402) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 55 (line 462) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 48, Verse 1 (line 4) [Step 3]:** Letter/word difference vs vulgate #1 (89% match): "rakṣaḥ" vs vulgate "rakṣōdhitirmahātma"; "adhipatirmahātmā" vs vulgate "hanūmatākṣē"; "hanūmatākṣē" vs vulgate "nihatē"
+- **Sarga 48, Verse 3 (line 23) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 48, Verse 4 (line 32) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 48, Verse 5 (line 41) [Step 3]:** Letter/word difference vs vulgate #5 (75% match): "na" vs vulgate "dēśakālavibhāgajñastvamēva"; "tē" vs vulgate "matisattamaḥ"; "asty" vs vulgate "na"
+- **Sarga 48, Verse 8 (line 68) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 48, Verse 9 (line 76) [Step 3]:** Letter/word difference vs vulgate #9 (75% match): "idaṁ" vs vulgate "na"; "dr̥ṣṭvā" vs vulgate "tēṣvēva"; "matiman" vs vulgate "mē"
+- **Sarga 48, Verse 26 (line 219) [Step 3]:** Letter/word difference vs vulgate #26 (91% match): "samētāv" vs vulgate "samētāvatitīkṣṇavēgau"; "atitīkṣṇavēgau" vs vulgate "mahābalau"; "mahābalau" vs vulgate "tau"
+- **Sarga 48, Verse 36 (line 303) [Step 3]:** Letter/word difference vs vulgate #36 (91% match): "paitāmahāṁ" vs vulgate "paitāmaham"; "saḥ" vs vulgate "sō'stramastravidām"; "astram" vs vulgate "varaḥ"
+- **Sarga 48, Verse 41 (line 344) [Step 3]:** Letter/word difference vs vulgate #41 (92% match): "mē" vs vulgate "mē'strabandhasya"; "astrabandhasya" vs vulgate "ca"; "ca" vs vulgate "śaktirasti"
+- **Sarga 48, Verse 55 (line 461) [Step 3]:** Letter/word difference vs vulgate #55 (91% match): "kaḥ" vs vulgate "kō'yam"; "ayaṁ" vs vulgate "kasya"; "kasya" vs vulgate "kutō"
+- **Sarga 48, Verse 7 (line 63) [Step 4]:** Semantic anchor check: Meaning mentions "Kiṅkaras", which is not directly visible in Shloka 7 (verify epithet/word in shloka)
+- **Sarga 48, Verse 36 (line 307) [Step 4]:** Semantic anchor check: Meaning mentions "Brahmā's", which is not directly visible in Shloka 36 (verify epithet/word in shloka)
+- **Sarga 48, Verse 40 (line 340) [Step 4]:** Semantic anchor check: Meaning mentions "Svayambhū", which is not directly visible in Shloka 40 (verify epithet/word in shloka)
+- **Sarga 48, Verse 48 (line 405) [Step 4]:** Semantic anchor check: Meaning mentions "Brahmāstra's", which is not directly visible in Shloka 48 (verify epithet/word in shloka)
+- **Sarga 48, Verse 61 (line 515) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 61 (verify epithet/word in shloka)
+- **Sarga 49, Verse 1 (line 6) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 49, Verse 15 (line 117) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 49, Verse 15 (line 118) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 49, Verse 7 (line 51) [Step 3]:** Letter/word difference vs vulgate #7 (91% match): "nīlāñjanacaya" vs vulgate "nīla"; "prakhyaṁ" vs vulgate "añjana"; "hārēṇōrasi" vs vulgate "caya"
+- **Sarga 49, Verse 8 (line 60) [Step 3]:** Letter/word difference vs vulgate #8 (90% match): "bāhubhirbaddhakēyūraiḥ" vs vulgate "bāhubhiḥ"; "candanōttamarūṣitaiḥ" vs vulgate "baddha"; "bhrājamānāṅgadaiḥ" vs vulgate "kēyūraiḥ"
+- **Sarga 49, Verse 18 (line 141) [Step 3]:** Letter/word difference vs vulgate #18 (91% match): "yady" vs vulgate "yadi"; "syād" vs vulgate "syāt"; "rākṣasēśvaraḥ" vs vulgate "rākṣasa"
+- **Sarga 49, Verse 1 (line 8) [Step 4]:** Semantic anchor check: Meaning mentions "Rāvaṇa's", which is not directly visible in Shloka 1 (verify epithet/word in shloka)
+- **Sarga 50, Verse 3 (line 19) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 3 (line 20) [Step 2]:** Syllable count is 18 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 5 (line 39) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 14 (line 113) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 16 (line 130) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 17 (line 137) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 18 (line 146) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 19 (line 152) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 50, Verse 2 (line 13) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 50, Verse 3 (line 18) [Step 3]:** Letter/word difference vs vulgate #3 (87% match): "śaptaḥ" vs vulgate "śaptō'smi"; "asmi" vs vulgate "kailāsē"; "kailāsē" vs vulgate "mayā"
+- **Sarga 50, Verse 9 (line 70) [Step 3]:** Letter/word difference vs vulgate #9 (79% match): "cārurūpam" vs vulgate "cāru"; "idaṁ" vs vulgate "rūpam"; "kr̥tvā" vs vulgate "idam"
+- **Sarga 50, Verse 14 (line 111) [Step 3]:** Letter/word difference vs vulgate #14 (91% match): "jātirēva" vs vulgate "jātiḥ"; "mama" vs vulgate "ēva"; "tv" vs vulgate "mama"
+- **Sarga 50, Verse 16 (line 127) [Step 3]:** Letter/word difference vs vulgate #16 (91% match): "rakṣaṇārthaṁ" vs vulgate "rakṣaṇa"; "ca" vs vulgate "artham"; "dēhasya" vs vulgate "ca"
+- **Sarga 50, Verse 17 (line 135) [Step 3]:** Letter/word difference vs vulgate #17 (91% match): "pitāmahād" vs vulgate "pitāmahāt"; "varaḥ" vs vulgate "varō"; "mamāpy" vs vulgate "mama"
+- **Sarga 51, Verse 25 (line 202) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 51, Verse 27 (line 220) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 51, Verse 2 (line 12) [Step 3]:** Letter/word difference vs vulgate #2 (91% match): "sugrīvasandēśād" vs vulgate "sugrīva"; "iha" vs vulgate "sandēśāt"; "prāptastavālayam" vs vulgate "iha"
+- **Sarga 51, Verse 27 (line 219) [Step 3]:** Letter/word difference vs vulgate #27 (89% match): "dēvaḥ" vs vulgate "dēvō"; "nāsurō" vs vulgate "na"; "na" vs vulgate "asurō"
+- **Sarga 51, Verse 28 (line 227) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 29 (line 235) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 30 (line 243) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 31 (line 251) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 32 (line 260) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 33 (line 268) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 34 (line 276) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 35 (line 284) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 36 (line 292) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 37 (line 301) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 38 (line 309) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 39 (line 317) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 40 (line 325) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 41 (line 334) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 42 (line 338) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 51, Verse 2 (line 16) [Step 4]:** Semantic anchor check: Meaning mentions "Hariśa", which is not directly visible in Shloka 2 (verify epithet/word in shloka)
+- **Sarga 51, Verse 14 (line 115) [Step 4]:** Semantic anchor check: Meaning mentions "Garuḍa", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 52, Verse 3 (line 21) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 52, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 28, vulgate: 27)
+- **Sarga 52, Verse 9 (line 63) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 52, Verse 18 (line 136) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 52, Verse 19 (line 145) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 52, Verse 20 (line 150) [Step 3]:** Letter/word difference vs vulgate #19 (91% match): "cāpy" vs vulgate "ca"; "asya" vs vulgate "api"; "kapērghātē" vs vulgate "asya"
+- **Sarga 52, Verse 22 (line 169) [Step 3]:** Letter/word difference vs vulgate #21 (91% match): "cāsmin" vs vulgate "ca"; "hatē" vs vulgate "asmin"; "rājan" vs vulgate "hatē"
+- **Sarga 52, Verse 3 (line 24) [Step 4]:** Semantic anchor check: Meaning mentions "Vibhīṣaṇa", which is not directly visible in Shloka 3 (verify epithet/word in shloka)
+- **Sarga 52, Verse 4 (line 33) [Step 4]:** Semantic anchor check: Meaning mentions "Vibhīṣaṇa", which is not directly visible in Shloka 4 (verify epithet/word in shloka)
+- **Sarga 52, Verse 5-6 (line 48) [Step 4]:** Semantic anchor check: Meaning mentions "Vibhīṣaṇa", which is not directly visible in Shloka 5-6 (verify epithet/word in shloka)
+- **Sarga 53, Verse 8 (line 63) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 14 (line 92) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 16 (line 107) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 22 (line 154) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 32 (line 232) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 33 (line 242) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 35 (line 257) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 53, Verse 8 (line 62) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 11 (line 72) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 12 (line 80) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 13 (line 88) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 21 (line 147) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 22 (line 152) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 23 (line 162) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 24 (line 166) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 25 (line 175) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 26 (line 183) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 27 (line 191) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 28 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 29 (line 207) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 30 (line 215) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 31 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 32 (line 231) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 33 (line 241) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 34 (line 250) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 36 (line 264) [Step 3]:** Letter/word difference vs vulgate #36 (91% match): "śiśirasyēva" vs vulgate "śiśirasya"; "sampātaḥ" vs vulgate "iva"; "lāṅgūlāgrē" vs vulgate "sampātō"
+- **Sarga 53, Verse 37 (line 272) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 38 (line 282) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 39 (line 290) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 40 (line 293) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 41 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 42 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 43 (line 315) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 44 (line 323) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 45 (line 331) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 53, Verse 46 (line 339) [Step 3]:** Letter/word difference vs vulgate #44 (70% match): "sa" vs vulgate "rakṣiṇaḥ"; "nihatvā" vs vulgate "punaḥ"; "raṇacaṇḍavikramaḥ" vs vulgate "sarvān"
+- **Sarga 53, Verse 1 (line 8) [Step 4]:** Semantic anchor check: Meaning mentions "Vibhīṣaṇa's", which is not directly visible in Shloka 1 (verify epithet/word in shloka)
+- **Sarga 53, Verse 6 (line 50) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 6 (verify epithet/word in shloka)
+- **Sarga 54, Verse 27 (line 220) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 54, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 51, vulgate: 50)
+- **Sarga 54, Verse 24 (line 192) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 25 (line 200) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 26 (line 210) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 27 (line 219) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 29 (line 234) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 30 (line 243) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 31 (line 251) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 54, Verse 36 (line 309) [Step 4]:** Semantic anchor check: Meaning mentions "Sūrya", which is not directly visible in Shloka 36 (verify epithet/word in shloka)
+- **Sarga 54, Verse 42 (line 376) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 42 (verify epithet/word in shloka)
+- **Sarga 55, Verse 7 (line 55) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 55, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 36, vulgate: 33)
+- **Sarga 55, Verse 1 (line 4) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 55, Verse 32 (line 258) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 55, Verse 33 (line 267) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 55, Verse 34 (line 276) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 55, Verse 15 (line 122) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 15 (verify epithet/word in shloka)
+- **Sarga 56, Verse 3 (line 22) [Step 2]:** Syllable count is 14 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 56, Verse 41 (line 344) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 56, Verse 51 (line 422) [Step 2]:** Syllable count is 14 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 56, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 51, vulgate: 34)
+- **Sarga 56, Verse 3 (line 21) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 4 (line 29) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 5 (line 37) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 6 (line 45) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 7 (line 53) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 8 (line 61) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 9 (line 69) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 10 (line 77) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 11 (line 85) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 12 (line 93) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 13 (line 101) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 14 (line 109) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 15 (line 117) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 16 (line 126) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 17 (line 134) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 18 (line 142) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 19 (line 151) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 20 (line 159) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 21 (line 168) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 22 (line 177) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 23 (line 185) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 24 (line 193) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 25 (line 201) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 26 (line 210) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 27 (line 220) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 28 (line 229) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 29 (line 239) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 30 (line 248) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 31 (line 252) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 32 (line 262) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 33 (line 271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 34 (line 280) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 35 (line 290) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 36 (line 299) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 37 (line 308) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 38 (line 318) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 39 (line 326) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 40 (line 335) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 41 (line 343) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 42 (line 351) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 43 (line 357) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 44 (line 365) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 45 (line 373) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 46 (line 381) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 47 (line 389) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 48 (line 397) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 49 (line 405) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 50 (line 413) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 51 (line 421) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 56, Verse 34 (line 285) [Step 4]:** Semantic anchor check: Meaning mentions "Aśvakarṇa", which is not directly visible in Shloka 34 (verify epithet/word in shloka)
+- **Sarga 57, Verse 5 (line 43) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 57, Verse 13 (line 111) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 57, Verse 30 (line 250) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 57, Verse 46 (line 381) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 57, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 53, vulgate: 51)
+- **Sarga 57, Verse 1 (line 4) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 4 (line 31) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 12 (line 99) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 13 (line 109) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 14 (line 118) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 15 (line 127) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 16 (line 135) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 17 (line 143) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 18 (line 152) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 19 (line 160) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 20 (line 168) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 21 (line 176) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 22 (line 184) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 23 (line 192) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 24 (line 200) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 25 (line 208) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 26 (line 216) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 27 (line 224) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 28 (line 232) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 29 (line 240) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 30 (line 248) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 31 (line 257) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 32 (line 265) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 33 (line 273) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 34 (line 281) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 35 (line 289) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 36 (line 297) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 37 (line 305) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 38 (line 313) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 39 (line 321) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 40 (line 331) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 41 (line 339) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 46 (line 379) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 47 (line 387) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 48 (line 393) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 49 (line 402) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 50 (line 410) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 57, Verse 19 (line 164) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 19 (verify epithet/word in shloka)
+- **Sarga 57, Verse 49 (line 406) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 49 (verify epithet/word in shloka)
+- **Sarga 57, Verse 51 (line 422) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 51 (verify epithet/word in shloka)
+- **Sarga 57, Verse 52 (line 430) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 52 (verify epithet/word in shloka)
+- **Sarga 57, Verse 53 (line 438) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 53 (verify epithet/word in shloka)
+- **Sarga 58, Verse 37 (line 297) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 58, Verse 61 (line 487) [Step 2]:** Non-pathyā even-pāda cadence (--~ at syl 13–15)
+- **Sarga 58, Verse 74 (line 597) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 58, Verse 127 (line 1023) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 58, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 170, vulgate: 166)
+- **Sarga 58, Verse 2 (line 12) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 3 (line 21) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 4 (line 30) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 5 (line 38) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #5 (92% match): "yaś" vs vulgate "yaḥ"; "cārthas" vs vulgate "ca"; "tatra" vs vulgate "arthaḥ"
+- **Sarga 58, Verse 14 (line 110) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 15 (line 120) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 16 (line 128) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 17 (line 136) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 18 (line 144) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 46 (line 367) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 47 (line 377) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 48 (line 385) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 49 (line 393) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 52 (line 416) [Step 3]:** Letter/word difference vs vulgate #51 (92% match): "tatrāhaṁ" vs vulgate "tatra"; "sarvarātraṁ" vs vulgate "aham"; "tu" vs vulgate "sarva"
+- **Sarga 58, Verse 73 (line 585) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 74 (line 595) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 75 (line 603) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 76 (line 611) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 78 (line 625) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 79 (line 633) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 80 (line 641) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 81 (line 649) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 82 (line 657) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 83 (line 665) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 84 (line 673) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 85 (line 681) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 86 (line 689) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 90 (line 722) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 91 (line 730) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 92 (line 739) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 93 (line 747) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 94 (line 755) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 95 (line 763) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 104 (line 835) [Step 3]:** Letter/word difference vs vulgate #102 (87% match): "ityuktvā" vs vulgate "ēvam"; "tu" vs vulgate "uktā"; "varārōhā" vs vulgate "varāarōhā"
+- **Sarga 58, Verse 118 (line 947) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 119 (line 957) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 120 (line 965) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 121 (line 973) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 124 (line 997) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 125 (line 1006) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 127 (line 1021) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 128 (line 1030) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 129 (line 1038) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 130 (line 1044) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 131 (line 1052) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 136 (line 1092) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 146 (line 1173) [Step 3]:** Letter/word difference vs vulgate #143 (92% match): "vānararājas" vs vulgate "vanara"; "tvām" vs vulgate "rājaḥ"; "āhēty" vs vulgate "tvām"
+- **Sarga 58, Verse 151 (line 1213) [Step 3]:** Letter/word difference vs vulgate #148 (91% match): "sumahaty" vs vulgate "sumahati"; "'pi" vs vulgate "api"; "dūtasyātulavikramaḥ" vs vulgate "dūtasya"
+- **Sarga 58, Verse 155 (line 1246) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 156 (line 1254) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 157 (line 1262) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 158 (line 1270) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 159 (line 1278) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 160 (line 1288) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 161 (line 1296) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 162 (line 1304) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 163 (line 1311) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 164 (line 1322) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 165 (line 1329) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 166 (line 1336) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 167 (line 1344) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 168 (line 1353) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 169 (line 1362) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 170 (line 1370) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 58, Verse 2 (line 17) [Step 4]:** Semantic anchor check: Meaning mentions "Jāmbavān", which is not directly visible in Shloka 2 (verify epithet/word in shloka)
+- **Sarga 58, Verse 131 (line 1056) [Step 4]:** Semantic anchor check: Meaning mentions "Brahmāstra", which is not directly visible in Shloka 131 (verify epithet/word in shloka)
+- **Sarga 58, Verse 142 (line 1145) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 142 (verify epithet/word in shloka)
+- **Sarga 58, Verse 167 (line 1348) [Step 4]:** Semantic anchor check: Meaning mentions "Ariṣṭa", which is not directly visible in Shloka 167 (verify epithet/word in shloka)
+- **Sarga 59, Verse 11 (line 90) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 59, Verse 35 (line 286) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 59, Verse 3 (line 20) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 4 (line 29) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 5 (line 38) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 6 (line 46) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 14 (line 113) [Step 3]:** Letter/word difference vs vulgate #14 (89% match): "sarvarākṣasa" vs vulgate "sarvarākṣasasamghānām"; "saṅghānāṁ" vs vulgate "rākṣasā"; "rākṣasā" vs vulgate "yē"
+- **Sarga 59, Verse 29 (line 235) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 30 (line 245) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 31 (line 253) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 32 (line 261) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 33 (line 268) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 34 (line 276) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 35 (line 284) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 36 (line 293) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 59, Verse 14 (line 117) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 14 (verify epithet/word in shloka)
+- **Sarga 59, Verse 16 (line 134) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 16 (verify epithet/word in shloka)
+- **Sarga 59, Verse 25 (line 206) [Step 4]:** Semantic anchor check: Meaning mentions "Śiṁśapā", which is not directly visible in Shloka 25 (verify epithet/word in shloka)
+- **Sarga 60, Verse 1 (line 5) [Step 2]:** Syllable count is 14 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 60, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 14, vulgate: 6)
+- **Sarga 60, Verse 1 (line 4) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 2 (line 9) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 3 (line 21) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 4 (line 30) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 5 (line 39) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 6 (line 46) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 7 (line 54) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 8 (line 62) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 9 (line 71) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 10 (line 79) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 11 (line 87) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 12 (line 94) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 13 (line 104) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 14 (line 111) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 60, Verse 8 (line 66) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 8 (verify epithet/word in shloka)
+- **Sarga 61, Verse 3 (line 22) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 61, Verse 4 (line 30) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 61, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 25, vulgate: 23)
+- **Sarga 61, Verse 6 (line 46) [Step 3]:** Letter/word difference vs vulgate #6 (92% match): "priyākhyānōnmukhāḥ" vs vulgate "priya"; "sarvē" vs vulgate "ākhyāna"; "sarvē" vs vulgate "unmukhāḥ"
+- **Sarga 61, Verse 13 (line 103) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 61, Verse 14 (line 111) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 61, Verse 18 (line 145) [Step 3]:** Letter/word difference vs vulgate #16 (90% match): "drumāddrumaṁ" vs vulgate "drumāt"; "kēcidabhidravantē" vs vulgate "drumam"; "kṣitau" vs vulgate "kēcit"
+- **Sarga 61, Verse 24 (line 211) [Step 3]:** Letter/word difference vs vulgate #22 (86% match): "tairmadātsamparivārya" vs vulgate "taiḥ"; "vākyaiḥ" vs vulgate "madāc"; "balāccha" vs vulgate "ca"
+- **Sarga 62, Verse 5 (line 40) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 62, Verse 2 (line 12) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 62, Verse 3 (line 20) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 62, Verse 4 (line 29) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 62, Verse 5 (line 38) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 62, Verse 6 (line 46) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 62, Verse 9 (line 67) [Step 3]:** Letter/word difference vs vulgate #9 (91% match): "drōṇamātrāṇi" vs vulgate "drōṇa"; "bahubhiḥ" vs vulgate "mātrāṇi"; "parigr̥hya" vs vulgate "bahubhiḥ"
+- **Sarga 62, Verse 22 (line 175) [Step 3]:** Letter/word difference vs vulgate #22 (91% match): "pādapāṁś" vs vulgate "pādapān"; "cāpi" vs vulgate "ca"; "pāṣāṇāṁś" vs vulgate "api"
+- **Sarga 62, Verse 27 (line 216) [Step 3]:** Letter/word difference vs vulgate #27 (90% match): "madāndhaś" vs vulgate "mada"; "a" vs vulgate "andhaḥ"; "na" vs vulgate "a"
+- **Sarga 62, Verse 30 (line 241) [Step 3]:** Letter/word difference vs vulgate #30 (90% match): "kathaṁ" vs vulgate "kathañcit"; "cid" vs vulgate "vimuktaḥ"; "vimuktas" vs vulgate "taiḥ"
+- **Sarga 62, Verse 2 (line 16) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 2 (verify epithet/word in shloka)
+- **Sarga 62, Verse 4 (line 33) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada's", which is not directly visible in Shloka 4 (verify epithet/word in shloka)
+- **Sarga 62, Verse 5 (line 42) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 5 (verify epithet/word in shloka)
+- **Sarga 62, Verse 26 (line 212) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 26 (verify epithet/word in shloka)
+- **Sarga 62, Verse 27 (line 220) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 27 (verify epithet/word in shloka)
+- **Sarga 62, Verse 32 (line 262) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada's", which is not directly visible in Shloka 32 (verify epithet/word in shloka)
+- **Sarga 63, Verse 19 (line 154) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 63, Verse 31 (line 261) [Step 2]:** Syllable count is 17 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 63, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 33, vulgate: 29)
+- **Sarga 63, Verse 3 (line 20) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 6 (line 44) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 10 (line 79) [Step 3]:** Letter/word difference vs vulgate #8 (92% match): "tatas" vs vulgate "tataḥ"; "tair" vs vulgate "taiḥ"; "bahubhir" vs vulgate "bahubhiḥ"
+- **Sarga 63, Verse 18 (line 144) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 19 (line 152) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 21 (line 171) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 22 (line 180) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 23 (line 190) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 24 (line 199) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 25 (line 208) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 26 (line 216) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 27 (line 224) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 28 (line 233) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 29 (line 241) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 30 (line 250) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 31 (line 258) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 63, Verse 5 (line 40) [Step 4]:** Semantic anchor check: Meaning mentions "R̥kṣarajas", which is not directly visible in Shloka 5 (verify epithet/word in shloka)
+- **Sarga 64, Verse 23 (line 193) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 64, Verse 33 (line 275) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 64, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 45, vulgate: 39)
+- **Sarga 64, Verse 3 (line 20) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 7 (line 53) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 8 (line 61) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 9 (line 70) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 10 (line 80) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 11 (line 89) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 12 (line 99) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 13 (line 108) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 14 (line 117) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 20 (line 167) [Step 3]:** Letter/word difference vs vulgate #17 (90% match): "cēdaṁ" vs vulgate "ca"; "susadr̥śaṁ" vs vulgate "idam"; "vākyaṁ" vs vulgate "susadr̥śam"
+- **Sarga 64, Verse 26 (line 215) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 27 (line 223) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 28 (line 230) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 33 (line 272) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 34 (line 283) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 35 (line 291) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 36 (line 298) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 37 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 38 (line 314) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 39 (line 322) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 40 (line 330) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 41 (line 338) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 42 (line 346) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 43 (line 354) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 44 (line 362) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 45 (line 371) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 64, Verse 18 (line 155) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 18 (verify epithet/word in shloka)
+- **Sarga 64, Verse 29 (line 241) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 29 (verify epithet/word in shloka)
+- **Sarga 64, Verse 38 (line 318) [Step 4]:** Semantic anchor check: Meaning mentions "Hanumān's", which is not directly visible in Shloka 38 (verify epithet/word in shloka)
+- **Sarga 64, Verse 39 (line 326) [Step 4]:** Semantic anchor check: Meaning mentions "Sugrīva", which is not directly visible in Shloka 39 (verify epithet/word in shloka)
+- **Sarga 64, Verse 41 (line 342) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 41 (verify epithet/word in shloka)
+- **Sarga 65, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 28, vulgate: 27)
+- **Sarga 65, Verse 7 (line 52) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 8 (line 62) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 9 (line 70) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 10 (line 78) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 13 (line 105) [Step 3]:** Letter/word difference vs vulgate #12 (91% match): "rākṣasībhir" vs vulgate "rākṣasībhiḥ"; "pramadāvanē" vs vulgate "pramadā"; "duḥkham" vs vulgate "vanē"
+- **Sarga 65, Verse 15 (line 124) [Step 3]:** Letter/word difference vs vulgate #14 (91% match): "adhaḥśayyā" vs vulgate "adhaḥ"; "vivarṇāṅgī" vs vulgate "śayyā"; "padminīva" vs vulgate "vivarṇa"
+- **Sarga 65, Verse 23 (line 194) [Step 3]:** Letter/word difference vs vulgate #22 (92% match): "cūḍāmaṇiḥ" vs vulgate "cūḍā"; "śrīmān" vs vulgate "maṇiḥ"; "mayā" vs vulgate "śrīmān"
+- **Sarga 65, Verse 24 (line 203) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 25 (line 212) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 26 (line 221) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 27 (line 230) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 65, Verse 28 (line 239) [Step 3]:** Letter/word difference vs vulgate #27 (73% match): "tau" vs vulgate "sarvathā"; "jātāśvāsau" vs vulgate "sāgara"; "rājaputrau" vs vulgate "jalē"
+- **Sarga 65, Verse 2 (line 16) [Step 4]:** Semantic anchor check: Meaning mentions "Aṅgada", which is not directly visible in Shloka 2 (verify epithet/word in shloka)
+- **Sarga 66, Verse 13 (line 102) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 66, Verse 15 (line 118) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 7 (line 54) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 67, Verse 12 (line 95) [Step 2]:** Syllable count is 15 (expected 16 for Anuṣṭubh half-line)
+- **Sarga 67, Verse Sarga (line 1) [Step 3]:** Verse count differs from valmikiramayan.net (qa-review: 44, vulgate: 37)
+- **Sarga 67, Verse 12 (line 93) [Step 3]:** Letter/word difference vs vulgate #12 (89% match): "saṁstarād" vs vulgate "saṁstarāt"; "brahmāstrēṇa" vs vulgate "brahma"; "nyayōjayaḥ" vs vulgate "astrēṇa"
+- **Sarga 67, Verse 13 (line 102) [Step 3]:** Letter/word difference vs vulgate #13 (78% match): "sa" vs vulgate "kṣiptavāṁstvam"; "tvaṁ" vs vulgate "pradīptam"; "pradīptaṁ" vs vulgate "darbham"
+- **Sarga 67, Verse 15 (line 118) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 16 (line 126) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 17 (line 134) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 18 (line 142) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 19 (line 150) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 20 (line 158) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 21 (line 166) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 22 (line 174) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 23 (line 182) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 24 (line 190) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 25 (line 198) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 26 (line 207) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 27 (line 216) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 28 (line 224) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 29 (line 232) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 30 (line 240) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 31 (line 249) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 32 (line 257) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 33 (line 264) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 34 (line 271) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 35 (line 279) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 36 (line 283) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 37 (line 292) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 38 (line 300) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 39 (line 307) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 40 (line 315) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 41 (line 323) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 42 (line 331) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 43 (line 339) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 44 (line 348) [Step 3]:** Verse not present in valmikiramayan.net window (Gorakhpur-specific pāṭha — verify in physical book)
+- **Sarga 67, Verse 19 (line 154) [Step 4]:** Semantic anchor check: Meaning mentions "Nāgas", which is not directly visible in Shloka 19 (verify epithet/word in shloka)
+- **Sarga 68, Verse 7 (line 53) [Step 3]:** Letter/word difference vs vulgate #7 (91% match): "vīrasandēhas" vs vulgate "vīra"; "tiṣṭhatīva" vs vulgate "sandēhaḥ"; "mamāgrataḥ" vs vulgate "tiṣṭhati"
+- **Sarga 68, Verse 29 (line 238) [Step 4]:** Semantic anchor check: Meaning mentions "Mithilā", which is not directly visible in Shloka 29 (verify epithet/word in shloka)

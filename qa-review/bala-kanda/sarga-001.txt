@@ -119,7 +119,7 @@ rakṣitā jīvalōkasya dharmasya parirakṣitā ||
 rakṣitā svasya dharmasya svajanasya ca rakṣitā |
 vēdavēdāṅgatattvajñō dhanurvēdē ca niṣṭhitaḥ ||
 
-> **Meaning 14:** He upholds his own dharma and ensures his people abide by
+> **Meaning 14:** He upholds his own dharma and ensures his people follow
 > theirs. He knows the true essence of the Vedas and Vedāṅgas, and is fully
 > accomplished in Dhanurveda, the science of warfare.
 
@@ -671,7 +671,7 @@ amr̥ṣyamāṇā sā sītā vivēśa jvalanaṁ satī ||
 ---
 83.
 tatō'gnivacanātsītāṁ jñātvā vigatakalmaṣām |
-babhūva rāmaḥ saṁprahr̥ṣṭaḥ pūjitaḥ sarvadaivataiḥ ||
+babhūva rāmaḥ samprahr̥ṣṭaḥ pūjitaḥ sarvadaivataiḥ ||
 
 > **Meaning 83:** Then, with Agni's words affirming that Sītā was completely
 > pure, Rāma was overjoyed and was honored by all the devatās.
@@ -761,11 +761,12 @@ nityaṁ pramuditāḥ sarvē yathā kr̥tayugē tathā ||
 94.
 aśvamēdhaśatairiṣṭvā tathā bahusuvarṇakaiḥ ||
 
-> **Meaning 94:** He will perform a hundred Aśvamēdha sacrifices and many other rites rich in gifts of gold.
+> **Meaning 94:** He will perform a hundred Aśvamēdha yajñas and many other rites
+> rich in gifts of gold.
 
 ---
 95.
-gavāṁ kōṭyayutaṁ dattvā vidvadbhyō vidhipūrvakam ||
+gavāṁ kōṭyayutaṁ dattvā vidvadbhyō vidhipūrvakam |
 asaṅkhyēyaṁ dhanaṁ dattvā brāhmaṇēbhyō mahāyaśāḥ ||
 
 > **Meaning 95:** Giving ten thousand crores of cows to learned scholars
@@ -806,8 +807,8 @@ saputrapautraḥ sagaṇaḥ prētya svargē mahīyatē ||
 
 ---
 100.
-paṭhandvijō vāgr̥ṣabhatvamīyā;tsyātkṣatriyō bhūmipatitvamīyāt |
-vaṇigjanaḥ paṇyaphalatvamīyā;jjanaśca śūdrō'pi mahattvamīyāt ||
+paṭhandvijō vāgr̥ṣabhatvamīyātsyātkṣatriyō bhūmipatitvamīyāt |
+vaṇigjanaḥ paṇyaphalatvamīyājjanaśca śūdrō'pi mahattvamīyāt ||
 
 > **Meaning 100:** By reading this, each of the four varṇas attains excellence in its own sphere: a Brāhmaṇa gains foremost mastery in the Vedas and śāstras; a Kṣatriya attains sovereignty over the land; a Vaiśya reaps abundant prosperity in trade; and a Śūdra earns high honor and preeminence among his people."
 

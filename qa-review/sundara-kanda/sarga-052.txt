@@ -3,15 +3,15 @@
 ---
 1.
 tasya tad vacanaṁ śrutvā vānarasya mahātmanaḥ |
-ājñāpayad vadhaṁ tasya rāvaṇaḥ krodhamūrchitaḥ ||
+ājñāpayad vadhaṁ tasya rāvaṇaḥ krōdhamūrchitaḥ ||
 
 > **Meaning 1:** Hearing the words of the great Vānara, Rāvaṇa, overcome with
 > rage, ordered that Hanumān be put to death.
 
 ---
 2.
-vadhe tasya samājñapte rāvaṇena durātmanā |
-niveditavato dautyaṁ nānumene vibhīṣaṇaḥ ||
+vadhē tasya samājñaptē rāvaṇēna durātmanā |
+nivēditavatō dautyaṁ nānumēnē vibhīṣaṇaḥ ||
 
 > **Meaning 2:** When the wicked Rāvaṇa gave the order to kill the envoy who had
 > delivered his message, Vibhīṣaṇa did not agree with it.
@@ -36,14 +36,14 @@ uvāca hitam atyarthaṁ vākyaṁ vākyaviśāradaḥ ||
 
 ---
 5.
-kṣamasva rōṣaṁ tyaja rākṣasēṁdra
+kṣamasva rōṣaṁ tyaja rākṣasēndra
 prasīda madvākyamidaṁ śr̥ṇuṣva |
-vadhaṁ na kurvaṁti parāvarajñāḥ
-dūtasya saṁtō vasudhādhipēṁdrāḥ ||
+vadhaṁ na kurvanti parāvarajñāḥ
+dūtasya santō vasudhādhipēndrāḥ ||
 
 6.
-rājadharmaviruddhaṁ ca lokavr̥tteśca garhitam |
-tava cāsadr̥śaṁ vīra kaperasya pramāpaṇam ||
+rājadharmaviruddhaṁ ca lōkavr̥ttēśca garhitam |
+tava cāsadr̥śaṁ vīra kapērasya pramāpaṇam ||
 
 > **Meaning 5-6:** Vibhīṣaṇa said: "Forgive your anger and let it go, king of
 > the Rākṣasas. Be gracious and listen to my words. Wise kings of the earth who
@@ -57,12 +57,12 @@ dharmajñaśca kr̥tajñaśca rājadharmaviśāradaḥ |
 parāvarajñō bhūtānāṁ tvamēva paramārthavit ||
 
 8.
-gr̥hyaṁtē yadi rōṣēṇa tvādr̥śōpi vipaścitaḥ |
+gr̥hyantē yadi rōṣēṇa tvādr̥śōpi vipaścitaḥ |
 tata śśāstravipaścittvaṁ śrama ēva hi kēvalam ||
 
 9.
-tasmātprasīda śatrughna rākṣasēṁdra durāsada |
-yuktāyuktaṁ viniścitya dūtadaṁḍō vidhīyatām ||
+tasmātprasīda śatrughna rākṣasēndra durāsada |
+yuktāyuktaṁ viniścitya dūtadaṇḍō vidhīyatām ||
 
 10.
 vibhīṣaṇavacaḥ śrutvā rāvaṇō rākṣasēśvaraḥ |
@@ -79,35 +79,36 @@ uvāca vākyaṁ paramārthatattvaṁ
 vibhīṣaṇō buddhimatāṁ variṣṭhaḥ ||
 
 13.
-prasīda laṁkēśvara rākṣasēṁdra
+prasīda laṅkēśvara rākṣasēndra
 dharmārthayuktaṁ vacanaṁ śr̥ṇuṣva |
 dūtānavadhyā ssamayēṣu rājan
-sarvēṣu sarvatra vadaṁti saṁtaḥ ||
+sarvēṣu sarvatra vadanti santaḥ ||
 
 14.
-asaṁśayaṁ śatrurayaṁ pravr̥ddhaḥ kr̥taṁ hy anenāpriyam aprameyam |
-na dūtavadhyāṁ pravadanti santaḥ dūtasya dr̥ṣṭā bahavo hi daṇḍāḥ ||
+asaṁśayaṁ śatrurayaṁ pravr̥ddhaḥ kr̥taṁ hy anēnāpriyam apramēyam |
+na dūtavadhyāṁ pravadanti santaḥ dūtasya dr̥ṣṭā bahavō hi daṇḍāḥ ||
 
 > **Meaning 7-14:** "You know dharma, you remember what others have done for
-> you, you are skilled in a king's duty, and you understand all beings, high and
-> low. You alone know the highest truth. If even a wise man like you is gripped
-> by anger, then all your study of the śāstras was nothing but wasted effort. So
-> be gracious, destroyer of enemies, king of the Rākṣasas, hard to approach.
-> Weigh what is right and wrong, and decide on a punishment fit for an envoy."
-> Hearing Vibhīṣaṇa's words, Rāvaṇa, lord of the Rākṣasas, filled with great
-> anger, gave this reply: "There is no sin in killing sinners, Vibhīṣaṇa. I will kill this sinful Vānara." Hearing such a speech, rooted in
-> adharma, full of rage and fit only for the ignoble, Vibhīṣaṇa, the best of the
-> wise, spoke words of the highest truth: "Be gracious, lord of Laṅkā, king of
-> the Rākṣasas, and listen to words grounded in dharma and wisdom. In every
-> treaty and every place, the wise declare that envoys must not be killed, king.
-> He is surely a grown enemy, and he has done us immeasurable harm. Still, the
-> wise do not call for an envoy's death, since many punishments for an envoy are
-> known."
+> you, you are skilled in a king's duty, and you understand all beings, high
+> and low. You alone know the highest truth. If even a wise man like you is
+> gripped by anger, then all your study of the śāstras was nothing but wasted
+> effort. So be gracious, destroyer of enemies, king of the Rākṣasas, hard to
+> approach. Weigh what is right and wrong, and decide on a punishment fit for
+> an envoy." Hearing Vibhīṣaṇa's words, Rāvaṇa, king of the Rākṣasas, filled
+> with great anger, gave this reply: "There is no sin in killing sinners,
+> Vibhīṣaṇa. I will kill this sinful Vānara." Hearing such a speech, rooted in
+> adharma, full of rage and fit only for the ignoble, Vibhīṣaṇa, the best of
+> the wise, spoke words of the highest truth: "Be gracious, ruler of Laṅkā,
+> king of the Rākṣasas, and listen to words grounded in dharma and wisdom. In
+> every treaty and every place, the wise declare that envoys must not be
+> killed, king. He is surely a grown enemy, and he has done us immeasurable
+> harm. Still, the wise do not call for an envoy's death, since many
+> punishments for an envoy are known."
 
 ---
 15.
-vairūpyām aṅgeṣu kaśābhighātaḥ mauṇḍyaṁ tathā lakṣmaṇasaṁnipātaḥ |
-etān hi dūte pravadanti daṇḍān vadhastu dūtasya na naḥ śrutaḥ api ||
+vairūpyām aṅgēṣu kaśābhighātaḥ mauṇḍyaṁ tathā lakṣmaṇasannipātaḥ |
+ētān hi dūtē pravadanti daṇḍān vadhastu dūtasya na naḥ śrutaḥ api ||
 
 > **Meaning 15:** Deforming the body, whipping, shaving the head, and branding
 > with a mark are the punishments prescribed for an envoy. We have never heard
@@ -116,7 +117,7 @@ etān hi dūte pravadanti daṇḍān vadhastu dūtasya na naḥ śrutaḥ api |
 ---
 16.
 kathaṁ ca dharmārthavinītabuddhiḥ parāvarapratyayaniścitārthaḥ |
-bhavadvidhaḥ kopavaśe hi tiṣṭhet kopaṁ niyacchanti hi sattvavantaḥ ||
+bhavadvidhaḥ kōpavaśē hi tiṣṭhēt kōpaṁ niyacchanti hi sattvavantaḥ ||
 
 > **Meaning 16:** How can someone like you, whose mind is trained in dharma and
 > wisdom and who is sure of what is higher and lower, fall under the power of
@@ -124,8 +125,8 @@ bhavadvidhaḥ kopavaśe hi tiṣṭhet kopaṁ niyacchanti hi sattvavantaḥ ||
 
 ---
 17.
-na dharmavāde na ca lokavr̥tte na śāstrabuddhigrahaṇeṣu vāpi |
-vidyeta kaścit tava vīratulyaḥ tvaṁ hy uttamaḥ sarvasurāsurāṇām ||
+na dharmavādē na ca lōkavr̥ttē na śāstrabuddhigrahaṇēṣu vāpi |
+vidyēta kaścit tava vīratulyaḥ tvaṁ hy uttamaḥ sarvasurāsurāṇām ||
 
 > **Meaning 17:** In speaking of dharma, in worldly conduct, or in grasping the
 > teachings of the śāstras, there is no one equal to you, hero. You are the best
@@ -133,8 +134,8 @@ vidyeta kaścit tava vīratulyaḥ tvaṁ hy uttamaḥ sarvasurāsurāṇām ||
 
 ---
 18.
-parākramotsāhamanasvināṁ ca surāsurāṇāmapi durjayena |
-tvayā’prameyena surendrasaṃghā jitāśca yuddhe śvasakranarendrāḥ ||
+parākramōtsāhamanasvināṁ ca surāsurāṇāmapi durjayēna |
+tvayā'pramēyēna surēndrasaṅghā jitāśca yuddhē śvasakranarēndrāḥ ||
 
 > **Meaning 18:** You are hard even for devas and asuras to defeat, and you are
 > immeasurable in strength. You have won battles over the hosts of the devas,
@@ -142,13 +143,13 @@ tvayā’prameyena surendrasaṃghā jitāśca yuddhe śvasakranarendrāḥ ||
 
 ---
 19.
-itthaṁ vidhasya itthaṁ vidhasya amaradaitya śatroḥ śūrasya vīrasya tavājitasya |
-kurvanti vīrā manasāpyalīkaṁ prāṇairvimuktā na tu bhoḥ purā te ||
+itthaṁ vidhasya itthaṁ vidhasya amaradaitya śatrōḥ śūrasya vīrasya tavājitasya |
+kurvanti vīrā manasāpyalīkaṁ prāṇairvimuktā na tu bhōḥ purā tē ||
 
 ---
 20.
-na cāpy asya kaperghāte kaṁ cit paśyāmy ahaṁ guṇam |
-teṣv ayaṁ pātyatāṁ daṇḍaḥ yairayaṁ preṣitaḥ kapiḥ ||
+na cāpy asya kapērghātē kaṁ cit paśyāmy ahaṁ guṇam |
+tēṣv ayaṁ pātyatāṁ daṇḍaḥ yairayaṁ prēṣitaḥ kapiḥ ||
 
 > **Meaning 19-20:** Heroes who are dead to their own lives would not even think
 > of wronging a warrior like you, the enemy of devas and daityas, brave, heroic
@@ -157,8 +158,8 @@ teṣv ayaṁ pātyatāṁ daṇḍaḥ yairayaṁ preṣitaḥ kapiḥ ||
 
 ---
 21.
-sādhurvā yadi vāsādhuḥ paraireṣa samarpitaḥ |
-bruvan parārthaṁ paravān na dūto vadham arhati ||
+sādhurvā yadi vāsādhuḥ parairēṣa samarpitaḥ |
+bruvan parārthaṁ paravān na dūtō vadham arhati ||
 
 > **Meaning 21:** Whether he is good or bad, he was sent by others. He speaks
 > only for someone else and depends on another, so an envoy does not deserve to
@@ -166,16 +167,16 @@ bruvan parārthaṁ paravān na dūto vadham arhati ||
 
 ---
 22.
-api cāsmin hate rājan nānyaṁ paśyāmi khecaram |
-iha yaḥ punarāgacchet paraṁ pāraṁ mahodadhiḥ ||
+api cāsmin hatē rājan nānyaṁ paśyāmi khēcaram |
+iha yaḥ punarāgacchēt paraṁ pāraṁ mahōdadhiḥ ||
 
 > **Meaning 22:** Besides, if he is killed, king, I see no other traveler of the
 > sky who could come back here from the far shore of the great ocean.
 
 ---
 23.
-tasmān nāsya vadhe yatnaḥ kāryaḥ parapuraṁjaya |
-bhavān sendreṣu deveṣu yatnam āsthātum arhati ||
+tasmān nāsya vadhē yatnaḥ kāryaḥ parapurañjaya |
+bhavān sēndrēṣu dēvēṣu yatnam āsthātum arhati ||
 
 > **Meaning 23:** So, conqueror of enemy cities, don't make an effort to kill
 > him. It is better for you to put your effort into dealing with Indra and the
@@ -183,8 +184,8 @@ bhavān sendreṣu deveṣu yatnam āsthātum arhati ||
 
 ---
 24.
-asmin vinaṣṭe na hi dūtam anyaṁ paśyāmi yastau nararājaputrau |
-yuddhāya yuddhapriyadurvinītāv udyojayed dīrghapathāvaruddhau ||
+asmin vinaṣṭē na hi dūtam anyaṁ paśyāmi yastau nararājaputrau |
+yuddhāya yuddhapriyadurvinītāv udyōjayēd dīrghapathāvaruddhau ||
 
 > **Meaning 24:** If he is killed, I see no other envoy who could stir up those
 > two princes, who love battle and are headstrong, and who are cut off by such a
@@ -192,8 +193,8 @@ yuddhāya yuddhapriyadurvinītāv udyojayed dīrghapathāvaruddhau ||
 
 ---
 25.
-parākramotsāhamanasvināṁ ca surāsurāṇām api durjayena |
-tvayā manonandana nairr̥tānāṁ yuddhāyatirnāśayituṁ na yuktā ||
+parākramōtsāhamanasvināṁ ca surāsurāṇām api durjayēna |
+tvayā manōnandana nairr̥tānāṁ yuddhāyatirnāśayituṁ na yuktā ||
 
 > **Meaning 25:** You are hard to defeat even for devas and asuras, and you are
 > the joy of the Nairṛtas' hearts. It is not right to destroy the very chance of
@@ -201,8 +202,8 @@ tvayā manonandana nairr̥tānāṁ yuddhāyatirnāśayituṁ na yuktā ||
 
 ---
 26.
-hitāśca śūrāśca samāhitāśca kuleṣu jātāśca mahāguṇeṣu |
-manasvinaḥ śastrabhr̥tāṁ variṣṭhāḥ koṭyagraśaste subhr̥tāśca yodhāḥ ||
+hitāśca śūrāśca samāhitāśca kulēṣu jātāśca mahāguṇēṣu |
+manasvinaḥ śastrabhr̥tāṁ variṣṭhāḥ kōṭyagraśastē subhr̥tāśca yōdhāḥ ||
 
 > **Meaning 26:** Your warriors are loyal, brave and alert, born into families
 > of great virtue. They are proud, the best of weapon-bearers, and you maintain
@@ -210,8 +211,8 @@ manasvinaḥ śastrabhr̥tāṁ variṣṭhāḥ koṭyagraśaste subhr̥tāśca
 
 ---
 27.
-tad ekadeśena balasya tāvat ke cit tavādeśakr̥taḥ apayāntu |
-tau rājaputrau vinigr̥hya mūḍhau pareṣu te bhāvayituṁ prabhāvam ||
+tad ēkadēśēna balasya tāvat kē cit tavādēśakr̥taḥ apayāntu |
+tau rājaputrau vinigr̥hya mūḍhau parēṣu tē bhāvayituṁ prabhāvam ||
 
 > **Meaning 27:** So let some of them, at your command, go out with just a part
 > of your army, capture those two foolish princes, and show your power over your
@@ -224,6 +225,6 @@ vibhīṣaṇa syōttamavākya miṣṭam |
 jagrāha buddhyā suralōkaśatruḥ
 mahābalō rākṣasarājamukhyaḥ ||
 
-> **Meaning 28:** That mighty lord of the night-wanderers, enemy of the devas and
-> foremost of Rākṣasa kings, accepted in his mind the excellent and welcome
+> **Meaning 28:** That mighty king of the night-wanderers, enemy of the devas
+> and foremost of Rākṣasa kings, accepted in his mind the excellent and welcome
 > counsel of his younger brother Vibhīṣaṇa.

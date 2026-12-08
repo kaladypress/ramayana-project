@@ -10,16 +10,16 @@ vākyam arthavad avyagraḥ tam uvāca daśānanam ||
 
 ---
 2.
-ahaṁ sugrīvasaṁdeśād iha prāptastavālayam |
-rākṣasendra harīśastvāṁ bhrātā kuśalam abravīt ||
+ahaṁ sugrīvasandēśād iha prāptastavālayam |
+rākṣasēndra harīśastvāṁ bhrātā kuśalam abravīt ||
 
 > **Meaning 2:** "King of the Rākṣasas, I have come to your palace on Sugrīva's
 > orders. Hariśa Sugrīva, your brother, asks after your well-being.
 
 ---
 3.
-bhrātuḥ śr̥ṇu samādeśaṁ sugrīvasya mahātmanaḥ |
-dharmārthopahitaṁ vākyam iha cāmutra ca kṣamam ||
+bhrātuḥ śr̥ṇu samādēśaṁ sugrīvasya mahātmanaḥ |
+dharmārthōpahitaṁ vākyam iha cāmutra ca kṣamam ||
 
 > **Meaning 3:** Listen to the message of your brother, the great-souled
 > Sugrīva. It is full of dharma and purpose, and it is good for you both in this
@@ -27,8 +27,8 @@ dharmārthopahitaṁ vākyam iha cāmutra ca kṣamam ||
 
 ---
 4.
-rājā daśaratho nāma rathakuñjaravājimān |
-piteva bandhurlokasya sureśvarasamadyutiḥ ||
+rājā daśarathō nāma rathakuñjaravājimān |
+pitēva bandhurlōkasya surēśvarasamadyutiḥ ||
 
 > **Meaning 4:** There was a king named Daśaratha, rich in chariots, elephants
 > and horses. Like a father, he was a protector to the whole world, and he shone
@@ -36,8 +36,8 @@ piteva bandhurlokasya sureśvarasamadyutiḥ ||
 
 ---
 5.
-jyeṣṭhastasya mahābāhuḥ putraḥ priyakaraḥ prabhuḥ |
-piturnideśān niṣkrāntaḥ praviṣṭo daṇḍakāvanam ||
+jyēṣṭhastasya mahābāhuḥ putraḥ priyakaraḥ prabhuḥ |
+piturnidēśān niṣkrāntaḥ praviṣṭō daṇḍakāvanam ||
 
 > **Meaning 5:** His eldest son, the mighty-armed and powerful Rāma, who always
 > did what pleased his father, left the kingdom at his father's command and
@@ -45,69 +45,72 @@ piturnideśān niṣkrāntaḥ praviṣṭo daṇḍakāvanam ||
 
 ---
 6.
-lakṣmaṇena saha bhrātrā sītayā cāpi bhāryayā |
-rāmo nāma mahātejā dharmyaṁ panthānam āśritaḥ ||
+lakṣmaṇēna saha bhrātrā sītayā cāpi bhāryayā |
+rāmō nāma mahātējā dharmyaṁ panthānam āśritaḥ ||
 
 > **Meaning 6:** Rāma, of great radiance, went along the path of dharma,
 > together with his brother Lakṣmaṇa and his wife Sītā.
 
 ---
 7.
-tasya bhāryā vane naṣṭā sītā patim anuvratā |
-vaidehasya sutā rājñaḥ janakasya mahātmanaḥ ||
+tasya bhāryā vanē naṣṭā sītā patim anuvratā |
+vaidēhasya sutā rājñaḥ janakasya mahātmanaḥ ||
 
 > **Meaning 7:** In the forest his wife Sītā, devoted to her husband, was lost
 > to him. She is the daughter of the great-souled Janaka, king of Videha.
 
 ---
 8.
-sa mārgamāṇastāṁ devīṁ rājaputraḥ sahānujaḥ |
-r̥śyamūkam anuprāptaḥ sugrīveṇa ca saṁgataḥ ||
+sa mārgamāṇastāṁ dēvīṁ rājaputraḥ sahānujaḥ |
+r̥śyamūkam anuprāptaḥ sugrīvēṇa ca saṅgataḥ ||
 
 > **Meaning 8:** Searching for the princess, that son of a king, together with
 > his younger brother, reached Ṛśyamūka and met Sugrīva.
 
 ---
 9.
-tasya tena pratijñātaṁ sītāyāḥ parimārgaṇam |
-sugrīvasyāpi rāmeṇa harirājyaṁ niveditam ||
+tasya tēna pratijñātaṁ sītāyāḥ parimārgaṇam |
+sugrīvasyāpi rāmēṇa harirājyaṁ nivēditam ||
 
 > **Meaning 9:** Rāma promised Sugrīva that he would search for Sītā, and Rāma
 > also pledged the kingdom of the Haris to Sugrīva.
 
 ---
 10.
-tatastena mr̥dhe hatvā rājaputreṇa vālinam |
-sugrīvaḥ sthāpito rājye haryr̥kṣāṇāṁ gaṇeśvaraḥ ||
+tatastēna mr̥dhē hatvā rājaputrēṇa vālinam |
+sugrīvaḥ sthāpitō rājyē haryr̥kṣāṇāṁ gaṇēśvaraḥ ||
 
 > **Meaning 10:** Then the prince killed Vālī in battle and crowned Sugrīva as
-> king, as lord of the hosts of Haris and Ṛkṣas.
+> king, as ruler of the ranks of Haris and Ṛkṣas.
 
 ---
 11.
-tvayā vijñātapūrvaśca vālī vānarapuṁgavaḥ |
-rāmēṇa nihatassaṁkhyē śarēṇaikēna vānaraḥ ||
+tvayā vijñātapūrvaśca vālī vānarapuṅgavaḥ |
+rāmēṇa nihatassaṅkhyē śarēṇaikēna vānaraḥ ||
+
+> **Meaning 11:** You already know of Vālī, that foremost of Vānaras, whom Rāma
+> slew in combat with a single arrow.
 
 ---
 12.
-sa sītāmārgaṇe vyagraḥ sugrīvaḥ satyasaṁgaraḥ |
-harīn saṁpreṣayām āsa diśaḥ sarvā harīśvaraḥ ||
+sa sītāmārgaṇē vyagraḥ sugrīvaḥ satyasaṅgaraḥ |
+harīn samprēṣayām āsa diśaḥ sarvā harīśvaraḥ ||
 
 > **Meaning 12:** Sugrīva, true to his word and eager to find Sītā, sent Haris
-> out in every direction, as the lord of the Haris.
+> out in every direction, as the king of the Haris.
 
 ---
 13.
 tāṁ harīṇāṁ sahasrāṇi śatāni niyutāni ca |
-dikṣu sarvāsu mārgante adhaścopari cāmbare ||
+dikṣu sarvāsu mārgantē adhaścōpari cāmbarē ||
 
 > **Meaning 13:** Thousands, hundreds of thousands and millions of Haris are
 > searching in every direction, below, above and across the sky.
 
 ---
 14.
-vainateya samāḥ ke cit ke cit tatrānilopamāḥ |
-asaṁgagatayaḥ śīghrā harivīrā mahābalāḥ ||
+vainatēya samāḥ kē cit kē cit tatrānilōpamāḥ |
+asaṅgagatayaḥ śīghrā harivīrā mahābalāḥ ||
 
 > **Meaning 14:** Some of these mighty Hari heroes are like Garuḍa and some like
 > the wind. Their speed is swift and nothing can stop their movement.
@@ -115,7 +118,7 @@ asaṁgagatayaḥ śīghrā harivīrā mahābalāḥ ||
 ---
 15.
 ahaṁ tu hanumān nāma mārutasyaurasaḥ sutaḥ |
-sītāyāstu kr̥te tūrṇaṁ śatayojanam āyatam ||
+sītāyāstu kr̥tē tūrṇaṁ śatayōjanam āyatam ||
 
 16.
 samudraṁ laṅghayitvaiva tāṁ didr̥kṣurihāgataḥ |
@@ -129,7 +132,7 @@ bhramatā ca mayā dr̥ṣṭā gr̥hē tē janakātmajā ||
 ---
 17.
 tad bhavān dr̥ṣṭadharmārthaḥ tapaḥ kr̥taparigrahaḥ |
-paradārān mahāprājña noparoddhuṁ tvam arhasi ||
+paradārān mahāprājña nōparōddhuṁ tvam arhasi ||
 
 > **Meaning 17:** You understand dharma and artha, and you have gathered great
 > merit through austerity. O wise one, you should not keep another man's wife
@@ -137,23 +140,23 @@ paradārān mahāprājña noparoddhuṁ tvam arhasi ||
 
 ---
 18.
-na hi dharmaviruddheṣu bahv apāyeṣu karmasu |
-mūlaghātiṣu sajjante buddhimanto bhavadvidhāḥ ||
+na hi dharmaviruddhēṣu bahv apāyēṣu karmasu |
+mūlaghātiṣu sajjantē buddhimantō bhavadvidhāḥ ||
 
 > **Meaning 18:** Wise men like you do not get drawn into deeds that go against
 > dharma, bring great ruin, and cut down one's own roots.
 
 ---
 19.
-kaśca lakṣmaṇamuktānāṁ rāmakopānuvartinām |
-śarāṇām agrataḥ sthātuṁ śakto devāsureṣv api ||
+kaśca lakṣmaṇamuktānāṁ rāmakōpānuvartinām |
+śarāṇām agrataḥ sthātuṁ śaktō dēvāsurēṣv api ||
 
 > **Meaning 19:** Who can stand before the arrows released by Lakṣmaṇa, which
 > follow Rāma's anger? Not even among devathās and asuras is anyone able to.
 
 ---
 20.
-na cāpi triṣu lokeṣu rājan vidyeta kaścana |
+na cāpi triṣu lōkēṣu rājan vidyēta kaścana |
 rāghavasya vyalīkaṁ yaḥ kr̥tvā sukham avāpnuyāt ||
 
 > **Meaning 20:** And there is no one in the three worlds, king, who could wrong
@@ -162,7 +165,7 @@ rāghavasya vyalīkaṁ yaḥ kr̥tvā sukham avāpnuyāt ||
 ---
 21.
 tat trikālahitaṁ vākyaṁ dharmyam arthānubandhi ca |
-manyasva naradevāya jānakī pratidīyatām ||
+manyasva naradēvāya jānakī pratidīyatām ||
 
 > **Meaning 21:** So accept these words, which serve you in all three times,
 > which are in line with dharma and bring benefit. Return Jānakī to the king of
@@ -170,8 +173,8 @@ manyasva naradevāya jānakī pratidīyatām ||
 
 ---
 22.
-dr̥ṣṭā hīyaṁ mayā devī labdhaṁ yad iha durlabham |
-uttaraṁ karma yaccheṣaṁ nimittaṁ tatra rāghavaḥ ||
+dr̥ṣṭā hīyaṁ mayā dēvī labdhaṁ yad iha durlabham |
+uttaraṁ karma yacchēṣaṁ nimittaṁ tatra rāghavaḥ ||
 
 > **Meaning 22:** I have seen this goddess, and I have found what is hard to
 > find. What remains to be done is the next step, and in that Rāghava is the one
@@ -179,7 +182,7 @@ uttaraṁ karma yaccheṣaṁ nimittaṁ tatra rāghavaḥ ||
 
 ---
 23.
-lakṣiteyaṁ mayā sītā tathā śokaparāyaṇā |
+lakṣitēyaṁ mayā sītā tathā śōkaparāyaṇā |
 gr̥hya yāṁ nābhijānāsi pañcāsyām iva pannagīm ||
 
 > **Meaning 23:** I have seen how Sītā is sunk in grief. You don't realize that
@@ -187,7 +190,7 @@ gr̥hya yāṁ nābhijānāsi pañcāsyām iva pannagīm ||
 
 ---
 24.
-neyaṁ jarayituṁ śakyā sāsurairamarairapi |
+nēyaṁ jarayituṁ śakyā sāsurairamarairapi |
 viṣasaṁsr̥ṣṭam atyarthaṁ bhuktam annam ivaujasā ||
 
 > **Meaning 24:** She cannot be safely retained even by the devas and asuras
@@ -196,7 +199,7 @@ viṣasaṁsr̥ṣṭam atyarthaṁ bhuktam annam ivaujasā ||
 
 ---
 25.
-tapaḥsaṁtāpalabdhaste yaḥ ayaṁ dharmaparigrahaḥ |
+tapaḥsantāpalabdhastē yaḥ ayaṁ dharmaparigrahaḥ |
 na sa nāśayituṁ nyāyya ātmaprāṇaparigrahaḥ ||
 
 > **Meaning 25:** This store of dharma you have earned through the heat of your
@@ -205,8 +208,8 @@ na sa nāśayituṁ nyāyya ātmaprāṇaparigrahaḥ ||
 
 ---
 26.
-avadhyatāṁ tapobhiryāṁ bhavān samanupaśyati |
-ātmanaḥ sāsurairdevaiḥ hetustatrāpy ayaṁ mahān ||
+avadhyatāṁ tapōbhiryāṁ bhavān samanupaśyati |
+ātmanaḥ sāsurairdēvaiḥ hētustatrāpy ayaṁ mahān ||
 
 > **Meaning 26:** You consider yourself unkillable by asuras and devathās
 > because of your austerities. But in that very matter, this is a great reason
@@ -214,24 +217,24 @@ avadhyatāṁ tapobhiryāṁ bhavān samanupaśyati |
 
 ---
 27.
-sugrīvo na hi devaḥ ayaṁ nāsuro na ca mānuṣaḥ |
-na rākṣaso na gandharvaḥ na yakṣo na ca pannagaḥ ||
+sugrīvō na hi dēvaḥ ayaṁ nāsurō na ca mānuṣaḥ |
+na rākṣasō na gandharvaḥ na yakṣō na ca pannagaḥ ||
 
 > **Meaning 27:** Sugrīva is not a god, not an asura, not a human, not a
 > Rākṣasa, not a Gandharva, not a Yakṣa, and not a Nāga.
 
 ---
 28.
-mānuṣo rāghavo rājan sugrīvaśca harīśvaraḥ |
+mānuṣō rāghavō rājan sugrīvaśca harīśvaraḥ |
 tasmāt prāṇaparitrāṇaṁ kathaṁ rājan kariṣyasi ||
 
-> **Meaning 28:** Rāghava is a human, king, and Sugrīva is the lord of the
+> **Meaning 28:** Rāghava is a human, king, and Sugrīva is the king of the
 > Haris. So how will you protect your life?
 
 ---
 29.
-na tu dharmopasaṁhāram adharmaphalasaṁhitam |
-tad eva phalam anveti dharmaścādharmanāśanaḥ ||
+na tu dharmōpasaṁhāram adharmaphalasaṁhitam |
+tad ēva phalam anvēti dharmaścādharmanāśanaḥ ||
 
 > **Meaning 29:** Dharma does not go together with adharma and its fruit. Each
 > one follows its own result, and dharma destroys adharma.
@@ -239,7 +242,7 @@ tad eva phalam anveti dharmaścādharmanāśanaḥ ||
 ---
 30.
 prāptaṁ dharmaphalaṁ tāvad bhavatā nātra saṁśayaḥ |
-phalam asyāpy adharmasya kṣipram eva prapatsyase ||
+phalam asyāpy adharmasya kṣipram ēva prapatsyasē ||
 
 > **Meaning 30:** You have already received the fruit of your dharma, there is
 > no doubt about it. You will soon receive the fruit of this adharma too.
@@ -255,7 +258,7 @@ rāmasugrīvasakhyaṁ ca budhyasva hitam ātmanaḥ ||
 
 ---
 32.
-kāmaṁ khalv aham apy ekaḥ savājirathakuñjarām |
+kāmaṁ khalv aham apy ēkaḥ savājirathakuñjarām |
 laṅkāṁ nāśayituṁ śaktaḥ tasyaiṣa tu viniścayaḥ ||
 
 > **Meaning 32:** Surely I alone could destroy Laṅkā, with its horses, chariots
@@ -263,7 +266,7 @@ laṅkāṁ nāśayituṁ śaktaḥ tasyaiṣa tu viniścayaḥ ||
 
 ---
 33.
-rāmeṇa hi pratijñātaṁ haryr̥kṣagaṇasaṁnidhau |
+rāmēṇa hi pratijñātaṁ haryr̥kṣagaṇasannidhau |
 utsādanam amitrāṇāṁ sītā yaistu pradharṣitā ||
 
 > **Meaning 33:** Rāma has made a vow in front of the assembled Haris and Ṛkṣas
@@ -271,15 +274,15 @@ utsādanam amitrāṇāṁ sītā yaistu pradharṣitā ||
 
 ---
 34.
-apakurvan hi rāmasya sākṣād api puraṁdaraḥ |
-na sukhaṁ prāpnuyād anyaḥ kiṁ punastvadvidho janaḥ ||
+apakurvan hi rāmasya sākṣād api purandaraḥ |
+na sukhaṁ prāpnuyād anyaḥ kiṁ punastvadvidhō janaḥ ||
 
 > **Meaning 34:** Even Purandara himself, if he wronged Rāma, could not find
 > happiness. What then of a man like you?
 
 ---
 35.
-yāṁ sītety abhijānāsi yeyaṁ tiṣṭhati te vaśe |
+yāṁ sītēty abhijānāsi yēyaṁ tiṣṭhati tē vaśē |
 kālarātrīti tāṁ viddhi sarvalaṅkāvināśinīm ||
 
 > **Meaning 35:** The one you think of as Sītā, who is now under your control,
@@ -287,8 +290,8 @@ kālarātrīti tāṁ viddhi sarvalaṅkāvināśinīm ||
 
 ---
 36.
-tad alaṁ kālapāśena sītā vigraharūpiṇā |
-svayaṁ skandhāvasaktena kṣamam ātmani cintyatām ||
+tad alaṁ kālapāśēna sītā vigraharūpiṇā |
+svayaṁ skandhāvasaktēna kṣamam ātmani cintyatām ||
 
 > **Meaning 36:** So away with this noose of death in the form of Sītā, which
 > you have fastened around your own neck. Think about what is best for your own
@@ -296,27 +299,27 @@ svayaṁ skandhāvasaktena kṣamam ātmani cintyatām ||
 
 ---
 37.
-sītāyāstejasā dagdhāṁ rāmakopaprapīḍitām |
-dahyamanām imāṁ paśya purīṁ sāṭṭapratolikām ||
+sītāyāstējasā dagdhāṁ rāmakōpaprapīḍitām |
+dahyamanām imāṁ paśya purīṁ sāṭṭapratōlikām ||
 
 > **Meaning 37:** Regard this city, with its watchtowers and gateways, as
-> already ablaze—scorched by Sītā's power and consumed by Rāma's wrath.
+> already ablaze, scorched by Sītā's power and consumed by Rāma's wrath.
 
 ---
 38.
-svāni mitrāṇi maṁtrīṁśca jñātīn bhrātr̥̄n sutān hitān |
-bhōgān dārāṁśca laṁkāṁ ca mā vināśa mupānaya ||
+svāni mitrāṇi mantrīṁśca jñātīn bhrātr̥̄n sutān hitān |
+bhōgān dārāṁśca laṅkāṁ ca mā vināśa mupānaya ||
 
 > **Meaning 38:** Do not bring your own friends, ministers, kinsmen, brothers,
 > sons, well-wishers, enjoyments, wives, and Laṅkā itself to destruction.
 
 ---
 39.
-satyaṁ rākṣasarājēṁdra śr̥ṇuṣva vacanaṁ mama |
+satyaṁ rākṣasarājēndra śr̥ṇuṣva vacanaṁ mama |
 rāmadāsasya dūtasya vānarasya viśēṣataḥ ||
 
-> **Meaning 39:** King of the Rākṣasas, listen to my truthful words—the words of
-> a servant of Rāma, an envoy, and especially a Vānara.
+> **Meaning 39:** King of the Rākṣasas, listen to my truthful words, the words
+> of a servant of Rāma, an envoy, and especially a Vānara.
 
 ---
 40.
@@ -329,19 +332,19 @@ punarēva tathā sraṣṭuṁ śaktaḥ rāmō mahāyaśāḥ ||
 
 ---
 41.
-dēvāsura narēṁdrēṣu yakṣarakṣōgaṇēṣu ca |
-vidyādharēṣu sarvēṣu gaṁdharvēṣūragēṣu ca ||
+dēvāsura narēndrēṣu yakṣarakṣōgaṇēṣu ca |
+vidyādharēṣu sarvēṣu gandharvēṣūragēṣu ca ||
 
 42.
-siddhēṣu kinnarēṁdrēṣu patatriṣu ca sarvataḥ |
+siddhēṣu kinnarēndrēṣu patatriṣu ca sarvataḥ |
 sarvabhūtēṣu sarvatra sarvakālēṣu nāsti saḥ |
 yō rāmaṁ pratiyudhyēta viṣṇutulyaparākramam ||
 
 > **Meaning 41-42:** Among devas, asuras, and kings of men; among hordes of
 > yakṣas and rākṣasas; among all vidyādharas, gandharvas, and serpents; among
-> siddhas, kinnara chiefs, and birds everywhere—among all beings anywhere and at
-> any time, there is no one who could stand in battle against Rāma, whose prowess
-> equals that of Viṣṇu.
+> siddhas, kinnara chiefs, and birds everywhere; among all beings anywhere and
+> at any time, there is no one who could stand in battle against Rāma, whose
+> prowess equals that of Viṣṇu.
 
 ---
 43.
@@ -349,25 +352,25 @@ sarvalōkēśvarasyaivaṁ kr̥tvā vipriyamuttamam |
 rāmasya rājasiṁhasya durlabhaṁ tava jīvitam ||
 
 > **Meaning 43:** Having thus done the greatest offense to Rāma, a lion among
-> kings and the lord of all the worlds, it will be impossible for you to save
-> your life.
+> kings and the sovereign of all the worlds, it will be impossible for you to
+> save your life.
 
 ---
 44.
-dēvāśca daityāśca niśācarēṁdra
-gaṁdharva vidyādhara nāgayakṣāḥ |
+dēvāśca daityāśca niśācarēndra
+gandharva vidyādhara nāgayakṣāḥ |
 rāmasya lōkatrayanāyakasya
 sthātuṁ na śaktāssamarēṣu sarvē ||
 
-> **Meaning 44:** Devas and daityas, gandharvas, vidyādharas, nāgas, and yakṣas—
-> none of them, king of the night-wanderers, are able to stand in battle before
-> Rāma, the lord of the three worlds.
+> **Meaning 44:** Devas and daityas, gandharvas, vidyādharas, nāgas, and
+> yakṣas: none of them, king of the night-wanderers, are able to stand in
+> battle before Rāma, the sovereign of the three worlds.
 
 ---
 45.
-brahmā svayaṁbhū ścaturānanō vā
-rudrastrinētrastripurāṁtakaḥ vā |
-iṁdrō mahēṁdra ssuranāyakō vā
+brahmā svayambhū ścaturānanō vā
+rudrastrinētrastripurāntakaḥ vā |
+indrō mahēndra ssuranāyakō vā
 trātuṁ na śaktā yudhi rāmavadhyam ||
 
 > **Meaning 45:** Neither the self-born, four-faced Brahmā, nor the three-eyed
@@ -379,7 +382,7 @@ trātuṁ na śaktā yudhi rāmavadhyam ||
 sa sauṣṭhavōpētamadīnavādinaḥ
 kapērniśamyāpratimaḥ apriyaṁ vacaḥ |
 daśānanaḥ kōpavivr̥ttalōcanaḥ
-samādiśattasya vadhaṁ mahākapēḥ || 46 ||
+samādiśattasya vadhaṁ mahākapēḥ ||
 
 > **Meaning 46:** Hearing these unwelcome yet excellent and fearless words from
 > the hanumān, the peerless Daśānana, his eyes rolling with rage, ordered that

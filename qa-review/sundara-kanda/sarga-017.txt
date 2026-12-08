@@ -2,8 +2,8 @@
 
 ---
 1.
-tataḥ kumudaṣaṇḍābho nirmalaṁ nirmalaḥ svayam |
-prajagāma nabhaś candro haṁso nīlam ivodakam ||
+tataḥ kumudaṣaṇḍābhō nirmalaṁ nirmalaḥ svayam |
+prajagāma nabhaś candrō haṁsō nīlam ivōdakam ||
 
 > **Meaning 1:** Then the spotless moon, glowing like a bed of white water
 > lilies, traversed the clear sky like a swan gliding across deep blue water.
@@ -11,7 +11,7 @@ prajagāma nabhaś candro haṁso nīlam ivodakam ||
 ---
 2.
 sācivyam iva kurvan sa prabhayā nirmalaprabhaḥ |
-candramā raśmibhiḥ śītaiḥ siṣeve pavanātmajam ||
+candramā raśmibhiḥ śītaiḥ siṣēvē pavanātmajam ||
 
 > **Meaning 2:** As if lending assistance with his pure radiance, the bright
 > moon served the son of Pavana with his cool beams.
@@ -19,23 +19,23 @@ candramā raśmibhiḥ śītaiḥ siṣeve pavanātmajam ||
 ---
 3.
 sa dadarśa tataḥ sītāṁ pūrṇacandranibhānanām |
-śokabhārair iva nyastāṁ bhārair nāvam ivāmbhasi ||
+śōkabhārair iva nyastāṁ bhārair nāvam ivāmbhasi ||
 
 > **Meaning 3:** Then he saw Sītā, her face like the full moon, weighed down by
 > the burden of sorrow like a heavily laden boat sinking in deep waters.
 
 ---
 4.
-didr̥kṣamāṇo vaidehīṁ hanūmān mārutātmajaḥ |
-sa dadarśāvidūrasthā rākṣasīr ghoradarśanāḥ ||
+didr̥kṣamāṇō vaidēhīṁ hanūmān mārutātmajaḥ |
+sa dadarśāvidūrasthā rākṣasīr ghōradarśanāḥ ||
 
 > **Meaning 4:** As he gazed intent on seeing Vaidehī, Hanumān, the son of
 > Māruta, saw terrifying Rākṣasīs stationed close by.
 
 ---
 5.
-ekākṣīm ekakarṇāṁ ca karṇaprāvaraṇāṁ tathā |
-akarṇāṁ śaṅkukarṇāṁ ca mastakocchvāsanāsikām ||
+ēkākṣīm ēkakarṇāṁ ca karṇaprāvaraṇāṁ tathā |
+akarṇāṁ śaṅkukarṇāṁ ca mastakōcchvāsanāsikām ||
 
 > **Meaning 5:** Some had only one eye, some a single ear, some used their ears
 > as blankets to cover themselves; some had no ears at all, some had spike-like
@@ -43,8 +43,8 @@ akarṇāṁ śaṅkukarṇāṁ ca mastakocchvāsanāsikām ||
 
 ---
 6.
-atikāyottamāṅgīṁ ca tanudīrghaśirodharām |
-dhvastakeśīṁ tathākeśīṁ keśakambaladhāriṇīm ||
+atikāyōttamāṅgīṁ ca tanudīrghaśirōdharām |
+dhvastakēśīṁ tathākēśīṁ kēśakambaladhāriṇīm ||
 
 > **Meaning 6:** Some had colossal heads set on massive bodies, while others had
 > long, slender necks; some had disheveled matted hair, some were bald, and some
@@ -52,7 +52,7 @@ dhvastakeśīṁ tathākeśīṁ keśakambaladhāriṇīm ||
 
 ---
 7.
-lambakarṇalalāṭāṁ ca lambodarapayodharām |
+lambakarṇalalāṭāṁ ca lambōdarapayōdharām |
 lambauṣṭhīṁ cibukauṣṭhīṁ ca lambāsyāṁ lambajānukām ||
 
 > **Meaning 7:** Some had drooping ears and sagging foreheads, pendulous bellies
@@ -70,7 +70,7 @@ karālāṁ bhugnavastrāṁ ca piṅgākṣīṁ vikr̥tānanām ||
 
 ---
 9.
-vikr̥tāḥ piṅgalāḥ kālīḥ krodhanāḥ kalahapriyāḥ |
+vikr̥tāḥ piṅgalāḥ kālīḥ krōdhanāḥ kalahapriyāḥ |
 kālāyasamahāśūlakūṭamudgaradhāriṇīḥ ||
 
 > **Meaning 9:** Grotesque, tawny, pitch-black, easily enraged, and fond of
@@ -80,7 +80,7 @@ kālāyasamahāśūlakūṭamudgaradhāriṇīḥ ||
 ---
 10.
 varāhamr̥gaśārdūlamahiṣājaśivā mukhāḥ |
-gajoṣṭrahayapādāś ca nikhātaśiraso ’parāḥ ||
+gajōṣṭrahayapādāś ca nikhātaśirasō 'parāḥ ||
 
 > **Meaning 10:** Some had the faces of wild boars, deer, tigers, buffaloes,
 > goats, or jackals; others had the feet of elephants, camels, or horses, and
@@ -88,8 +88,8 @@ gajoṣṭrahayapādāś ca nikhātaśiraso ’parāḥ ||
 
 ---
 11.
-ekahastaikapādāś ca kharakarṇyaśvakarṇikāḥ |
-gokarṇīr hastikarṇīś ca harikarṇīs tathāparāḥ ||
+ēkahastaikapādāś ca kharakarṇyaśvakarṇikāḥ |
+gōkarṇīr hastikarṇīś ca harikarṇīs tathāparāḥ ||
 
 > **Meaning 11:** Some had a single hand and a single foot; some had ears like
 > donkeys, horses, cows, elephants, or Haris.
@@ -97,7 +97,7 @@ gokarṇīr hastikarṇīś ca harikarṇīs tathāparāḥ ||
 ---
 12.
 anāsā atināsāś ca tiryan nāsā vināsikāḥ |
-gajasaṁnibhanāsāś ca lalāṭocchvāsanāsikāḥ ||
+gajasannibhanāsāś ca lalāṭōcchvāsanāsikāḥ ||
 
 > **Meaning 12:** Some were noseless, some had enormous noses, some had crooked
 > noses or nostrils turned sideways; some had trunk-like noses like elephants,
@@ -105,8 +105,8 @@ gajasaṁnibhanāsāś ca lalāṭocchvāsanāsikāḥ ||
 
 ---
 13.
-hastipādā mahāpādā gopādāḥ pādacūlikāḥ |
-atimātraśirogrīvā atimātrakucodarīḥ ||
+hastipādā mahāpādā gōpādāḥ pādacūlikāḥ |
+atimātraśirōgrīvā atimātrakucōdarīḥ ||
 
 > **Meaning 13:** Some had the feet of elephants, giant feet, cattle hooves, or
 > hairy tufts upon their feet; some had monstrous heads and necks, and enormous
@@ -114,24 +114,24 @@ atimātraśirogrīvā atimātrakucodarīḥ ||
 
 ---
 14.
-atimātrāsya netrāś ca dīrghajihvānakhās tathā |
-ajāmukhīr hastimukhīr gomukhīḥ sūkarīmukhīḥ ||
+atimātrāsya nētrāś ca dīrghajihvānakhās tathā |
+ajāmukhīr hastimukhīr gōmukhīḥ sūkarīmukhīḥ ||
 
 > **Meaning 14:** Some had cavernous mouths and bulging eyes, long projecting
 > tongues and claws; some had faces like goats, elephants, cows, or sows.
 
 ---
 15.
-hayoṣṭrakharavaktrāś ca rākṣasīr ghoradarśanāḥ |
-śūlamudgarahastāś ca krodhanāḥ kalahapriyāḥ ||
+hayōṣṭrakharavaktrāś ca rākṣasīr ghōradarśanāḥ |
+śūlamudgarahastāś ca krōdhanāḥ kalahapriyāḥ ||
 
-> **Meaning 15:** Others had the faces of horses, camels, and donkeys—these
+> **Meaning 15:** Others had the faces of horses, camels, and donkeys. These
 > dreadful Rākṣasīs held spears and mallets in hand, fierce-tempered and
 > delighting in strife.
 
 ---
 16.
-karālā dhūmrakeśīś ca rakṣasīr vikr̥tānanāḥ |
+karālā dhūmrakēśīś ca rakṣasīr vikr̥tānanāḥ |
 pibantīḥ satataṁ pānaṁ sadā māṁsasurāpriyāḥ ||
 
 > **Meaning 16:** Fierce, with smoke-colored hair and deformed features, these
@@ -140,8 +140,8 @@ pibantīḥ satataṁ pānaṁ sadā māṁsasurāpriyāḥ ||
 
 ---
 17.
-māṁsaśoṇitadigdhāṅgīr māṁsaśoṇitabhojanāḥ |
-tā dadarśa kapiśreṣṭho romaharṣaṇadarśanāḥ ||
+māṁsaśōṇitadigdhāṅgīr māṁsaśōṇitabhōjanāḥ |
+tā dadarśa kapiśrēṣṭhō rōmaharṣaṇadarśanāḥ ||
 
 > **Meaning 17:** Their bodies were smeared with raw flesh and blood, their food
 > was meat and blood; the Kapīśreṣṭha looked upon these hideous creatures whose
@@ -150,7 +150,7 @@ tā dadarśa kapiśreṣṭho romaharṣaṇadarśanāḥ ||
 ---
 18.
 skandhavantam upāsīnāḥ parivārya vanaspatim |
-tasyādhastāc ca tāṁ devīṁ rājaputrīm aninditām ||
+tasyādhastāc ca tāṁ dēvīṁ rājaputrīm aninditām ||
 
 > **Meaning 18:** They sat in a circle guarding a massive, thick-trunked tree,
 > beneath which sat that divine, faultless princess.
@@ -158,7 +158,7 @@ tasyādhastāc ca tāṁ devīṁ rājaputrīm aninditām ||
 ---
 19.
 lakṣayām āsa lakṣmīvān hanūmāñ janakātmajām |
-niṣprabhāṁ śokasaṁtaptāṁ malasaṁkulamūrdhajām ||
+niṣprabhāṁ śōkasantaptāṁ malasaṅkulamūrdhajām ||
 
 > **Meaning 19:** The glorious Hanumān observed Janaka's daughter, faded in
 > luster, scorched by grief, her hair unwashed and matted.
@@ -166,7 +166,7 @@ niṣprabhāṁ śokasaṁtaptāṁ malasaṁkulamūrdhajām ||
 ---
 20.
 kṣīṇapuṇyāṁ cyutāṁ bhūmau tārāṁ nipatitām iva |
-cāritrya vyapadeśāḍhyāṁ bhartr̥darśanadurgatām ||
+cāritrya vyapadēśāḍhyāṁ bhartr̥darśanadurgatām ||
 
 > **Meaning 20:** She looked like a fallen star dropped to the earth when its
 > store of merit was spent; rich in virtue and renowned character, she was
@@ -184,7 +184,7 @@ rākṣasādhipasaṁruddhāṁ bandhubhiś ca vinākr̥tām ||
 ---
 22.
 viyūthāṁ siṁhasaṁruddhāṁ baddhāṁ gajavadhūm iva |
-candralekhāṁ payodānte śāradābhrair ivāvr̥tām ||
+candralēkhāṁ payōdāntē śāradābhrair ivāvr̥tām ||
 
 > **Meaning 22:** Like a female elephant separated from her herd and held
 > captive by a lion, or like the crescent moon veiled by autumn clouds when the
@@ -193,7 +193,7 @@ candralekhāṁ payodānte śāradābhrair ivāvr̥tām ||
 ---
 23.
 kliṣṭarūpām asaṁsparśād ayuktām iva vallakīm |
-sītāṁ bhartr̥hite yuktām ayuktāṁ rakṣasāṁ vaśe ||
+sītāṁ bhartr̥hitē yuktām ayuktāṁ rakṣasāṁ vaśē ||
 
 > **Meaning 23:** neglected and worn from lack of care like an untuned vīṇā,
 > Sītā, devoted solely to her husband's welfare, sat unsuitably trapped under
@@ -201,8 +201,8 @@ sītāṁ bhartr̥hite yuktām ayuktāṁ rakṣasāṁ vaśe ||
 
 ---
 24.
-aśokavanikāmadhye śokasāgaram āplutām |
-tābhiḥ parivr̥tāṁ tatra sagrahām iva rohiṇīm ||
+aśōkavanikāmadhyē śōkasāgaram āplutām |
+tābhiḥ parivr̥tāṁ tatra sagrahām iva rōhiṇīm ||
 
 
 > **Meaning 24:** Submerged in an ocean of grief in the heart of the Aśoka
@@ -211,9 +211,9 @@ tābhiḥ parivr̥tāṁ tatra sagrahām iva rohiṇīm ||
 
 ---
 25.
-dadarśa hanumān devīṁ latām akusumām iva |
-sā malena ca digdhāṅgī vapuṣā cāpy alaṁkr̥tā |
-mr̥ṇālī paṅkadigdheva vibhāti ca na bhāti ca ||
+dadarśa hanumān dēvīṁ latām akusumām iva |
+sā malēna ca digdhāṅgī vapuṣā cāpy alaṅkr̥tā |
+mr̥ṇālī paṅkadigdhēva vibhāti ca na bhāti ca ||
 
 > **Meaning 25:** Hanumān beheld that devī resembling a flowering creeper
 > stripped of its blossoms; her form was soiled with dirt yet graced by natural
@@ -221,7 +221,7 @@ mr̥ṇālī paṅkadigdheva vibhāti ca na bhāti ca ||
 
 ---
 26.
-malinena tu vastreṇa parikliṣṭena bhāminīm |
+malinēna tu vastrēṇa parikliṣṭēna bhāminīm |
 saṁvr̥tāṁ mr̥gaśāvākṣīṁ dadarśa hanumān kapiḥ ||
 
 > **Meaning 26:** Wrapped in a single soiled and frayed garment, that noble lady
@@ -229,8 +229,8 @@ saṁvr̥tāṁ mr̥gaśāvākṣīṁ dadarśa hanumān kapiḥ ||
 
 ---
 27.
-tāṁ devīṁ dīnavadanām adīnāṁ bhartr̥tejasā |
-rakṣitāṁ svena śīlena sītām asitalocanām ||
+tāṁ dēvīṁ dīnavadanām adīnāṁ bhartr̥tējasā |
+rakṣitāṁ svēna śīlēna sītām asitalōcanām ||
 
 > **Meaning 27:** Though her face was woeful, that devī remained undefeated
 > through her husband's spiritual luster; protected by her own stainless
@@ -238,7 +238,7 @@ rakṣitāṁ svena śīlena sītām asitalocanām ||
 
 ---
 28.
-tāṁ dr̥ṣṭvā hanumān sītāṁ mr̥gaśāvanibhekṣaṇām |
+tāṁ dr̥ṣṭvā hanumān sītāṁ mr̥gaśāvanibhēkṣaṇām |
 mr̥gakanyām iva trastāṁ vīkṣamāṇāṁ samantataḥ ||
 
 > **Meaning 28:** Seeing Sītā with eyes like a young fawn, glancing fearfully
@@ -247,23 +247,23 @@ mr̥gakanyām iva trastāṁ vīkṣamāṇāṁ samantataḥ ||
 ---
 29.
 dahantīm iva niḥśvāsair vr̥kṣān pallavadhāriṇaḥ |
-saṁghātam iva śokānāṁ duḥkhasyormim ivotthitām ||
+saṅghātam iva śōkānāṁ duḥkhasyōrmim ivōtthitām ||
 
 > **Meaning 29:** scorching the leafy trees with her hot sighs, seeming like an
 > embodiment of sorrows or a rising crest of grief,
 
 ---
 30.
-tāṁ kṣāmāṁ suvibhaktāṅgīṁ vinābharaṇaśobhinīm |
-praharṣam atulaṁ lebhe mārutiḥ prekṣya maithilīm ||
+tāṁ kṣāmāṁ suvibhaktāṅgīṁ vinābharaṇaśōbhinīm |
+praharṣam atulaṁ lēbhē mārutiḥ prēkṣya maithilīm ||
 
 > **Meaning 30:** slender, exquisitely formed, radiating natural beauty even
 > without ornaments, Māruti experienced boundless joy upon beholding Maithilī.
 
 ---
 31.
-harṣajāni ca so ’śrūṇi tāṁ dr̥ṣṭvā madirekṣaṇām |
-mumoca hanumāṁs tatra namaś cakre ca rāghavam ||
+harṣajāni ca sō 'śrūṇi tāṁ dr̥ṣṭvā madirēkṣaṇām |
+mumōca hanumāṁs tatra namaś cakrē ca rāghavam ||
 
 > **Meaning 31:** Tears of joy streamed from Hanumān's eyes as he beheld that
 > enchanting-eyed princess, and in that moment he offered his reverent
@@ -272,7 +272,7 @@ mumoca hanumāṁs tatra namaś cakre ca rāghavam ||
 ---
 32.
 namaskr̥tvā ca rāmāya lakṣmaṇāya ca vīryavān |
-sītādarśanasaṁhr̥ṣṭo hanūmān saṁvr̥to ’bhavat ||
+sītādarśanasaṁhr̥ṣṭō hanūmān saṁvr̥tō 'bhavat ||
 
 > **Meaning 32:** Having bowed in mind to Rāma and Lakṣmaṇa, the valiant
 > Hanumān, ecstatic at having seen Sītā, remained quietly hidden within the

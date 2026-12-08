@@ -2,8 +2,8 @@
 
 ---
 1.
-vīkṣamāṇastatō laṁkāṁ kapiḥ kr̥tamanōrathaḥ |
-vardhamāna samutsāhaḥ kāryaśēṣamaciṁtayat || 1 ||
+vīkṣamāṇastatō laṅkāṁ kapiḥ kr̥tamanōrathaḥ |
+vardhamāna samutsāhaḥ kāryaśēṣamacintayat ||
 
 > **Meaning 1:** Looking at Laṅkā, the Kapi felt his purpose had been fulfilled.
 > His enthusiasm kept growing, and he began to think about what was still left
@@ -11,8 +11,8 @@ vardhamāna samutsāhaḥ kāryaśēṣamaciṁtayat || 1 ||
 
 ---
 2.
-kinnu khalvavaśiṣṭaṁ mē kartavyamiha sāṁpratam |
-yadēṣāṁ rakṣasāṁ bhūyaḥ saṁtāpajananaṁ bhavēt || 2 ||
+kinnu khalvavaśiṣṭaṁ mē kartavyamiha sāmpratam |
+yadēṣāṁ rakṣasāṁ bhūyaḥ santāpajananaṁ bhavēt ||
 
 > **Meaning 2:** "What is there still left for me to do here now that would
 > cause these Rākṣasas further distress?
@@ -20,7 +20,7 @@ yadēṣāṁ rakṣasāṁ bhūyaḥ saṁtāpajananaṁ bhavēt || 2 ||
 ---
 3.
 vanaṁ tāvatpramathitaṁ prakr̥ṣṭā rākṣasā hatāḥ |
-balaikadēśaḥ kṣapitaḥ śēṣaṁ durgavināśanam || 3 ||
+balaikadēśaḥ kṣapitaḥ śēṣaṁ durgavināśanam ||
 
 > **Meaning 3:** The grove has been torn apart, the best of the Rākṣasas have
 > been killed, and part of their army has been destroyed. Only the destruction
@@ -29,7 +29,7 @@ balaikadēśaḥ kṣapitaḥ śēṣaṁ durgavināśanam || 3 ||
 ---
 4.
 durgē vināśitē karma bhavētsukhapariśramam |
-alpayatnēna kāryē’smin mama syātsaphala śśramaḥ || 4 ||
+alpayatnēna kāryē'smin mama syātsaphala śśramaḥ ||
 
 > **Meaning 4:** If the fortress is destroyed, the rest of the work will be
 > easy, and my effort in this task will bear fruit with very little additional
@@ -37,16 +37,16 @@ alpayatnēna kāryē’smin mama syātsaphala śśramaḥ || 4 ||
 
 ---
 5.
-yō hyayaṁ mama lāṁgūlē dīpyatē havyavāhanaḥ |
-asya saṁtarpaṇaṁ nyāyyaṁ kartumēbhirgr̥hōttamaiḥ || 5 ||
+yō hyayaṁ mama lāṅgūlē dīpyatē havyavāhanaḥ |
+asya santarpaṇaṁ nyāyyaṁ kartumēbhirgr̥hōttamaiḥ ||
 
 > **Meaning 5:** This fire blazing on my tail should be satisfied. It is only
 > right to feed it with these finest of houses."
 
 ---
 6.
-tataḥ pradīptalāṁgūlaḥ savidyudiva tōyadaḥ |
-bhavanāgrēṣu laṁkāyāḥ vicacāra mahākapiḥ || 6 ||
+tataḥ pradīptalāṅgūlaḥ savidyudiva tōyadaḥ |
+bhavanāgrēṣu laṅkāyāḥ vicacāra mahākapiḥ ||
 
 > **Meaning 6:** Then Mahākapi Hanumān, his tail ablaze, moved across the
 > rooftops of Laṅkā like a rain cloud lit by lightning.
@@ -54,7 +54,7 @@ bhavanāgrēṣu laṁkāyāḥ vicacāra mahākapiḥ || 6 ||
 ---
 7.
 gr̥hādgr̥haṁ rākṣasānāṁ udyānāni ca vānaraḥ |
-vīkṣamāṇō hyasaṁtrastaḥ prāsādāṁśca cacāra saḥ || 7 ||
+vīkṣamāṇō hyasantrastaḥ prāsādāṁśca cacāra saḥ ||
 
 > **Meaning 7:** Fearless, the Vānara went from house to house, looking over the
 > Rākṣasas' gardens and mansions as he roamed.
@@ -62,15 +62,15 @@ vīkṣamāṇō hyasaṁtrastaḥ prāsādāṁśca cacāra saḥ || 7 ||
 ---
 8.
 avaplutya mahāvēgaḥ prahastasya nivēśanam |
-agniṁ tatra sa nikṣipya śvasanēna samō balī || 8 ||
+agniṁ tatra sa nikṣipya śvasanēna samō balī ||
 
 > **Meaning 8:** Leaping with tremendous speed, the mighty Hanumān, who was
 > equal to the wind, reached the residence of Prahasta and set it on fire.
 
 ---
 9.
-tatō’nyatpupluvē vēśma mahāpārśvasya vīryavān |
-mumōca hanumānagniṁ kālānalaśikhōpamam || 9 ||
+tatō'nyatpupluvē vēśma mahāpārśvasya vīryavān |
+mumōca hanumānagniṁ kālānalaśikhōpamam ||
 
 > **Meaning 9:** Then the powerful Hanumān sprang to another mansion, that of
 > Mahāpārśva, and let loose a fire that looked like the flame of the doomsday
@@ -79,15 +79,15 @@ mumōca hanumānagniṁ kālānalaśikhōpamam || 9 ||
 ---
 10.
 vajradaṁṣṭrasya ca tathā pupluvē sa mahākapiḥ |
-śukasya ca mahātējāḥ sāraṇasya ca dhīmataḥ || 10 ||
+śukasya ca mahātējāḥ sāraṇasya ca dhīmataḥ ||
 
 > **Meaning 10:** In the same way the great Kapi leapt to the homes of
 > Vajradaṃṣṭra, the mighty Śuka, and the wise Sāraṇa.
 
 ---
 11.
-tathā cēṁdrajitō vēśma dadāha hariyūthapaḥ |
-jaṁbumālēḥ sumālēśca dadāha bhavanaṁ tataḥ || 11 ||
+tathā cēndrajitō vēśma dadāha hariyūthapaḥ |
+jambumālēḥ sumālēśca dadāha bhavanaṁ tataḥ ||
 
 > **Meaning 11:** The leader of the Hari host then burned the house of Indrajit,
 > and after that the mansions of Jambumāli and Sumāli.
@@ -95,7 +95,7 @@ jaṁbumālēḥ sumālēśca dadāha bhavanaṁ tataḥ || 11 ||
 ---
 12.
 raśmikētōśca bhavanaṁ sūryaśatrōstathaiva ca |
-hrasvakarṇasya daṁṣṭrasya rōmaśasya ca rakṣasaḥ || 12 ||
+hrasvakarṇasya daṁṣṭrasya rōmaśasya ca rakṣasaḥ ||
 
 > **Meaning 12:** He burned the mansions of Raśmiketu, Sūryaśatru, Hrasvakarṇa,
 > Daṃṣṭra, and the Rākṣasa Romaśa.
@@ -103,7 +103,7 @@ hrasvakarṇasya daṁṣṭrasya rōmaśasya ca rakṣasaḥ || 12 ||
 ---
 13.
 yuddhōnmattasya mattasya dhvajagrīvasya rakṣasaḥ |
-vidyujjihvasya ghōrasya tathā hastimukhasya ca || 13 ||
+vidyujjihvasya ghōrasya tathā hastimukhasya ca ||
 
 > **Meaning 13:** He burned the houses of Yuddhonmatta, Matta, the Rākṣasa
 > Dhvajagrīva, the fearsome Vidyujjihva, and Hastimukha.
@@ -111,7 +111,7 @@ vidyujjihvasya ghōrasya tathā hastimukhasya ca || 13 ||
 ---
 14.
 karālasya piśācasya śōṇitākṣasya caiva hi |
-kuṁbhakarṇasya bhavanaṁ makarākṣasya caiva hi || 14 ||
+kumbhakarṇasya bhavanaṁ makarākṣasya caiva hi ||
 
 > **Meaning 14:** He burned the houses of Karāla, Piśāca, Śoṇitākṣa,
 > Kumbhakarṇa, and Makarākṣa.
@@ -119,7 +119,7 @@ kuṁbhakarṇasya bhavanaṁ makarākṣasya caiva hi || 14 ||
 ---
 15.
 yajñaśatrōśca bhavanaṁ brahmaśatrōstathaiva ca |
-narāṁtakasya kuṁbhasya nikuṁbhasya durātmanaḥ || 15 ||
+narāntakasya kumbhasya nikumbhasya durātmanaḥ ||
 
 > **Meaning 15:** He burned the houses of Yajñaśatru, Brahmaśatru, Narāntaka,
 > Kumbha, and the wicked Nikumbha.
@@ -127,7 +127,7 @@ narāṁtakasya kuṁbhasya nikuṁbhasya durātmanaḥ || 15 ||
 ---
 16.
 varjayitvā mahātējāḥ vibhīṣaṇa gr̥haṁ prati |
-kramamāṇaḥ kramēṇaiva dadāha haripuṁgavaḥ || 16 ||
+kramamāṇaḥ kramēṇaiva dadāha haripuṅgavaḥ ||
 
 > **Meaning 16:** The mighty Hariśreṣṭha moved on step by step, burning house
 > after house, but he skipped only the house of Vibhīṣaṇa.
@@ -135,15 +135,15 @@ kramamāṇaḥ kramēṇaiva dadāha haripuṁgavaḥ || 16 ||
 ---
 17.
 tēṣu tēṣu mahārhēṣu bhavanēṣu mahāyaśāḥ |
-gr̥hēṣvr̥ddhimatāmr̥ddhiṁ dadāha sa mahākapiḥ || 17 ||
+gr̥hēṣvr̥ddhimatāmr̥ddhiṁ dadāha sa mahākapiḥ ||
 
 > **Meaning 17:** In those costly mansions, the famous Mahākapi burned away the
 > wealth of the rich who lived there.
 
 ---
 18.
-sarvēṣāṁ samatikramya rākṣasēṁdrasya vīryavān |
-āsasādātha lakṣmīvān rāvaṇasya nivēśanam || 18 ||
+sarvēṣāṁ samatikramya rākṣasēndrasya vīryavān |
+āsasādātha lakṣmīvān rāvaṇasya nivēśanam ||
 
 > **Meaning 18:** Passing by all the others, the powerful and radiant Hanumān
 > came at last to the palace of Rāvaṇa, the king of the Rākṣasas.
@@ -151,15 +151,15 @@ sarvēṣāṁ samatikramya rākṣasēṁdrasya vīryavān |
 ---
 19.
 tatastasmin gr̥hē mukhyē nānāratnavibhūṣitē |
-mērumaṁdarasaṁkāśē sarvamaṁgalaśōbhitē || 19 ||
+mērumandarasaṅkāśē sarvamaṅgalaśōbhitē ||
 
 > **Meaning 19:** That chief mansion was decorated with many kinds of jewels, as
 > grand as Mount Meru or Mandara, and graced with every auspicious sign.
 
 ---
 20.
-pradīptamagnimutsr̥jya lāṁgūlāgrē pratiṣṭhitam |
-nanāda hanumānvīrō yugāṁta jaladō yathā || 20 ||
+pradīptamagnimutsr̥jya lāṅgūlāgrē pratiṣṭhitam |
+nanāda hanumānvīrō yugānta jaladō yathā ||
 
 > **Meaning 20:** Hanumān let the blazing fire on the tip of his tail loose
 > there and roared like a cloud at the end of an age.
@@ -167,7 +167,7 @@ nanāda hanumānvīrō yugāṁta jaladō yathā || 20 ||
 ---
 21.
 śvasanēna ca saṁyōgāt ativēgō mahābalaḥ |
-kālāgniriva jajvāla prāvardhata hutāśanaḥ || 21 ||
+kālāgniriva jajvāla prāvardhata hutāśanaḥ ||
 
 > **Meaning 21:** Joined by the wind, the mighty fire grew very fast. It blazed
 > like the fire of doomsday and kept on spreading.
@@ -175,15 +175,15 @@ kālāgniriva jajvāla prāvardhata hutāśanaḥ || 21 ||
 ---
 22.
 pradīpta magniṁ pavanaḥ tēṣu vēśmasvacārayat |
-abhūcchvasana saṁyōgāt ativēgō hutāśanaḥ || 22 ||
+abhūcchvasana saṁyōgāt ativēgō hutāśanaḥ ||
 
 > **Meaning 22:** The wind drove the blazing fire through those mansions. With
 > the wind's help, the fire grew extremely swift.
 
 ---
 23.
-tāni kāṁcanajālāni muktāmaṇimayāni ca |
-bhavanānyavaśīryaṁta ratnavaṁti mahāṁti ca || 23 ||
+tāni kāñcanajālāni muktāmaṇimayāni ca |
+bhavanānyavaśīryanta ratnavanti mahānti ca ||
 
 > **Meaning 23:** Those great houses, with their golden lattices and their
 > inlays of pearls and gems, collapsed one after another.
@@ -191,16 +191,16 @@ bhavanānyavaśīryaṁta ratnavaṁti mahāṁti ca || 23 ||
 ---
 24.
 tāni bhagnavimānāni nipēturvasudhātalē |
-bhavanānīva siddānāṁ aṁbarāt puṇyasaṁkṣayē || 24 ||
+bhavanānīva siddānāṁ ambarāt puṇyasaṅkṣayē ||
 
 > **Meaning 24:** Their smashed palaces crashed to the ground like the mansions
 > of the Siddhas falling from the sky when their merit is used up.
 
 ---
 25.
-saṁjajñē tumulaśśabdō rākṣasānāṁ pradhāvatām |
+sañjajñē tumulaśśabdō rākṣasānāṁ pradhāvatām |
 svagr̥hasya paritrāṇē bhagnōtsāha gataśriyām |
-nūnamēṣō’gnirāyātaḥ kapirūpēṇa hā iti || 25 ||
+nūnamēṣō'gnirāyātaḥ kapirūpēṇa hā iti ||
 
 > **Meaning 25:** A tumult rose from the Rākṣasas as they ran about, their
 > spirit broken and their fortunes gone, trying to save their homes. "Surely
@@ -208,8 +208,8 @@ nūnamēṣō’gnirāyātaḥ kapirūpēṇa hā iti || 25 ||
 
 ---
 26.
-kraṁdaṁtya ssahasā pētuḥ stanaṁdhayadharāḥ striyaḥ |
-kāścidagniparītēbhyō harmēbhyō muktamūrdhajāḥ || 26 ||
+krandantya ssahasā pētuḥ stanandhayadharāḥ striyaḥ |
+kāścidagniparītēbhyō harmēbhyō muktamūrdhajāḥ ||
 
 > **Meaning 26:** Women with babies at the breast cried out and suddenly fell
 > down. Some, with hair loose, fled from the mansions that were caught in the
@@ -217,7 +217,7 @@ kāścidagniparītēbhyō harmēbhyō muktamūrdhajāḥ || 26 ||
 
 ---
 27.
-pataṁtyō rējirē’bhrēbhyaḥ saudāminya ivāṁbarāt || 27 ||
+patantyō rējirē'bhrēbhyaḥ saudāminya ivāmbarāt ||
 
 > **Meaning 27:** As they fell from the high buildings, they shone like flashes
 > of lightning falling from the clouds out of the sky.
@@ -225,7 +225,7 @@ pataṁtyō rējirē’bhrēbhyaḥ saudāminya ivāṁbarāt || 27 ||
 ---
 28.
 vajravidruma vaiḍūrya muktārajata saṁhitān |
-vicitrān bhavanān dhātūn syaṁdamānān dadarśa saḥ || 28 ||
+vicitrān bhavanān dhātūn syandamānān dadarśa saḥ ||
 
 > **Meaning 28:** Hanumān saw the diamonds, coral, cat's-eye gems, pearls, and
 > silver in those splendid mansions melting and flowing out.
@@ -233,7 +233,7 @@ vicitrān bhavanān dhātūn syaṁdamānān dadarśa saḥ || 28 ||
 ---
 29.
 nāgnistr̥pyati kāṣṭhānāṁ tr̥ṇānāṁ hariyūthapaḥ |
-nāgnērnāpi viśastānāṁ rākṣasānāṁ vasuṁdharā || 29 ||
+nāgnērnāpi viśastānāṁ rākṣasānāṁ vasundharā ||
 
 > **Meaning 29:** Just as fire is never satisfied by wood or grass, leader of
 > the Hari host, Hanumān was never satisfied with burning, nor is the earth ever
@@ -241,8 +241,8 @@ nāgnērnāpi viśastānāṁ rākṣasānāṁ vasuṁdharā || 29 ||
 
 ---
 30.
-kvacit kiṁśukasaṁkāśāḥ kvacicchālmalisannibhāḥ |
-kvacit kuṁkumasaṁkāśāḥ śikhā vahnēścakāśirē || 30 ||
+kvacit kiṁśukasaṅkāśāḥ kvacicchālmalisannibhāḥ |
+kvacit kuṅkumasaṅkāśāḥ śikhā vahnēścakāśirē ||
 
 > **Meaning 30:** Here the flames of the fire looked like Kiṃśuka blossoms,
 > there like the silk-cotton tree, and elsewhere like saffron.
@@ -250,17 +250,17 @@ kvacit kuṁkumasaṁkāśāḥ śikhā vahnēścakāśirē || 30 ||
 ---
 31.
 hanūmatā vēgavatā vānarēṇa mahātmanā |
-laṁkāpuraṁ pradagdhaṁ tat rudrēṇa tripuraṁ yathā || 31 ||
+laṅkāpuraṁ pradagdhaṁ tat rudrēṇa tripuraṁ yathā ||
 
 > **Meaning 31:** The swift and great-souled Vānara Hanumān burned the city of
 > Laṅkā, just as Rudra once burned Tripura.
 
 ---
 32.
-tatastu laṁkāpuraparvatāgrē
-samutthitō bhīmaparākramō’gniḥ |
+tatastu laṅkāpuraparvatāgrē
+samutthitō bhīmaparākramō'gniḥ |
 prasārya cūḍāvalayaṁ pradīptō
-hanūmatā vēgavatā visr̥ṣṭaḥ || 32 ||
+hanūmatā vēgavatā visr̥ṣṭaḥ ||
 
 > **Meaning 32:** Then, on the mountain peaks of Laṅkā, the dreadful and
 > powerful fire rose up. Released by the swift Hanumān, it spread out its mass
@@ -268,10 +268,10 @@ hanūmatā vēgavatā visr̥ṣṭaḥ || 32 ||
 
 ---
 33.
-yugāṁta kālānalatulyavēgaḥ
+yugānta kālānalatulyavēgaḥ
 samārutōgnirvavr̥dhē divispr̥k |
 vidhūmaraśmirbhavanēṣu saktō
-rakṣaśśarīrājyasamarpatārciḥ || 33 ||
+rakṣaśśarīrājyasamarpatārciḥ ||
 
 > **Meaning 33:** Its speed matched the fire of doomsday. Fanned by the wind, it
 > grew until it touched the sky, its rays free of smoke. It clung to the houses,
@@ -280,9 +280,9 @@ rakṣaśśarīrājyasamarpatārciḥ || 33 ||
 ---
 34.
 ādityakōṭī sadr̥śa ssutējāḥ
-laṁkāṁ samastāṁ parivārya tiṣṭhan |
+laṅkāṁ samastāṁ parivārya tiṣṭhan |
 śabdai ranēkairaśaniprarūḍhaiḥ
-bhiṁdannivāṁḍaṁ prababhau mahāgniḥ || 34 ||
+bhindannivāṇḍaṁ prababhau mahāgniḥ ||
 
 > **Meaning 34:** Shining like ten million suns, the great fire stood encircling
 > the whole of Laṅkā. With many roaring sounds like thunderbolts, it seemed to
@@ -290,10 +290,10 @@ bhiṁdannivāṁḍaṁ prababhau mahāgniḥ || 34 ||
 
 ---
 35.
-tatrāṁbarādagniratipravr̥ddhō
+tatrāmbarādagniratipravr̥ddhō
 rūkṣaprabhaḥ kiṁśukapuṣpacūḍaḥ |
 nirvāṇadhūmākularājayaśca
-nīlōtpalābhāḥ pracakāśirē’bhrāḥ || 35 ||
+nīlōtpalābhāḥ pracakāśirē'bhrāḥ ||
 
 > **Meaning 35:** Then the fire grew tremendously, and its light looked harsh,
 > its crest like Kiṃśuka flowers. Dark smoke streaked across the sky, and the
@@ -301,10 +301,10 @@ nīlōtpalābhāḥ pracakāśirē’bhrāḥ || 35 ||
 
 ---
 36.
-vajrī mahēṁdrastridaśēśvarō vā
-sākṣādyamō vā varuṇō’nilō vā |
-rudrō’gnirarkō dhanadaśca sōmō
-na vānarō’yaṁ svayamēva kālaḥ || 36 ||
+vajrī mahēndrastridaśēśvarō vā
+sākṣādyamō vā varuṇō'nilō vā |
+rudrō'gnirarkō dhanadaśca sōmō
+na vānarō'yaṁ svayamēva kālaḥ ||
 
 > **Meaning 36:** The Rākṣasas wondered, "Is he Indra the wielder of the
 > thunderbolt, the king of the devatās? Is he Yama himself, or Varuṇa, Anila,
@@ -316,7 +316,7 @@ na vānarō’yaṁ svayamēva kālaḥ || 36 ||
 kiṁ brahmaṇa ssarvapitāmahasya
 sarvasya dhātuścaturānanasya |
 ihāgatō vānararūpadhārī
-rakṣōpasaṁhārakaraḥ prakōpaḥ || 37 ||
+rakṣōpasaṁhārakaraḥ prakōpaḥ ||
 
 > **Meaning 37:** "Or has the angry power of four-faced Brahmā, the grandfather
 > of all, creator of everything, come here in the form of a Vānara to destroy
@@ -326,8 +326,8 @@ rakṣōpasaṁhārakaraḥ prakōpaḥ || 37 ||
 38.
 kiṁ vaiṣṇavaṁ vā kapirūpamētya
 rakṣōvināśāya paraṁ sutējaḥ |
-anaṁtamavyaktamaciṁtyamēkaṁ
-svamāyayā sāṁpratamāgataṁ vā || 38 ||
+anantamavyaktamacintyamēkaṁ
+svamāyayā sāmpratamāgataṁ vā ||
 
 > **Meaning 38:** "Or has the supreme radiance of Viṣṇu, who is endless,
 > unmanifest, beyond thought, and one without a second, come in the form of a
@@ -337,8 +337,8 @@ svamāyayā sāṁpratamāgataṁ vā || 38 ||
 39.
 ityēva mūcurbahavō viśiṣṭāḥ
 rakṣōgaṇāstatra samētya sarvē |
-saprāṇisaṁghāṁ sagr̥hāṁ savr̥kṣāṁ
-dagdhāṁ purīṁ tāṁ sahasā samīkṣya || 39 ||
+saprāṇisaṅghāṁ sagr̥hāṁ savr̥kṣāṁ
+dagdhāṁ purīṁ tāṁ sahasā samīkṣya ||
 
 > **Meaning 39:** Many distinguished Rākṣasas gathered there and spoke in this
 > way, seeing the whole city suddenly burned, with its creatures, houses, and
@@ -346,10 +346,10 @@ dagdhāṁ purīṁ tāṁ sahasā samīkṣya || 39 ||
 
 ---
 40.
-tatastu laṁkā sahasā pradagdhā
+tatastu laṅkā sahasā pradagdhā
 sarākṣasā sāśvarathā sanāgā |
-sapakṣisaṁghā samr̥gā savr̥kṣā
-rurōda dīnā tumulaṁ saśabdam || 40 ||
+sapakṣisaṅghā samr̥gā savr̥kṣā
+rurōda dīnā tumulaṁ saśabdam ||
 
 > **Meaning 40:** Then Laṅkā, suddenly set ablaze with its Rākṣasas, horses,
 > chariots, elephants, birds, deer, and trees, wept in misery with a great din
@@ -357,10 +357,10 @@ rurōda dīnā tumulaṁ saśabdam || 40 ||
 
 ---
 41.
-hā tāta hā putraka kāṁta mitra
+hā tāta hā putraka kānta mitra
 hā jīvitaṁ bhōgayutaṁ supuṇyam |
 rakṣōbhirēvaṁ bahudhā bruvadbhiḥ
-śabdaḥ kr̥tō ghōratarassubhīmaḥ || 41 ||
+śabdaḥ kr̥tō ghōratarassubhīmaḥ ||
 
 > **Meaning 41:** "Alas, father! Alas, my son! Alas, beloved! Alas, friend!
 > Alas, my life of pleasures and great merit!" The Rākṣasas cried out in many
@@ -371,7 +371,7 @@ rakṣōbhirēvaṁ bahudhā bruvadbhiḥ
 hutāśanajvālasamāvr̥tā sā
 hatapravīrā parivr̥ttayōdhā |
 hanūmataḥ krōdhabalābhibhūtā
-babhūva śāpōpahatēva laṁkā || 42 ||
+babhūva śāpōpahatēva laṅkā ||
 
 > **Meaning 42:** Surrounded by flames of fire, with her great heroes slain and
 > her warriors scattered, Laṅkā, crushed by the power of Hanumān's anger, looked
@@ -379,10 +379,10 @@ babhūva śāpōpahatēva laṁkā || 42 ||
 
 ---
 43.
-sa saṁbhrama trasta viṣaṇṇarākṣasāṁ
-samujjvalajjvāla hutāśanāṁkitām |
-dadarśa laṁkāṁ hanumānmahāmanāḥ
-svayaṁbhū kōpōpahatāmivāvanim || 43 ||
+sa sambhrama trasta viṣaṇṇarākṣasāṁ
+samujjvalajjvāla hutāśanāṅkitām |
+dadarśa laṅkāṁ hanumānmahāmanāḥ
+svayambhū kōpōpahatāmivāvanim ||
 
 > **Meaning 43:** The wise Hanumān looked at Laṅkā, where the terrified,
 > despairing Rākṣasas ran in confusion and blazing flames marked the city, like
@@ -390,10 +390,10 @@ svayaṁbhū kōpōpahatāmivāvanim || 43 ||
 
 ---
 44.
-bhaṁktvā vanaṁ pādaparatnasaṁkulaṁ
-hatvā tu rakṣāṁsi mahāṁti saṁyugē |
+bhaṅktvā vanaṁ pādaparatnasaṅkulaṁ
+hatvā tu rakṣāṁsi mahānti saṁyugē |
 dagdhvā purīṁ tāṁ gr̥haratnamālinīṁ
-tasthau hanūmān pavanātmajaḥ kapiḥ || 44 ||
+tasthau hanūmān pavanātmajaḥ kapiḥ ||
 
 > **Meaning 44:** After breaking the grove crowded with fine trees, killing many
 > great Rākṣasas in battle, and burning the city adorned with garlands of
@@ -401,10 +401,10 @@ tasthau hanūmān pavanātmajaḥ kapiḥ || 44 ||
 
 ---
 45.
-trikūṭaśr̥ṁgāgratalē vicitrē
+trikūṭaśr̥ṅgāgratalē vicitrē
 pratiṣṭhitō vānararājasiṁhaḥ |
-pradīptalāṁgūla kr̥tārcimālī
-vyarājatāditya ivāṁśumālī || 45 ||
+pradīptalāṅgūla kr̥tārcimālī
+vyarājatāditya ivāṁśumālī ||
 
 > **Meaning 45:** Standing on the wondrous summit of Mount Trikūṭa, the lion
 > among the Vānara kings shone like the sun with its garland of rays, wearing a
@@ -413,9 +413,9 @@ vyarājatāditya ivāṁśumālī || 45 ||
 ---
 46.
 sa rākṣasāṁstān subahūṁśca hatvā
-vanaṁ ca bhaṁktvā bahupādapaṁ tat |
+vanaṁ ca bhaṅktvā bahupādapaṁ tat |
 visr̥jya rakṣōbhavanēṣu cāgniṁ
-jagāma rāmaṁ manasā mahātmā || 46 ||
+jagāma rāmaṁ manasā mahātmā ||
 
 > **Meaning 46:** After killing those many Rākṣasas, breaking the grove with its
 > many trees, and setting fire to the Rākṣasas' mansions, the great-souled
@@ -426,41 +426,41 @@ jagāma rāmaṁ manasā mahātmā || 46 ||
 tatastu taṁ vānaravīramukhyaṁ
 mahābalaṁ mārutatulyavēgam |
 mahāmatiṁ vāyusutaṁ variṣṭhaṁ
-pratuṣṭuvurdēvagaṇāśca sarvē || 47 ||
+pratuṣṭuvurdēvagaṇāśca sarvē ||
 
 > **Meaning 47:** Then all the groups of devatās praised that foremost Vānara
 > hero, the mighty son of Vāyu, swift as the wind, wise, and most excellent.
 
 ---
 48.
-bhaṁktvā vanaṁ mahātējāḥ hatvā rakṣāṁsi saṁyugē |
-dagdhvā laṁkāpurīṁ ramyāṁ rarāja sa mahākapiḥ || 48 ||
+bhaṅktvā vanaṁ mahātējāḥ hatvā rakṣāṁsi saṁyugē |
+dagdhvā laṅkāpurīṁ ramyāṁ rarāja sa mahākapiḥ ||
 
 > **Meaning 48:** After breaking the grove, killing the Rākṣasas in battle, and
 > burning the beautiful city of Laṅkā, the mighty Mahākapi shone with glory.
 
 ---
 49.
-tatra dēvā ssagaṁdharvāḥ siddhāśca paramarṣayaḥ |
-dr̥ṣṭvā laṁkāṁ pradagdhāṁ tāṁ vismayaṁ paramaṁ gatāḥ || 49 ||
+tatra dēvā ssagandharvāḥ siddhāśca paramarṣayaḥ |
+dr̥ṣṭvā laṅkāṁ pradagdhāṁ tāṁ vismayaṁ paramaṁ gatāḥ ||
 
 > **Meaning 49:** The devatās, together with the Gandharvas, Siddhas, and great
 > ṛṣis, saw Laṅkā burned and were filled with great wonder.
 
 ---
 50.
-taṁ dr̥ṣṭvā vānaraśrēṣṭhaṁ hanumaṁtaṁ mahākapim |
-kālāgniriti saṁciṁtya sarvabhūtāni tatrasuḥ || 50 ||
+taṁ dr̥ṣṭvā vānaraśrēṣṭhaṁ hanumantaṁ mahākapim |
+kālāgniriti sañcintya sarvabhūtāni tatrasuḥ ||
 
 > **Meaning 50:** Seeing that best of Vānaras, the great Kapi Hanumān, all
 > beings there were terrified, thinking he was Kālāgni, the fire of doomsday.
 
 ---
 51.
-dēvāśca sarvē munipuṁgavāśca
-gaṁdharva vidyādhara nāga yakṣāḥ |
-bhūtāni sarvāṇi mahāṁti tatra
-jagmuḥ parāṁ prītimatulyarūpām || 51 ||
+dēvāśca sarvē munipuṅgavāśca
+gandharva vidyādhara nāga yakṣāḥ |
+bhūtāni sarvāṇi mahānti tatra
+jagmuḥ parāṁ prītimatulyarūpām ||
 
 > **Meaning 51:** All the devatās, the greatest munis, Gandharvas, Vidyādharas,
 > Nāgas, Yakṣas, and all the great beings there felt a supreme joy beyond

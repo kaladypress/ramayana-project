@@ -4,7 +4,7 @@
 1.
 sa tasya madhyē bhavanasya saṁsthitaṁ
 mahadvimānaṁ maṇivajracitritam |
-pratapta jāṁbūnadajāla kr̥trimaṁ
+pratapta jāmbūnadajāla kr̥trimaṁ
 dadarśa vīraḥ pavanātmajaḥ kapiḥ ||
 
 > **Meaning 1:** Standing in the center of that palace complex, the heroic Kapi,
@@ -25,14 +25,15 @@ vyarājatādityapathasya lakṣmavat ||
 
 ---
 3.
-na tatra kiṁcinna kr̥taṁ prayatnatō
-na tatra kiṁcinna mahārharatnavat |
+na tatra kiñcinna kr̥taṁ prayatnatō
+na tatra kiñcinna mahārharatnavat |
 na tē viśēṣā niyatāssurēṣvapi
-na tatra kiṁcinna mahāviśēṣavat ||
+na tatra kiñcinna mahāviśēṣavat ||
 
 > **Meaning 3:** There was nothing in it that was not crafted with exquisite
 > care, nothing that was not set with priceless gems, nothing that did not
-> possess supreme distinction — features not found fixed even among the devatās.
+> possess supreme distinction, with features not found fixed even among the
+> devatās.
 
 ---
 4.
@@ -58,9 +59,9 @@ yaśasvinā magryamudā mivālayam ||
 
 ---
 6.
-viśēṣamālaṁbya viśēṣasaṁsthitaṁ
-vicitrakūṭaṁ bahukūṭamaṁḍitam |
-manōbhirāmaṁ śaradiṁdunirmalaṁ
+viśēṣamālambya viśēṣasaṁsthitaṁ
+vicitrakūṭaṁ bahukūṭamaṇḍitam |
+manōbhirāmaṁ śaradindunirmalaṁ
 vicitrakūṭaṁ śikharaṁ girēryathā ||
 
 > **Meaning 6:** Supported by extraordinary design and standing in unique
@@ -70,7 +71,7 @@ vicitrakūṭaṁ śikharaṁ girēryathā ||
 
 ---
 7.
-vahaṁti yaṁ kuṁḍalaśōbhitānanāḥ
+vahanti yaṁ kuṇḍalaśōbhitānanāḥ
 mahāśanā vyōmacarā niśācarāḥ |
 vivr̥tta vidhvasta viśālalōcanāḥ
 mahājavā bhūtagaṇāssahasraśaḥ ||
@@ -81,8 +82,8 @@ mahājavā bhūtagaṇāssahasraśaḥ ||
 
 ---
 8.
-vasaṁtapuṣpōtkara cārudarśanaṁ
-vasaṁtamāsādapi kāṁtadarśanam |
+vasantapuṣpōtkara cārudarśanaṁ
+vasantamāsādapi kāntadarśanam |
 sa puṣpakaṁ tatra vimānamuttamaṁ
 dadarśa tadvānaravīrasattamaḥ ||
 

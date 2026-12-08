@@ -2,16 +2,16 @@
 
 ---
 1.
-sa vīkṣamāṇas tatrastho mārgamāṇaś ca maithilīm |
-avekṣamāṇaś ca mahīṁ sarvāṁ tām anvavaikṣata ||
+sa vīkṣamāṇas tatrasthō mārgamāṇaś ca maithilīm |
+avēkṣamāṇaś ca mahīṁ sarvāṁ tām anvavaikṣata ||
 
 > **Meaning 1:** Perched there, searching for Maithilī and surveying the ground
 > below, he looked all around that entire grove.
 
 ---
 2.
-santāna kalatābhiś ca pādapair upaśobhitām |
-divyagandharasopetāṁ sarvataḥ samalaṅkr̥tām ||
+santāna kalatābhiś ca pādapair upaśōbhitām |
+divyagandharasōpētāṁ sarvataḥ samalaṅkr̥tām ||
 
 > **Meaning 2:** It was adorned with santānaka trees and climbing creepers,
 > blessed with celestial fragrances and juices, and richly decorated on all
@@ -20,7 +20,7 @@ divyagandharasopetāṁ sarvataḥ samalaṅkr̥tām ||
 ---
 3.
 tāṁ sa nandanasaṅkāśāṁ mr̥gapakṣibhir āvr̥tām |
-harmyaprāsādasambādhāṁ kokilākulaniḥsvanām ||
+harmyaprāsādasambādhāṁ kōkilākulaniḥsvanām ||
 
 > **Meaning 3:** Resembling the Nandana garden of Indra, it was filled with deer
 > and birds, crowded with mansions and palaces, and echoing with the sweet calls
@@ -28,8 +28,8 @@ harmyaprāsādasambādhāṁ kokilākulaniḥsvanām ||
 
 ---
 4.
-kāñcanotpalapadmābhir vāpībhir upaśobhitām |
-bahvāsanakuthopetāṁ bahubhūmigr̥hāyutām ||
+kāñcanōtpalapadmābhir vāpībhir upaśōbhitām |
+bahvāsanakuthōpētāṁ bahubhūmigr̥hāyutām ||
 
 > **Meaning 4:** It was beautified by ponds adorned with golden water lilies and
 > lotuses, furnished with numerous seats and embroidered rugs, and featured many
@@ -38,7 +38,7 @@ bahvāsanakuthopetāṁ bahubhūmigr̥hāyutām ||
 ---
 5.
 sarvartukusumai ramyaiḥ phalavadbhiś ca pādapaiḥ |
-puṣpitānām aśokānāṁ śriyā sūryodayaprabhām ||
+puṣpitānām aśōkānāṁ śriyā sūryōdayaprabhām ||
 
 > **Meaning 5:** With delightful trees bearing flowers and fruits of every
 > season, and glowing with the beauty of blooming aśoka trees, it shone like the
@@ -46,7 +46,7 @@ puṣpitānām aśokānāṁ śriyā sūryodayaprabhām ||
 
 ---
 6.
-pradīptām iva tatrastho mārutiḥ samudaikṣata |
+pradīptām iva tatrasthō mārutiḥ samudaikṣata |
 niṣpatraśākhāṁ vihagaiḥ kriyamāṇām ivāsakr̥t ||
 
 > **Meaning 6:** Stationed there, Māruti gazed at the grove, which appeared
@@ -56,7 +56,7 @@ niṣpatraśākhāṁ vihagaiḥ kriyamāṇām ivāsakr̥t ||
 ---
 7.
 viniṣpatadbhiḥ śataśaś citraiḥ puṣpāvataṁsakaiḥ |
-āmūlapuṣpanicitair aśokaiḥ śokanāśanaiḥ ||
+āmūlapuṣpanicitair aśōkaiḥ śōkanāśanaiḥ ||
 
 > **Meaning 7:** As hundreds of birds darted away carrying colorful flower
 > ornaments in their beaks, the sorrow-dispelling aśoka trees blossomed with
@@ -64,7 +64,7 @@ viniṣpatadbhiḥ śataśaś citraiḥ puṣpāvataṁsakaiḥ |
 
 ---
 8.
-puṣpabhārātibhāraiś ca spr̥śadbhir iva medinīm |
+puṣpabhārātibhāraiś ca spr̥śadbhir iva mēdinīm |
 karṇikāraiḥ kusumitaiḥ kiṁśukaiś ca supuṣpitaiḥ ||
 
 > **Meaning 8:** The blooming karṇikāra trees, heavily laden with flowers,
@@ -73,24 +73,24 @@ karṇikāraiḥ kusumitaiḥ kiṁśukaiś ca supuṣpitaiḥ ||
 
 ---
 9.
-sa deśaḥ prabhayā teṣāṁ pradīpta iva sarvataḥ |
-punnāgāḥ saptaparṇāś ca campakoddālakās tathā ||
+sa dēśaḥ prabhayā tēṣāṁ pradīpta iva sarvataḥ |
+punnāgāḥ saptaparṇāś ca campakōddālakās tathā ||
 
 > **Meaning 9:** That entire region seemed ablaze with their brilliance; there
 > stood punnāga, saptaparṇa, campaka, and uddālaka trees,
 
 ---
 10.
-vivr̥ddhamūlā bahavaḥ śobhante sma supuṣpitāḥ |
-śātakumbhanibhāḥ ke cit ke cid agniśikhopamāḥ ||
+vivr̥ddhamūlā bahavaḥ śōbhantē sma supuṣpitāḥ |
+śātakumbhanibhāḥ kē cit kē cid agniśikhōpamāḥ ||
 
 > **Meaning 10:** with sturdy, deep roots, all flowering splendidly; some aśoka
 > trees shone like gold, others like flames of fire,
 
 ---
 11.
-nīlāñjananibhāḥ ke cit tatrāśokāḥ sahasraśaḥ |
-nandanaṁ vividhodyānaṁ citraṁ caitrarathaṁ yathā ||
+nīlāñjananibhāḥ kē cit tatrāśōkāḥ sahasraśaḥ |
+nandanaṁ vividhōdyānaṁ citraṁ caitrarathaṁ yathā ||
 
 > **Meaning 11:** and some of the thousands of aśoka trees there were dark like
 > blue collyrium, making the varied grove look wondrous like Indra's Nandana or
@@ -99,7 +99,7 @@ nandanaṁ vividhodyānaṁ citraṁ caitrarathaṁ yathā ||
 ---
 12.
 ativr̥ttam ivācintyaṁ divyaṁ ramyaṁ śriyā vr̥tam |
-dvitīyam iva cākāśaṁ puṣpajyotirgaṇāyutam ||
+dvitīyam iva cākāśaṁ puṣpajyōtirgaṇāyutam ||
 
 > **Meaning 12:** Surpassing all imagination, celestial, delightful, and bathed
 > in splendor, it looked like a second sky studded with constellations of starry
@@ -116,8 +116,8 @@ sarvartupuṣpair nicitaṁ pādapair madhugandhibhiḥ ||
 ---
 14.
 nānāninādair udyānaṁ ramyaṁ mr̥gagaṇair dvijaiḥ |
-anekagandhapravahaṁ puṇyagandhaṁ manoramam |
-śailendram iva gandhāḍhyaṁ dvitīyaṁ gandhamādanam ||
+anēkagandhapravahaṁ puṇyagandhaṁ manōramam |
+śailēndram iva gandhāḍhyaṁ dvitīyaṁ gandhamādanam ||
 
 > **Meaning 14:** Echoing with varied sounds of herds of deer and flocks of
 > birds, wafting multiple pure and enchanting aromas, that garden was laden with
@@ -125,7 +125,7 @@ anekagandhapravahaṁ puṇyagandhaṁ manoramam |
 
 ---
 15.
-aśokavanikāyāṁ tu tasyāṁ vānarapuṅgavaḥ |
+aśōkavanikāyāṁ tu tasyāṁ vānarapuṅgavaḥ |
 sa dadarśāvidūrasthaṁ caityaprāsādam ūrjitam ||
 
 > **Meaning 15:** In that Aśoka grove, the foremost among Vānaras saw a towering
@@ -133,8 +133,8 @@ sa dadarśāvidūrasthaṁ caityaprāsādam ūrjitam ||
 
 ---
 16.
-madhye stambhasahasreṇa sthitaṁ kailāsapāṇḍuram |
-pravālakr̥tasopānaṁ taptakāñcanavedikam ||
+madhyē stambhasahasrēṇa sthitaṁ kailāsapāṇḍuram |
+pravālakr̥tasōpānaṁ taptakāñcanavēdikam ||
 
 > **Meaning 16:** Supported in the center by a thousand pillars, it gleamed
 > white like Mount Kailāśa, with stairs crafted of coral and platforms of molten
@@ -142,7 +142,7 @@ pravālakr̥tasopānaṁ taptakāñcanavedikam ||
 
 ---
 17.
-muṣṇantam iva cakṣūṁṣi dyotamānam iva śriyā |
+muṣṇantam iva cakṣūṁṣi dyōtamānam iva śriyā |
 vimalaṁ prāṁśubhāvatvād ullikhantam ivāmbaram ||
 
 > **Meaning 17:** Dazzling the eyes and blazing with beauty, its pure, soaring
@@ -150,7 +150,7 @@ vimalaṁ prāṁśubhāvatvād ullikhantam ivāmbaram ||
 
 ---
 18.
-tato malinasaṁvītāṁ rākṣasībhiḥ samāvr̥tām ||
+tatō malinasaṁvītāṁ rākṣasībhiḥ samāvr̥tām ||
 
 > **Meaning 18:** Then he saw a woman clad in soiled clothes, surrounded by
 > Rākṣasīs,
@@ -158,22 +158,22 @@ tato malinasaṁvītāṁ rākṣasībhiḥ samāvr̥tām ||
 ---
 19.
 upavāsakr̥śāṁ dīnāṁ niḥśvasāntīṁ punaḥ punaḥ |
-dadarśa śuklapakṣādau candrarekhām ivāmalām ||
+dadarśa śuklapakṣādau candrarēkhām ivāmalām ||
 
 > **Meaning 19:** emaciated from fasting, forlorn, sighing repeatedly, looking
 > like the pure crescent moon at the start of the bright fortnight.
 
 ---
 20.
-mandaprakhyāyamānena rūpeṇa ruciraprabhām |
-pinaddhāṁ dhūmajālena śikhām iva vibhāvasoḥ ||
+mandaprakhyāyamānēna rūpēṇa ruciraprabhām |
+pinaddhāṁ dhūmajālēna śikhām iva vibhāvasōḥ ||
 
 > **Meaning 20:** Though her radiant charm was faintly discernable beneath her
 > faded appearance, she looked like a tongue of fire veiled in dense smoke.
 
 ---
 21.
-pītenaikena saṁvītāṁ kliṣṭenottamavāsasā |
+pītēnaikēna saṁvītāṁ kliṣṭēnōttamavāsasā |
 sapaṅkām analaṅkārāṁ vipadmām iva padminīm ||
 
 > **Meaning 21:** Wrapped in a single, worn, yet noble yellow silk garment,
@@ -183,15 +183,15 @@ sapaṅkām analaṅkārāṁ vipadmām iva padminīm ||
 ---
 22.
 vrīḍitāṁ duḥkhasantaptāṁ parimlānāṁ tapasvinīm |
-graheṇāṅgārakeṇaiva pīḍitām iva rohiṇīm ||
+grahēṇāṅgārakēṇaiva pīḍitām iva rōhiṇīm ||
 
 > **Meaning 22:** Bashful, consumed by grief, withered and ascetic in demeanor,
 > she appeared like the constellation Rohiṇī eclipsed by the planet Mars.
 
 ---
 23.
-aśrupūrṇamukhīṁ dīnāṁ kr̥śām ananaśena ca |
-śokadhyānaparāṁ dīnāṁ nityaṁ duḥkhaparāyaṇām ||
+aśrupūrṇamukhīṁ dīnāṁ kr̥śām ananaśēna ca |
+śōkadhyānaparāṁ dīnāṁ nityaṁ duḥkhaparāyaṇām ||
 
 > **Meaning 23:** With her face bathed in tears, she was miserable and wasted by
 > abstaining from food, immersed in sorrowful contemplation, forever resigned to
@@ -200,7 +200,7 @@ aśrupūrṇamukhīṁ dīnāṁ kr̥śām ananaśena ca |
 ---
 24.
 priyaṁ janam apaśyantīṁ paśyantīṁ rākṣasīgaṇam |
-svagaṇena mr̥gīṁ hīnāṁ śvagaṇābhivr̥tām iva ||
+svagaṇēna mr̥gīṁ hīnāṁ śvagaṇābhivr̥tām iva ||
 
 > **Meaning 24:** Unable to see her loved ones and looking only upon the band of
 > Rākṣasīs, she resembled a doe separated from her herd and surrounded by a pack
@@ -208,8 +208,8 @@ svagaṇena mr̥gīṁ hīnāṁ śvagaṇābhivr̥tām iva ||
 
 ---
 25.
-nīlanāgābhayā veṇyā jaghanaṁ gatayaikayā |
-nīlayā nīradāpāye vanarājya mahimiva||
+nīlanāgābhayā vēṇyā jaghanaṁ gatayaikayā |
+nīlayā nīradāpāyē vanarājya mahimiva||
 
 > **Meaning 25:** With her hair gathered in a single dark braid reaching her
 > hips like a black serpent, she looked like the earth flanked by a dark line of
@@ -217,7 +217,7 @@ nīlayā nīradāpāye vanarājya mahimiva||
 
 ---
 26.
-sukhārhāṁ duḥkhasantaptāṁ vyasanānām akodivām |
+sukhārhāṁ duḥkhasantaptāṁ vyasanānām akōdivām |
 tāṁ samīkṣya viśālākṣīm adhikaṁ malināṁ kr̥śām ||
 
 > **Meaning 26:** Worthy of every comfort yet scorched by anguish, completely
@@ -225,26 +225,26 @@ tāṁ samīkṣya viśālākṣīm adhikaṁ malināṁ kr̥śām ||
 
 ---
 27.
-tarkayām āsa sīteti kāraṇair upapādibhiḥ |
-hriyamāṇā tadā tena rakṣasā kāmarūpiṇā ||
+tarkayām āsa sītēti kāraṇair upapādibhiḥ |
+hriyamāṇā tadā tēna rakṣasā kāmarūpiṇā ||
 
 > **Meaning 27:** Seeing her, he deduced by sound reasoning that this must be
 > Sītā; for when she was carried away by that form-shifting Rākṣasa,
 
 ---
 28.
-yathārūpā hi dr̥ṣṭā vai tathārūpeyam aṅganā ||
+yathārūpā hi dr̥ṣṭā vai tathārūpēyam aṅganā |
 
-pūrṇacandrānanāṁ subhrūṁ cāruvr̥ttapayodharām |
+pūrṇacandrānanāṁ subhrūṁ cāruvr̥ttapayōdharām ||
 
 > **Meaning 28:** she had appeared of this very likeness. With a face like the
 > full moon, lovely brows, and well-rounded breasts,
 
 ---
 29.
-kurvantīṁ prabhayā devīṁ sarvā vitimirā diśaḥ ||
+kurvantīṁ prabhayā dēvīṁ sarvā vitimirā diśaḥ |
 
-tāṁ nīlakeśīṁ bimbauṣṭhīṁ sumadhyāṁ supratiṣṭhitām |
+tāṁ nīlakēśīṁ bimbauṣṭhīṁ sumadhyāṁ supratiṣṭhitām ||
 
 > **Meaning 29:** that devī dispelled darkness from every quarter with her
 > brilliance. With dark hair, lips red like the bimba fruit, a slender waist,
@@ -252,18 +252,18 @@ tāṁ nīlakeśīṁ bimbauṣṭhīṁ sumadhyāṁ supratiṣṭhitām |
 
 ---
 30.
-sītāṁ padmapalāśākṣīṁ manmathasya ratiṁ yathā ||
+sītāṁ padmapalāśākṣīṁ manmathasya ratiṁ yathā |
 
-iṣṭāṁ sarvasya jagataḥ pūrṇacandraprabhām iva |
+iṣṭāṁ sarvasya jagataḥ pūrṇacandraprabhām iva ||
 
 > **Meaning 30:** with eyes like lotus petals, she looked like Rati to Manmatha,
 > beloved by the entire world like the radiance of the full moon.
 
 ---
 31.
-bhūmau sutanum āsīnāṁ niyatām iva tāpasīm ||
+bhūmau sutanum āsīnāṁ niyatām iva tāpasīm |
 
-niḥśvāsabahulāṁ bhīruṁ bhujagendravadhūm iva |
+niḥśvāsabahulāṁ bhīruṁ bhujagēndravadhūm iva ||
 
 > **Meaning 31:** That lady of exquisite form sat upon the bare ground like an
 > austere ascetic; sighing heavily and trembling with fear, she looked like the
@@ -271,33 +271,33 @@ niḥśvāsabahulāṁ bhīruṁ bhujagendravadhūm iva |
 
 ---
 32.
-śokajālena mahatā vitatena na rājatīm ||
+śōkajālēna mahatā vitatēna na rājatīm |
 
-saṁsaktāṁ dhūmajālena śikhām iva vibhāvasoḥ |
+saṁsaktāṁ dhūmajālēna śikhām iva vibhāvasōḥ ||
 
 > **Meaning 32:** Her radiance was dimmed by the vast web of sorrow spread
 > around her, like a flame of fire wrapped in dense coils of smoke.
 
 ---
 33.
-tāṁ smr̥tīm iva sandigdhām r̥ddhiṁ nipatitām iva ||
+tāṁ smr̥tīm iva sandigdhām r̥ddhiṁ nipatitām iva |
 
-vihatām iva ca śraddhām āśāṁ pratihatām iva |
+vihatām iva ca śraddhām āśāṁ pratihatām iva ||
 
 > **Meaning 33:** She was like a traditional memory grown doubtful, like fallen
 > prosperity, like shattered faith, or like dashed hope.
 
 ---
 34.
-sopasargāṁ yathā siddhiṁ buddhiṁ sakaluṣām iva |
-abhūtenāpavādena kīrtiṁ nipatitām iva ||
+sōpasargāṁ yathā siddhiṁ buddhiṁ sakaluṣām iva |
+abhūtēnāpavādēna kīrtiṁ nipatitām iva ||
 
 > **Meaning 34:** She seemed like success marred by obstacles, like an intellect
 > clouded with confusion, or like high renown tarnished by unfounded slander.
 
 ---
 35.
-rāmoparodhavyathitāṁ rakṣoharaṇakarśitām |
+rāmōparōdhavyathitāṁ rakṣōharaṇakarśitām |
 abalāṁ mr̥gaśāvākṣīṁ vīkṣamāṇāṁ tatas tataḥ ||
 
 > **Meaning 35:** Grieving at being kept from Rāma, worn down by her abduction
@@ -306,8 +306,8 @@ abalāṁ mr̥gaśāvākṣīṁ vīkṣamāṇāṁ tatas tataḥ ||
 
 ---
 36.
-bāṣpāmbupratipūrṇena kr̥ṣṇavaktrākṣipakṣmaṇā |
-vadanenāprasannena niḥśvasantīṁ punaḥ punaḥ ||
+bāṣpāmbupratipūrṇēna kr̥ṣṇavaktrākṣipakṣmaṇā |
+vadanēnāprasannēna niḥśvasantīṁ punaḥ punaḥ ||
 
 > **Meaning 36:** Her face was clouded with grief and her dark eyelashes were
 > drenched in tears as she sighed again and again.
@@ -315,7 +315,7 @@ vadanenāprasannena niḥśvasantīṁ punaḥ punaḥ ||
 ---
 37.
 malapaṅkadharāṁ dīnāṁ maṇḍanārhām amaṇḍitām |
-prabhāṁ nakṣatrarājasya kālameghair ivāvr̥tām ||
+prabhāṁ nakṣatrarājasya kālamēghair ivāvr̥tām ||
 
 > **Meaning 37:** Covered in dust and grime, forlorn, worthy of royal ornaments
 > yet unadorned, she looked like the radiance of the moon veiled by dark storm
@@ -323,8 +323,8 @@ prabhāṁ nakṣatrarājasya kālameghair ivāvr̥tām ||
 
 ---
 38.
-tasya sandidihe buddhir muhuḥ sītāṁ nirīkṣya tu |
-āmnāyānām ayogena vidyāṁ praśithilām iva ||
+tasya sandidihē buddhir muhuḥ sītāṁ nirīkṣya tu |
+āmnāyānām ayōgēna vidyāṁ praśithilām iva ||
 
 > **Meaning 38:** Looking at her repeatedly, Hanumān's mind was clouded with
 > doubt, as sacred learning decays when unpracticed through neglect of
@@ -332,8 +332,8 @@ tasya sandidihe buddhir muhuḥ sītāṁ nirīkṣya tu |
 
 ---
 39.
-duḥkhena bubudhe sītāṁ hanumān analaṅkr̥tām |
-saṁskāreṇa yathāhīnāṁ vācam arthāntaraṁ gatām ||
+duḥkhēna bubudhē sītāṁ hanumān analaṅkr̥tām |
+saṁskārēṇa yathāhīnāṁ vācam arthāntaraṁ gatām ||
 
 > **Meaning 39:** Hanumān recognized the unadorned Sītā only with great
 > difficulty, just as speech lacking grammatical refinement loses its clear
@@ -342,23 +342,23 @@ saṁskāreṇa yathāhīnāṁ vācam arthāntaraṁ gatām ||
 ---
 40.
 tāṁ samīkṣya viśālākṣīṁ rājaputrīm aninditām |
-tarkayām āsa sīteti kāraṇair upapādayan ||
+tarkayām āsa sītēti kāraṇair upapādayan ||
 
 > **Meaning 40:** Gazing at that wide-eyed, faultless princess, he reasoned that
 > she was indeed Sītā, establishing it through clear evidence.
 
 ---
 41.
-vaidehyā yāni cāṅgeṣu tadā rāmo ’nvakīrtayat |
-tāny ābharaṇajālāni gātraśobhīny alakṣayat ||
+vaidēhyā yāni cāṅgēṣu tadā rāmō 'nvakīrtayat |
+tāny ābharaṇajālāni gātraśōbhīny alakṣayat ||
 
 > **Meaning 41:** He observed on her the very suite of ornaments enhancing her
 > form that Rāma had spoken of when describing Vaidehī.
 
 ---
 42.
-sukr̥tau karṇaveṣṭau ca śvadaṁṣṭrau ca susaṁsthitau |
-maṇividrumacitrāṇi hasteṣv ābharaṇāni ca ||
+sukr̥tau karṇavēṣṭau ca śvadaṁṣṭrau ca susaṁsthitau |
+maṇividrumacitrāṇi hastēṣv ābharaṇāni ca ||
 
 > **Meaning 42:** He saw her finely crafted earrings, the well-fitted
 > ear-ornaments shaped like wild dog fangs, and the wondrous jewelry studded
@@ -367,7 +367,7 @@ maṇividrumacitrāṇi hasteṣv ābharaṇāni ca ||
 ---
 43.
 śyāmāni cirayuktatvāt tathā saṁsthānavanti ca |
-tāny evaitāni manye ’haṁ yāni rāmo ’vnakīrtayat ||
+tāny ēvaitāni manyē 'haṁ yāni rāmō 'vnakīrtayat ||
 
 > **Meaning 43:** Though darkened and tarnished from being worn constantly for
 > so long, they still held their distinct designs; he thought, "These are surely
@@ -375,7 +375,7 @@ tāny evaitāni manye ’haṁ yāni rāmo ’vnakīrtayat ||
 
 ---
 44.
-tatra yāny avahīnāni tāny ahaṁ nopalakṣaye |
+tatra yāny avahīnāni tāny ahaṁ nōpalakṣayē |
 yāny asyā nāvahīnāni tānīmāni na saṁśayaḥ ||
 
 > **Meaning 44:** Those which she dropped, I do not see here; but those which
@@ -392,7 +392,7 @@ uttarīyaṁ nagāsaktaṁ tadā dr̥ṣṭaṁ plavaṅgamaiḥ ||
 
 ---
 46.
-bhūṣaṇāni ca mukhyāni dr̥ṣṭāni dharaṇītale |
+bhūṣaṇāni ca mukhyāni dr̥ṣṭāni dharaṇītalē |
 anayaivāpaviddhāni svanavanti mahānti ca ||
 
 > **Meaning 46:** And the precious, resonant ornaments that were seen fallen
@@ -401,7 +401,7 @@ anayaivāpaviddhāni svanavanti mahānti ca ||
 ---
 47.
 idaṁ ciragr̥hītatvād vasanaṁ kliṣṭavattaram |
-tathā hi nūnaṁ tad varṇaṁ tathā śrīmad yathetarat ||
+tathā hi nūnaṁ tad varṇaṁ tathā śrīmad yathētarat ||
 
 > **Meaning 47:** This garment she wears, though much worn and frayed from long
 > use, is indeed of the same hue and splendor as that other piece.
@@ -409,23 +409,23 @@ tathā hi nūnaṁ tad varṇaṁ tathā śrīmad yathetarat ||
 ---
 48.
 iyaṁ kanakavarṇāṅgī rāmasya mahiṣī priyā |
-pranaṣṭāpi satī yasya manaso na praṇaśyati ||
+pranaṣṭāpi satī yasya manasō na praṇaśyati ||
 
 > **Meaning 48:** This lady of golden complexion is the beloved queen of Rāma;
 > though lost to his sight, this chaste woman has never vanished from his heart.
 
 ---
 49.
-iyaṁ sā yat kr̥te rāmaś caturbhiḥ paritapyate |
-kāruṇyenānr̥śaṁsyena śokena madanena ca ||
+iyaṁ sā yat kr̥tē rāmaś caturbhiḥ paritapyatē |
+kāruṇyēnānr̥śaṁsyēna śōkēna madanēna ca ||
 
 > **Meaning 49:** This is she for whose sake Rāma is tormented by four feelings:
 > compassion, tenderness, grief, and longing love.
 
 ---
 50.
-strī pranaṣṭeti kāruṇyād āśritety ānr̥śaṁsyataḥ |
-patnī naṣṭeti śokena priyeti madanena ca ||
+strī pranaṣṭēti kāruṇyād āśritēty ānr̥śaṁsyataḥ |
+patnī naṣṭēti śōkēna priyēti madanēna ca ||
 
 > **Meaning 50:** Compassion because a woman is lost, tenderness because she
 > depended entirely on him, grief because his wife is gone, and love because she
@@ -433,8 +433,8 @@ patnī naṣṭeti śokena priyeti madanena ca ||
 
 ---
 51.
-asyā devyā yathā rūpam aṅgapratyaṅgasauṣṭhavam |
-rāmasya ca yathārūpaṁ tasyeyam asitekṣaṇā ||
+asyā dēvyā yathā rūpam aṅgapratyaṅgasauṣṭhavam |
+rāmasya ca yathārūpaṁ tasyēyam asitēkṣaṇā ||
 
 > **Meaning 51:** Judging by this devī's beauty and the exquisite perfection of
 > her every feature, and considering Rāma's noble form, this dark-eyed lady is
@@ -442,8 +442,8 @@ rāmasya ca yathārūpaṁ tasyeyam asitekṣaṇā ||
 
 ---
 52.
-asyā devyā manas tasmiṁs tasya cāsyāṁ pratiṣṭhitam |
-teneyaṁ sa ca dharmātmā muhūrtam api jīvati ||
+asyā dēvyā manas tasmiṁs tasya cāsyāṁ pratiṣṭhitam |
+tēnēyaṁ sa ca dharmātmā muhūrtam api jīvati ||
 
 > **Meaning 52:** This devī's mind is anchored wholly in him, and his in her; it
 > is because of this that she and that righteous soul continue to live even for
@@ -451,8 +451,8 @@ teneyaṁ sa ca dharmātmā muhūrtam api jīvati ||
 
 ---
 53.
-duṣkaraṁ kṛtavān rāmo hīno yadanayā prabhuḥ |
-dhārayatyātmano dehaṁ na śokenāvasīdati ||
+duṣkaraṁ kr̥tavān rāmō hīnō yadanayā prabhuḥ |
+dhārayatyātmanō dēhaṁ na śōkēnāvasīdati ||
 
 > **Meaning 53:** Rāma, that capable master, has accomplished what is nearly
 > impossible: deprived of her, he still sustains his body and does not sink
@@ -460,7 +460,7 @@ dhārayatyātmano dehaṁ na śokenāvasīdati ||
 
 ---
 54.
-duṣkaraṁ kurute rāmo ya imāṁ mattakāśinīm |
+duṣkaraṁ kurutē rāmō ya imāṁ mattakāśinīm |
 sītāṁ vinā mahābāhur muhūrtam api jīvati ||
 
 > **Meaning 54:** Mighty-armed Rāma performs an impossible feat in surviving
@@ -468,7 +468,7 @@ sītāṁ vinā mahābāhur muhūrtam api jīvati ||
 
 ---
 55.
-evaṁ sītāṁ tadā dr̥ṣṭvā hr̥ṣṭaḥ pavanasambhavaḥ |
+ēvaṁ sītāṁ tadā dr̥ṣṭvā hr̥ṣṭaḥ pavanasambhavaḥ |
 jagāma manasā rāmaṁ praśaśaṁsa ca taṁ prabhum ||
 
 > **Meaning 55:** Having thus seen Sītā, the son of Pavana rejoiced in his

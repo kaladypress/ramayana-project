@@ -53,7 +53,7 @@ ahaṁ tatra gamiṣyāmi na rāma nētumarhasi ||
 ---
 7.
 bālō hyakr̥tavidyaśca na ca vētti balābalam |
-na cāstrabalasaṁyuktō na ca yuddhaviśāradaḥ |
+na cāstrabalasaṁyuktō na ca yuddhaviśāradaḥ ||
 
 > **Meaning 7:** He is still a boy who hasn't finished his martial training, and
 > he doesn't know his own strength or his enemy's. He does not yet command the
@@ -120,7 +120,7 @@ sthātavyaṁ duṣṭabhāvānāṁ vīryōtsiktā hi rākṣasāḥ ||
 
 ---
 15.
-tasya tadvacanaṁ śrutvā viśvāmitrō'bhyabhāṣata |
+tasya tadvacanaṁ śrutvā viśvāmitrō'bhyabhāṣata ||
 
 > **Meaning 15:** Hearing his words, Viśvāmitra replied:
 
@@ -184,7 +184,7 @@ na śaktā rāvaṇaṁ sōḍhuṁ kiṁ punarmānavā yudhi ||
 
 ---
 23.
-sa hi vīryavatāṁ vīryamādattē yudhi rākṣasaḥ ||
+sa hi vīryavatāṁ vīryamādattē yudhi rākṣasaḥ |
 tēna cāhaṁ na śaktō'smi saṁyōddhuṁ tasya vā balaiḥ |
 sabalō vā muniśrēṣṭha sahitō vā mamātmajaiḥ ||
 
@@ -220,7 +220,7 @@ tayōranyatarēṇāhaṁ yōddhā syāṁ sasuhr̥dgaṇaḥ ||
 ---
 27.
 iti narapatijalpanāddvijēndraṁ
-kuśikasutaṁ sumahānviveśa manyuḥ |
+kuśikasutaṁ sumahānvivēśa manyuḥ |
 suhuta iva makhē'gnirājyasiktaḥ
 samabhavadujjvalitō maharṣivahniḥ ||
 

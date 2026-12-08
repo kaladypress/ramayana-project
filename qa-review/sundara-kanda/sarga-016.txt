@@ -2,8 +2,8 @@
 
 ---
 1.
-praśasya tu praśastavyāṁ sītāṁ tāṁ haripuṁgavaḥ |
-guṇābhirāmaṁ rāmaṁ ca punaś cintāparo ’bhavat ||
+praśasya tu praśastavyāṁ sītāṁ tāṁ haripuṅgavaḥ |
+guṇābhirāmaṁ rāmaṁ ca punaś cintāparō 'bhavat ||
 
 > **Meaning 1:** Having praised Sītā, who is worthy of praise, and Rāma,
 > delightful in his virtues, that foremost among Haris again became lost in
@@ -11,8 +11,8 @@ guṇābhirāmaṁ rāmaṁ ca punaś cintāparo ’bhavat ||
 
 ---
 2.
-sa muhūrtam iva dhyātvā bāṣpaparyākulekṣaṇaḥ |
-sītām āśritya tejasvī hanumān vilalāpa ha ||
+sa muhūrtam iva dhyātvā bāṣpaparyākulēkṣaṇaḥ |
+sītām āśritya tējasvī hanumān vilalāpa ha ||
 
 > **Meaning 2:** Reflecting for a moment with eyes swimming in tears, the
 > radiant Hanumān lamented over Sītā's plight:
@@ -20,7 +20,7 @@ sītām āśritya tejasvī hanumān vilalāpa ha ||
 ---
 3.
 mānyā guruvinītasya lakṣmaṇasya gurupriyā |
-yadi sītāpi duḥkhārtā kālo hi duratikramaḥ ||
+yadi sītāpi duḥkhārtā kālō hi duratikramaḥ ||
 
 > **Meaning 3:** "If even Sītā, who is revered by elders, beloved to her family,
 > and respected by the disciplined Lakṣmaṇa, is stricken with sorrow, then Time
@@ -29,7 +29,7 @@ yadi sītāpi duḥkhārtā kālo hi duratikramaḥ ||
 ---
 4.
 rāmasya vyavasāyajñā lakṣmaṇasya ca dhīmataḥ |
-nātyarthaṁ kṣubhyate devī gaṅgeva jaladāgame ||
+nātyarthaṁ kṣubhyatē dēvī gaṅgēva jaladāgamē ||
 
 > **Meaning 4:** Knowing the resolve of Rāma and the wise Lakṣmaṇa, this devī
 > does not lose her composure entirely, just as the Gaṅgā holds steady even with
@@ -37,8 +37,8 @@ nātyarthaṁ kṣubhyate devī gaṅgeva jaladāgame ||
 
 ---
 5.
-tulyaśīlavayovr̥ttāṁ tulyābhijanalakṣaṇām |
-rāghavo ’rhati vaidehīṁ taṁ ceyam asitekṣaṇā ||
+tulyaśīlavayōvr̥ttāṁ tulyābhijanalakṣaṇām |
+rāghavō 'rhati vaidēhīṁ taṁ cēyam asitēkṣaṇā ||
 
 > **Meaning 5:** Rāghava is truly worthy of Vaidehī, who matches him in
 > character, age, conduct, lineage, and auspicious marks; and this dark-eyed
@@ -46,8 +46,8 @@ rāghavo ’rhati vaidehīṁ taṁ ceyam asitekṣaṇā ||
 
 ---
 6.
-tāṁ dr̥ṣṭvā navahemābhāṁ lokakāntām iva śriyam |
-jagāma manasā rāmaṁ vacanaṁ cedam abravīt ||
+tāṁ dr̥ṣṭvā navahēmābhāṁ lōkakāntām iva śriyam |
+jagāma manasā rāmaṁ vacanaṁ cēdam abravīt ||
 
 > **Meaning 6:** Gazing upon her, who possessed the luster of freshly smelted
 > gold and resembled Goddess Lakṣmī, cherished by all the world, he approached
@@ -55,8 +55,8 @@ jagāma manasā rāmaṁ vacanaṁ cedam abravīt ||
 
 ---
 7.
-asyā hetor viśālākṣyā hato vālī mahābalaḥ |
-rāvaṇapratimo vīrye kabandhaś ca nipātitaḥ ||
+asyā hētōr viśālākṣyā hatō vālī mahābalaḥ |
+rāvaṇapratimō vīryē kabandhaś ca nipātitaḥ ||
 
 > **Meaning 7:** "It was for the sake of this wide-eyed lady that the mighty
 > Vālī was slain, and Kabandha, whose prowess rivaled Rāvaṇa's, was brought
@@ -64,8 +64,8 @@ rāvaṇapratimo vīrye kabandhaś ca nipātitaḥ ||
 
 ---
 8.
-virādhaś ca hataḥ saṁkhye rākṣaso bhīmavikramaḥ |
-vane rāmeṇa vikramya mahendreṇeva śambaraḥ ||
+virādhaś ca hataḥ saṅkhyē rākṣasō bhīmavikramaḥ |
+vanē rāmēṇa vikramya mahēndrēṇēva śambaraḥ ||
 
 > **Meaning 8:** In the forest, the terribly valiant Rākṣasa Virādha was struck
 > down in combat by Rāma's valor, just as the demon Śambara was slain by mighty
@@ -74,15 +74,15 @@ vane rāmeṇa vikramya mahendreṇeva śambaraḥ ||
 ---
 9.
 caturdaśasahasrāṇi rakṣasāṁ bhīmakarmaṇām |
-nihatāni janasthāne śarair agniśikhopamaiḥ ||
+nihatāni janasthānē śarair agniśikhōpamaiḥ ||
 
 > **Meaning 9:** Fourteen thousand Rākṣasas of dread deeds were destroyed in
 > Janasthāna by his arrows that blazed like tongues of fire.
 
 ---
 10.
-kharaś ca nihataḥ saṁkhye triśirāś ca nipātitaḥ |
-dūṣaṇaś ca mahātejā rāmeṇa viditātmanā ||
+kharaś ca nihataḥ saṅkhyē triśirāś ca nipātitaḥ |
+dūṣaṇaś ca mahātējā rāmēṇa viditātmanā ||
 
 > **Meaning 10:** Khara was slain in battle, Triśiras was struck down, and the
 > formidable Dūṣaṇa was killed by the wise and self-mastered Rāma.
@@ -90,7 +90,7 @@ dūṣaṇaś ca mahātejā rāmeṇa viditātmanā ||
 ---
 11.
 aiśvaryaṁ vānarāṇāṁ ca durlabhaṁ vālipālitam |
-asyā nimitte sugrīvaḥ prāptavām̐l lokasatkr̥tam ||
+asyā nimittē sugrīvaḥ prāptavām̐l lōkasatkr̥tam ||
 
 > **Meaning 11:** It was on her account that Sugrīva attained the kingship of
 > the Vānaras, so hard to win, formerly guarded by Vālī and revered by the
@@ -99,15 +99,15 @@ asyā nimitte sugrīvaḥ prāptavām̐l lokasatkr̥tam ||
 ---
 12.
 sāgaraś ca mayā krāntaḥ śrīmān nadanadīpatiḥ |
-asyā hetor viśālākṣyāḥ purī ceyaṁ nirīkṣitā ||
+asyā hētōr viśālākṣyāḥ purī cēyaṁ nirīkṣitā ||
 
 > **Meaning 12:** It is for the sake of this wide-eyed lady that I crossed the
 > glorious ocean, king of rivers and streams, and searched this entire city.
 
 ---
 13.
-yadi rāmaḥ samudrāntāṁ medinīṁ parivartayet |
-asyāḥ kr̥te jagac cāpi yuktam ity eva me matiḥ ||
+yadi rāmaḥ samudrāntāṁ mēdinīṁ parivartayēt |
+asyāḥ kr̥tē jagac cāpi yuktam ity ēva mē matiḥ ||
 
 > **Meaning 13:** If Rāma were to turn the entire ocean-girdled earth or even
 > the whole universe upside down for her sake, I believe it would be entirely
@@ -115,8 +115,8 @@ asyāḥ kr̥te jagac cāpi yuktam ity eva me matiḥ ||
 
 ---
 14.
-rājyaṁ vā triṣu lokeṣu sītā vā janakātmajā |
-trailokyarājyaṁ sakalaṁ sītāyā nāpnuyāt kalām ||
+rājyaṁ vā triṣu lōkēṣu sītā vā janakātmajā |
+trailōkyarājyaṁ sakalaṁ sītāyā nāpnuyāt kalām ||
 
 > **Meaning 14:** If sovereignty over the three worlds were weighed against
 > Sītā, the daughter of Janaka, the empire of all three worlds combined would
@@ -132,8 +132,8 @@ sutā janakarājasya sītā bhartr̥dr̥ḍhavratā ||
 
 ---
 16.
-utthitā medinīṁ bhittvā kṣetre halamukhakṣate |
-padmareṇunibhaiḥ kīrṇā śubhaiḥ kedārapāṁsubhiḥ ||
+utthitā mēdinīṁ bhittvā kṣētrē halamukhakṣatē |
+padmarēṇunibhaiḥ kīrṇā śubhaiḥ kēdārapāṁsubhiḥ ||
 
 > **Meaning 16:** She who arose cleaving through the soil when the field was
 > furrowed by the plow's blade, dusted with the auspicious, lotus-pollen-like
@@ -141,8 +141,8 @@ padmareṇunibhaiḥ kīrṇā śubhaiḥ kedārapāṁsubhiḥ ||
 
 ---
 17.
-vikrāntasyāryaśīlasya saṁyugeṣv anivartinaḥ |
-snuṣā daśarathasyaiṣā jyeṣṭhā rājño yaśasvinī ||
+vikrāntasyāryaśīlasya saṁyugēṣv anivartinaḥ |
+snuṣā daśarathasyaiṣā jyēṣṭhā rājñō yaśasvinī ||
 
 > **Meaning 17:** This renowned princess is the eldest daughter-in-law of King
 > Daśaratha, a hero of noble character who never turned back in battle.
@@ -157,7 +157,7 @@ iyaṁ sā dayitā bhāryā rākṣasī vaśam āgatā ||
 
 ---
 19.
-sarvān bhogān parityajya bhartr̥snehabalāt kr̥tā |
+sarvān bhōgān parityajya bhartr̥snēhabalāt kr̥tā |
 acintayitvā duḥkhāni praviṣṭā nirjanaṁ vanam ||
 
 > **Meaning 19:** Driven by the power of love for her husband, she renounced all
@@ -166,8 +166,8 @@ acintayitvā duḥkhāni praviṣṭā nirjanaṁ vanam ||
 
 ---
 20.
-saṁtuṣṭā phalamūlena bhartr̥śuśrūṣaṇe ratā |
-yā parāṁ bhajate prītiṁ vane ’pi bhavane yathā ||
+santuṣṭā phalamūlēna bhartr̥śuśrūṣaṇē ratā |
+yā parāṁ bhajatē prītiṁ vanē 'pi bhavanē yathā ||
 
 > **Meaning 20:** Content with fruits and roots and devoted to attending upon
 > her husband, she experienced the greatest joy in the forest, just as if she
@@ -175,16 +175,16 @@ yā parāṁ bhajate prītiṁ vane ’pi bhavane yathā ||
 
 ---
 21.
-seyaṁ kanakavarṇāṅgī nityaṁ susmitabhāṣiṇī |
-sahate yātanām etām anarthānām abhāginī ||
+sēyaṁ kanakavarṇāṅgī nityaṁ susmitabhāṣiṇī |
+sahatē yātanām ētām anarthānām abhāginī ||
 
 > **Meaning 21:** That lady of golden complexion, who always speaks with a sweet
 > smile and never deserved misfortune, is now enduring this terrible agony.
 
 ---
 22.
-imāṁ tu śīlasaṁpannāṁ draṣṭum icchati rāghavaḥ |
-rāvaṇena pramathitāṁ prapām iva pipāsitaḥ ||
+imāṁ tu śīlasampannāṁ draṣṭum icchati rāghavaḥ |
+rāvaṇēna pramathitāṁ prapām iva pipāsitaḥ ||
 
 > **Meaning 22:** Rāghava longs to see this woman of flawless conduct, who is
 > now ravaged by Rāvaṇa, just as a thirsty traveler longs for a ruined
@@ -192,24 +192,24 @@ rāvaṇena pramathitāṁ prapām iva pipāsitaḥ ||
 
 ---
 23.
-asyā nūnaṁ punar lābhād rāghavaḥ prītim eṣyati |
-rājā rājyaparibhraṣṭaḥ punaḥ prāpyeva medinīm ||
+asyā nūnaṁ punar lābhād rāghavaḥ prītim ēṣyati |
+rājā rājyaparibhraṣṭaḥ punaḥ prāpyēva mēdinīm ||
 
 > **Meaning 23:** Upon regaining her, Rāghava will surely feel the same joy that
 > a deposed king feels when he reclaims his realm.
 
 ---
 24.
-kāmabhogaiḥ parityaktā hīnā bandhujanena ca |
-dhārayaty ātmano dehaṁ tatsamāgamakāṅkṣiṇī ||
+kāmabhōgaiḥ parityaktā hīnā bandhujanēna ca |
+dhārayaty ātmanō dēhaṁ tatsamāgamakāṅkṣiṇī ||
 
 > **Meaning 24:** Forsaking pleasures and comforts, cut off from her kin, she
 > preserves her life only out of her deep yearning to be reunited with him.
 
 ---
 25.
-naiṣā paśyati rākṣasyo nemān puṣpaphaladrumān |
-ekasthahr̥dayā nūnaṁ rāmam evānupaśyati ||
+naiṣā paśyati rākṣasyō nēmān puṣpaphaladrumān |
+ēkasthahr̥dayā nūnaṁ rāmam ēvānupaśyati ||
 
 > **Meaning 25:** She does not even notice these Rākṣasīs, nor these trees laden
 > with flowers and fruits; with a singularly focused heart, she sees only Rāma.
@@ -217,7 +217,7 @@ ekasthahr̥dayā nūnaṁ rāmam evānupaśyati ||
 ---
 26.
 bhartā nāma paraṁ nāryā bhūṣaṇaṁ bhūṣaṇād api |
-eṣā hi rahitā tena śobhanārhā na śobhate ||
+ēṣā hi rahitā tēna śōbhanārhā na śōbhatē ||
 
 > **Meaning 26:** A husband is truly a woman's greatest ornament, surpassing all
 > other jewels; deprived of him, this lady, though worthy of radiant beauty,
@@ -225,8 +225,8 @@ eṣā hi rahitā tena śobhanārhā na śobhate ||
 
 ---
 27.
-duṣkaraṁ kurute rāmo hīno yad anayā prabhuḥ |
-dhārayaty ātmano dehaṁ na duḥkhenāvasīdati ||
+duṣkaraṁ kurutē rāmō hīnō yad anayā prabhuḥ |
+dhārayaty ātmanō dēhaṁ na duḥkhēnāvasīdati ||
 
 > **Meaning 27:** Rāma, that capable master, achieves an impossible feat by
 > sustaining his life and refusing to sink under grief despite being separated
@@ -234,7 +234,7 @@ dhārayaty ātmano dehaṁ na duḥkhenāvasīdati ||
 
 ---
 28.
-imām asitakeśāntāṁ śatapatranibhekṣaṇām |
+imām asitakēśāntāṁ śatapatranibhēkṣaṇām |
 sukhārhāṁ duḥkhitāṁ dr̥ṣṭvā mamāpi vyathitaṁ manaḥ ||
 
 > **Meaning 28:** Seeing this lady of dark tresses and lotus-petal eyes, who
@@ -243,8 +243,8 @@ sukhārhāṁ duḥkhitāṁ dr̥ṣṭvā mamāpi vyathitaṁ manaḥ ||
 
 ---
 29.
-kṣitikṣamā puṣkarasaṁnibhākṣī; yā rakṣitā rāghavalakṣmaṇābhyām |
-sā rākṣasībhir vikr̥tekṣaṇābhiḥ; saṁrakṣyate saṁprati vr̥kṣamūle ||
+kṣitikṣamā puṣkarasannibhākṣī yā rakṣitā rāghavalakṣmaṇābhyām |
+sā rākṣasībhir vikr̥tēkṣaṇābhiḥ saṁrakṣyatē samprati vr̥kṣamūlē ||
 
 > **Meaning 29:** She whose forbearance matches the earth and whose eyes are
 > like lotuses, who was once protected by Rāghava and Lakṣmaṇa, is now watched
@@ -252,8 +252,8 @@ sā rākṣasībhir vikr̥tekṣaṇābhiḥ; saṁrakṣyate saṁprati vr̥k�
 
 ---
 30.
-himahatanalinīva naṣṭaśobhā; vyasanaparamparayā nipīḍyamānā |
-sahacararahiteva cakravākī; janakasutā kr̥paṇāṁ daśāṁ prapannā ||
+himahatanalinīva naṣṭaśōbhā vyasanaparamparayā nipīḍyamānā |
+sahacararahitēva cakravākī janakasutā kr̥paṇāṁ daśāṁ prapannā ||
 
 > **Meaning 30:** Like a lotus blighted by frost, its beauty withered, tormented
 > by continuous calamities like a female cakravāka separated from her mate, the
@@ -261,8 +261,8 @@ sahacararahiteva cakravākī; janakasutā kr̥paṇāṁ daśāṁ prapannā ||
 
 ---
 31.
-asyā hi puṣpāvanatāgraśākhāḥ; śokaṁ dr̥ḍhaṁ vai janayaty aśokāḥ |
-himavyapāyena ca mandaraśmir; abhyutthito naikasahasraraśmiḥ ||
+asyā hi puṣpāvanatāgraśākhāḥ śōkaṁ dr̥ḍhaṁ vai janayaty aśōkāḥ |
+himavyapāyēna ca mandaraśmir abhyutthitō naikasahasraraśmiḥ ||
 
 > **Meaning 31:** These aśoka trees, their branch tips heavy with flowers, and
 > the moon rising with thousands of cool beams as winter passes, only deepen her
@@ -270,8 +270,8 @@ himavyapāyena ca mandaraśmir; abhyutthito naikasahasraraśmiḥ ||
 
 ---
 32.
-ity evam arthaṁ kapir anvavekṣya; sīteyam ity eva niviṣṭabuddhiḥ |
-saṁśritya tasmin niṣasāda vr̥kṣe; balī harīṇām r̥ṣabhas tarasvī ||
+ity ēvam arthaṁ kapir anvavēkṣya sītēyam ity ēva niviṣṭabuddhiḥ |
+saṁśritya tasmin niṣasāda vr̥kṣē balī harīṇām r̥ṣabhas tarasvī ||
 
 > **Meaning 32:** Reflecting upon all this, his intellect firmly resolved that
 > this was indeed Sītā, that mighty and swift hero, the bull among Haris,

@@ -3,15 +3,15 @@
 ---
 1.
 sa ca vāgbhiḥ praśastābhiḥ gamiṣyan pūjitastayā |
-tasmād deśād apakramya cintayām āsa vānaraḥ ||
+tasmād dēśād apakramya cintayām āsa vānaraḥ ||
 
 > **Meaning 1:** Sītā honored him with words of praise as he got ready to leave.
 > The Vānara moved away from that spot and began to think.
 
 ---
 2.
-alpaśeṣam idaṁ kāryaṁ dr̥ṣṭeyam asitekṣaṇā |
-trīn upāyān atikramya caturtha iha dr̥śyate ||
+alpaśēṣam idaṁ kāryaṁ dr̥ṣṭēyam asitēkṣaṇā |
+trīn upāyān atikramya caturtha iha dr̥śyatē ||
 
 > **Meaning 2:** "Only a small part of this task is left. I have seen this
 > dark-eyed lady. The first three means (sāma, dāna, bheda) can be set aside;
@@ -19,8 +19,8 @@ trīn upāyān atikramya caturtha iha dr̥śyate ||
 
 ---
 3.
-na sāma rakṣaḥsu guṇāya kalpate na danam arthopaciteṣu vartate |
-na bhedasādhyā baladarpitā janāḥ parākramastv eṣa mameha rocate ||
+na sāma rakṣaḥsu guṇāya kalpatē na danam arthōpacitēṣu vartatē |
+na bhēdasādhyā baladarpitā janāḥ parākramastv ēṣa mamēha rōcatē ||
 
 > **Meaning 3:** Conciliation (sāma) does no good with Rākṣasas. Gifts (dāna)
 > mean nothing to people who are already rich. People proud of their strength
@@ -29,8 +29,8 @@ na bhedasādhyā baladarpitā janāḥ parākramastv eṣa mameha rocate ||
 
 ---
 4.
-na cāsya kāryasya parākramād r̥te viniścayaḥ kaścid ihopapadyate |
-hr̥tapravīrāstu raṇe hi rākṣasāḥ kathaṁ cid īyuryad ihādya mārdavam ||
+na cāsya kāryasya parākramād r̥tē viniścayaḥ kaścid ihōpapadyatē |
+hr̥tapravīrāstu raṇē hi rākṣasāḥ kathaṁ cid īyuryad ihādya mārdavam ||
 
 > **Meaning 4:** Without force, nothing decisive can come of this task. Only
 > when their best warriors have been killed in battle might the Rākṣasas soften
@@ -38,24 +38,24 @@ hr̥tapravīrāstu raṇe hi rākṣasāḥ kathaṁ cid īyuryad ihādya mārda
 
 ---
 5.
-kārye karmaṇi nirdiṣṭaḥ yo bahūny api sādhayet |
-pūrvakāryavirodhena sa kāryaṁ kartum arhati ||
+kāryē karmaṇi nirdiṣṭaḥ yō bahūny api sādhayēt |
+pūrvakāryavirōdhēna sa kāryaṁ kartum arhati ||
 
 > **Meaning 5:** A person sent on a task who achieves many more things as well,
 > without undermining the original task, is the right one to do the work.
 
 ---
 6.
-na hy ekaḥ sādhako hetuḥ svalpasyāpīha karmaṇaḥ |
-yo hy arthaṁ bahudhā veda sa samarthaḥ arthasādhane ||
+na hy ēkaḥ sādhakō hētuḥ svalpasyāpīha karmaṇaḥ |
+yō hy arthaṁ bahudhā vēda sa samarthaḥ arthasādhanē ||
 
 > **Meaning 6:** Even for a small task there is no single means of success.
 > Whoever understands a matter from many angles is the one able to achieve it.
 
 ---
 7.
-ihaiva tāvat kr̥taniścayo hy ahaṁ yadi vrajeyaṁ plavageśvarālayam |
-parātmasaṁmarda viśeṣatattvavit tataḥ kr̥taṁ syān mama bhartr̥śāsanam ||
+ihaiva tāvat kr̥taniścayō hy ahaṁ yadi vrajēyaṁ plavagēśvarālayam |
+parātmasammarda viśēṣatattvavit tataḥ kr̥taṁ syān mama bhartr̥śāsanam ||
 
 > **Meaning 7:** I have settled on this right here. If I go back to the home of
 > the king of the Plavagas (Sugrīva) knowing the real difference between our
@@ -64,8 +64,8 @@ parātmasaṁmarda viśeṣatattvavit tataḥ kr̥taṁ syān mama bhartr̥śās
 
 ---
 8.
-kathaṁ nu khalv adya bhavet sukhāgataṁ prasahya yuddhaṁ mama rākṣasaiḥ saha |
-tathaiva khalv ātmabalaṁ ca sāravat samānayen māṁ ca raṇe daśānanaḥ ||
+kathaṁ nu khalv adya bhavēt sukhāgataṁ prasahya yuddhaṁ mama rākṣasaiḥ saha |
+tathaiva khalv ātmabalaṁ ca sāravat samānayēn māṁ ca raṇē daśānanaḥ ||
 
 > **Meaning 8:** How can I make my coming here today truly worthwhile? By
 > forcing a battle with the Rākṣasas. In that battle Daśānana will come to know
@@ -74,13 +74,13 @@ tathaiva khalv ātmabalaṁ ca sāravat samānayen māṁ ca raṇe daśānana�
 ---
 9.
 tatassamāsādya raṇē daśānanaṁ
-samaṁtrivargaṁ sabalaprayāyinam |
+samantrivargaṁ sabalaprayāyinam |
 hr̥di sthitaṁ tasya mataṁ balaṁ ca vai
 sukhēna mattvāhamitaḥ punarvrajē ||
 
 10.
-idam asya nr̥śaṁsasya nandanopamam uttamam |
-vanaṁ netramanaḥkāntaṁ nānādrumalatāyutam ||
+idam asya nr̥śaṁsasya nandanōpamam uttamam |
+vanaṁ nētramanaḥkāntaṁ nānādrumalatāyutam ||
 
 > **Meaning 9-10:** Then, facing Daśānana in battle along with his ministers and
 > his marching army, I will easily learn the plans in his heart and his
@@ -91,24 +91,24 @@ vanaṁ netramanaḥkāntaṁ nānādrumalatāyutam ||
 ---
 11.
 idaṁ vidhvaṁsayiṣyāmi śuṣkaṁ vanam ivānalaḥ |
-asmin bhagne tataḥ kopaṁ kariṣyati sa rāvaṇaḥ ||
+asmin bhagnē tataḥ kōpaṁ kariṣyati sa rāvaṇaḥ ||
 
 > **Meaning 11:** I will destroy it, the way fire destroys a dry forest. Once it
 > is wrecked, Rāvaṇa will become angry.
 
 ---
 12.
-tato mahat sāśvamahārathadvipaṁ balaṁ samāneṣv api rākṣasādhipaḥ |
-triśūlakālāyasapaṭṭiśāyudhaṁ tato mahad yuddham idaṁ bhaviṣyati ||
+tatō mahat sāśvamahārathadvipaṁ balaṁ samānēṣv api rākṣasādhipaḥ |
+triśūlakālāyasapaṭṭiśāyudhaṁ tatō mahad yuddham idaṁ bhaviṣyati ||
 
-> **Meaning 12:** Then the lord of the Rākṣasas will send a great army with
+> **Meaning 12:** Then the king of the Rākṣasas will send a great army with
 > horses, great chariots, and elephants, armed with tridents, black-iron
 > weapons, and paṭṭiśas. Then there will be a great battle.
 
 ---
 13.
-ahaṁ tu taiḥ saṁyati caṇḍavikramaiḥ sametya rakṣobhirasaṁgavikramaḥ |
-nihatya tad rāvaṇacoditaṁ balaṁ sukhaṁ gamiṣyāmi kapīśvarālayam ||
+ahaṁ tu taiḥ saṁyati caṇḍavikramaiḥ samētya rakṣōbhirasaṅgavikramaḥ |
+nihatya tad rāvaṇacōditaṁ balaṁ sukhaṁ gamiṣyāmi kapīśvarālayam ||
 
 > **Meaning 13:** And I, whose valor nothing can stop, will meet those fiercely
 > bold Rākṣasas in combat, destroy the army Rāvaṇa sends, and then return
@@ -116,8 +116,8 @@ nihatya tad rāvaṇacoditaṁ balaṁ sukhaṁ gamiṣyāmi kapīśvarālayam |
 
 ---
 14.
-tato mārutavat kruddhaḥ mārutirbhīmavikramaḥ |
-ūruvegena mahatā drumān kṣeptum athārabhat ||
+tatō mārutavat kruddhaḥ mārutirbhīmavikramaḥ |
+ūruvēgēna mahatā drumān kṣēptum athārabhat ||
 
 > **Meaning 14:** Then Māruti, terrible in valor and furious like the wind
 > itself, began to hurl down the trees with the tremendous force of his thighs.
@@ -141,8 +141,8 @@ cūrṇitaiḥ parvatāgraiśca babhūvāpriyadarśanam ||
 
 ---
 17.
-nānāśakuṁtavirutaiḥ prabhinnai ssalilāśayaiḥ |
-tāmraiḥ kisalayaiḥ klāṁtaiḥ klāṁtadruma latāyutam ||
+nānāśakuntavirutaiḥ prabhinnai ssalilāśayaiḥ |
+tāmraiḥ kisalayaiḥ klāntaiḥ klāntadruma latāyutam ||
 
 18.
 na babhau tadvanaṁ tatra dāvānalahataṁ yathā |
@@ -150,7 +150,7 @@ vyākulāvaraṇā rējuḥ vihvalā iva tā latāḥ ||
 
 
 19.
-latāgr̥haiścitragr̥haiśca nāśitaiḥ mahoragairvyālamr̥gaiśca nirdhutaiḥ |
+latāgr̥haiścitragr̥haiśca nāśitaiḥ mahōragairvyālamr̥gaiśca nirdhutaiḥ |
 śilāgr̥hairunmathitaistathā gr̥haiḥ pranaṣṭarūpaṁ tad abhūn mahad vanam ||
 
 > **Meaning 17-19:** With its birds crying out, its ponds shattered, and its
@@ -163,14 +163,14 @@ latāgr̥haiścitragr̥haiśca nāśitaiḥ mahoragairvyālamr̥gaiśca nirdhuta
 
 ---
 20.
-sā vihvalā’śōka latāpratānā
+sā vihvalā'śōka latāpratānā
 vanasthalī śōkalatāpratānā |
 jātā daśāsyapramadāvanasya
 kapērbalāddhi pramadāvanasya ||
 
 21.
-sa tasya kr̥tvārthapatermahākapiḥ mahad vyalīkaṁ manaso mahātmanaḥ |
-yuyutsureko bahubhirmahābalaiḥ śriyā jvalaṁstoraṇam āśritaḥ kapiḥ ||
+sa tasya kr̥tvārthapatērmahākapiḥ mahad vyalīkaṁ manasō mahātmanaḥ |
+yuyutsurēkō bahubhirmahābalaiḥ śriyā jvalaṁstōraṇam āśritaḥ kapiḥ ||
 
 > **Meaning 20-21:** Through the Kapi's strength, the grounds of Daśāsya's
 > pleasure garden, once spread with Aśoka creepers, became shaken and spread
